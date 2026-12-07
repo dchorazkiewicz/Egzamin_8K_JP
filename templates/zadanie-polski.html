@@ -1,0 +1,16 @@
+{% from "wspolne.html" import odsylacze %}
+<section class="e8-article-card" id="zadanie-{{ numer }}">
+  <div class="e8-article-cardtop"><div class="e8-article-number"><span>{{ "%02d" | format(numer) }}</span><div>{% if maj %}<small>ZADANIE {{ numer }}</small>{% endif %}<h3>{{ zadanie.tytul | default("Zadanie " ~ numer ~ ".") }}</h3></div></div><span class="e8-article-points">0–{{ zadanie.punkty }} pkt</span></div>
+  <div class="e8-article-question"><div class="e8-article-smalltitle">Treść arkusza CKE</div>{{ zadanie.polecenie_html | safe }}</div>
+  <div class="e8-article-answer"><span class="e8-answer-mark"{% if not maj %} aria-hidden="true"{% endif %}>✓</span><div><div class="e8-article-smalltitle">{{ "Poprawna odpowiedź / wymagany rezultat" if maj else "Odpowiedź lub zasady oceniania" }}</div>{{ rozwiazanie.klucz_html | safe }}</div></div>
+  <div class="e8-article-why">{{ rozwiazanie.wyjasnienie_html | safe }}{{ dodatkowe_rozwiazania(rozwiazanie) }}</div>
+  {{ rozwiazanie.kryteria_html | default("") | safe }}
+  {{ rozwiazanie.przyklad_html | default("") | safe }}
+    {% if przyklady and maj %}<div class="e8-writing-samples">{% endif %}
+  {% for przyklad in przyklady %}
+    {% if maj %}<div class="e8-writing-paper"><div class="e8-article-smalltitle">{{ przyklad.tytul }}</div>{{ przyklad.tresc | markdown }}</div>{% else %}<details class="e8-read-example"><summary>{{ przyklad.tytul }}</summary>{{ przyklad.tresc | markdown }}</details>{% endif %}
+  {% endfor %}
+  {% if przyklady and maj %}</div>{% endif %}
+  {{ rozwiazanie.uwaga_html | default("") | safe }}
+  <div class="e8-article-source">{{ odsylacze(rozwiazanie.odsylacze, pdf, maj) }}<a href="#spis-zadan">↑ Spis zadań</a></div>
+</section>

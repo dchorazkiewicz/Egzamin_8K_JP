@@ -1,0 +1,187 @@
+przedmiot: jezyk-angielski
+rok: 2026
+sesja: maj-glowny
+data: '2026-05-13'
+kod_cke: OJAP-100-2605
+wersja: X
+strona: opracowania/angielski-2026.md
+pdf_arkusza: pdf/jezyk-angielski/2026/jezyk-angielski-2026-egzamin-osmoklasisty.pdf
+pdf_klucza: pdf/jezyk-angielski/2026/jezyk-angielski-2026-egzamin-osmoklasisty-odpowiedzi.pdf
+przycisk:
+  etykieta: Czytaj i odsłuchaj →
+  opis: Pilotażowe opracowanie HTML z odsłuchem — język angielski 2026
+pdf_transkrypcji: pdf/jezyk-angielski/2026/jezyk-angielski-2026-egzamin-osmoklasisty-transkrypcja.pdf
+status: pilot
+uklad:
+  poczatek_html: |-
+    <script>document.body.classList.add("e8-longread-page","e8-en-page");</script>
+    <div class="e8-longread e8-en-study">
+     <section class="e8-longread-hero"><div class="e8-longread-top"><span class="e8-en-hero-badge">JĘZYK ANGIELSKI · CKE 2026 · OJAP-100 · WERSJA X</span><a href="../../pdfs/?subject=jezyk-angielski">← Wszystkie arkusze</a></div><div class="e8-longread-hero-grid"><div><p class="e8-longread-overline">OPRACOWANIE EDUKACYJNE · WERSJA PILOTAŻOWA</p><h1>Angielski, który<br><em>można odsłuchać.</em></h1><p class="e8-longread-lead">14 zadań egzaminu 2026 z odpowiedziami wersji X i komentarzami dydaktycznymi. Angielskie fragmenty ćwiczeniowe możesz przeczytać lub odsłuchać w przeglądarce. Wszystko na jednej stronie.</p><a class="e8-longread-start" href="#zadanie-1">Zacznij czytać ↓</a></div><div class="e8-longread-hero-mark"><span>EN</span><small>2026</small><i>14 zadań · 55 punktów</i></div></div></section>
+     <div class="e8-longread-metrics"><div><strong>14</strong><span>zadań z kluczem X</span></div><div><strong>55</strong><span>punktów łącznie</span></div><div><strong>TTS</strong><span>odsłuch w przeglądarce</span></div><div><strong>110</strong><span>minut egzaminu</span></div></div>
+     <section class="e8-en-listenbar" aria-label="Narzędzia odsłuchu">
+      <strong>Odsłuch angielski</strong>
+      <label for="e8-tts-voice">Głos:</label>
+      <select id="e8-tts-voice" aria-describedby="e8-tts-voice-help"><option value="">Wyszukiwanie głosów…</option></select>
+      <button type="button" id="e8-tts-preview" aria-pressed="false">Sprawdź głos</button>
+      <label for="e8-tts-rate">Tempo:</label>
+      <select id="e8-tts-rate">
+        <option value="0.8">Wolniej · 0,8×</option>
+        <option value="0.9">Spokojnie · 0,9×</option>
+        <option value="1" selected>Naturalne tempo · 1×</option>
+        <option value="1.1">Szybciej · 1,1×</option>
+      </select>
+      <button type="button" data-e8-speak-selection>Odsłuchaj zaznaczenie</button>
+      <button type="button" id="e8-tts-stop">Zatrzymaj</button>
+      <p class="e8-tts-voice-help" id="e8-tts-voice-help">Możesz wybrać dowolny angielski głos dostępny w przeglądarce. Naturalne głosy zależą od urządzenia.</p>
+      <span class="e8-tts-feedback" id="e8-tts-status" role="status" aria-live="polite">Wybierz głos i odsłuchaj próbkę.</span>
+    </section>
+     <div class="e8-longread-body"><aside class="e8-longread-rail"><div class="e8-longread-rail-inner"><h2>Spis zadań</h2><p>Wybierz numer albo przewijaj stronę.</p><nav class="e8-rail-numbers" aria-label="Nawigacja po zadaniach"><a href="#zadanie-1">01</a><a href="#zadanie-2">02</a><a href="#zadanie-3">03</a><a href="#zadanie-4">04</a><a href="#zadanie-5">05</a><a href="#zadanie-6">06</a><a href="#zadanie-7">07</a><a href="#zadanie-8">08</a><a href="#zadanie-9">09</a><a href="#zadanie-10">10</a><a href="#zadanie-11">11</a><a href="#zadanie-12">12</a><a href="#zadanie-13">13</a><a href="#zadanie-14">14</a></nav><a class="e8-rail-pdf" href="../../pdf/jezyk-angielski/2026/jezyk-angielski-2026-egzamin-osmoklasisty.pdf" target="_blank" rel="noopener noreferrer">Oryginalny arkusz CKE ↗</a></div></aside>
+     <main class="e8-longread-main">
+     <div class="e8-en-note"><strong>Co jest oryginalne, a co jest opracowaniem?</strong> Numery zadań, punkty i odpowiedzi wersji X sprawdzono w arkuszu i kluczu CKE. Angielskie teksty do odsłuchania są <strong>autorskimi adaptacjami dydaktycznymi</strong>, nie stenogramem CKE. Przy każdym zadaniu znajduje się link do dokładnego oryginału. Część ilustracji i pełnych wariantów z arkusza pozostaje wyłącznie w PDF. To wersja pokazowa do dalszej weryfikacji.</div>
+     <section class="e8-article-group" id="blok-listening"><div class="e8-article-grouphead"><span>CZĘŚĆ 01/04</span><h2>Rozumienie ze słuchu</h2><p>Zadania 1–4</p></div>
+  koniec_html: |-
+    </section>
+     <footer class="e8-longread-footer"><strong>Koniec opracowania pilotażowego.</strong><p>Masz pod ręką wszystkie odpowiedzi wersji X oraz ćwiczeniowe fragmenty po angielsku do odsłuchania. W oficjalnym PDF znajdują się oryginalne teksty, ilustracje i nagrania do zadań słuchowych.</p><div><a href="#zadanie-1">↑ Początek</a><a href="../../pdfs/?subject=jezyk-angielski">Wróć do katalogu →</a></div></footer>
+     </main></div>
+    </div>
+teksty: {}
+zadania:
+  1:
+    punkty: 5
+    typ: zamkniete
+    tytul: 'Zadanie 1: Rozumienie ze słuchu · pięć krótkich sytuacji'
+    podtytul: Arkusz X · słuchanie
+    strona_arkusza: 3
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <p>W arkuszu wybierasz A, B albo C na podstawie pięciu nagrań. Część odpowiedzi odwołuje się do ilustracji, dlatego nie można odgadnąć ich z samych liter.</p>
+  2:
+    punkty: 4
+    typ: zamkniete
+    tytul: 'Zadanie 2: Best friends · dopasowywanie wypowiedzi'
+    podtytul: Arkusz X · słuchanie
+    strona_arkusza: 4
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <p>Dopasuj wypowiedzi czworga uczniów do informacji o przyjaźni. Jedna odpowiedź jest nadmiarowa.</p>
+  3:
+    punkty: 4
+    typ: zamkniete
+    tytul: 'Zadanie 3: Reakcje językowe w rozmowie'
+    podtytul: Arkusz X · słuchanie
+    strona_arkusza: 5
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <p>Do czterech wypowiedzi z nagrania dopasuj poprawną reakcję. Jedna propozycja pozostaje niewykorzystana.</p>
+  4:
+    punkty: 3
+    typ: otwarte
+    tytul: 'Zadanie 4: Szkoła jazdy na rolkach · notatka'
+    podtytul: Arkusz X · słuchanie
+    strona_arkusza: 5
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <p>Na podstawie rozmowy telefonicznej uzupełnij trzy luki po angielsku: cenę, dni bez zajęć i ofertę urodzinową.</p>
+  5:
+    punkty: 4
+    typ: zamkniete
+    tytul: 'Zadanie 5: Jak odpowiedzieć w codziennej sytuacji?'
+    podtytul: Arkusz X · funkcje językowe
+    strona_arkusza: 6
+    rodzaj_polecenia: streszczenie_redakcyjne
+    uklad_przed_html: |-
+      </section>
+      <section class="e8-article-group" id="blok-communication"><div class="e8-article-grouphead"><span>CZĘŚĆ 02/04</span><h2>Funkcje językowe</h2><p>Zadania 5–6</p></div>
+    polecenie_html: |-
+      <p>Wybierz poprawną reakcję: prośba o pomoc przy sałatce, opinia o wycieczce, pytanie o miejsce w autobusie i uprzejma odmowa.</p>
+  6:
+    punkty: 2
+    typ: otwarte
+    tytul: 'Zadanie 6: Dialogi · pytanie o odległość i opinię'
+    podtytul: Arkusz X · funkcje językowe
+    strona_arkusza: 7
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <p>Dokończ dwie wypowiedzi, zachowując poprawny szyk pytania i wymagane wyrazy how oraz think.</p>
+  7:
+    punkty: 4
+    typ: zamkniete
+    tytul: 'Zadanie 7: Reading comprehension · cztery krótkie teksty'
+    podtytul: Arkusz X · czytanie
+    strona_arkusza: 8
+    rodzaj_polecenia: streszczenie_redakcyjne
+    uklad_przed_html: |-
+      </section>
+      <section class="e8-article-group" id="blok-reading"><div class="e8-article-grouphead"><span>CZĘŚĆ 03/04</span><h2>Czytanie ze zrozumieniem</h2><p>Zadania 7–10</p></div>
+    polecenie_html: |-
+      <p>Odczytaj sens tekstów o muzeum, pomocy finansowej dla sportowców, zakupie używanego roweru i deszczowych wakacjach w Paryżu. W arkuszu są ilustracje i pełne warianty A–C.</p>
+  8:
+    punkty: 3
+    typ: zamkniete
+    tytul: 'Zadanie 8: Unusual artwork · trzy brakujące zdania'
+    podtytul: Arkusz X · czytanie
+    strona_arkusza: 10
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <p>Tekst opisuje artystę tworzącego obrazy z używanych kart komunikacji miejskiej. Wstaw brakujące zdania, kierując się logiką akapitów.</p>
+  9:
+    punkty: 4
+    typ: zamkniete
+    tytul: 'Zadanie 9: Trzy wydarzenia · dopasowanie informacji'
+    podtytul: Arkusz X · czytanie
+    strona_arkusza: 11
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <p>Porównaj: tygodniowy obóz szkolny A, konkurs filmowy B i turniej gier planszowych C. Jedna litera pojawia się dwa razy.</p>
+  10:
+    punkty: 3
+    typ: otwarte
+    tytul: 'Zadanie 10: Przetwarzanie tekstów · niespodzianka dla Adama'
+    podtytul: Arkusz X · czytanie
+    strona_arkusza: 12
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <p>Na podstawie angielskich tekstów uzupełnij po polsku wiadomość Basi: przystanek, czas spotkania i prezent, który otrzymała blogerka Fiona.</p>
+  11:
+    punkty: 3
+    typ: zamkniete
+    tytul: 'Zadanie 11: The Strawberry Train · dobór wyrazów'
+    podtytul: Arkusz X · gramatyka
+    strona_arkusza: 14
+    rodzaj_polecenia: streszczenie_redakcyjne
+    uklad_przed_html: |-
+      </section>
+      <section class="e8-article-group" id="blok-grammar"><div class="e8-article-grouphead"><span>CZĘŚĆ 04/04</span><h2>Gramatyka i pisanie</h2><p>Zadania 11–14</p></div>
+    polecenie_html: |-
+      <p>Trzy luki w krótkim wpisie blogowym o pociągu turystycznym w Hiszpanii. Wybierz wyrazy z puli, nie zmieniając ich formy. W tej lekcji tekst jest autorską adaptacją zachowującą sprawdzane konstrukcje.</p>
+    warianty_html: |-
+      <div class="e8-en-lesson-section-title">Możliwe odpowiedzi / słowa</div><div class="e8-en-choices"><div class="e8-en-choice"><span lang="en">A. get</span></div><div class="e8-en-choice"><span lang="en">B. playing</span></div><div class="e8-en-choice"><span lang="en">C. take</span></div><div class="e8-en-choice"><span lang="en">D. wearing</span></div><div class="e8-en-choice"><span lang="en">E. where</span></div><div class="e8-en-choice"><span lang="en">F. which</span></div></div>
+  12:
+    punkty: 3
+    typ: zamkniete
+    tytul: 'Zadanie 12: Earth Day Project · wybór konstrukcji'
+    podtytul: Arkusz X · gramatyka
+    strona_arkusza: 15
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <p>Trzy luki w instrukcji wykonania karmnika z kartonu. Ćwiczymy spójnik przyczyny, konstrukcję start by + -ing i naturalne połączenie czasownika z rzeczownikiem.</p>
+    warianty_html: |-
+      <div class="e8-en-lesson-section-title">Możliwe odpowiedzi / słowa</div><div class="e8-en-choices"><div class="e8-en-choice"><span lang="en">12.1 A. but   B. so   C. because</span></div><div class="e8-en-choice"><span lang="en">12.2 A. collecting   B. to collect   C. collect</span></div><div class="e8-en-choice"><span lang="en">12.3 A. take   B. put   C. give</span></div></div>
+  13:
+    punkty: 3
+    typ: otwarte
+    tytul: 'Zadanie 13: Transformacje gramatyczne · trzy krótkie zdania'
+    podtytul: Arkusz X · gramatyka
+    strona_arkusza: 16
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <p>Uzupełnij zdania odpowiednią formą podanych wyrazów. Limit w arkuszu wynosi trzy wyrazy w jednej luce i wymagana jest poprawna pisownia.</p>
+  14:
+    punkty: 10
+    typ: wypowiedz_pisemna
+    tytul: 'Zadanie 14: Writing · e-mail o albumie dla cioci'
+    podtytul: Arkusz X · pisanie
+    strona_arkusza: 16
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <p>Napisz e-mail do kolegi z Anglii (50–120 wyrazów): uzasadnij wybór albumu, wyjaśnij kto i w jaki sposób pomógł oraz opisz jedno zdjęcie. Poniższy e-mail jest autorskim przykładem, a nie tekstem oficjalnie ocenionym na 10 punktów.</p>

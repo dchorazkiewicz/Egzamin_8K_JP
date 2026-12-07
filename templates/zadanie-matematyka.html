@@ -1,0 +1,14 @@
+{% from "wspolne.html" import odsylacze %}
+<section class="e8-m-task" id="zadanie-{{ numer }}">
+  <header class="e8-m-tasktop"><div class="e8-m-number">{{ "%02d" | format(numer) }}</div><div class="e8-m-titling"><span class="e8-m-kicker">{{ zadanie.dzial }}</span><h3>{{ zadanie.tytul }}</h3></div><span class="e8-m-points">0–{{ zadanie.punkty }} pkt</span></header>
+  <div class="e8-m-taskinner">
+    <div class="e8-m-question">{{ zadanie.polecenie_html | safe }}</div>
+    <div class="e8-m-answer"><span class="e8-m-answer-symbol" aria-hidden="true">✓</span><div><span>Odpowiedź</span><strong class="e8-m-answer-tex">{{ rozwiazanie.wynik_latex }}</strong></div></div>
+    <div class="e8-m-solution">{{ rozwiazanie.wyjasnienie_html | safe }}</div>
+    <div class="e8-m-check">{{ rozwiazanie.uwaga_html | safe }}</div>
+    {% if rozwiazanie.kryteria_html is defined %}<aside class="e8-m-rubric">{{ rozwiazanie.kryteria_html | safe }}</aside>{% endif %}
+    {{ dodatkowe_rozwiazania(rozwiazanie) }}
+    {% for material in przyklady %}{{ przyklad(material) }}{% endfor %}
+    <footer class="e8-m-taskfoot">{{ odsylacze(rozwiazanie.odsylacze, pdf, true) }}</footer>
+  </div>
+</section>

@@ -12,7 +12,7 @@ Dla angielskiego szczególnie istotny jest **odsłuch dowolnego angielskiego aka
 - `docs/pdf/manifest.json` — pochodzenie pobranych plików.
 - `docs/pdfs.md` — indeks arkuszy; generowany przez `docs/build_pdf_index.py`.
 - `content/jezyk-polski/2026/` — źródła trzech opracowań z polskiego. Każda sesja ma plik `*.arkusz.yml`, `*.rozwiazania.yml` i opcjonalnie `*.materialy.md`. MkDocs składa z nich strony pod dotychczasowymi adresami.
-- `docs/opracowania/angielski-2026.md` — angielski 2026: opracowanie pokazowe, wyraźnie oznaczone etapem weryfikacji.
+- `content/matematyka/2026/` i `content/jezyk-angielski/2026/` — źródła opracowań terminu głównego, w tym rozwiązania matematyczne w LaTeX i pilotażowe ćwiczenia angielskie do odsłuchu.
 - `docs/stylesheets/e8-longread.css` — styl długiej, przewijanej strony.
 - `docs/stylesheets/e8-type-scale.css` — wspólna, umiarkowana skala fontów.
 - `docs/stylesheets/e8-english.css` — dodatkowe elementy ćwiczeń językowych.
@@ -62,7 +62,7 @@ Sprawdzone źródła → strona HTML z **rzeczywiście opracowanymi** zadaniami 
 ## Plan rozszerzenia
 
 - **Polski:** rozbudowa opracowań HTML o kolejne sesje i lata, kontrola kryteriów oceniania wypowiedzi pisemnych i wiernego formatowania tekstu.
-- **Matematyka 2026:** kompletne opracowanie 20 zadań w `docs/opracowania/matematyka-2026.md`, 74 kolorowo oznaczone etapy i wskazówki punktowania zadań 15–20. Matematyka w kolejnych latach powinna wykorzystywać ten układ: dane, sposób, kolejne równania, kontrola, ewentualne alternatywne rozwiązania; bez wyświetlania podglądu PDF jako podstawowego interfejsu.
+- **Matematyka 2026:** kompletne opracowanie 20 zadań w `content/matematyka/2026/`, 74 kolorowo oznaczone etapy i wskazówki punktowania zadań 15–20. W kolejnych latach zachowuj układ obejmujący dane, sposób, kolejne równania, kontrolę i ewentualne alternatywne rozwiązania.
 - **Angielski:** opracowania z czytaniem, słuchaniem, funkcjami językowymi i pisaniem. Oddzielaj nagranie CKE od autorskiego TTS; oferuj odsłuch poszczególnych akapitów, zatrzymanie i wolniejsze tempo. Wskazuj poziom weryfikacji każdego zestawu.
 
 ## Matematyka — rygor zapisu i sposobu rozwiązania
@@ -71,5 +71,5 @@ Sprawdzone źródła → strona HTML z **rzeczywiście opracowanymi** zadaniami 
 - Każde zadanie ma strukturę: dane w LaTeX → metoda → kolejne równania lub przekształcenia → wynik → kontrola; dla zadań otwartych także punktowanie. Nie wolno zastępować pełnych rachunków samą literą odpowiedzi ani skokiem od równania do wyniku.
 - Wyrównywać rachunki przez `\\begin{aligned}...\\end{aligned}`; używać `\\frac{a}{b}`, `\\sqrt{...}`, `\\mathrm{cm}^2`, `\\boxed{...}`. Pilnować, że kreska pierwiastka obejmuje dokładnie właściwe wyrażenie.
 - Wzory są renderowane przez `docs/javascripts/e8-mathjax.js`, a styluje je `docs/stylesheets/e8-math.css`. Skrypt próbuje jsDelivr, a w razie braku dostępności korzysta z unpkg. Nie usuwać informacji o błędach ładowania.
-- Matematyka 2026: `docs/opracowania/matematyka-2026.md` zawiera 74 bloki matematyczne LaTeX w 20 zadaniach, 20 bloków danych i 20 zapisanych matematycznie odpowiedzi. Każdą nową sesję sprawdzać wizualnie z arkuszem danej wersji X/Y.
+- Matematyka 2026: `content/matematyka/2026/maj-glowny.rozwiazania.yml` zawiera 74 bloki matematyczne LaTeX i 20 zapisanych matematycznie odpowiedzi. Dane zadań są w odpowiadającym pliku arkusza. Każdą nową sesję sprawdzaj wizualnie z arkuszem danej wersji X/Y.
 - **QA:** sprawdzić wyrenderowane wzory w przeglądarce desktop i mobile, a nie tylko obecność ukośników w pliku źródłowym. Równania mają być widoczne także przy zawijaniu wąskiego ekranu. Kontrola syntaktyczna LaTeX nie zastępuje kontroli matematycznej.

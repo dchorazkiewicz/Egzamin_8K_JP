@@ -1,0 +1,472 @@
+zadania:
+  1:
+    widok_porownawczy:
+      n: 1
+      page: 4
+      key: 2
+      topic: Diagramy procentowe
+      answer: A — 14 zadań
+      steps:
+      - 'Suma opisanych części diagramu: 20% + 25% + 15% + 5% = 65%.'
+      - Dział arytmetyka zajmuje pozostałe 35%.
+      - 35% · 40 = 14.
+      tip: Gdy w diagramie brak wartości, odejmij znane części od 100%.
+    wynik_latex: \(\boxed{14\ \text{zadań}}\quad\text{(A)}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Zbierz podane procenty</strong></div><p>Dodaj udziały czterech znanych działów.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}p_{\mathrm{znane}}&amp;=20\%+25\%+15\%+5\%\\&amp;=65\%.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Oblicz brakującą część</strong></div><p>Wszystkie działy razem dają 100%.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}p_{\mathrm{arytmetyka}}&amp;=100\%-65\%\\&amp;=\boxed{35\%}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Przelicz procent na liczbę zadań</strong></div><p>35% to 35/100 liczby 40.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}N_{\mathrm{arytmetyka}}&amp;=\frac{35}{100}\cdot40\\&amp;=\frac{1400}{100}\\&amp;=\boxed{14\ \text{zadań}}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>14/40 = 0,35 = 35%, a łączny udział pięciu działów wynosi 100%.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 4 ↗
+      strona: 4
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  2:
+    widok_porownawczy:
+      n: 2
+      page: 4
+      key: 2
+      topic: Największy wspólny dzielnik i wielokrotność
+      answer: B — 4994
+      steps:
+      - NWD(18, 27) = 9, czyli X = 9.
+      - NWW(2, 4) = 4, czyli Y = 4.
+      - Kod o wzorze YXXY to 4994.
+      tip: Nie myl NWD z NWW.
+    wynik_latex: \(\boxed{4994}\quad\text{(B)}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Rozłóż liczby do NWD</strong></div><p>18 = 2 · 3², a 27 = 3³. Największy wspólny czynnik to 3².</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}18&amp;=2\cdot3^2, \qquad 27=3^3\\X&amp;=\operatorname{NWD}(18,27)\\&amp;=3^2=\boxed{9}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Oblicz NWW</strong></div><p>Wielokrotności 2: 2, 4, 6…; wielokrotności 4: 4, 8…</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}2&amp;=2^1,\quad4=2^2\\Y&amp;=\operatorname{NWW}(2,4)\\&amp;=2^2=\boxed{4}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Ułóż cyfry w poprawnej kolejności</strong></div><p>Wstaw X = 9 i Y = 4 do schematu YXXY.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}\underbrace{Y}_{4}\underbrace{X}_{9}\underbrace{X}_{9}\underbrace{Y}_{4}&amp;=\boxed{4994}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Kod ma postać YXXY, a więc pierwsza i ostatnia cyfra to 4.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 4 ↗
+      strona: 4
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  3:
+    widok_porownawczy:
+      n: 3
+      page: 4
+      key: 3
+      topic: Pierwiastki
+      answer: C — y
+      steps:
+      - Najpierw sprawdź na oryginalnym PDF, które działania znajdują się pod kreską pierwiastka.
+      - 'W przypadku y: √(25 − 16) − 3 = √9 − 3.'
+      - Wynik to 0, więc szukana jest liczba y.
+      tip: Zapis √(25 − 16) nie jest tym samym co √25 − 16.
+    wynik_latex: \(\boxed{y=0}\quad\text{(C)}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Oblicz pierwiastek w każdej liczbie</strong></div><p>Zwróć uwagę, że w nawiasie zapisano cały wyraz znajdujący się POD kreską pierwiastka.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}\sqrt{100-64}&amp;=\sqrt{36}=6\\\sqrt{64+36}&amp;=\sqrt{100}=10\\\sqrt{25-16}&amp;=\sqrt9=3\\\sqrt{9+16}&amp;=\sqrt{25}=5.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Porównaj cztery wyniki</strong></div><p>Oblicz w = 6−2, x = 12−10, y = 3−3 oraz z = 7−5.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}w&amp;=6-2=4\\x&amp;=12-10=2\\y&amp;=3-3=\boxed0\\z&amp;=7-5=2.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Wskaż prawidłową liczbę</strong></div><p>Tylko wyrażenie y przyjmuje wartość zero.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[y=\sqrt{\underbrace{25-16}_{9}}-3=3-3=\boxed0.\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Najczęstsza pułapka: √(25−16) ≠ √25−16. Kreska pierwiastka obejmuje całe działanie 25−16.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 4 ↗
+      strona: 4
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  4:
+    widok_porownawczy:
+      n: 4
+      page: 6
+      key: 3
+      topic: Potęgi o wspólnej podstawie
+      answer: A — 2⁸ · 3⁵
+      steps:
+      - 'Uporządkuj iloczyn według podstaw: 2⁵ · 2³ · 3 · 3⁴.'
+      - 'Dodaj wykładniki dla jednakowych podstaw: 2⁵ · 2³ = 2⁸ i 3 · 3⁴ = 3⁵.'
+      - Otrzymujesz 2⁸ · 3⁵.
+      tip: Dodawanie wykładników działa przy mnożeniu potęg o tej samej podstawie.
+    wynik_latex: \(\boxed{2^8\cdot3^5}\quad\text{(A)}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Pogrupuj czynniki</strong></div><p>Zamień kolejność mnożenia, żeby obok siebie znalazły się te same podstawy.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}2^5\cdot3\cdot3^4\cdot2^3&amp;=(2^5\cdot2^3)(3^1\cdot3^4).\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Zastosuj prawo potęg</strong></div><p>Mnożąc potęgi o tej samej podstawie, dodajemy wykładniki.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}2^5\cdot2^3&amp;=2^{5+3}=2^8\\3^1\cdot3^4&amp;=3^{1+4}=3^5.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Zapisz postać końcową</strong></div><p>Policz sumy wykładników.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[2^5\cdot3\cdot3^4\cdot2^3=\boxed{2^8\cdot3^5}.\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Nie dodajemy podstaw i nie mnożymy wykładników. Wykładniki dodaje się przy mnożeniu potęg o tej samej podstawie.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 6 ↗
+      strona: 6
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  5:
+    widok_porownawczy:
+      n: 5
+      page: 6
+      key: 4
+      topic: Procenty i wyrażenia algebraiczne
+      answer: D — 0,6x + 0,8y
+      steps:
+      - 'Kocur kosztuje po obniżce 60% ceny wyjściowej: 0,6x.'
+      - 'Kotka kosztuje po obniżce 80% ceny wyjściowej: 0,8y.'
+      - Razem Janek płaci 0,6x + 0,8y.
+      tip: Rabat 40% oznacza, że do zapłaty pozostaje 60%.
+    wynik_latex: \(\boxed{0{,}6x+0{,}8y}\quad\text{(D)}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Wyznacz nową cenę kocura</strong></div><p>Jeżeli odejmujemy 40% ceny, zostaje 60% ceny pierwotnej.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}\text{Cena kocura}&amp;=x-\frac{40}{100}x\\&amp;=x-0{,}4x\\&amp;=\boxed{0{,}6x}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Wyznacz nową cenę kotki</strong></div><p>Po rabacie 20% zostaje 80% ceny pierwotnej.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}\text{Cena kotki}&amp;=y-\frac{20}{100}y\\&amp;=y-0{,}2y\\&amp;=\boxed{0{,}8y}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Dodaj obie nowe ceny</strong></div><p>Zakup obejmuje oba zwierzęta.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\boxed{\text{Kwota}=0{,}6x+0{,}8y\ \text{zł}}.\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Przykładowo przy x=100 zł i y=100 zł kupujący płaci 60+80=140 zł, a nie 60 zł.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 6 ↗
+      strona: 6
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  6:
+    widok_porownawczy:
+      n: 6
+      page: 6
+      key: 4
+      topic: Parzystość liczb
+      answer: AC — nieparzyste / 30
+      steps:
+      - Zostało sześć kul. Skoro każda para pozostałych numerów ma parzystą sumę, wszystkie pozostałe muszą mieć jednakową parzystość.
+      - 'Wśród liczb 1–11 jest dokładnie sześć nieparzystych. Zostały więc nieparzyste: A.'
+      - 'Wylosowano parzyste: 2+4+6+8+10 = 30: C.'
+      tip: Suma liczby parzystej i nieparzystej jest nieparzysta.
+    wynik_latex: \(\boxed{\text{A i C}}\quad(30)\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Ustal, kiedy suma jest parzysta</strong></div><p>Dwie liczby mają parzystą sumę wtedy, gdy obie są parzyste albo obie nieparzyste.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}\underbrace{2k+2m}_{\text{parzysta}}&amp;=2(k+m)\\\underbrace{(2k+1)+(2m+1)}_{\text{parzysta}}&amp;=2(k+m+1).\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Policz kule obu rodzajów</strong></div><p>Między 1 a 11 występuje 6 nieparzystych i 5 parzystych. Pozostało 11−5=6 kul.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}11-5&amp;=6\quad\text{(pozostałych kul)}\\\{1,3,5,7,9,11\}&amp;\quad\text{(6 liczb nieparzystych)}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Oblicz sumę wyjętych</strong></div><p>Wyjęto pięć kul o numerach parzystych.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}S&amp;=2+4+6+8+10\\&amp;=2(1+2+3+4+5)\\&amp;=2\cdot15=\boxed{30}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Gdyby zostały kule parzyste, byłoby ich tylko pięć, a pozostało sześć. To wyklucza B.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 6 ↗
+      strona: 6
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  7:
+    widok_porownawczy:
+      n: 7
+      page: 6
+      key: 5
+      topic: Zadania tekstowe z równaniami
+      answer: B — 230 jabłek
+      steps:
+      - 'Jeden kosz zawiera 400 : 10 = 40 owoców.'
+      - 'Jeśli pomarańczy jest p, to jabłek p + 6: p + p + 6 = 40, stąd p = 17.'
+      - Jabłek w każdym koszu jest 23; w dziesięciu koszach 230.
+      tip: Uwaga na różnicę między jednym koszem a wszystkimi koszami.
+    wynik_latex: \(\boxed{230\ \text{jabłek}}\quad\text{(B)}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Oblicz liczbę owoców w koszu</strong></div><p>Wszystkich owoców jest 400, rozdzielonych po równo do 10 koszy.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}N_{\mathrm{w\ koszu}}&amp;=\frac{400}{10}\\&amp;=\boxed{40}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Zapisz równanie dla jednego kosza</strong></div><p>Niech p oznacza pomarańcze. Jabłek jest p+6.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}p+(p+6)&amp;=40\\2p+6&amp;=40.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Wyznacz liczbę jabłek</strong></div><p>2p+6=40, więc 2p=34, p=17 i jabłek w koszu jest 23.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}2p&amp;=40-6=34\\p&amp;=17\\j=p+6&amp;=17+6=\boxed{23}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">4</span><strong>Przelicz na wszystkie kosze</strong></div><p>Mamy 10 koszy o takim samym składzie.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}N_{\mathrm{jabłek}}&amp;=10\cdot23\\&amp;=\boxed{230}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>W 10 koszach jest 170 pomarańczy i 230 jabłek; suma wynosi 400.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 6 ↗
+      strona: 6
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  8:
+    widok_porownawczy:
+      n: 8
+      page: 8
+      key: 5
+      topic: Suma kolejnych liczb
+      answer: BD — 5050 oraz ½n² + ½n
+      steps:
+      - 'Ze wzoru S = n(n+1)/2 po podstawieniu n=100 dostajesz 100·101/2 = 5050: B.'
+      - 'Po wymnożeniu nawiasu: S = (n²+n)/2 = ½n²+½n: D.'
+      tip: Dzielnik 2 obejmuje oba składniki sumy.
+    wynik_latex: \(\begin{aligned}&\boxed{S_{100}=5050}\quad\text{(B)}\\&\boxed{S_n=\frac{n^2+n}{2}}\quad\text{(D)}\end{aligned}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Podstaw n=100</strong></div><p>Korzystamy ze wzoru podanego w zadaniu.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}S_{100}&amp;=\frac{n(n+1)}2\bigg|_{n=100}\\&amp;=\frac{100\cdot101}{2}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Policz sumę</strong></div><p>Iloczyn 100·101=10100, dzielenie przez 2 daje 5050.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}S_{100}&amp;=\frac{10100}{2}\\&amp;=\boxed{5050}\quad\text{(B)}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Rozwiń wzór ogólny</strong></div><p>Mnożymy n przez n+1, a następnie dzielimy każdy składnik przez 2.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}S_n&amp;=\frac{n(n+1)}2\\&amp;=\frac{n^2+n}{2}\\&amp;=\boxed{\frac12n^2+\frac12n}\quad\text{(D)}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Dla n=1 wzór D daje ½+½=1. Wariant C dawałby 1,5, więc odpada.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 8 ↗
+      strona: 8
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  9:
+    widok_porownawczy:
+      n: 9
+      page: 8
+      key: 6
+      topic: Średnia arytmetyczna
+      answer: D — 7
+      steps:
+      - 'Ze średniej dwóch liczb: x+y=2·4=8.'
+      - 'Ze średniej trzech liczb: x+y+z=3·5=15.'
+      - Dlatego z=15−8=7.
+      tip: Zamień średnie na sumy przed odejmowaniem.
+    wynik_latex: \(\boxed{z=7}\quad\text{(D)}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Zamień pierwszą średnią na sumę</strong></div><p>Średnia to suma podzielona przez liczbę składników.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}\frac{x+y}{2}&amp;=4\\x+y&amp;=2\cdot4\\&amp;=\boxed8.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Zamień drugą średnią na sumę</strong></div><p>Teraz są trzy liczby, dlatego mnożymy średnią przez 3.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}\frac{x+y+z}{3}&amp;=5\\x+y+z&amp;=3\cdot5=15.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Wyizoluj z</strong></div><p>Odejmij od nowej sumy sumę dwóch znanych liczb.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}z&amp;=(x+y+z)-(x+y)\\&amp;=15-8\\&amp;=\boxed7.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>(8+7)/3 = 15/3 = 5. Obie średnie pasują.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 8 ↗
+      strona: 8
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  10:
+    widok_porownawczy:
+      n: 10
+      page: 8
+      key: 6
+      topic: Trójkąt równoboczny
+      answer: PP — dwa zdania prawdziwe
+      steps:
+      - Wysokość trójkąta o boku 2 dzieli podstawę na odcinki długości 1.
+      - 'Z Pitagorasa: h²=2²−1²=3, więc h=√3.'
+      - 'Pole: P=(2·√3)/2=√3 cm².'
+      tip: Wysokość i pole to różne wielkości, mimo że tu mają taką samą wartość liczbową.
+    wynik_latex: \(\boxed{\text{P,\ P}}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Narysuj wysokość</strong></div><p>Wysokość dzieli podstawę na dwa odcinki o długości 1 cm i tworzy trójkąt prostokątny.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}a&amp;=2\ \mathrm{cm}\\\frac a2&amp;=1\ \mathrm{cm}\\\text{przeciwprostokątna}&amp;=2\ \mathrm{cm}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Skorzystaj z Pitagorasa</strong></div><p>Oznacz wysokość przez h.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}h^2+1^2&amp;=2^2\\h^2&amp;=4-1=3\\h&amp;=\boxed{\sqrt3\ \mathrm{cm}}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Oblicz pole</strong></div><p>Wzór na pole trójkąta to podstawa razy wysokość, podzielone przez 2.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}P&amp;=\frac{a\cdot h}{2}\\&amp;=\frac{2\cdot\sqrt3}{2}\\&amp;=\boxed{\sqrt3\ \mathrm{cm}^2}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">4</span><strong>Sprawdź oba stwierdzenia</strong></div><p>Obie obliczone wielkości zgadzają się z podanymi wartościami.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\underbrace{\mathrm P}_{h=\sqrt3}\quad \underbrace{\mathrm P}_{P=\sqrt3}.\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Wysokość ma jednostkę cm, a pole cm² — to różne wielkości mimo podobnej liczby.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 8 ↗
+      strona: 8
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  11:
+    widok_porownawczy:
+      n: 11
+      page: 10
+      key: 7
+      topic: Suma kątów czworokąta
+      answer: C — 120°
+      steps:
+      - Oznacz α=x, β=x+70°, γ=2x, δ=90°.
+      - 'Suma: x+(x+70°)+2x+90°=360°, stąd x=50°.'
+      - Kąt β=50°+70°=120°.
+      tip: Szukany jest kąt β, nie α.
+    wynik_latex: \(\boxed{\beta=120^\circ}\quad\text{(C)}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Zapisz kąty za pomocą jednej niewiadomej</strong></div><p>Niech α=x. Zatem β=x+70°, γ=2x, δ=90°.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}\alpha&amp;=x,\qquad\beta=x+70^\circ\\\gamma&amp;=2x,\qquad\delta=90^\circ.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Zastosuj sumę kątów czworokąta</strong></div><p>Dodaj miary i przyrównaj do 360°.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}\alpha+\beta+\gamma+\delta&amp;=360^\circ\\x+(x+70^\circ)+2x+90^\circ&amp;=360^\circ.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Oblicz x</strong></div><p>4x+160°=360°, więc 4x=200°.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}4x+160^\circ&amp;=360^\circ\\4x&amp;=200^\circ\\x&amp;=\boxed{50^\circ}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">4</span><strong>Wyznacz żądany kąt</strong></div><p>Szukamy β, nie α.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}\beta&amp;=x+70^\circ\\&amp;=50^\circ+70^\circ\\&amp;=\boxed{120^\circ}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>50° + 120° + 100° + 90° = 360°.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 10 ↗
+      strona: 10
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  12:
+    widok_porownawczy:
+      n: 12
+      page: 10
+      key: 7
+      topic: Odległość na mapie
+      answer: PP — dwa zdania prawdziwe
+      steps:
+      - Przyjmij S=(0,0), W=(−4,3), M=(5,0), w kilometrach.
+      - SW=√(4²+3²)=5 km i SM=5 km.
+      - WM=√(9²+3²)=√90 km, czyli mniej niż 10 km.
+      tip: Odległości w linii prostej oblicza się geometrycznie, a nie przez sumowanie dróg na osi.
+    wynik_latex: \(\boxed{\text{P,\ P}}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Ustal położenie punktów</strong></div><p>Przyjmij schronisko w początku układu.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[S=(0,0),\qquad W=(-4,3),\qquad M=(5,0).\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Oblicz SM i SW</strong></div><p>SM=5; SW jest przeciwprostokątną trójkąta 3–4–5.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}|SM|&amp;=\sqrt{(5-0)^2+(0-0)^2}=5\\|SW|&amp;=\sqrt{(-4-0)^2+(3-0)^2}\\&amp;=\sqrt{16+9}=\boxed{5\ \mathrm{km}}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Oblicz odległość WM</strong></div><p>Od W do M jest 9 km w poziomie i 3 km w pionie.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}|WM|&amp;=\sqrt{(5-(-4))^2+(0-3)^2}\\&amp;=\sqrt{9^2+3^2}\\&amp;=\sqrt{90}=3\sqrt{10}\ \mathrm{km}\\&amp;\approx\boxed{9{,}49\ \mathrm{km}}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">4</span><strong>Oceń stwierdzenia</strong></div><p>Pierwsze to równość 5=5; drugie to 9,49&lt;10.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}|SM|&amp;=|SW|\\|WM|&amp;\approx9{,}49&lt;10\ \mathrm{km}\\&amp;\Longrightarrow\boxed{\mathrm P,\ \mathrm P}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>W linii prostej nie dodajemy 9 km i 3 km — stosujemy Pitagorasa.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 10 ↗
+      strona: 10
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  13:
+    widok_porownawczy:
+      n: 13
+      page: 12
+      key: 8
+      topic: Pole trójkąta i kwadratu
+      answer: D — 64
+      steps:
+      - Z P=½·AD·7=28 oblicz AD=8.
+      - AD jest bokiem kwadratu na rysunku.
+      - Pole kwadratu to 8²=64.
+      tip: Odcinek AD jest bokiem kwadratu, a nie jego przekątną.
+    wynik_latex: \(\boxed{P=64}\quad\text{(D)}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Skorzystaj ze wzoru na pole trójkąta</strong></div><p>Podstawa ma długość a, wysokość 7, a pole 28.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}P_{\triangle ADE}&amp;=\frac{a\cdot h}{2}\\28&amp;=\frac{7a}{2}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Oblicz bok kwadratu</strong></div><p>Pomnóż równanie przez 2 i podziel przez 7.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}56&amp;=7a\\a&amp;=\frac{56}{7}\\&amp;=\boxed8.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Podnieś długość boku do kwadratu</strong></div><p>AD jest bokiem kwadratu, nie przekątną.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}P_{\square ABCD}&amp;=a^2\\&amp;=8^2\\&amp;=\boxed{64}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Pole dołączonego trójkąta: 8·7/2=28, czyli zgadza się z danymi.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 12 ↗
+      strona: 12
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  14:
+    widok_porownawczy:
+      n: 14
+      page: 12
+      key: 8
+      topic: Pole całkowite prostopadłościanu
+      answer: A — 350
+      steps:
+      - Z trzech sześcianów o krawędzi 5 powstaje prostopadłościan 5×5×15.
+      - 'Pole całkowite: 2(ab+bc+ac).'
+      - 2(25+75+75)=350.
+      tip: Ściany stykające się wewnątrz bryły nie należą do jej powierzchni zewnętrznej.
+    wynik_latex: \(\boxed{P_c=350}\quad\text{(A)}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Wyznacz wymiary bryły</strong></div><p>Przekrój ma rozmiar 5×5, a wysokość to trzy krawędzie po 5.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}a&amp;=5,\quad b=5\\c&amp;=3\cdot5=\boxed{15}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Wypisz pola trzech różnych ścian</strong></div><p>Mamy dwa kwadraty i cztery prostokąty boczne.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}ab&amp;=5\cdot5=25\\ac&amp;=5\cdot15=75\\bc&amp;=5\cdot15=75.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Zastosuj wzór na pole całkowite</strong></div><p>Każdy z trzech rodzajów ścian pojawia się dwukrotnie.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}P_c&amp;=2(ab+ac+bc)\\&amp;=2(25+75+75)\\&amp;=2\cdot175\\&amp;=\boxed{350}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Nie sumuj 18 ścian trzech oddzielnych sześcianów: sklejone wewnętrzne ściany nie są na powierzchni.</p>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 12 ↗
+      strona: 12
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  15:
+    widok_porownawczy:
+      n: 15
+      page: 18
+      key: 10
+      topic: Równanie z liczbą kartek
+      answer: 57 kartek niebieskich
+      steps:
+      - Niech x oznacza kartki czerwone. Niebieskich jest 1,5x, zielonych x−10.
+      - 37+1,5x+(x−10)+x=160, zatem 3,5x=133 i x=38.
+      - Niebieskich jest 1,5·38=57.
+      tip: Nie kończ na x=38; x oznacza kartki czerwone.
+    wynik_latex: \(\boxed{57\ \text{kartek niebieskich}}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Wprowadź niewiadomą</strong></div><p>Niech x będzie liczbą kartek czerwonych.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}\text{czerwone}&amp;=x\\\text{niebieskie}&amp;=1{,}5x\\\text{zielone}&amp;=x-10\\\text{białe}&amp;=37.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Ułóż równanie sumy wszystkich kartek</strong></div><p>Każda z 160 kartek ma dokładnie jeden kolor.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}x+1{,}5x+(x-10)+37&amp;=160\\3{,}5x+27&amp;=160.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Rozwiąż równanie</strong></div><p>Po redukcji: 3,5x+27=160, czyli 3,5x=133.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}3{,}5x&amp;=160-27=133\\x&amp;=\frac{133}{3{,}5}=\boxed{38}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">4</span><strong>Oblicz liczbę niebieskich</strong></div><p>Niebieskich jest 1,5 raza więcej niż czerwonych.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}N_{\mathrm{niebieskie}}&amp;=1{,}5\cdot38\\&amp;=\boxed{57\ \text{kartek}}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">5</span><strong>Zweryfikuj wszystkie cztery kolory</strong></div><p>Sprawdź, czy liczby dają 160.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}37+38+57+(38-10)&amp;=37+38+57+28\\&amp;=\boxed{160}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>CKE przyznaje część punktów za prawidłowe równanie. Sam wynik 57 bez sposobu rozwiązania nie wystarcza.</p>
+    kryteria_html: |-
+      <h4>Za co są punkty?</h4><ul><li>1 pkt: poprawne równanie lub równoważny sposób prowadzący do wyniku.</li><li>2 pkt: poprawny sposób, obliczenia i odpowiedź 57.</li></ul>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 18 ↗
+      strona: 18
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  16:
+    widok_porownawczy:
+      n: 16
+      page: 19
+      key: 14
+      topic: Prędkość, droga i czas
+      answer: 62,5 minuty, czyli więcej niż godzina
+      steps:
+      - Pozostały odcinek ma długość 123−48=75 km.
+      - Prędkość samochodu wynosi 48 km / (40/60 h)=72 km/h.
+      - Czas 75/72 h = 62,5 min > 60 min.
+      tip: Zapisuj jednostki i porównuj minuty z minutami.
+    wynik_latex: \(\boxed{t_2=62{,}5\ \mathrm{min}>60\ \mathrm{min}}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Policz pozostałą drogę</strong></div><p>Od całych 123 km odejmij pierwszych 48 km.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}s_2&amp;=123\ \mathrm{km}-48\ \mathrm{km}\\&amp;=\boxed{75\ \mathrm{km}}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Przelicz czas pierwszego odcinka</strong></div><p>40 min to 40/60 godziny, czyli 2/3 godziny.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}t_1&amp;=40\ \mathrm{min}\\&amp;=\frac{40}{60}\ \mathrm{h}\\&amp;=\boxed{\frac23\ \mathrm h}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Wyznacz stałą prędkość</strong></div><p>Prędkość to droga podzielona przez czas.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}v&amp;=\frac{s_1}{t_1}\\&amp;=\frac{48\ \mathrm{km}}{\frac23\ \mathrm h}\\&amp;=48\cdot\frac32\\&amp;=\boxed{72\ \mathrm{km/h}}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">4</span><strong>Oblicz czas drugiego odcinka</strong></div><p>Dzielimy 75 km przez 72 km/h.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}t_2&amp;=\frac{s_2}{v}=\frac{75}{72}\ \mathrm h\\&amp;=\frac{25}{24}\cdot60\ \mathrm{min}\\&amp;=\boxed{62{,}5\ \mathrm{min}}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">5</span><strong>Porównaj z jedną godziną</strong></div><p>Jedna godzina ma 60 minut.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}62{,}5\ \mathrm{min}-60\ \mathrm{min}&amp;=2{,}5\ \mathrm{min}&gt;0\\t_2&amp;&gt;1\ \mathrm h.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Szybki drugi sposób: w ciągu 60 minut samochód jedzie 72 km, a do przejechania ma 75 km; musi więc jechać dłużej niż godzinę.</p>
+    kryteria_html: |-
+      <h4>Za co są punkty?</h4><ul><li>1 pkt: poprawne rozpoczęcie, np. 75 km lub obliczenie drogi w 60 minut.</li><li>2 pkt: sposób umożliwiający porównanie czasu/drogi.</li><li>3 pkt: poprawne obliczenia i uzasadnienie wniosku.</li></ul>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 19 ↗
+      strona: 19
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  17:
+    widok_porownawczy:
+      n: 17
+      page: 20
+      key: 18
+      topic: Dane z tabeli i obliczenia procentowe
+      answer: 29%
+      steps:
+      - Chłopców jest 46+16+34=96, a dziewcząt 96+8=104.
+      - W tenisie stołowym uczestniczyło 104−15−65=24 dziewcząt i 34 chłopców, razem 58.
+      - Wszystkich dzieci było 200, więc udział wynosi 58/200·100%=29%.
+      tip: Mianownikiem jest liczba wszystkich uczestników, czyli 200.
+    wynik_latex: \(\boxed{29\%}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Policz wszystkich chłopców</strong></div><p>Dodaj trzy wartości z dolnego wiersza tabeli.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}C_{\mathrm{chłopcy}}&amp;=46+16+34\\&amp;=\boxed{96}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Wyznacz liczbę dziewcząt</strong></div><p>Dziewcząt jest o osiem więcej.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}D_{\mathrm{dziewczęta}}&amp;=96+8\\&amp;=\boxed{104}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Oblicz dziewczęta grające w tenisa</strong></div><p>Od 104 odejmij 15 i 65.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}D_{\mathrm{tenis}}&amp;=104-15-65\\&amp;=\boxed{24}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">4</span><strong>Policz uczestników tenisa i całej imprezy</strong></div><p>Tenis to 24 dziewczęta i 34 chłopców; ogółem 96 chłopców i 104 dziewczęta.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}N_{\mathrm{tenis}}&amp;=24+34=58\\N_{\mathrm{wszyscy}}&amp;=104+96=200.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">5</span><strong>Zamień ułamek na procent</strong></div><p>Dzielimy liczbę tenisistów przez liczbę wszystkich uczestników.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}p&amp;=\frac{58}{200}\cdot100\%\\&amp;=0{,}29\cdot100\%\\&amp;=\boxed{29\%}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>W mianowniku musi być 200, czyli wszyscy uczestnicy, nie tylko chłopcy ani tylko uczestnicy tenisa.</p>
+    kryteria_html: |-
+      <h4>Za co są punkty?</h4><ul><li>1 pkt: poprawnie ustalona liczba wszystkich uczestników albo brakująca liczba dziewcząt.</li><li>2 pkt: poprawne obliczenie 200 oraz 58.</li><li>3 pkt: poprawna proporcja i wynik 29%.</li></ul>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 20 ↗
+      strona: 20
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  18:
+    widok_porownawczy:
+      n: 18
+      page: 21
+      key: 21
+      topic: Objętość ostrosłupa
+      answer: 12 razy mniejsza
+      steps:
+      - Trójkąt ACD ma pole a²/2.
+      - Wysokość DS to a/2.
+      - Objętość ostrosłupa wynosi (1/3)·(a²/2)·(a/2)=a³/12. Sześcian ma objętość a³.
+      tip: Wzór na objętość ostrosłupa zawiera 1/3.
+    wynik_latex: \(\boxed{\frac{V_{\mathrm{sześcian}}}{V_{\mathrm{ostrosłup}}}=12}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Wybierz podstawę ostrosłupa</strong></div><p>Podstawa ACD to połowa kwadratu ABCD o boku a.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}P_{\triangle ACD}&amp;=\frac12\cdot a\cdot a\\&amp;=\boxed{\frac{a^2}{2}}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Oblicz wysokość ostrosłupa</strong></div><p>S leży w połowie pionowej krawędzi DH; jego odległość od płaszczyzny podstawy wynosi a/2.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}|DH|&amp;=a,\quad S\ \text{jest środkiem }DH\\h&amp;=\frac{|DH|}{2}\\&amp;=\boxed{\frac a2}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Zastosuj wzór na objętość ostrosłupa</strong></div><p>Objętość to jedna trzecia iloczynu pola podstawy i wysokości.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}V_{\mathrm{ostrosłup}}&amp;=\frac13P_{\mathrm p}h\\&amp;=\frac13\cdot\frac{a^2}{2}\cdot\frac a2\\&amp;=\boxed{\frac{a^3}{12}}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">4</span><strong>Porównaj z sześcianem</strong></div><p>Objętość sześcianu to a³.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}V_{\mathrm{sześcian}}&amp;=a^3\\\frac{V_{\mathrm{sześcian}}}{V_{\mathrm{ostrosłup}}}&amp;=\frac{a^3}{a^3/12}\\&amp;=\boxed{12}\quad (a&gt;0).\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Są trzy czynniki zmniejszające objętość: 1/2 pola podstawy, 1/2 wysokości i 1/3 we wzorze ostrosłupa. Razem 1/12.</p>
+    kryteria_html: |-
+      <h4>Za co są punkty?</h4><ul><li>1 pkt: poprawne pola podstawy i wysokość albo odpowiadający im poprawny wzór.</li><li>2 pkt: poprawna proporcja objętości równa 12.</li></ul>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 21 ↗
+      strona: 21
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  19:
+    widok_porownawczy:
+      n: 19
+      page: 22
+      key: 23
+      topic: Pole trapezu i koszt zakupu
+      answer: 142,80 zł
+      steps:
+      - 'Pole ogródka: (18+12)·9/2=135 m².'
+      - 135/25=5,4, więc potrzeba sześciu pełnych opakowań.
+      - Koszt to 6·23,80=142,80 zł.
+      tip: Liczbę opakowań trzeba zaokrąglić w górę, nie matematycznie do najbliższej liczby.
+    wynik_latex: \(\boxed{142{,}80\ \mathrm{zł}}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Oblicz powierzchnię działki</strong></div><p>Pole trapezu to połowa sumy podstaw razy wysokość.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}P&amp;=\frac{(a+b)h}{2}\\&amp;=\frac{(18+12)\cdot9}{2}\\&amp;=\frac{270}{2}\\&amp;=\boxed{135\ \mathrm{m}^2}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Policz teoretyczną liczbę paczek</strong></div><p>Jedna paczka wystarcza na 25 m².</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}n&amp;=\frac{135\ \mathrm{m}^2}{25\ \mathrm{m}^2/\mathrm{opak.}}\\&amp;=5{,}4\ \mathrm{opak.}\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Zaokrąglij liczbę paczek w górę</strong></div><p>Paczki kupujemy w całości; pięć obsiałoby tylko 125 m².</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}n_{\mathrm{kupione}}&amp;=\lceil5{,}4\rceil\\&amp;=\boxed6\quad\text{całych opakowań}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">4</span><strong>Oblicz koszt</strong></div><p>Pomnóż liczbę paczek przez cenę jednej.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}K&amp;=6\cdot23{,}80\ \mathrm{zł}\\&amp;=\boxed{142{,}80\ \mathrm{zł}}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">5</span><strong>Skontroluj ilość nasion</strong></div><p>Sześć opakowań obsieje 150 m², czyli więcej niż 135 m².</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}6\cdot25\ \mathrm{m}^2&amp;=150\ \mathrm{m}^2\\150\ \mathrm{m}^2&amp;\ge135\ \mathrm{m}^2.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Nie wolno zaokrąglić 5,4 do 5 paczek: zabrakłoby nasion na 10 m².</p>
+    kryteria_html: |-
+      <h4>Za co są punkty?</h4><ul><li>1 pkt: poprawnie obliczone pole trapezu 135 m².</li><li>2 pkt: poprawnie wyznaczone 6 pełnych opakowań.</li><li>3 pkt: poprawny koszt 142,80 zł.</li></ul>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 22 ↗
+      strona: 22
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań
+  20:
+    widok_porownawczy:
+      n: 20
+      page: 23
+      key: 25
+      topic: Twierdzenie Pitagorasa i obwód
+      answer: 18 + 6√2
+      steps:
+      - Dłuższy bok powstałego równoległoboku ma długość 9.
+      - 'Bok ukośny jest przeciwprostokątną trójkąta o przyprostokątnych 3 i 3: √(3²+3²)=3√2.'
+      - 'Obwód: 2·9+2·3√2=18+6√2.'
+      tip: Nie utożsamiaj boku ukośnego z wysokością równoległoboku.
+    wynik_latex: \(\boxed{O=18+6\sqrt2}\)
+    wyjasnienie_html: |-
+      <div class="e8-m-caption">Rozwiązanie krok po kroku</div><ol><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">1</span><strong>Ustal długość podstawy</strong></div><p>Przestawienie dwóch części nie zmienia sumarycznej długości poziomego boku. Dłuższy bok równoległoboku ma długość 9.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}|KL|&amp;=|NM|\\&amp;=\boxed9.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-2"><div class="e8-m-stephead"><span class="e8-m-stepnum">2</span><strong>Wyznacz przyprostokątne trójkąta</strong></div><p>Trójkąt jest prostokątny równoramienny, a jego przyprostokątne odpowiadają wysokości prostokąta 3.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}|a|=|b|&amp;=3\\\text{(trójkąt prostokątny równoramienny)}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-3"><div class="e8-m-stephead"><span class="e8-m-stepnum">3</span><strong>Zastosuj twierdzenie Pitagorasa</strong></div><p>Bok skośny równoległoboku to przeciwprostokątna trójkąta.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}c^2&amp;=3^2+3^2\\&amp;=9+9=18\\c&amp;=\sqrt{18}=\boxed{3\sqrt2}.\end{aligned}\]</div></li><li class="e8-m-step e8-m-step-1"><div class="e8-m-stephead"><span class="e8-m-stepnum">4</span><strong>Użyj wzoru na obwód równoległoboku</strong></div><p>Obwód to dwukrotna suma długości dwóch sąsiednich boków.</p><div class="e8-m-eq e8-math-display" data-tex="true">\[\begin{aligned}O&amp;=2(a+c)\\&amp;=2(9+3\sqrt2)\\&amp;=\boxed{18+6\sqrt2}.\end{aligned}\]</div></li></ol>
+    uwaga_html: |-
+      <strong>Sprawdzenie i ważna uwaga</strong><p>Weryfikacja na przybliżeniu: 3√2≈4,24; obwód≈2(9+4,24)=26,49. Sam wynik bez Pitagorasa nie da pełnej punktacji.</p>
+    kryteria_html: |-
+      <h4>Za co są punkty?</h4><ul><li>1 pkt: prawidłowy sposób wyznaczenia ukośnego boku, np. √18.</li><li>2 pkt: poprawna strategia obliczenia obwodu.</li><li>3 pkt: obliczenia i wynik 18+6√2.</li></ul>
+    odsylacze:
+    - plik: arkusz
+      etykieta: Zobacz zadanie w arkuszu · strona 23 ↗
+      strona: 23
+    - kotwica: '#spis-zadan'
+      etykieta: ↑ Spis zadań

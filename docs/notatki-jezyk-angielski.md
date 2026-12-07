@@ -1,6 +1,5 @@
 # Notatki — Język angielski
 
-Struktura: `docs/notes/<przedmiot>/<rok>/...` (osobno od `docs/pdf/`).
+## Opracowania 2026
 
-???+ info "2026"
-    - [Przykład notatki (Angielski, 2026)](notes/jezyk-angielski/2026/01-przyklad.md)
+- [Egzamin główny z maja — opracowanie pilotażowe z odsłuchem](opracowania/angielski-2026.md)

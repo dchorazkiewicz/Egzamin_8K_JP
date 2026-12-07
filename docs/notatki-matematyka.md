@@ -1,6 +1,5 @@
 # Notatki — Matematyka
 
-Struktura: `docs/notes/<przedmiot>/<rok>/...` (osobno od `docs/pdf/`).
+## Opracowania 2026
 
-???+ info "2026"
-    - [Przykład notatki (Matematyka, 2026)](notes/matematyka/2026/01-przyklad.md)
+- [Egzamin główny z maja](opracowania/matematyka-2026.md)

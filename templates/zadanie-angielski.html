@@ -1,0 +1,22 @@
+{% from "wspolne.html" import odsylacze %}
+<article class="e8-en-lesson" id="zadanie-{{ numer }}" data-status="{{ zadanie.status | default(arkusz.status) }}">
+  <header class="e8-en-lesson-header"><div class="e8-en-lesson-heading"><span class="e8-en-lesson-number">{{ "%02d" | format(numer) }}</span><div><h3>{{ zadanie.tytul }}</h3><p class="e8-en-lesson-subtitle">{{ zadanie.podtytul }}</p></div></div><span class="e8-en-lesson-points">0–{{ zadanie.punkty }} pkt</span></header>
+  <div class="e8-en-lesson-body">
+    {{ zadanie.polecenie_html | safe }}
+    {% for material in przyklady if material.typ == "odsluch" %}{{ material.tresc | markdown }}{% endfor %}
+    {{ zadanie.warianty_html | default("") | safe }}
+    <div class="e8-en-lesson-section-title">Odpowiedzi zgodne z kluczem CKE · wersja {{ arkusz.wersja }}</div>
+    <table class="e8-en-gridanswers">
+      <thead><tr><th>Podpunkt</th><th>Odpowiedź</th><th>Dlaczego?</th></tr></thead>
+      <tbody>
+      {% for wiersz in rozwiazanie.podpunkty | default(rozwiazanie.kryteria) %}
+        <tr><td><strong>{{ wiersz.podpunkt }}</strong></td><td><strong>{{ wiersz.odpowiedz }}</strong></td><td>{{ wiersz.wyjasnienie }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <div class="e8-en-tip">{{ rozwiazanie.uwaga_html | safe }}</div>
+    {{ dodatkowe_rozwiazania(rozwiazanie) }}
+    {% for material in przyklady if material.typ != "odsluch" %}{{ przyklad(material) }}{% endfor %}
+    <div class="e8-en-lesson-links">{{ odsylacze(rozwiazanie.odsylacze, pdf, true) }}</div>
+  </div>
+</article>

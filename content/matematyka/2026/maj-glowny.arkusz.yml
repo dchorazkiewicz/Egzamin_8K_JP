@@ -1,0 +1,215 @@
+przedmiot: matematyka
+rok: 2026
+sesja: maj-glowny
+data: '2026-05-12'
+kod_cke: OMAP-100-2605
+wersja: X
+strona: opracowania/matematyka-2026.md
+pdf_arkusza: pdf/matematyka/2026/matematyka-2026-egzamin-osmoklasisty.pdf
+pdf_klucza: pdf/matematyka/2026/matematyka-2026-egzamin-osmoklasisty-odpowiedzi.pdf
+przycisk:
+  etykieta: Czytaj rozwiązania →
+  opis: Pełne rozwiązania HTML krok po kroku — matematyka 2026
+uklad:
+  poczatek_html: |-
+    <script>document.body.classList.add("e8-longread-page","e8-math-page");</script>
+    <div class="e8-longread e8-math-longread">
+     <header class="e8-m-hero">
+      <div class="e8-m-herohead"><span>EGZAMIN ÓSMOKLASISTY · MATEMATYKA</span><a href="../../pdfs/?subject=matematyka">← Wszystkie arkusze matematyki</a></div>
+      <div class="e8-m-herobody"><div><p>TERMIN GŁÓWNY · 12 MAJA 2026 · WERSJA X</p><h1>Matematyka.<br><em>Wszystko wyjaśnione.</em></h1><div>20 zadań, 30 punktów i pełne rozwiązania krok po kroku. Kolorowe etapy rachunków, najważniejsze wzory i sprawdzenie każdego wyniku – bez przełączania stron.</div><a href="#zadanie-1">Zacznij od zadania 1 ↓</a></div><div class="e8-m-heroaside" aria-hidden="true"><b>20</b><span>ZADAŃ</span><small>30 punktów</small></div></div>
+     </header>
+     <div class="e8-m-stats"><div><strong>14</strong><span>zadań zamkniętych</span></div><div><strong>6</strong><span>zadań otwartych</span></div><div><strong>30</strong><span>punktów łącznie</span></div></div>
+     <div class="e8-m-layout"><aside class="e8-m-sidebar" id="spis-zadan"><h2>Spis zadań</h2><p>Wybierz numer lub przewijaj.</p><nav class="e8-m-numbers" aria-label="Spis 20 zadań"><a href="#zadanie-1" title="Ile zadań dotyczy arytmetyki?">1</a><a href="#zadanie-2" title="Kod do szafki Oli">2</a><a href="#zadanie-3" title="Która liczba jest zerem?">3</a><a href="#zadanie-4" title="Iloczyn potęg">4</a><a href="#zadanie-5" title="Dwie ceny po rabacie">5</a><a href="#zadanie-6" title="Które kule zostały?">6</a><a href="#zadanie-7" title="Ile jest jabłek w koszach?">7</a><a href="#zadanie-8" title="Suma liczb od 1 do 100">8</a><a href="#zadanie-9" title="Trzecia liczba ze średniej">9</a><a href="#zadanie-10" title="Wysokość i pole trójkąta">10</a><a href="#zadanie-11" title="Kąt w czworokącie">11</a><a href="#zadanie-12" title="Trzy punkty na mapie">12</a><a href="#zadanie-13" title="Kwadrat z dołączonym trójkątem">13</a><a href="#zadanie-14" title="Bryła z trzech sześcianów">14</a><a href="#zadanie-15" title="Kolorowe kartki Eli">15</a><a href="#zadanie-16" title="Czy przejazd trwał ponad godzinę?">16</a><a href="#zadanie-17" title="Turniej tenisa stołowego">17</a><a href="#zadanie-18" title="Ostrosłup wpisany w sześcian">18</a><a href="#zadanie-19" title="Nasiona do ogrodu pani Anny">19</a><a href="#zadanie-20" title="Obwód nowego równoległoboku">20</a></nav><a href="#zadania-zamkniete">Zamknięte 1–14 ↓</a><a href="#zadania-otwarte">Otwarte 15–20 ↓</a></aside>
+     <main class="e8-m-main">
+     <div class="e8-m-intro"><strong>Jak korzystać? Zapis matematyczny w LaTeX</strong><p>Każde zadanie zawiera autorskie streszczenie jego treści, pełne obliczenia i gotową odpowiedź. Rysunki są dydaktycznymi schematami. Tekst i ilustracje źródłowe można zobaczyć w oryginalnym arkuszu. Odpowiedzi dotyczą wersji X, a rozwiązania zweryfikowano z dokumentem zasad oceniania.</p><p><strong>Zadania 15–20:</strong> CKE nie przyznaje punktów za sam wynik bez rozumowania — dlatego tu wyraźnie pokazano wszystkie etapy.</p></div>
+     <section class="e8-m-chapter" id="zadania-zamkniete"><header class="e8-m-chapterhead"><span>CZĘŚĆ 1 / 2</span><h2>Zadania zamknięte</h2><p>Każda poprawna odpowiedź jest wynikiem pełnego rachunku lub uzasadnienia.</p></header>
+  koniec_html: |-
+    </section>
+     <footer class="e8-m-end"><strong>Wszystkie 20 zadań rozwiązane.</strong><p>Powtórz trudniejsze przykłady, sprawdź wyniki samodzielnie i wróć do danego zadania z menu po lewej.</p><a href="#zadanie-1">↑ Od początku</a><a href="../../pdfs/?subject=matematyka">Wróć do katalogu →</a></footer>
+     </main></div>
+    </div>
+teksty: {}
+zadania:
+  1:
+    punkty: 1
+    typ: zamkniete
+    tytul: Ile zadań dotyczy arytmetyki?
+    dzial: Procenty i diagramy
+    strona_arkusza: 4
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Test składa się z 40 zadań. Cztery działy obejmują odpowiednio: statystyka 20%, algebra 25%, planimetria 15%, stereometria 5%. Reszta to arytmetyka. Ile jest takich zadań?</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[N=40,\quad p_{\mathrm{arytmetyka}}=100\%-(20\%+25\%+15\%+5\%)\]</div></div><div class="e8-m-options"><span>A · 14</span><span>B · 18</span><span>C · 26</span><span>D · 35</span></div><figure class="e8-m-figure"><div class="e8-pie-wrap"><div aria-label="Diagram kołowy: statystyka 20 procent, algebra 25 procent, planimetria 15 procent, stereometria 5 procent, arytmetyka 35 procent" class="e8-pie" role="img"></div><div class="e8-pie-legend"><span><i style="background:#6c63d9"></i>Statystyka 20%</span><span><i style="background:#55b5a6"></i>Algebra 25%</span><span><i style="background:#f0b85d"></i>Planimetria 15%</span><span><i style="background:#f08076"></i>Stereometria 5%</span><span><i style="background:#64a5ef"></i>Arytmetyka 35%</span></div></div><figcaption>Diagram opracowany na podstawie wartości z zadania.</figcaption></figure>
+  2:
+    punkty: 1
+    typ: zamkniete
+    tytul: Kod do szafki Oli
+    dzial: NWD i NWW
+    strona_arkusza: 4
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Kod ma cztery cyfry w kolejności YXXY. X to NWD liczb 18 i 27, a Y to NWW liczb 2 i 4. Wyznacz kod.</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[X=\operatorname{NWD}(18,27),\quad Y=\operatorname{NWW}(2,4),\quad \mathrm{kod}=YXXY\]</div></div><div class="e8-m-options"><span>A · 4334</span><span>B · 4994</span><span>C · 8338</span><span>D · 8998</span></div>
+  3:
+    punkty: 1
+    typ: zamkniete
+    tytul: Która liczba jest zerem?
+    dzial: Pierwiastki i kolejność działań
+    strona_arkusza: 4
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Porównaj cztery liczby: w = √(100 − 64) − 2, x = 12 − √(64 + 36), y = √(25 − 16) − 3, z = 7 − √(9 + 16). Wybierz tę równą zero.</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[\begin{aligned}w&amp;=\sqrt{100-64}-2,&amp;x&amp;=12-\sqrt{64+36},\\ y&amp;=\sqrt{25-16}-3,&amp;z&amp;=7-\sqrt{9+16}.\end{aligned}\]</div></div><div class="e8-m-options"><span>A · w</span><span>B · x</span><span>C · y</span><span>D · z</span></div><p class="e8-m-mathnote">Uwaga na zapis pierwiastków: poniższe nawiasy pokazują dokładny zakres kresek sprawdzony wizualnie w arkuszu.</p>
+  4:
+    punkty: 1
+    typ: zamkniete
+    tytul: Iloczyn potęg
+    dzial: Potęgi
+    strona_arkusza: 6
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Uprość iloczyn 2⁵ · 3 · 3⁴ · 2³ i wybierz równoważny zapis.</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[2^5\cdot3\cdot3^4\cdot2^3\]</div></div><div class="e8-m-options"><span>A · 2⁸ · 3⁵</span><span>B · 4⁸ · 9⁵</span><span>C · 2¹⁵ · 3⁴</span><span>D · 4¹⁵ · 9⁴</span></div>
+  5:
+    punkty: 1
+    typ: zamkniete
+    tytul: Dwie ceny po rabacie
+    dzial: Procenty i algebra
+    strona_arkusza: 6
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Kocur kosztuje x zł, kotka y zł. Zniżki wynoszą odpowiednio 40% i 20%. Jakim wyrażeniem opiszesz łączną kwotę zapłaty?</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[\text{cena}=x(1-0{,}40)+y(1-0{,}20)\]</div></div><div class="e8-m-options"><span>A · 0,4x + 0,2y</span><span>B · 0,2x + 0,4y</span><span>C · 0,8x + 0,6y</span><span>D · 0,6x + 0,8y</span></div>
+  6:
+    punkty: 1
+    typ: zamkniete
+    tytul: Które kule zostały?
+    dzial: Parzystość i rozumowanie
+    strona_arkusza: 6
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>W pudełku były kule 1–11. Wyjęto pięć. Suma numerów dowolnych dwóch pozostałych kul jest parzysta. Ustal parzystość pozostałych kul oraz sumę numerów wylosowanych.</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[\{1,2,\ldots,11\},\quad 11-5=6\ \text{pozostałych kul}\]</div></div><div class="e8-m-options"><span>A · nieparzyste</span><span>B · parzyste</span><span>C · suma 30</span><span>D · suma 36</span></div>
+  7:
+    punkty: 1
+    typ: zamkniete
+    tytul: Ile jest jabłek w koszach?
+    dzial: Zadanie tekstowe i równanie
+    strona_arkusza: 6
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>W dziesięciu jednakowych koszach znajduje się razem 400 owoców. W każdym koszu jabłek jest o 6 więcej niż pomarańczy. Ile jabłek jest we wszystkich koszach?</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[10\ \text{koszy},\quad 400\ \text{owoców},\quad \text{jabłka}=\text{pomarańcze}+6\]</div></div><div class="e8-m-options"><span>A · 210</span><span>B · 230</span><span>C · 240</span><span>D · 260</span></div>
+  8:
+    punkty: 1
+    typ: zamkniete
+    tytul: Suma liczb od 1 do 100
+    dzial: Wzór i przekształcenie algebraiczne
+    strona_arkusza: 8
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Suma od 1 do n wyraża się wzorem S = n(n+1)/2. Oblicz sumę od 1 do 100 i wybierz poprawną postać po wymnożeniu nawiasu.</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[S_n=\frac{n(n+1)}{2},\quad n=100\]</div></div><div class="e8-m-options"><span>A · 5001</span><span>B · 5050</span><span>C · ½n² + 1</span><span>D · ½n² + ½n</span></div>
+  9:
+    punkty: 1
+    typ: zamkniete
+    tytul: Trzecia liczba ze średniej
+    dzial: Średnia arytmetyczna
+    strona_arkusza: 8
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Średnia x i y wynosi 4, a średnia x, y i z wynosi 5. Oblicz z.</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[\frac{x+y}{2}=4,\qquad\frac{x+y+z}{3}=5\]</div></div><div class="e8-m-options"><span>A · 4</span><span>B · 5</span><span>C · 6</span><span>D · 7</span></div>
+  10:
+    punkty: 1
+    typ: zamkniete
+    tytul: Wysokość i pole trójkąta
+    dzial: Pitagoras i geometria
+    strona_arkusza: 8
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Trójkąt równoboczny ma bok 2 cm. Oceń dwa zdania: wysokość wynosi √3 cm; pole wynosi √3 cm².</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[a=2\ \mathrm{cm},\qquad h=?,\qquad P=?\]</div></div><div class="e8-m-options"><span>Zdanie 1 · P / F</span><span>Zdanie 2 · P / F</span></div><figure class="e8-m-figure"><svg aria-label="Trójkąt równoboczny o boku 2 i wysokości pierwiastek z trzech" role="img" viewbox="0 0 310 176"><polygon fill="#eef0ff" points="155,14 61,147 249,147" stroke="#5163c9" stroke-width="2.6"></polygon><line stroke="#e58a40" stroke-dasharray="5 5" stroke-width="2.5" x1="155" x2="155" y1="14" y2="147"></line><text fill="#25345f" font-size="13" x="100" y="157">1 cm</text><text fill="#25345f" font-size="13" x="193" y="157">1 cm</text><text fill="#c3712c" font-size="14" x="165" y="82">h=√3</text><text fill="#506080" font-size="12" text-anchor="middle" x="155" y="171">podstawa: 2 cm</text></svg><figcaption>Wysokość dzieli podstawę na równe odcinki po 1 cm.</figcaption></figure>
+  11:
+    punkty: 1
+    typ: zamkniete
+    tytul: Kąt w czworokącie
+    dzial: Równanie i kąty
+    strona_arkusza: 10
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>W czworokącie β=α+70°, γ=2α, δ=90°. Oblicz kąt β, wiedząc, że suma kątów wewnętrznych to 360°.</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[\beta=\alpha+70^\circ,\quad\gamma=2\alpha,\quad\delta=90^\circ\]</div></div><div class="e8-m-options"><span>A · 50°</span><span>B · 85°</span><span>C · 120°</span><span>D · 155°</span></div>
+  12:
+    punkty: 1
+    typ: zamkniete
+    tytul: Trzy punkty na mapie
+    dzial: Układ współrzędnych i Pitagoras
+    strona_arkusza: 10
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>W to wieża 4 km na zachód i 3 km na północ od schroniska S; muzeum M jest 5 km na wschód od S. Sprawdź: SM=SW i WM&lt;10 km.</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[S=(0,0),\quad W=(-4,3),\quad M=(5,0)\]</div></div><div class="e8-m-options"><span>Zdanie 1 · P / F</span><span>Zdanie 2 · P / F</span></div><figure class="e8-m-figure"><svg aria-label="Schronisko S w punkcie zero zero, wieża W minus cztery trzy, muzeum M pięć zero" role="img" viewbox="0 0 420 220"><defs><pattern height="25" id="g12" patternunits="userSpaceOnUse" width="25"><path d="M25 0H0V25" fill="none" stroke="#dbe3f0"></path></pattern></defs><rect fill="url(#g12)" height="198" rx="7" width="390" x="15" y="10"></rect><path d="M210 12V207M16 135H403" stroke="#8498b8" stroke-width="1.5"></path><path d="M110 60 L210 135 L335 135 Z" fill="rgba(97,108,220,.10)" stroke="#5c69d4" stroke-width="2.7"></path><path d="M110 60V135H210" fill="none" stroke="#e79543" stroke-dasharray="6 5" stroke-width="2"></path><g fill="#324f9b"><circle cx="110" cy="60" r="5"></circle><circle cx="210" cy="135" r="5"></circle><circle cx="335" cy="135" r="5"></circle></g><g fill="#25345f" font-size="15" font-weight="700"><text x="92" y="48">W(−4,3)</text><text x="198" y="155">S</text><text x="338" y="155">M</text></g><text fill="#a66528" font-size="12" x="148" y="145">4 km</text><text fill="#a66528" font-size="12" x="114" y="101">3 km</text><text fill="#25345f" font-size="12" x="260" y="151">5 km</text></svg><figcaption>Autorski schemat położenia punktów, nie odtworzenie grafiki PDF.</figcaption></figure>
+  13:
+    punkty: 1
+    typ: zamkniete
+    tytul: Kwadrat z dołączonym trójkątem
+    dzial: Pole trójkąta i kwadratu
+    strona_arkusza: 12
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Trójkąt ma podstawę AD będącą bokiem kwadratu, wysokość 7 i pole 28. Jakie pole ma kwadrat?</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[P_{\triangle ADE}=28,\quad h_{\triangle}=7,\quad P_{\square ABCD}=?\]</div></div><div class="e8-m-options"><span>A · 16</span><span>B · 32</span><span>C · 49</span><span>D · 64</span></div><figure class="e8-m-figure"><svg aria-label="Kwadrat o boku AD i trójkąt nad nim z wysokością siedem" role="img" viewbox="0 0 270 215"><path d="M72 92L133 12L194 92Z" fill="#fff0d8" stroke="#e7a044" stroke-width="2"></path><rect fill="#ecf1ff" height="112" stroke="#5161c9" stroke-width="2" width="122" x="72" y="92"></rect><line stroke="#b77c38" stroke-dasharray="4 4" stroke-width="2" x1="133" x2="133" y1="12" y2="92"></line><text fill="#a46620" font-size="16" x="145" y="57">7</text><text font-size="14" x="65" y="89">A</text><text font-size="14" x="198" y="89">D</text><text font-size="14" x="66" y="210">B</text><text font-size="14" x="198" y="210">C</text><text font-size="14" x="135" y="11">E</text><text fill="#4959b7" font-size="16" x="114" y="145">a²=64</text></svg><figcaption>Uproszczony schemat kwadratu i trójkąta.</figcaption></figure>
+  14:
+    punkty: 1
+    typ: zamkniete
+    tytul: Bryła z trzech sześcianów
+    dzial: Pole powierzchni
+    strona_arkusza: 12
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Trzy sześciany o krawędzi 5 ułożono jeden na drugim. Oblicz pole powierzchni otrzymanego prostopadłościanu.</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[a=5,\quad b=5,\quad c=3\cdot5\]</div></div><div class="e8-m-options"><span>A · 350</span><span>B · 375</span><span>C · 400</span><span>D · 450</span></div><figure class="e8-m-figure"><svg aria-label="Trzy sześciany o krawędzi 5 tworzą graniastosłup 5 na 5 na 15" role="img" viewbox="0 0 270 210"><path d="M85 42 L144 22 L189 53 L130 72Z" fill="#c1dfd7" stroke="#328779" stroke-width="2"></path><path d="M85 42V195L130 205V72Z" fill="#a1d7cc" stroke="#328779" stroke-width="2"></path><path d="M130 72L189 53V184L130 205Z" fill="#c8e8e0" stroke="#328779" stroke-width="2"></path><path d="M85 93L130 103L189 83M85 144L130 154L189 134" stroke="#328779" stroke-dasharray="4 4" stroke-width="1.7"></path><text font-size="14" x="190" y="112">15</text><text font-size="14" x="82" y="207">5</text><text font-size="14" x="153" y="211">5</text></svg><figcaption>Trzy kostki to jedna bryła o wymiarach 5 × 5 × 15.</figcaption></figure>
+  15:
+    punkty: 2
+    typ: otwarte
+    tytul: Kolorowe kartki Eli
+    dzial: Równanie z jedną niewiadomą
+    strona_arkusza: 18
+    rodzaj_polecenia: streszczenie_redakcyjne
+    uklad_przed_html: |-
+      </section>
+       <section class="e8-m-chapter" id="zadania-otwarte"><header class="e8-m-chapterhead"><span>CZĘŚĆ 2 / 2</span><h2>Zadania otwarte</h2><p>W zadaniach otwartych pokaż tok rozumowania: sama liczba jako odpowiedź nie daje punktów.</p></header>
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Ela przygotowała 160 kartek: 37 białych, niebieskich 1,5 raza tyle co czerwonych, a zielonych o 10 mniej od czerwonych. Ile było niebieskich?</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[\begin{aligned}\text{razem}&amp;=160,&amp;\text{białe}&amp;=37,\\ \text{niebieskie}&amp;=1{,}5x,&amp;\text{zielone}&amp;=x-10.\end{aligned}\]</div></div>
+  16:
+    punkty: 3
+    typ: otwarte
+    tytul: Czy przejazd trwał ponad godzinę?
+    dzial: Droga, czas i prędkość
+    strona_arkusza: 19
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Cała droga ma 123 km; pierwszy odcinek ma 48 km i zajmuje 40 minut. Samochód jedzie na drugim odcinku z taką samą prędkością. Udowodnij, że jazda na drugim odcinku trwała ponad godzinę.</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[\begin{aligned}s_{\mathrm{całość}}&amp;=123\ \mathrm{km},&amp;s_1&amp;=48\ \mathrm{km},\\t_1&amp;=40\ \mathrm{min},&amp;v_1&amp;=v_2.\end{aligned}\]</div></div>
+  17:
+    punkty: 3
+    typ: otwarte
+    tytul: Turniej tenisa stołowego
+    dzial: Tabela i procenty
+    strona_arkusza: 20
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>W piłce nożnej uczestniczyło 15 dziewcząt i 46 chłopców, w tańcu 65 dziewcząt i 16 chłopców, w tenisie 34 chłopców i nieznana liczba dziewcząt. Dziewcząt ogółem było o 8 więcej niż chłopców. Jaki procent wszystkich dzieci grał w tenisa stołowego?</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[\begin{aligned}\text{chłopcy}&amp;=46+16+34,\\\text{dziewczęta}&amp;=\text{chłopcy}+8.\end{aligned}\]</div></div><figure class="e8-m-figure"><table class="e8-m-data"><caption>Dzień Sportu – liczba uczestników</caption><thead><tr><th></th><th>Piłka nożna</th><th>Taniec</th><th>Tenis</th></tr></thead><tbody><tr><th>Dziewczęta</th><td>15</td><td>65</td><td><strong>24</strong></td></tr><tr><th>Chłopcy</th><td>46</td><td>16</td><td>34</td></tr></tbody></table><figcaption>Brakującą wartość 24 obliczamy w rozwiązaniu.</figcaption></figure>
+  18:
+    punkty: 2
+    typ: otwarte
+    tytul: Ostrosłup wpisany w sześcian
+    dzial: Objętość brył
+    strona_arkusza: 21
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Sześcian ma krawędź a. Punkt S jest środkiem krawędzi DH. Ostrosłup trójkątny ma wierzchołki A, C, D, S. Ile razy jego objętość jest mniejsza od objętości sześcianu?</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[V_{\mathrm{sześcian}}=a^3,\quad P_{\triangle ACD}=\frac{a^2}{2},\quad h=\frac a2\]</div></div><figure class="e8-m-figure"><svg aria-label="Sześcian o krawędzi a z ostrosłupem o podstawie ACD i wierzchołku S położonym w połowie DH" role="img" viewbox="0 0 325 220"><path d="M84 65 L163 34 L251 65 L172 96Z M84 65V171L172 207V96 M172 207L251 171V65" fill="none" stroke="#64748b" stroke-width="2"></path><path d="M84 171L163 140L251 171L172 207Z" fill="none" stroke="#7b8ca2" stroke-width="2"></path><path d="M163 34V140" stroke="#7b8ca2" stroke-dasharray="5 5" stroke-width="2"></path><path d="M84 171L251 171L163 90Z" fill="rgba(76,164,151,.25)" stroke="#2e9c87" stroke-width="2.5"></path><path d="M163 90V140" stroke="#e59c3c" stroke-dasharray="4 4" stroke-width="2"></path><g fill="#24375c" font-size="15" font-weight="700"><text x="73" y="183">A</text><text x="258" y="185">C</text><text x="155" y="153">D</text><text x="170" y="85">S</text></g><text fill="#b7742a" font-size="13" x="181" y="128">a/2</text></svg><figcaption>Schemat poglądowy ostrosłupa. Kluczowa jest połowa podstawy i połowa wysokości.</figcaption></figure>
+  19:
+    punkty: 3
+    typ: otwarte
+    tytul: Nasiona do ogrodu pani Anny
+    dzial: Pole trapezu i koszty
+    strona_arkusza: 22
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Ogród jest trapezem o podstawach 18 m i 12 m, wysokości 9 m. Jedna paczka obsiewa 25 m² i kosztuje 23,80 zł. Ile zapłaci za najmniejszą liczbę paczek?</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[a=18\ \mathrm m,\quad b=12\ \mathrm m,\quad h=9\ \mathrm m,\quad25\ \mathrm{m}^2/\mathrm{opak.}\]</div></div><figure class="e8-m-figure"><svg aria-label="Trapez o podstawach 12 i 18 i wysokości 9" role="img" viewbox="0 0 360 170"><path d="M98 32L254 32L320 142L35 142Z" fill="#e5f5ee" stroke="#259680" stroke-width="2.8"></path><path d="M98 32V142" stroke="#e39e3f" stroke-dasharray="5 4" stroke-width="2"></path><text font-size="14" text-anchor="middle" x="180" y="24">12 m</text><text font-size="14" text-anchor="middle" x="177" y="163">18 m</text><text fill="#bd7122" font-size="15" x="103" y="97">9 m</text></svg><figcaption>Autorski schemat do wzoru na pole trapezu.</figcaption></figure>
+  20:
+    punkty: 3
+    typ: otwarte
+    tytul: Obwód nowego równoległoboku
+    dzial: Pitagoras i obwód
+    strona_arkusza: 23
+    rodzaj_polecenia: streszczenie_redakcyjne
+    polecenie_html: |-
+      <div class="e8-m-caption">O co chodzi w zadaniu?</div><p>Prostokąt 3×9 rozcięto na trapez prostokątny i trójkąt prostokątny równoramienny. Z figur złożono równoległobok niebędący prostokątem. Oblicz jego obwód.</p><div class="e8-m-given"><strong>Dane matematyczne</strong><div>\[a=3,\quad b=9,\quad c=\sqrt{3^2+3^2}\]</div></div><figure class="e8-m-figure"><svg aria-label="Prostokąt trzy na dziewięć przekształcony w równoległobok o podstawie dziewięć i ramieniu trzy pierwiastki z dwóch" role="img" viewbox="0 0 410 210"><g transform="translate(12,17)"><rect fill="#eef2ff" height="70" stroke="#5f6cc7" stroke-width="2.3" width="160" x="16" y="17"></rect><line stroke="#e59b46" stroke-width="2.3" x1="66" x2="16" y1="17" y2="87"></line><text font-size="13" x="95" y="10">9</text><text font-size="13" x="3" y="58">3</text><text font-size="12" x="53" y="110">prostokąt</text></g><g transform="translate(12,109)"><polygon fill="#e7f4ed" points="95,16 277,16 225,89 43,89" stroke="#278a7a" stroke-width="2.4"></polygon><line stroke="#e59b46" stroke-dasharray="5 4" stroke-width="2" x1="95" x2="95" y1="16" y2="89"></line><text font-size="13" x="153" y="110">9</text><text font-size="13" x="10" y="66">3√2</text></g></svg><figcaption>Rysunki poglądowe: po przecięciu i przestawieniu długość boku skośnego wynosi 3√2.</figcaption></figure>

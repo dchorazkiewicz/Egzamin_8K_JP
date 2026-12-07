@@ -1,0 +1,324 @@
+zadania:
+  1:
+    strona_klucza: 4
+    podpunkty:
+    - podpunkt: '1.1'
+      odpowiedz: A
+      wyjasnienie: Najpierw wykonywany jest quiz z geografii, a nie najtrudniejsza praca domowa z matematyki.
+    - podpunkt: '1.2'
+      odpowiedz: C
+      wyjasnienie: Kobieta dokonuje rezerwacji w biurze podróży po nieudanych próbach przez internet i telefon.
+    - podpunkt: '1.3'
+      odpowiedz: C
+      wyjasnienie: 'Rozmowa odbywa się w miejscu noclegu: padają wskazówki dotyczące recepcji i rozpakowywania walizki.'
+    - podpunkt: '1.4'
+      odpowiedz: B
+      wyjasnienie: Ojciec proponuje rozwiązanie kłopotu ze zgubionym szalikiem.
+    - podpunkt: '1.5'
+      odpowiedz: A
+      wyjasnienie: Nauczyciel wydaje instrukcje do zadania wykonywanego w klasie.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> To autorskie zdania do przećwiczenia rozumienia. Nie zastępują nagrań CKE ani obrazków odpowiedzi.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 3 ↗
+      strona: 3
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 4
+    - plik: transkrypcja
+      etykieta: Transkrypcja nagrań ↗
+  2:
+    strona_klucza: 4
+    podpunkty:
+    - podpunkt: '2.1'
+      odpowiedz: C
+      wyjasnienie: Uczeń planuje tygodniowy wyjazd rowerowy z przyjacielem.
+    - podpunkt: '2.2'
+      odpowiedz: D
+      wyjasnienie: Przyjaźń rozpoczęła się dzięki przypadkowej zamianie podobnych toreb.
+    - podpunkt: '2.3'
+      odpowiedz: A
+      wyjasnienie: Przyjaciel zmienił plany, by pomóc przy naprawie roweru.
+    - podpunkt: '2.4'
+      odpowiedz: E
+      wyjasnienie: Wypowiedź odpowiada informacji o podobnym wyglądzie przyjaciół.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> Nie wybieraj odpowiedzi na podstawie pojedynczego wyrazu. Szukaj zgodności sensu całej wypowiedzi.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 4 ↗
+      strona: 4
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 4
+    - plik: transkrypcja
+      etykieta: Transkrypcja nagrań ↗
+  3:
+    strona_klucza: 8
+    podpunkty:
+    - podpunkt: '3.1'
+      odpowiedz: B
+      wyjasnienie: 'Reakcja odpowiada pytaniu, czy coś już zrobiono: Not yet. How about you?'
+    - podpunkt: '3.2'
+      odpowiedz: A
+      wyjasnienie: 'Odpowiedź podaje czas: In two hours.'
+    - podpunkt: '3.3'
+      odpowiedz: E
+      wyjasnienie: 'Odpowiedź wyraża zgodę na ściszenie: I''ll turn it down, then.'
+    - podpunkt: '3.4'
+      odpowiedz: C
+      wyjasnienie: 'Odpowiedź przyjmuje propozycję wspólnego wyjścia: Great idea! Who''s playing?'
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> W odpowiedziach reakcyjnych ważniejsza jest funkcja wypowiedzi niż samo słownictwo.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 5 ↗
+      strona: 5
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 8
+    - plik: transkrypcja
+      etykieta: Transkrypcja nagrań ↗
+  4:
+    strona_klucza: 5
+    podpunkty:
+    - podpunkt: '4.1'
+      odpowiedz: 20 / twenty
+      wyjasnienie: Specjalna cena pięciu lekcji wynosi 20 funtów. Zapis 20£ jest akceptowany.
+    - podpunkt: '4.2'
+      odpowiedz: Sundays and Mondays
+      wyjasnienie: Obydwa dni muszą zostać wskazane; CKE akceptuje też odwróconą kolejność.
+    - podpunkt: '4.3'
+      odpowiedz: snacks
+      wyjasnienie: Chodzi o przekąski; nie dodawaj alternatywnych, niezgodnych informacji.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> Uważaj na snacks i snakes — zmiana litery zmienia znaczenie. To autorska wersja ćwiczeniowa, a nie prawdziwe nagranie CKE.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 5 ↗
+      strona: 5
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 5
+    - plik: transkrypcja
+      etykieta: Transkrypcja nagrań ↗
+  5:
+    strona_klucza: 8
+    podpunkty:
+    - podpunkt: '5.1'
+      odpowiedz: C
+      wyjasnienie: Could you cut up the tomatoes? — prośba o wykonanie czynności.
+    - podpunkt: '5.2'
+      odpowiedz: A
+      wyjasnienie: It was better than I expected. — ocena zakończonej wycieczki.
+    - podpunkt: '5.3'
+      odpowiedz: C
+      wyjasnienie: Is this seat taken? — pytanie, czy miejsce jest zajęte.
+    - podpunkt: '5.4'
+      odpowiedz: B
+      wyjasnienie: I'm afraid I'm using it right now. — uprzejma odmowa pożyczenia podręcznika.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> Could you…? to typowa forma uprzejmej prośby, a I'm afraid… może wprowadzać grzeczną odmowę.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 6 ↗
+      strona: 6
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 8
+  6:
+    strona_klucza: 9
+    podpunkty:
+    - podpunkt: '6.1'
+      odpowiedz: how far
+      wyjasnienie: 'Pytanie o odległość: How far is it to the National Museum?'
+    - podpunkt: '6.2'
+      odpowiedz: do you think
+      wyjasnienie: 'Pytanie o opinię w czasie Present Simple: What do you think about your new room?'
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> How far odnosi się do odległości, a how long zwykle do czasu lub długości. W What do you think…? potrzebny jest operator do.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 7 ↗
+      strona: 7
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 9
+  7:
+    strona_klucza: 11
+    podpunkty:
+    - podpunkt: '7.1'
+      odpowiedz: C
+      wyjasnienie: Wycieczka po Corpus Museum trwa 55 minut, czyli mniej niż godzinę.
+    - podpunkt: '7.2'
+      odpowiedz: C
+      wyjasnienie: Ogłoszenie jest skierowane do sportowców, którzy potrzebują wsparcia finansowego.
+    - podpunkt: '7.3'
+      odpowiedz: A
+      wyjasnienie: Jack wyjaśnia Mii swoją decyzję, dlaczego nie kupi roweru w sklepie internetowym.
+    - podpunkt: '7.4'
+      odpowiedz: B
+      wyjasnienie: Notatka opisuje wyjazd turystyczny za granicę i rozczarowującą pogodę.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> Własna parafraza do odsłuchania. Oficjalny tekst i wszystkie ilustracje są dostępne w PDF; sprawdzaj konkretne informacje, nie ogólne skojarzenia.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 8 ↗
+      strona: 8
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 11
+  8:
+    strona_klucza: 11
+    podpunkty:
+    - podpunkt: '8.1'
+      odpowiedz: D
+      wyjasnienie: Historia pomysłu rozpoczyna się od zauważenia karty podczas przejazdu metrem.
+    - podpunkt: '8.2'
+      odpowiedz: A
+      wyjasnienie: Po wycięciu kart na kawałki artysta skleja je w większy obraz.
+    - podpunkt: '8.3'
+      odpowiedz: B
+      wyjasnienie: Po informacji o wystawie pasuje zdanie, że można było tam kupić prace; następuje informacja o szybkim wyprzedaniu.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> Zwróć uwagę na spójniki i zaimki: they w ostatnim fragmencie odnosi się do prac, które można było kupić.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 10 ↗
+      strona: 10
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 11
+  9:
+    strona_klucza: 11
+    podpunkty:
+    - podpunkt: '9.1'
+      odpowiedz: B
+      wyjasnienie: Konkurs filmowy oferuje nagrody pieniężne.
+    - podpunkt: '9.2'
+      odpowiedz: C
+      wyjasnienie: Turniej gier planszowych odbywa się w szkolnej sali.
+    - podpunkt: '9.3'
+      odpowiedz: A
+      wyjasnienie: Obóz trwa cały tydzień, więc dłużej niż jeden dzień.
+    - podpunkt: '9.4'
+      odpowiedz: B
+      wyjasnienie: Konkurs filmowy organizowany jest po raz pierwszy.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> first ever = po raz pierwszy, week-long = tygodniowy, indoors = wewnątrz budynku.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 11 ↗
+      strona: 11
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 11
+  10:
+    strona_klucza: 12
+    podpunkty:
+    - podpunkt: '10.1'
+      odpowiedz: zamku
+      wyjasnienie: Autobus 81 zatrzymuje się przy zamku.
+    - podpunkt: '10.2'
+      odpowiedz: '5:45'
+      wyjasnienie: Grupa ma przyjść o 5:45 rano, aby przećwiczyć piosenkę.
+    - podpunkt: '10.3'
+      odpowiedz: lot balonem
+      wyjasnienie: Fiona otrzymała od rodziców lot balonem; CKE dopuszcza odpowiedniki precyzyjnie opisujące tę atrakcję.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> Odpowiedzi należy wpisać w języku polskim. Balloon flight to lot balonem, nie lot helikopterem — to dwa różne wydarzenia w materiałach.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 12 ↗
+      strona: 12
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 12
+  11:
+    strona_klucza: 14
+    podpunkty:
+    - podpunkt: '11.1'
+      odpowiedz: A — get
+      wyjasnienie: get on the train = wsiąść do pociągu; nie używamy take on w tym znaczeniu.
+    - podpunkt: '11.2'
+      odpowiedz: F — which
+      wyjasnienie: which odnosi się do wcześniej wymienionych pór roku (spring and autumn).
+    - podpunkt: '11.3'
+      odpowiedz: D — wearing
+      wyjasnienie: wearing traditional costumes = ubrani w tradycyjne stroje; skrócona konstrukcja opisowa.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> To tekst dydaktyczny napisany na podstawie tematu zadania, nie jego wierna transkrypcja. Odpowiedzi odnoszą się do arkusza X CKE.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 14 ↗
+      strona: 14
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 14
+  12:
+    strona_klucza: 14
+    podpunkty:
+    - podpunkt: '12.1'
+      odpowiedz: C — because
+      wyjasnienie: Wyjaśnia powód, dlaczego nie trzeba kupować materiałów.
+    - podpunkt: '12.2'
+      odpowiedz: A — collecting
+      wyjasnienie: Po wyrażeniu start by stosujemy czasownik z końcówką -ing.
+    - podpunkt: '12.3'
+      odpowiedz: B — put
+      wyjasnienie: put some food into it = umieścić jedzenie w karmniku.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> Tekst jest autorską adaptacją, nie kopią CKE. W oryginalnym arkuszu znajduje się także fotografia karmników.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 15 ↗
+      strona: 15
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 14
+  13:
+    strona_klucza: 14
+    podpunkty:
+    - podpunkt: '13.1'
+      odpowiedz: wants to be
+      wyjasnienie: 'He wants to be a scientist: III osoba liczby pojedynczej Present Simple + want to.'
+    - podpunkt: '13.2'
+      odpowiedz: good at making
+      wyjasnienie: be good at + rzeczownik/gerund (-ing), zatem good at making cakes.
+    - podpunkt: '13.3'
+      odpowiedz: met him
+      wyjasnienie: Czas Past Simple od meet to met; po czasowniku wymagany jest zaimek dopełnienia him, a nie he.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> Nie zmieniaj kolejności słów z nawiasów. Inne warianty akceptowane przez CKE sprawdzaj bezpośrednio w kluczu.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 16 ↗
+      strona: 16
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 14
+  14:
+    strona_klucza: 17
+    kryteria:
+    - podpunkt: Treść
+      odpowiedz: 0–4 pkt
+      wyjasnienie: Trzy podpunkty muszą być zrealizowane i rozwinięte.
+    - podpunkt: Spójność i logika
+      odpowiedz: 0–2 pkt
+      wyjasnienie: Kolejne zdania tworzą sensowną całość.
+    - podpunkt: Zakres środków językowych
+      odpowiedz: 0–2 pkt
+      wyjasnienie: Używaj dość różnorodnych, trafnych sformułowań.
+    - podpunkt: Poprawność językowa
+      odpowiedz: 0–2 pkt
+      wyjasnienie: Zwróć uwagę na czasowniki, szyk, ortografię i interpunkcję.
+    uwaga_html: |-
+      <strong>Uwaga dydaktyczna:</strong> Ten tekst liczy około 85 wyrazów; kryteria CKE wymagają trzech rozwiniętych elementów i oceniają pracę osobno w czterech kategoriach.
+    odsylacze:
+    - plik: arkusz
+      etykieta: Oryginalny arkusz · str. 16 ↗
+      strona: 16
+    - plik: klucz
+      etykieta: Klucz CKE ↗
+      strona: 17

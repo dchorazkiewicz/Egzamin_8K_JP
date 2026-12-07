@@ -26,16 +26,15 @@ Szczegółowa procedura i reguły dla kolejnych agentów znajdują się w **[AGE
 
 ## Architektura
 
-Trzy opracowania języka polskiego z 2026 r. mają źródła w `content/jezyk-polski/2026/`. Każda sesja ma pliki o wspólnej nazwie:
+Wszystkie opublikowane opracowania mają źródła w `content/<przedmiot>/<rok>/`. Polski 2026 obejmuje trzy sesje. Matematyka i angielski 2026 mają po jednym opracowaniu terminu głównego. Każda sesja ma pliki o wspólnej nazwie:
 
 - `*.arkusz.yml` zawiera przedmiot, rok, sesję, PDF-y, adres strony, teksty źródłowe i zadania. W `zadania` kluczem jest numer zadania, a pola `teksty` i `lektury` opisują związki z materiałami źródłowymi.
 - `*.rozwiazania.yml` przypisuje do tych samych numerów klucz CKE i wyjaśnienia. Do wpisu można dodać listę `dodatkowe` z polami `tytul`, `tresc` (Markdown) i `status`.
-- Opcjonalny `*.materialy.md` ma listę metadanych YAML i treści pod nagłówkami `## identyfikator`. Metadane przypisują materiał do zadania. Na stronie pojawiają się materiały i dodatkowe rozwiązania ze statusem `opublikowany`.
+- Opcjonalny `*.materialy.md` ma listę metadanych YAML i treści pod nagłówkami `## identyfikator`. Metadane przypisują materiał do zadania. Na stronie pojawiają się materiały i dodatkowe rozwiązania ze statusem `opublikowany`. Autorskie ćwiczenia angielskie do odsłuchu mają typ `odsluch`.
 
-MkDocs składa strony i mapowanie przycisków katalogu przez `scripts/opracowania.py` i `templates/arkusz.html`. Analizy treści można prowadzić bezpośrednio na plikach YAML, wybierając przedmiot i rok po ścieżce.
+MkDocs składa strony i mapowanie przycisków katalogu przez `scripts/opracowania.py` i `templates/arkusz.html`. Szablony zadań zachowują układ przedmiotu, w tym zapis LaTeX z matematyki i odsłuch angielskich ćwiczeń. Widok porównywania PDF-ów korzysta z pola `widok_porownawczy` w pliku rozwiązań. Analizy treści można prowadzić bezpośrednio na YAML-u. Pole `rodzaj_polecenia: streszczenie_redakcyjne` oznacza dotychczasowe streszczenia z matematyki i angielskiego.
 
 - `docs/pdf/` – pobrane arkusze, odpowiedzi, transkrypcje.
-- `docs/opracowania/` – źródła dotychczasowych stron z matematyki i angielskiego.
 - `docs/stylesheets/` – główne style, wspólna skala typografii oraz style dla angielskiego.
 - `docs/javascripts/e8-tts.js` – przyciski odsłuchu w przeglądarce.
 - `docs/javascripts/e8-catalog.js` – katalog arkuszy, filtry i przyciski do istniejących opracowań.

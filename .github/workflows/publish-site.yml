@@ -12,6 +12,8 @@ on:
       - "scripts/opracowania.py"
       - "docs/index.md"
       - "docs/pdfs.md"
+      - "docs/opracowanie.md"
+      - "docs/notatki-*.md"
       - "docs/opracowania/**"
       - "docs/stylesheets/**"
       - "docs/javascripts/**"

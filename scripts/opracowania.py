@@ -15,6 +15,16 @@ import yaml
 ROOT = Path(__file__).resolve().parents[1]
 CONTENT = ROOT / "content"
 TEMPLATES = ROOT / "templates"
+TASK_TEMPLATES = {
+    "jezyk-polski": "zadanie-polski.html",
+    "matematyka": "zadanie-matematyka.html",
+    "jezyk-angielski": "zadanie-angielski.html",
+}
+PDF_FIELDS = {
+    "arkusz": "pdf_arkusza",
+    "klucz": "pdf_klucza",
+    "transkrypcja": "pdf_transkrypcji",
+}
 
 environment = Environment(
     loader=FileSystemLoader(TEMPLATES), autoescape=True, undefined=StrictUndefined,
@@ -54,8 +64,8 @@ def read_materials(path, tasks):
 
 def render_exam(arkusz, answers, materials, site_path):
     blocks = {
-        "instrukcja-arkusza": arkusz["instrukcja"],
-        "lista-lektur": arkusz["lista_lektur"],
+        "instrukcja-arkusza": arkusz.get("instrukcja", ""),
+        "lista-lektur": arkusz.get("lista_lektur", ""),
         **{key: source["html"] for key, source in arkusz["teksty"].items()},
     }
 
@@ -76,15 +86,17 @@ def render_exam(arkusz, answers, materials, site_path):
         return Markup(re.sub(r"\{\{([-\w]+)(?::(\d+)-(\d*))?\}\}", layout_block, html))
 
     def pdf(kind):
-        return posixpath.relpath(arkusz[{"arkusz": "pdf_arkusza", "klucz": "pdf_klucza"}[kind]], start=site_path)
+        return posixpath.relpath(arkusz[PDF_FIELDS[kind]], start=site_path)
 
     return environment.get_template("arkusz.html").render(
         arkusz=arkusz, rozwiazania=answers, materialy=materials, uklad=layout, pdf=pdf,
+        szablon_zadania=TASK_TEMPLATES[arkusz["przedmiot"]],
     )
 
 
 def on_files(files, *, config):
     catalog = {}
+    comparisons = {}
     for path in sorted(CONTENT.glob("*/*/*.arkusz.yml")):
         stem = path.name.removesuffix(".arkusz.yml")
         arkusz = read_yaml(path)
@@ -97,7 +109,10 @@ def on_files(files, *, config):
         for task in tasks.values():
             if not set(task.get("teksty", [])) <= arkusz["teksty"].keys():
                 raise PluginError(f"{path}: zadanie odsyła do nieistniejącego tekstu")
-        for pdf in (arkusz["pdf_arkusza"], arkusz["pdf_klucza"]):
+        pdfs = [arkusz["pdf_arkusza"], arkusz["pdf_klucza"]]
+        if "pdf_transkrypcji" in arkusz:
+            pdfs.append(arkusz["pdf_transkrypcji"])
+        for pdf in pdfs:
             if files.get_file_from_path(pdf) is None:
                 raise PluginError(f"{path}: brakuje PDF-u {pdf}")
         page = arkusz["strona"]
@@ -107,13 +122,24 @@ def on_files(files, *, config):
         materials = read_materials(path.with_name(f"{stem}.materialy.md"), tasks)
         content = render_exam(arkusz, answers, materials, PurePosixPath(page).with_suffix("").as_posix())
         files.append(File.generated(config, page, content=content))
+        compared_tasks = [
+            solution["widok_porownawczy"] for solution in answers.values()
+            if "widok_porownawczy" in solution
+        ]
+        if compared_tasks:
+            comparisons[exam_stem] = compared_tasks
+        button = arkusz.get("przycisk", {})
         catalog[exam_stem] = {
             "url": "../" + PurePosixPath(page).with_suffix("").as_posix() + "/",
-            "title": "Czytaj opracowanie →",
-            "aria": f"Opracowanie · {arkusz['przedmiot'].replace('-', ' ')} · {arkusz['sesja'].replace('-', ' ')} · {arkusz['rok']}",
+            "title": button.get("etykieta", "Czytaj opracowanie →"),
+            "aria": button.get("opis", f"Opracowanie · {arkusz['przedmiot'].replace('-', ' ')} · {arkusz['sesja'].replace('-', ' ')} · {arkusz['rok']}"),
         }
     files.append(File.generated(
         config, "javascripts/e8-opracowania.js",
         content="window.e8Opracowania = " + json.dumps(catalog, ensure_ascii=False) + ";\n",
+    ))
+    files.append(File.generated(
+        config, "javascripts/e8-widok-porownawczy.js",
+        content="window.e8WidokPorownawczy = " + json.dumps(comparisons, ensure_ascii=False) + ";\n",
     ))
     return files

@@ -1,0 +1,21 @@
+{% macro dodatkowe_rozwiazania(rozwiazanie) %}
+{% for wyjasnienie in rozwiazanie.dodatkowe | default([]) %}
+{% if wyjasnienie.status == "opublikowany" %}
+<details class="e8-read-example"><summary>{{ wyjasnienie.tytul }}</summary>{{ wyjasnienie.tresc | markdown }}</details>
+{% endif %}
+{% endfor %}
+{% endmacro %}
+
+{% macro przyklad(material) %}
+<details class="e8-read-example"><summary>{{ material.tytul }}</summary>{{ material.tresc | markdown }}</details>
+{% endmacro %}
+
+{% macro odsylacze(linki, pdf, cel) %}
+{% for link in linki %}
+{% if link.kotwica is defined %}
+<a href="{{ link.kotwica }}">{{ link.etykieta }}</a>
+{% else %}
+<a href="{{ pdf(link.plik) }}{% if link.strona is defined %}#page={{ link.strona }}{% endif %}"{% if cel %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ link.etykieta }}</a>
+{% endif %}
+{% endfor %}
+{% endmacro %}
