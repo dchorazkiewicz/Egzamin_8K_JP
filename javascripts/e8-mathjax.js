@@ -1,16 +1,17 @@
-/* Load MathJax only for the complete mathematics longread. */
+/* Load MathJax for exam pages with transcribed formulas. */
 (function () {
   "use strict";
   function init() {
-    const root = document.querySelector(".e8-math-longread");
+    const root = document.querySelector(".e8-math-longread, .e8-longread:has(.e8-tex)");
     if (!root) return;
+    const formulas = [...root.querySelectorAll(".e8-m-eq, .e8-tex")];
+    if (!formulas.length) return;
     const status = document.createElement("p");
     status.id = "e8-mathjax-status";
     status.setAttribute("role", "status");
     status.className = "e8-mathjax-status";
     status.textContent = "Przygotowywanie czytelnego zapisu wzorów…";
-    root.querySelector(".e8-m-intro")?.append(status);
-    const officialFormulas = [...root.querySelectorAll(".e8-tex")];
+    root.querySelector(".e8-m-intro, .e8-cke-common")?.append(status);
 
     window.MathJax = {
       tex: {
@@ -40,13 +41,12 @@
       s.onload = () => {
         const typeset = window.MathJax?.startup?.promise || Promise.resolve();
         Promise.resolve(typeset).then(() => {
-          if (!document.querySelector(".e8-m-eq mjx-container")) {
+          if (!root.querySelector("mjx-container")) {
             return window.MathJax.typesetPromise?.([root]);
           }
         }).then(() => {
-          const rendered = root.querySelectorAll(".e8-m-eq mjx-container").length;
-          const missingOfficial = officialFormulas.some((formula) => !formula.querySelector("mjx-container") || formula.querySelector("mjx-merror"));
-          if (rendered < 74 || missingOfficial) {
+          const missing = formulas.some((formula) => !formula.querySelector("mjx-container") || formula.querySelector("mjx-merror"));
+          if (missing) {
             status.textContent = "Niektóre wzory LaTeX nie zostały wyrenderowane. Odśwież stronę.";
             status.classList.add("is-error");
           } else {
