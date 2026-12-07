@@ -26,9 +26,11 @@
       ],
       "opis_odpowiedzi": "Reklamowanie zalet produktu skłania Automateusza do kupienia Wucha.",
       "rodzaj_opisu_zdarzenia": "ciag-przyczynowo-skutkowy",
-      "scena_kandydat": "przyjaciel-automateusza/sprzedaz-wucha",
       "etykiety_otwarte": [
         "perswazja-i-wplyw-na-decyzje"
+      ],
+      "sceny_kandydaci": [
+        "przyjaciel-automateusza/sprzedaz-wucha"
       ]
     },
     {
@@ -51,9 +53,11 @@
       ],
       "opis_odpowiedzi": "Wynalazca wskazuje zalety elektroprzyjaciela i przystępną cenę.",
       "rodzaj_opisu_zdarzenia": "konkretne-zachowanie",
-      "scena_kandydat": "przyjaciel-automateusza/sprzedaz-wucha",
       "etykiety_otwarte": [
         "perswazja-i-wplyw-na-decyzje"
+      ],
+      "sceny_kandydaci": [
+        "przyjaciel-automateusza/sprzedaz-wucha"
       ]
     },
     {
@@ -76,9 +80,11 @@
       ],
       "opis_odpowiedzi": "Wynalazca przekonał robota do zakupu elektroprzyjaciela.",
       "rodzaj_opisu_zdarzenia": "konkretny-skutek",
-      "scena_kandydat": "przyjaciel-automateusza/sprzedaz-wucha",
       "etykiety_otwarte": [
         "perswazja-i-wplyw-na-decyzje"
+      ],
+      "sceny_kandydaci": [
+        "przyjaciel-automateusza/sprzedaz-wucha"
       ]
     },
     {
@@ -100,9 +106,9 @@
       ],
       "opis_odpowiedzi": "Odpowiedź wskazuje jedynie mały rozmiar urządzeń.",
       "rodzaj_opisu_zdarzenia": "szczegol-bez-powiazania",
-      "scena_kandydat": null,
       "etykiety_otwarte": [],
-      "uwaga_analityczna": "Wniosek analityczny: podany szczegół nie wyjaśnia perswazji."
+      "uwaga_analityczna": "Wniosek analityczny: podany szczegół nie wyjaśnia perswazji.",
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/08.2/przyklad-01",
@@ -121,8 +127,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Połączenie trzech zdań za pomocą i oraz więc.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/08.2/przyklad-02",
@@ -141,8 +147,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Połączenie zdań z konstrukcją a ponieważ oraz więc.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/08.2/przyklad-03",
@@ -161,8 +167,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Połączenie zdań przez którzy oraz więc.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/08.2/przyklad-04",
@@ -181,9 +187,9 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Połączenie zdań z a ponieważ, bez drugiego wymaganego spójnika z ramki.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
       "etykiety_otwarte": [],
-      "uwaga_analityczna": "Interpretacja według kryterium: użycie tylko jednego spójnika z ramki."
+      "uwaga_analityczna": "Interpretacja według kryterium: użycie tylko jednego spójnika z ramki.",
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/08.2/przyklad-05",
@@ -202,8 +208,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Połączenie informacji przecinkami bez wymaganych spójników.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/09/przyklad-01",
@@ -226,10 +232,12 @@
       ],
       "opis_odpowiedzi": "Zdjęcie 1: barwa zboża przypomina Lisowi włosy przyjaciela.",
       "rodzaj_opisu_zdarzenia": "symbol-i-relacja",
-      "scena_kandydat": "maly-ksiaze/zboze-i-lis",
       "etykiety_otwarte": [
         "przyjazn",
         "symbolika-zboza"
+      ],
+      "sceny_kandydaci": [
+        "maly-ksiaze/zboze-i-lis"
       ]
     },
     {
@@ -253,10 +261,12 @@
       ],
       "opis_odpowiedzi": "Zdjęcie 2: spotkanie z Pilotem na pustyni i pogłębianie więzi dzięki rozmowom oraz przeżyciom.",
       "rodzaj_opisu_zdarzenia": "ciag-zdarzen",
-      "scena_kandydat": "maly-ksiaze/spotkanie-z-pilotem-na-pustyni",
       "etykiety_otwarte": [
         "przyjazn",
         "budowanie-wiezi"
+      ],
+      "sceny_kandydaci": [
+        "maly-ksiaze/spotkanie-z-pilotem-na-pustyni"
       ]
     },
     {
@@ -279,10 +289,12 @@
       ],
       "opis_odpowiedzi": "Zdjęcie 3: ptaki umożliwiły bohaterowi wyruszenie z planety w poszukiwaniu przyjaciela.",
       "rodzaj_opisu_zdarzenia": "konkretne-zdarzenie",
-      "scena_kandydat": "maly-ksiaze/odlot-z-planety",
       "etykiety_otwarte": [
         "przyjazn",
         "poszukiwanie-przyjaciela"
+      ],
+      "sceny_kandydaci": [
+        "maly-ksiaze/odlot-z-planety"
       ]
     },
     {
@@ -307,10 +319,12 @@
       ],
       "opis_odpowiedzi": "Zdjęcie 4: ukąszenie przez żmiję ma w nadziei bohatera pozwolić mu wrócić do Róży.",
       "rodzaj_opisu_zdarzenia": "zdarzenie-i-motywacja",
-      "scena_kandydat": "maly-ksiaze/ukaszenie-przez-zmije",
       "etykiety_otwarte": [
         "przyjazn",
         "powrot-do-rozy"
+      ],
+      "sceny_kandydaci": [
+        "maly-ksiaze/ukaszenie-przez-zmije"
       ]
     },
     {
@@ -334,10 +348,12 @@
       ],
       "opis_odpowiedzi": "Zdjęcie 5: opuszczenie Róży i podróż po planetach w poszukiwaniu przyjaciela.",
       "rodzaj_opisu_zdarzenia": "ciag-zdarzen",
-      "scena_kandydat": "maly-ksiaze/opuszczenie-rozy-i-podroz",
       "etykiety_otwarte": [
         "przyjazn",
         "poszukiwanie-przyjaciela"
+      ],
+      "sceny_kandydaci": [
+        "maly-ksiaze/opuszczenie-rozy-i-podroz"
       ]
     },
     {
@@ -361,10 +377,12 @@
       ],
       "opis_odpowiedzi": "Zdjęcie 6: Lis wyjaśnia bohaterowi znaczenie przyjaźni.",
       "rodzaj_opisu_zdarzenia": "konkretne-zachowanie",
-      "scena_kandydat": "maly-ksiaze/rozmowa-z-lisem-o-przyjazni",
       "etykiety_otwarte": [
         "przyjazn",
         "uczenie-sie-od-innych"
+      ],
+      "sceny_kandydaci": [
+        "maly-ksiaze/rozmowa-z-lisem-o-przyjazni"
       ]
     },
     {
@@ -386,10 +404,12 @@
       ],
       "opis_odpowiedzi": "Stanowisko twierdzące; wynalazki służą przede wszystkim ojczyźnie i przyczyniają się do sukcesów Małego Sabotażu.",
       "rodzaj_opisu_zdarzenia": "dzialania-i-motywacja",
-      "scena_kandydat": "kamienie-na-szaniec/wynalazki-rudego-w-malym-sabotazu",
       "etykiety_otwarte": [
         "ambicja-i-motywacja-dzialania",
         "sluzba-ojczyznie"
+      ],
+      "sceny_kandydaci": [
+        "kamienie-na-szaniec/wynalazki-rudego-w-malym-sabotazu"
       ]
     },
     {
@@ -411,10 +431,12 @@
       ],
       "opis_odpowiedzi": "Stanowisko przeczące; wynalazki jako sposób wyrażenia sprzeciwu wobec okupantów.",
       "rodzaj_opisu_zdarzenia": "dzialania-i-motywacja",
-      "scena_kandydat": "kamienie-na-szaniec/wynalazki-rudego",
       "etykiety_otwarte": [
         "ambicja-i-motywacja-dzialania",
         "sprzeciw-wobec-okupacji"
+      ],
+      "sceny_kandydaci": [
+        "kamienie-na-szaniec/wynalazki-rudego"
       ]
     },
     {
@@ -436,11 +458,11 @@
       ],
       "opis_odpowiedzi": "Stanowisko twierdzące; uzasadnienie ograniczone do inteligencji, zdolności i ambicji chłopca.",
       "rodzaj_opisu_zdarzenia": "ogolna-charakterystyka",
-      "scena_kandydat": null,
       "etykiety_otwarte": [
         "ambicja-i-motywacja-dzialania"
       ],
-      "uwaga_analityczna": "Interpretacja: nie wykazano związku wynalazków z konkretną motywacją w utworze."
+      "uwaga_analityczna": "Interpretacja: nie wykazano związku wynalazków z konkretną motywacją w utworze.",
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/14/przyklad-01",
@@ -459,8 +481,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Akapit o pracy naukowej rozwija wątek dziecięcej ciekawości autora.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/14/przyklad-02",
@@ -479,8 +501,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Oba akapity ukazują znaczenie dociekliwości.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/14/przyklad-03",
@@ -499,8 +521,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Wskazanie jedynie kolejności akapitów.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/14/przyklad-04",
@@ -519,8 +541,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Podanie ogólnego stwierdzenia o trwałości dociekliwości bez wykazania związku akapitów.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/15/przyklad-01",
@@ -541,10 +563,12 @@
       ],
       "opis_odpowiedzi": "Jacek Soplica po zbrodni przez lata odkupuje winy jako emisariusz, troszczy się o młodych i wyznaje winy.",
       "rodzaj_opisu_zdarzenia": "ciag-zdarzen",
-      "scena_kandydat": "pan-tadeusz/odkupienie-win-jacka-soplicy",
       "etykiety_otwarte": [
         "niepoddawanie-sie",
         "odkupienie-win"
+      ],
+      "sceny_kandydaci": [
+        "pan-tadeusz/odkupienie-win-jacka-soplicy"
       ]
     },
     {
@@ -566,11 +590,11 @@
       ],
       "opis_odpowiedzi": "Zośka mimo wojny nie rezygnuje i uczestniczy w różnych akcjach sabotażowych, bez wskazania konkretnej akcji.",
       "rodzaj_opisu_zdarzenia": "ogolna-charakterystyka-dzialan",
-      "scena_kandydat": null,
       "etykiety_otwarte": [
         "niepoddawanie-sie"
       ],
-      "uwaga_analityczna": "CKE odróżnia poprawne uzasadnienie bez zilustrowania sytuacją od uzasadnienia ze wskazaną sytuacją."
+      "uwaga_analityczna": "CKE odróżnia poprawne uzasadnienie bez zilustrowania sytuacją od uzasadnienia ze wskazaną sytuacją.",
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/15/przyklad-03",
@@ -592,11 +616,11 @@
       ],
       "opis_odpowiedzi": "Mały Książę ma problemy z Różą i według odpowiedzi nie poddaje się; bez rozwinięcia związku.",
       "rodzaj_opisu_zdarzenia": "ogolnik",
-      "scena_kandydat": null,
       "etykiety_otwarte": [
         "niepoddawanie-sie"
       ],
-      "uwaga_analityczna": "Klucz nie podaje indywidualnej diagnozy tej odpowiedzi; nie można z niego wnioskować, że utwór nie nadaje się do tego problemu."
+      "uwaga_analityczna": "Klucz nie podaje indywidualnej diagnozy tej odpowiedzi; nie można z niego wnioskować, że utwór nie nadaje się do tego problemu.",
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/maj-glowny/17/przyklad-01",
@@ -615,8 +639,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Ogłoszenie zawiera organizatora, odbiorców, wydarzenie, czas i miejsce oraz zachęty powiązane z wykładem i warsztatami.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     }
   ]
 }
