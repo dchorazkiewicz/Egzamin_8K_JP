@@ -1,0 +1,160 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "zakres": "Wszystkie tematy sesji 2022–2023 z inwentarza",
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2022/czerwiec-dodatkowy/18/temat-1",
+      "sesja": "2022/czerwiec-dodatkowy",
+      "zadanie": 18,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czego współcześni młodzi ludzie mogą nauczyć się od bohaterów literackich?",
+      "etykiety_otwarte": [
+        "nauka-od-bohatera"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2022/czerwiec-dodatkowy/zadania/18/tematy/01/cke/polecenie.md",
+      "blob_sha": "5415bcacc9144428c5c691cc4882c3bc7e59c920"
+    },
+    {
+      "id": "jezyk-polski/2022/czerwiec-dodatkowy/18/temat-2",
+      "sesja": "2022/czerwiec-dodatkowy",
+      "zadanie": 18,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Wizyta bohatera i wspólna przygoda uczą narratora czegoś nowego.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "nauka-od-bohatera"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2022/czerwiec-dodatkowy/zadania/18/tematy/02/cke/polecenie.md",
+      "blob_sha": "5ef733267075a6335e3c622f9de7ef6fb80af969"
+    },
+    {
+      "id": "jezyk-polski/2022/maj-glowny/19/temat-1",
+      "sesja": "2022/maj-glowny",
+      "zadanie": 19,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy przyjaźń pomaga pokonać trudności?",
+      "etykiety_otwarte": [
+        "przyjazn-i-pokonywanie-trudnosci"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2022/maj-glowny/zadania/19/tematy/01/cke/polecenie.md",
+      "blob_sha": "704c5ca0b7b9cb6b0b940bba39744bc534aade23"
+    },
+    {
+      "id": "jezyk-polski/2022/maj-glowny/19/temat-2",
+      "sesja": "2022/maj-glowny",
+      "zadanie": 19,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Spotkanie z bohaterem i wspólna przygoda prowadzą do przekonania, że warto było przenieść się do świata lektury.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "przeniesienie-do-swiata-lektury",
+        "wartosc-doswiadczenia"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2022/maj-glowny/zadania/19/tematy/02/cke/polecenie.md",
+      "blob_sha": "ec3b5113531b070fe4fb33d7ed07b4b58941aa30"
+    },
+    {
+      "id": "jezyk-polski/2023/czerwiec-dodatkowy/19/temat-1",
+      "sesja": "2023/czerwiec-dodatkowy",
+      "zadanie": 19,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy współpraca z innymi pozwala wiele osiągnąć?",
+      "etykiety_otwarte": [
+        "wspolpraca-i-osiaganie-celu"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2023/czerwiec-dodatkowy/zadania/19/tematy/01/cke/polecenie.md",
+      "blob_sha": "eaf91c14225dba3596e8edf96cdd5a18f2199e8e"
+    },
+    {
+      "id": "jezyk-polski/2023/czerwiec-dodatkowy/19/temat-2",
+      "sesja": "2023/czerwiec-dodatkowy",
+      "zadanie": 19,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Wspólna przygoda z bohaterem przekonuje narratora do działania razem w imię słusznej sprawy.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "wspolne-dzialanie-w-slusznej-sprawie"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2023/czerwiec-dodatkowy/zadania/19/tematy/02/cke/polecenie.md",
+      "blob_sha": "de1a599282a8a2e68a89be3720f843204c82518f"
+    },
+    {
+      "id": "jezyk-polski/2023/maj-glowny/19/temat-1",
+      "sesja": "2023/maj-glowny",
+      "zadanie": 19,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy od nas samych zależy, jakimi ludźmi jesteśmy?",
+      "etykiety_otwarte": [
+        "wplyw-na-wlasna-postawe"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2023/maj-glowny/zadania/19/tematy/01/cke/polecenie.md",
+      "blob_sha": "aee2497013918b1b84f0cff18d45c9ea828f0208"
+    },
+    {
+      "id": "jezyk-polski/2023/maj-glowny/19/temat-2",
+      "sesja": "2023/maj-glowny",
+      "zadanie": 19,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Wspólna przygoda z bohaterem przekonuje narratora, że wytrwałość pozwala osiągnąć cel.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "wytrwalosc-i-osiaganie-celu"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2023/maj-glowny/zadania/19/tematy/02/cke/polecenie.md",
+      "blob_sha": "254a497b8d426bbe75750cda82d8848d7115ddc4"
+    }
+  ]
+}
