@@ -1,0 +1,201 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "zakres": "Wszystkie tematy sesji 2025–2026 z inwentarza",
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2025/czerwiec-dodatkowy/18/temat-1",
+      "sesja": "2025/czerwiec-dodatkowy",
+      "zadanie": 18,
+      "temat": 1,
+      "forma": "przemówienie",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Ocena człowieka na podstawie jego czynów.",
+      "etykiety_otwarte": [
+        "czyny-jako-swiadectwo-postawy"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2025/czerwiec-dodatkowy/zadania/18/tematy/01/cke/polecenie.md",
+      "blob_sha": "c26bf592e7308e04787bde0881c8245d4a9f7918"
+    },
+    {
+      "id": "jezyk-polski/2025/czerwiec-dodatkowy/18/temat-2",
+      "sesja": "2025/czerwiec-dodatkowy",
+      "zadanie": 18,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Bohater przekonuje narratora podczas spotkania do czynienia świata lepszym.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "czynienie-swiata-lepszym"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2025/czerwiec-dodatkowy/zadania/18/tematy/02/cke/polecenie.md",
+      "blob_sha": "745b0b379e6568abaa308dee7eb5f55a5edac342"
+    },
+    {
+      "id": "jezyk-polski/2025/maj-glowny/19/temat-1",
+      "sesja": "2025/maj-glowny",
+      "zadanie": 19,
+      "temat": 1,
+      "forma": "przemówienie",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Przyjaźń jako więź łącząca osoby o różnych charakterach.",
+      "etykiety_otwarte": [
+        "przyjazn-mimo-roznic"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2025/maj-glowny/zadania/19/tematy/01/cke/polecenie.md",
+      "blob_sha": "bfa958d81334e4f15078b24f9443e664d62ce2cf"
+    },
+    {
+      "id": "jezyk-polski/2025/maj-glowny/19/temat-2",
+      "sesja": "2025/maj-glowny",
+      "zadanie": 19,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Podczas wspólnej przygody bohater dokonuje godnego podziwu czynu; fabuła wykorzystuje jedną z dwóch ilustracji.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "czyn-godny-podziwu",
+        "wykorzystanie-ilustracji"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej",
+        "element fabuły z jednej z dwóch ilustracji"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2025/maj-glowny/zadania/19/tematy/02/cke/polecenie.md",
+      "blob_sha": "c5ff143c828c9f1662ecacbae41c59deabfd92bd"
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/19/temat-1",
+      "sesja": "2026/czerwiec-dodatkowy",
+      "zadanie": 19,
+      "temat": 1,
+      "forma": "przemówienie",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Wartość dążenia do poznawania czegoś nowego.",
+      "etykiety_otwarte": [
+        "odkrywanie-czegos-nowego"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/01/cke/polecenie.md",
+      "blob_sha": "159eb95fb38d4d9bac76d3427a24051bacb04aec"
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/19/temat-2",
+      "sesja": "2026/czerwiec-dodatkowy",
+      "zadanie": 19,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Wspólna przygoda z bohaterem pozwala narratorowi odkryć, co naprawdę ceni.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "odkrywanie-wlasnych-wartosci"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/02/cke/polecenie.md",
+      "blob_sha": "a59b5353bb6c82201959cfc9da1ec54d36765a45"
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/18/temat-1",
+      "sesja": "2026/maj-glowny",
+      "zadanie": 18,
+      "temat": 1,
+      "forma": "przemówienie",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Możliwość kształtowania własnej przyszłości.",
+      "etykiety_otwarte": [
+        "wplyw-na-wlasna-przyszlosc"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/01/cke/polecenie.md",
+      "blob_sha": "3c1e0fa1e889c1d649db5f7904ab6380a3675355"
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/18/temat-2",
+      "sesja": "2026/maj-glowny",
+      "zadanie": 18,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Znaleziony w przygodzie z bohaterem niezwykły przedmiot umożliwia pomyślne zakończenie.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "niezwykly-przedmiot",
+        "szczesliwe-zakonczenie-dzieki-przedmiotowi"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/02/cke/polecenie.md",
+      "blob_sha": "77769ce79066ae5fe0848e1a6d5b72f6d57f4cb5"
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/20/temat-1",
+      "sesja": "2026/styczen-probny",
+      "zadanie": 20,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy optymizm pomaga w życiu?",
+      "etykiety_otwarte": [
+        "optymizm"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/01/cke/polecenie.md",
+      "blob_sha": "66d25f5fa47505015d743259de1d4939aa55ff0d"
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/20/temat-2",
+      "sesja": "2026/styczen-probny",
+      "zadanie": 20,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Poczucie humoru narratora sprawia, że wspólna przygoda z bohaterem kończy się szczęśliwie.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "poczucie-humoru",
+        "szczesliwe-zakonczenie-dzieki-humorowi"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/02/cke/polecenie.md",
+      "blob_sha": "afdf764df6293b910a7e870ce54a0a6c07101eae"
+    }
+  ]
+}
