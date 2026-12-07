@@ -1,0 +1,235 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "zakres": "Wszystkie tematy sesji 2020–2021 z inwentarza",
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2020/czerwiec-glowny/22/temat-1",
+      "sesja": "2020/czerwiec-glowny",
+      "zadanie": 22,
+      "temat": 1,
+      "forma": "przemówienie",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy lektura książek może uczynić czytelnika mądrzejszym?",
+      "etykiety_otwarte": [
+        "ksiazki-zrodlem-madrosci"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2020/czerwiec-glowny/zadania/22/tematy/01/cke/polecenie.md",
+      "blob_sha": "167bf4f006a38cfdbfbcbae5e8717294a05311f4"
+    },
+    {
+      "id": "jezyk-polski/2020/czerwiec-glowny/22/temat-2",
+      "sesja": "2020/czerwiec-glowny",
+      "zadanie": 22,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Spotkanie z bohaterem, który przekazuje narratorowi ważną naukę.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "nauka-od-bohatera"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2020/czerwiec-glowny/zadania/22/tematy/02/cke/polecenie.md",
+      "blob_sha": "335e8153737795ac763bc4696460da23d27086d1"
+    },
+    {
+      "id": "jezyk-polski/2020/lipiec-dodatkowy/22/temat-1",
+      "sesja": "2020/lipiec-dodatkowy",
+      "zadanie": 22,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy warto naprawiać popełnione błędy?",
+      "etykiety_otwarte": [
+        "naprawianie-bledow"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2020/lipiec-dodatkowy/zadania/22/tematy/01/cke/polecenie.md",
+      "blob_sha": "1d15eec8fa3d0d7d87c9928529f361df40301a92"
+    },
+    {
+      "id": "jezyk-polski/2020/lipiec-dodatkowy/22/temat-2",
+      "sesja": "2020/lipiec-dodatkowy",
+      "zadanie": 22,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Wspólna przygoda z bohaterem, w której jedno z uczestników postępuje honorowo.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "honor"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2020/lipiec-dodatkowy/zadania/22/tematy/02/cke/polecenie.md",
+      "blob_sha": "123befb4a6bb40eb6ce17cc2091ce5c98cb0adc8"
+    },
+    {
+      "id": "jezyk-polski/2020/marzec-probny/22/temat-1",
+      "sesja": "2020/marzec-probny",
+      "zadanie": 22,
+      "temat": 1,
+      "forma": "wypowiedź argumentacyjna (forma nie nazwana w poleceniu)",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy dążenie do wymarzonego celu pomaga przezwyciężać trudności?",
+      "etykiety_otwarte": [
+        "cel-i-pokonywanie-trudnosci"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2020/marzec-probny/zadania/22/tematy/01/cke/polecenie.md",
+      "blob_sha": "436d76f3ae586b3476b5925679da5e9a7c435238"
+    },
+    {
+      "id": "jezyk-polski/2020/marzec-probny/22/temat-2",
+      "sesja": "2020/marzec-probny",
+      "zadanie": 22,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Przygoda osoby przeniesionej do świata przedstawionego lektury.",
+      "etykiety_otwarte": [
+        "przeniesienie-do-swiata-lektury"
+      ],
+      "wymogi_lekturowe": [
+        "świat dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2020/marzec-probny/zadania/22/tematy/02/cke/polecenie.md",
+      "blob_sha": "8e309b6c694f3fae5528f07b5b16e863052245ab"
+    },
+    {
+      "id": "jezyk-polski/2021/czerwiec-dodatkowy/20/temat-1",
+      "sesja": "2021/czerwiec-dodatkowy",
+      "zadanie": 20,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy wszyscy chętnie wracają do miejsc, z którymi są związani?",
+      "etykiety_otwarte": [
+        "powrot-do-bliskich-miejsc"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2021/czerwiec-dodatkowy/zadania/20/tematy/01/cke/polecenie.md",
+      "blob_sha": "647542f0784b37a823de2549a692668745eed3ec"
+    },
+    {
+      "id": "jezyk-polski/2021/czerwiec-dodatkowy/20/temat-2",
+      "sesja": "2021/czerwiec-dodatkowy",
+      "zadanie": 20,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Wspólna przygoda z bohaterem pokazuje narratorowi wartość poznawania nowych miejsc.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "poznawanie-nowych-miejsc"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2021/czerwiec-dodatkowy/zadania/20/tematy/02/cke/polecenie.md",
+      "blob_sha": "d16e83ca7258a81d62e3183e089f555828b3f1cd"
+    },
+    {
+      "id": "jezyk-polski/2021/maj-glowny/19/temat-1",
+      "sesja": "2021/maj-glowny",
+      "zadanie": 19,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy trudna sytuacja pozwala człowiekowi poznać samego siebie?",
+      "etykiety_otwarte": [
+        "samopoznanie-w-trudnosci"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2021/maj-glowny/zadania/19/tematy/01/cke/polecenie.md",
+      "blob_sha": "d891d3d799d6b9e3908b147340ca276cf4d304d3"
+    },
+    {
+      "id": "jezyk-polski/2021/maj-glowny/19/temat-2",
+      "sesja": "2021/maj-glowny",
+      "zadanie": 19,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Bohater lektury przenosi się do świata narratora i podczas wspólnej przygody otrzymuje tytuł Przyjaciela Mądrości.",
+      "etykiety_otwarte": [
+        "przeniesienie-bohatera-do-naszego-swiata",
+        "spotkanie-bohaterow",
+        "wyroznienie-za-madrosc"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2021/maj-glowny/zadania/19/tematy/02/cke/polecenie.md",
+      "blob_sha": "d53ec082979669f6d21887eeb7950d0845d03e81"
+    },
+    {
+      "id": "jezyk-polski/2021/marzec-probny/20/temat-1",
+      "sesja": "2021/marzec-probny",
+      "zadanie": 20,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy w każdym człowieku jest coś zasługującego na podziw?",
+      "etykiety_otwarte": [
+        "podziw-dla-cech-czlowieka"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2021/marzec-probny/zadania/20/tematy/01/cke/polecenie.md",
+      "blob_sha": "f05af82117b5740d173044d8ef6fa5b666d89f97"
+    },
+    {
+      "id": "jezyk-polski/2021/marzec-probny/20/temat-2",
+      "sesja": "2021/marzec-probny",
+      "zadanie": 20,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Bohater przekonuje narratora podczas spotkania, że warto podejmować ryzyko.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "podejmowanie-ryzyka"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2021/marzec-probny/zadania/20/tematy/02/cke/polecenie.md",
+      "blob_sha": "1593fbba3442b84983fe01c60a3a3b397b43db38"
+    }
+  ]
+}
