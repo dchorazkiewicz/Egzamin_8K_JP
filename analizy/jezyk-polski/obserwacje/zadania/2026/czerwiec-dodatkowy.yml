@@ -1,0 +1,934 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "sesja": "2026/czerwiec-dodatkowy",
+  "zrodlo_drzewo": "5e8101f8f6a3dfd5274e855fafc12f7c28bfd0ce",
+  "odczyt": "Polecenia i panele CKE w wygenerowanym HTML; ścieżki do modułów CKE z main. Punktacja podpunktów według odrębnych zasad CKE.",
+  "html_blob": "e83695b18115aabc7aa29c20441c9cd04b99c815",
+  "liczba_zadan": 19,
+  "liczba_jednostek": 21,
+  "suma_pkt": 45,
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/01",
+      "numer": "1",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Wybór informacji zgodnej z fragmentem o podróży i rozmowie Stasia z Nel.",
+      "operacje": [
+        "ocena-zgodnosci-z-tekstem"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "W pustyni i w puszczy",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/01/cke/polecenie.md",
+          "blob_sha": "8c267ac35b27a3c360e3c6039e3f67557c0d41d6"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/01/cke/rozwiazania.md",
+          "blob_sha": "3cc58df83752123644fef39faab2393af643b1d2"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/01/cke/wymagania.md",
+          "blob_sha": "30342fd5a4b7ba0f9ac4cc91ce710d5598764468"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/01/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/01/zadanie.yml",
+          "blob_sha": "26e2edc48e91b9e68561d97faaf3cb134c9f3fb5"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/02",
+      "numer": "2",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Ocena dwóch twierdzeń o opiece nad Nel i znaczeniu bycia damą w wypowiedzi Stasia.",
+      "operacje": [
+        "ocena-zgodnosci-z-tekstem"
+      ],
+      "problemy_otwarte": [
+        "opieka-nad-druga-osoba"
+      ],
+      "utwory": [
+        {
+          "tytul": "W pustyni i w puszczy",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/02/cke/polecenie.md",
+          "blob_sha": "30da291ad7d0e0ef4805ca71ae4ecd6e39565aae"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/02/cke/rozwiazania.md",
+          "blob_sha": "446992fe9fe5912f006fe029c3861b3dbd236489"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/02/cke/wymagania.md",
+          "blob_sha": "a9d6603385e66bf6c1fc42571a6893101f98db63"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/02/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/02/zadanie.yml",
+          "blob_sha": "cdacdd85fe1a583a23661323612dec94913596b8"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/03",
+      "numer": "3",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Rozpoznanie tego, co Nel próbuje przekazać Stasiowi w rozmowie.",
+      "operacje": [
+        "wnioskowanie-z-tekstu"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "W pustyni i w puszczy",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/03/cke/polecenie.md",
+          "blob_sha": "9869341441626494be31d5cdbc35c947ccc4d767"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/03/cke/rozwiazania.md",
+          "blob_sha": "223b7836fb19fdf64ba2d3cd6173c6a283141f78"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/03/cke/wymagania.md",
+          "blob_sha": "8c8e893c28ea71e25781e18eedc03347821fe0b6"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/03/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/03/zadanie.yml",
+          "blob_sha": "c4ad64abe1f7fe3e777bb4b73bffe65cea464aec"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/04",
+      "numer": "4",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Podanie własnymi słowami dwóch przyczyn dobrego samopoczucia Stasia podczas podróży.",
+      "operacje": [
+        "wyjasnienie-przyczyny",
+        "lokalizacja-informacji",
+        "parafraza"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "W pustyni i w puszczy",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/04/cke/polecenie.md",
+          "blob_sha": "0246c2fb4aa82622e548e2dbb9a4cfc379c46e47"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/04/cke/przyklady.md",
+          "blob_sha": "ae0cf958401ef49b1fba04a7752c85decad94257"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/04/cke/wymagania.md",
+          "blob_sha": "a9d6603385e66bf6c1fc42571a6893101f98db63"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/04/cke/zasady-oceniania.md",
+          "blob_sha": "139993ad9a2b43457ff7ace7e71414b550cff7fb"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/04/zadanie.yml",
+          "blob_sha": "e01d5957e85e25290c3a1f141cedcd7740e494d5"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/05",
+      "numer": "5",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Wskazanie informacji o błędnych rycerzach, której nie ma w wypowiedzi Stasia.",
+      "operacje": [
+        "wyszukiwanie-niezgodnosci"
+      ],
+      "problemy_otwarte": [
+        "wzorzec-rycerza"
+      ],
+      "utwory": [
+        {
+          "tytul": "W pustyni i w puszczy",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/05/cke/polecenie.md",
+          "blob_sha": "12347cfbf54d0726d2f1359453cee098f8e22820"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/05/cke/rozwiazania.md",
+          "blob_sha": "f70f10e4db19068f79bc43844b49f3eece45c4e8"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/05/cke/wymagania.md",
+          "blob_sha": "a9d6603385e66bf6c1fc42571a6893101f98db63"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/05/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/05/zadanie.yml",
+          "blob_sha": "89335898b77bcc57549c6681ef40f50737527651"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/06.1",
+      "numer": "6.1",
+      "maks_pkt": 1,
+      "obszar": "analiza-literacka",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Rozpoznanie tytułu utworu na podstawie wypowiedzi Klary o próbie odwagi.",
+      "operacje": [
+        "rozpoznanie-utworu"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Zemsta",
+          "rola": "rozpoznawana"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/cke/wymagania.md",
+          "blob_sha": "9346741124d3014199cf9708cbc4dc228cab209f"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/01/cke/polecenie.md",
+          "blob_sha": "0a2fe44f5cfdca899a8699a3e5f48ce4115c1993"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/01/cke/rozwiazania.md",
+          "blob_sha": "76b4b809cbda38b2d461e63a268d981924d91db2"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/01/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/01/zadanie.yml",
+          "blob_sha": "caaeaced7b56674650e6f358277492a1185a1cc1"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/06.2",
+      "numer": "6.2",
+      "maks_pkt": 1,
+      "obszar": "analiza-literacka",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Rozpoznanie adresata wypowiedzi Klary (Papkina).",
+      "operacje": [
+        "rozpoznanie-bohatera"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Zemsta",
+          "rola": "wskazana-przez-fragment"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/cke/wymagania.md",
+          "blob_sha": "9346741124d3014199cf9708cbc4dc228cab209f"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/02/cke/polecenie.md",
+          "blob_sha": "ef9f5496416d704117bac647d7fe9a1e3b7ae8c8"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/02/cke/rozwiazania.md",
+          "blob_sha": "d60822537e314f5ff392718d64eb99a9dfc7e055"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/02/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/02/zadanie.yml",
+          "blob_sha": "d6a03740f83e1ebfb464c90577dfce03ec038216"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/06.3",
+      "numer": "6.3",
+      "maks_pkt": 1,
+      "obszar": "argumentowanie",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Ocena, czy Papkin odpowiada wzorcowi rycerza z wypowiedzi Stasia; uzasadnienie na podstawie całej Zemsty.",
+      "operacje": [
+        "porownanie-postaw",
+        "argument-z-calego-utworu"
+      ],
+      "problemy_otwarte": [
+        "wzorzec-rycerza",
+        "odwaga-i-tchorzostwo"
+      ],
+      "utwory": [
+        {
+          "tytul": "Zemsta",
+          "rola": "wskazana-przez-fragment"
+        },
+        {
+          "tytul": "W pustyni i w puszczy",
+          "rola": "tekst-porownawczy-podany"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/cke/wymagania.md",
+          "blob_sha": "9346741124d3014199cf9708cbc4dc228cab209f"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/03/cke/polecenie.md",
+          "blob_sha": "97cc7aa96b3956b6c229c57ec3b5648d561cbfc7"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/03/cke/przyklady.md",
+          "blob_sha": "004fce731d0bd5f1baf603978aad737a184dbf0c"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/03/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/03/zadanie.yml",
+          "blob_sha": "154b5f964b4a22c749bfcce8d23898e31ed6cb7f"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/07",
+      "numer": "7",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "opis": "Rozpoznanie części mowy i wyrazu, do którego odnosi się zaimek ich.",
+      "operacje": [
+        "czesci-mowy",
+        "odniesienie-zaimka"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "W pustyni i w puszczy",
+          "rola": "kontekst-jezykowy"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/07/cke/polecenie.md",
+          "blob_sha": "8ce3bf84c71233c29ba3a151164c33ccfb7fc0c9"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/07/cke/rozwiazania.md",
+          "blob_sha": "3a1a07edf6e482c3a6b3f19dbe9e4fadbd251952"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/07/cke/wymagania.md",
+          "blob_sha": "2ea2b4d736738d7b9d88d1203f8967fa90b314a1"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/07/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/07/zadanie.yml",
+          "blob_sha": "2008b441425645e2343ab4750c401a2d1a7c6f99"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/08",
+      "numer": "8",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "opis": "Wstawienie trzech przecinków w notatce o powieści Sienkiewicza.",
+      "operacje": [
+        "interpunkcja"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "W pustyni i w puszczy",
+          "rola": "kontekst-jezykowy"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/08/cke/polecenie.md",
+          "blob_sha": "020370c250a4b5eecf3d6f1e2ba6a4ec8fab094c"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/08/cke/rozwiazania.md",
+          "blob_sha": "efa73e3453a8cb9fe47e41b4520610d1725fef3b"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/08/cke/wymagania.md",
+          "blob_sha": "25937fa29c85f3380ece0451393173b683a28165"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/08/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/08/zadanie.yml",
+          "blob_sha": "532bb6f76521d3e3fe4a9a889d1743fb9ad04799"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/09",
+      "numer": "9",
+      "maks_pkt": 2,
+      "obszar": "analiza-literacka",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Wybór plakatu do Balladyny i wyjaśnienie związku dwóch jego elementów graficznych z utworem.",
+      "operacje": [
+        "powiazanie-obrazu-z-lektura",
+        "interpretacja-symbolu",
+        "uzasadnienie-literackie"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Balladyna",
+          "rola": "wskazana"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/09/cke/polecenie.md",
+          "blob_sha": "3250b03098b5a5883cc26b06bc4df7b92654875a"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/09/cke/przyklady.md",
+          "blob_sha": "4fcc1ac92c2206efc32debef646865df01882db6"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/09/cke/wymagania.md",
+          "blob_sha": "2511cb7922203396c84049dad80d9101388bb903"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/09/cke/zasady-oceniania.md",
+          "blob_sha": "a16cdb3f2642d8b2f8fc10970c987784a05f123b"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/09/zadanie.yml",
+          "blob_sha": "7696d76925f495b51222a864b12212bcc4fcaa20"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/10",
+      "numer": "10",
+      "maks_pkt": 2,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Streszczenie tekstu Olbrycht o pięknie: temat, główna treść i właściwe uogólnienie.",
+      "operacje": [
+        "streszczanie",
+        "hierarchizacja-informacji"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/10/cke/polecenie.md",
+          "blob_sha": "5a59a097c8f167aeb91fa748b50100b17834afe1"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/10/cke/przyklady.md",
+          "blob_sha": "2f0aea56d72e51de705f1dfac5881055ba2c5a0f"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/10/cke/uwagi.md",
+          "blob_sha": "02973e3d3aca2f7285c5ee2301064fcb1f48fb61"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/10/cke/wymagania.md",
+          "blob_sha": "107cde8beb4a55813c21e6b9ef6ee083a5dcf36b"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/10/cke/zasady-oceniania.md",
+          "blob_sha": "d8f3de72bf847ef7f0fb0be505cfbc3db1cfa1a7"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/10/zadanie.yml",
+          "blob_sha": "de0a478b43c805198bdebfe5e0ec92b522bb2b06"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/11",
+      "numer": "11",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Wybór pytania, na które odpowiada drugi akapit tekstu o pięknie.",
+      "operacje": [
+        "dopasowanie-pytania-do-akapitu"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/11/cke/polecenie.md",
+          "blob_sha": "9a13c3b40601cd077b7cc44f6238924e5f2574d3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/11/cke/rozwiazania.md",
+          "blob_sha": "3cc58df83752123644fef39faab2393af643b1d2"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/11/cke/wymagania.md",
+          "blob_sha": "ab3da2bb4854a091a84a70d9a18eaab9627c3cb8"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/11/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/11/zadanie.yml",
+          "blob_sha": "c07a201c9d21e1b3aaf326819a0bdac831fb3be4"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/12",
+      "numer": "12",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Ocena zgodności twierdzeń o potrzebie kontaktu z pięknem.",
+      "operacje": [
+        "ocena-zgodnosci-z-tekstem"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/12/cke/polecenie.md",
+          "blob_sha": "c678b86a068a7d5afbada191fb929a0aaf40ee30"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/12/cke/rozwiazania.md",
+          "blob_sha": "f00fb8b4c3a9a0b7c4e52b79ffb05f2ccad896c5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/12/cke/wymagania.md",
+          "blob_sha": "4c1e0bde1fcaa2d0c2b0ab7f4a4d14a34304d084"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/12/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/12/zadanie.yml",
+          "blob_sha": "8ba4ce378d186986519f8d0b742613e56127b999"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/13",
+      "numer": "13",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Ocena relacji tytułu i akapitu oraz znaczenia motta.",
+      "operacje": [
+        "relacja-miedzy-fragmentami-tekstu",
+        "interpretacja-motta"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/13/cke/polecenie.md",
+          "blob_sha": "ed9ac5360c5b870d03af8fdcd21ba48d93c33733"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/13/cke/rozwiazania.md",
+          "blob_sha": "ea621ffd19410d3e0d742556dace02433d344f2c"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/13/cke/wymagania.md",
+          "blob_sha": "21866f98de4e03054df8923e344d586eeac02b48"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/13/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/13/zadanie.yml",
+          "blob_sha": "e662cc804d1f2586102eae1c1c16d2737819589e"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/14",
+      "numer": "14",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Rozpoznanie znaczenia stwierdzenia o pięknie jako wartości wyższej.",
+      "operacje": [
+        "wnioskowanie-z-tekstu",
+        "znaczenie-w-kontekscie"
+      ],
+      "problemy_otwarte": [
+        "znaczenie-piekna"
+      ],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/14/cke/polecenie.md",
+          "blob_sha": "294d2be3c05257196820059f90e2212ef85767f2"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/14/cke/rozwiazania.md",
+          "blob_sha": "3cc58df83752123644fef39faab2393af643b1d2"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/14/cke/wymagania.md",
+          "blob_sha": "055daeec5d061f3755f04a5f3871241e381a8e15"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/14/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/14/zadanie.yml",
+          "blob_sha": "6d75588492b6778fbb88caa446596adf2aba319e"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/15",
+      "numer": "15",
+      "maks_pkt": 2,
+      "obszar": "argumentowanie",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Wybór lektury innej niż W pustyni i w puszczy i bohatera o pięknej postawie życiowej; uzasadnienie sytuacją.",
+      "operacje": [
+        "dobor-lektury-i-bohatera",
+        "uzasadnienie-literackie",
+        "argument-ze-sceny"
+      ],
+      "problemy_otwarte": [
+        "piekno-postawy-zyciowej"
+      ],
+      "utwory": [
+        {
+          "tytul": "W pustyni i w puszczy",
+          "rola": "wykluczona"
+        }
+      ],
+      "wybor_dowolnej_lektury": true,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/polecenie.md",
+          "blob_sha": "189c844bbfa6f9cc651bf763b047f6a6c69c58b1"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/przyklady.md",
+          "blob_sha": "3403a52786a1750d97777d61eb9a927068172bef"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/uwagi.md",
+          "blob_sha": "47132e3ac18bd0731e8a905b48f551db6e98b658"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/wymagania.md",
+          "blob_sha": "aedf2e5903cbe88023ba62b2182753b33af8b689"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/zasady-oceniania.md",
+          "blob_sha": "2d4759b434afdefed5119a48be1c98ea94e2aee5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/zadanie.yml",
+          "blob_sha": "b5bf64b0236c974a37dbe487b9efc2825dbf9dbc"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/16",
+      "numer": "16",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Rozpoznanie funkcji nawiasów i cudzysłowów w tekście Olbrycht.",
+      "operacje": [
+        "interpunkcja",
+        "funkcja-znakow-interpunkcyjnych"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/16/cke/polecenie.md",
+          "blob_sha": "3fbe28e7a386f80f7ef385308f3d5e24b0cc5bd3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/16/cke/rozwiazania.md",
+          "blob_sha": "17cf231f4317da5e38f407cd650197f186746bbc"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/16/cke/wymagania.md",
+          "blob_sha": "e23f0c9fdbffd6f08afa0a9ca8acdd1cb6af776e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/16/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/16/zadanie.yml",
+          "blob_sha": "067623503287f77677416aff4d220bf805a1f901"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/17",
+      "numer": "17",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Dobór znaczenia słowa wartość na podstawie definicji i przykładowego wypowiedzenia.",
+      "operacje": [
+        "wieloznacznosc",
+        "zastosowanie-definicji"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/17/cke/polecenie.md",
+          "blob_sha": "64f242595c65d32cf7e4f29893118f1d9de47e3d"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/17/cke/rozwiazania.md",
+          "blob_sha": "f6cbec865e38fd5186a31dc54616acb7f959300d"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/17/cke/wymagania.md",
+          "blob_sha": "6fe25ce47468e9db7bc31e9d8819909b322bbf20"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/17/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/17/zadanie.yml",
+          "blob_sha": "a1a33ffea220b79ff4ae663ef393b014d3b8abca"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/18",
+      "numer": "18",
+      "maks_pkt": 3,
+      "obszar": "wypowiedz-uzytkowa",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Ogłoszenie o spotkaniu autorskim z dwoma argumentami zachęcającymi, w tym jednym tematycznym.",
+      "operacje": [
+        "ogloszenie",
+        "perswazja",
+        "poprawnosc-jezykowa"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/18/cke/polecenie.md",
+          "blob_sha": "84b757999c5b24718f3cf88bb7fca6f64e76968b"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/18/cke/przyklady.md",
+          "blob_sha": "b9e9d69c539c499548f516bcc979140e5444edbc"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/18/cke/uwagi.md",
+          "blob_sha": "033e63db09db13fc7bf9f9a435243ba6db47af78"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/18/cke/wymagania.md",
+          "blob_sha": "4c6872be38cace76724b4bcbbc9669cd8263af3c"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/18/cke/zasady-oceniania.md",
+          "blob_sha": "206d905b0341642a61f28bf1dc67735aa3a736b9"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/18/zadanie.yml",
+          "blob_sha": "c278effb4f8ef4a67fa3ed85ccc48b63f3f0f11c"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/19",
+      "numer": "19",
+      "maks_pkt": 20,
+      "obszar": "wypracowanie",
+      "tryb_wiedzy_literackiej": "odwolanie-w-wypracowaniu",
+      "opis": "Przemówienie o odkrywaniu nowości albo opowiadanie o odkryciu własnych wartości.",
+      "operacje": [
+        "argumentowanie-lub-tworzenie-fabuly",
+        "funkcjonalne-wykorzystanie-lektury",
+        "kompozycja",
+        "poprawnosc-jezykowa"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": true,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/cke/interpunkcja.md",
+          "blob_sha": "52ae65d7944fd9ad7ab947a2020905f162bed517"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/cke/jezyk.md",
+          "blob_sha": "098c4572069e3fefaac6dc916a7ab721de377821"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/cke/kompetencje-literackie.md",
+          "blob_sha": "8f1cddc1f5c63ed9eacc4cd45e5cba746a4fc5ea"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/cke/kompozycja.md",
+          "blob_sha": "c868eda3a8a2f298d056a2d894673d4c044244a3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/cke/ortografia.md",
+          "blob_sha": "77d1f75dda873f65d67e67e1ef8c1d5afae1b864"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/cke/polecenie.md",
+          "blob_sha": "6706eff05c1060504e1b46382edee1aa5bb62d98"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/cke/realizacja-tematu.md",
+          "blob_sha": "176a65b66a7a32eff04c303e2f4cfa7db61ab008"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/cke/styl.md",
+          "blob_sha": "826be71c4aa55b5c3307d8f6ff0c6ecb252f63e2"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/cke/zasady-oceniania.md",
+          "blob_sha": "bb807d849ff335975d11411c36f64c326f5a478e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/01/cke/elementy-retoryczne.md",
+          "blob_sha": "cdb5366489a3a48872e617844451f6f33107675b"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/01/cke/polecenie.md",
+          "blob_sha": "159eb95fb38d4d9bac76d3427a24051bacb04aec"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/01/cke/uwaga-realizacja.md",
+          "blob_sha": "71f3b9ca3c0e9f54c948875c439ec8905a6eb58e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/01/cke/uwagi.md",
+          "blob_sha": "535b125066d14c1b03ec74448251874c1598fef3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/01/cke/wymagania.md",
+          "blob_sha": "550cfb32212edfb3ec56f9a1a42bff235e4a98a3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/02/cke/elementy-tworcze.md",
+          "blob_sha": "d3e4385c82ab0c55ae45f79970145d5de373f037"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/02/cke/polecenie.md",
+          "blob_sha": "a59b5353bb6c82201959cfc9da1ec54d36765a45"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/02/cke/uwaga-realizacja.md",
+          "blob_sha": "005151c43d848b99bc4b06ed05b3553307653e2e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/02/cke/uwagi.md",
+          "blob_sha": "424bb554d9c6a41cf3c23a88fbbb274d0ff52766"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/02/cke/wymagania.md",
+          "blob_sha": "22a1f2b0d52391cba71b0b546409d7123877ca18"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/zadanie.yml",
+          "blob_sha": "23db062762d95e379e7812d0206636b0d8726887"
+        }
+      ]
+    }
+  ]
+}
