@@ -1,0 +1,265 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "sesja": "2026/czerwiec-dodatkowy",
+  "zakres": "Wszystkie sześć modułów przykładów CKE w dodatkowym arkuszu. Oceny wyłącznie jawne; przykłady części odpowiedzi i wzory bez punktacji oznaczono oddzielnie. Identyfikatory scen są kandydatami na podstawie odpowiedzi CKE.",
+  "liczba_plikow": 6,
+  "liczba_przykladow": 10,
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/04/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/czerwiec-dodatkowy/04",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/04/cke/przyklady.md",
+        "blob_sha": "ae0cf958401ef49b1fba04a7752c85decad94257",
+        "pozycja": 1
+      },
+      "typ_przykladu": "skladnik",
+      "punkty_cke": null,
+      "maks_pkt": 1,
+      "status": "akceptowalny-skladnik-bez-osobnej-oceny",
+      "warunek_uzyskania_punktu": "Dwie poprawne przyczyny zapisane własnymi słowami; nie przypisuje się punktacji pojedynczemu składnikowi.",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "utwor": "W pustyni i w puszczy",
+      "bohaterowie": [
+        "Staś"
+      ],
+      "opis_odpowiedzi": "Dostatek jedzenia i wody jako przyczyna dobrego samopoczucia Stasia.",
+      "rodzaj_opisu_zdarzenia": "wskazanie-okolicznosci",
+      "sceny_kandydaci": [],
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/04/przyklad-02",
+      "zadanie_id": "jezyk-polski/2026/czerwiec-dodatkowy/04",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/04/cke/przyklady.md",
+        "blob_sha": "ae0cf958401ef49b1fba04a7752c85decad94257",
+        "pozycja": 2
+      },
+      "typ_przykladu": "skladnik",
+      "punkty_cke": null,
+      "maks_pkt": 1,
+      "status": "akceptowalny-skladnik-bez-osobnej-oceny",
+      "warunek_uzyskania_punktu": "Dwie poprawne przyczyny zapisane własnymi słowami; nie przypisuje się punktacji pojedynczemu składnikowi.",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "utwor": "W pustyni i w puszczy",
+      "bohaterowie": [
+        "Staś"
+      ],
+      "opis_odpowiedzi": "Dobra pogoda jako przyczyna dobrego samopoczucia.",
+      "rodzaj_opisu_zdarzenia": "wskazanie-okolicznosci",
+      "sceny_kandydaci": [],
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/04/przyklad-03",
+      "zadanie_id": "jezyk-polski/2026/czerwiec-dodatkowy/04",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/04/cke/przyklady.md",
+        "blob_sha": "ae0cf958401ef49b1fba04a7752c85decad94257",
+        "pozycja": 3
+      },
+      "typ_przykladu": "skladnik",
+      "punkty_cke": null,
+      "maks_pkt": 1,
+      "status": "akceptowalny-skladnik-bez-osobnej-oceny",
+      "warunek_uzyskania_punktu": "Dwie poprawne przyczyny zapisane własnymi słowami; nie przypisuje się punktacji pojedynczemu składnikowi.",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "utwor": "W pustyni i w puszczy",
+      "bohaterowie": [
+        "Staś"
+      ],
+      "opis_odpowiedzi": "Niezakłócony przebieg podróży jako przyczyna dobrego samopoczucia.",
+      "rodzaj_opisu_zdarzenia": "wskazanie-okolicznosci",
+      "sceny_kandydaci": [],
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/06.3/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/czerwiec-dodatkowy/06.3",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/03/cke/przyklady.md",
+        "blob_sha": "004fce731d0bd5f1baf603978aad737a184dbf0c",
+        "pozycja": 1
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 1,
+      "maks_pkt": 1,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Zemsta",
+      "bohaterowie": [
+        "Papkin"
+      ],
+      "opis_odpowiedzi": "Stanowisko przeczące: Papkin jest tchórzliwy, mimo przechwałek o waleczności.",
+      "rodzaj_opisu_zdarzenia": "ogolna-charakterystyka-postawy",
+      "sceny_kandydaci": [],
+      "etykiety_otwarte": [
+        "wzorzec-rycerza",
+        "odwaga-i-tchorzostwo",
+        "rozbieznosc-deklaracji-i-czynow"
+      ],
+      "uwaga_analityczna": "W tej jednostce CKE uznaje ogólną, ale trafną charakterystykę; nie wymaga wprost przywołania konkretnej sceny."
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/06.3/przyklad-02",
+      "zadanie_id": "jezyk-polski/2026/czerwiec-dodatkowy/06.3",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/06/podpunkty/03/cke/przyklady.md",
+        "blob_sha": "004fce731d0bd5f1baf603978aad737a184dbf0c",
+        "pozycja": 2
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 1,
+      "maks_pkt": 1,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Zemsta",
+      "bohaterowie": [
+        "Papkin",
+        "Klara"
+      ],
+      "opis_odpowiedzi": "Stanowisko twierdzące: Papkin wybiera Klarę jako damę serca i oświadcza się jej.",
+      "rodzaj_opisu_zdarzenia": "konkretne-zachowanie",
+      "sceny_kandydaci": [
+        "zemsta/oswiadczyny-papkina-klarze"
+      ],
+      "etykiety_otwarte": [
+        "wzorzec-rycerza",
+        "zaloty"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/09/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/czerwiec-dodatkowy/09",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/09/cke/przyklady.md",
+        "blob_sha": "4fcc1ac92c2206efc32debef646865df01882db6",
+        "pozycja": 1
+      },
+      "typ_przykladu": "wzor",
+      "punkty_cke": null,
+      "maks_pkt": 2,
+      "status": "wzor-bez-jawnej-punktacji",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Balladyna",
+      "bohaterowie": [
+        "Balladyna"
+      ],
+      "opis_odpowiedzi": "Plakat 1: korona oznacza dążenie do władzy, a przebijający ją sztylet wiąże zdobywanie władzy ze zbrodniami. Wymieniono też inne elementy bez rozwiniętej interpretacji.",
+      "rodzaj_opisu_zdarzenia": "symbolika-i-ciag-zdarzen",
+      "sceny_kandydaci": [
+        "balladyna/zdobywanie-wladzy-przez-zbrodnie"
+      ],
+      "etykiety_otwarte": [
+        "wladza-i-zbrodnia",
+        "ambicja",
+        "interpretacja-symbolu"
+      ],
+      "uwaga_analityczna": "Dwa wyjaśnione elementy odpowiadają warunkowi 2 pkt, lecz przy przykładzie nie zapisano osobnej oceny."
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/09/przyklad-02",
+      "zadanie_id": "jezyk-polski/2026/czerwiec-dodatkowy/09",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/09/cke/przyklady.md",
+        "blob_sha": "4fcc1ac92c2206efc32debef646865df01882db6",
+        "pozycja": 2
+      },
+      "typ_przykladu": "wzor",
+      "punkty_cke": null,
+      "maks_pkt": 2,
+      "status": "wzor-bez-jawnej-punktacji",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Balladyna",
+      "bohaterowie": [
+        "Balladyna",
+        "Alina",
+        "Goplana",
+        "Grabiec"
+      ],
+      "opis_odpowiedzi": "Plakat 2: malina i krew wiążą zbieranie malin przez siostry z początkiem zbrodni; drzewa, odczytane jako wierzby, nawiązują do przemiany Grabca przez Goplanę.",
+      "rodzaj_opisu_zdarzenia": "symbole-i-odrebne-zdarzenia",
+      "sceny_kandydaci": [
+        "balladyna/zbieranie-malin-i-poczatek-zbrodni",
+        "balladyna/przemiana-grabca-w-wierzbe"
+      ],
+      "etykiety_otwarte": [
+        "wladza-i-zbrodnia",
+        "interpretacja-symbolu",
+        "fantastyka"
+      ],
+      "uwaga_analityczna": "Dwa wyjaśnione elementy odpowiadają warunkowi 2 pkt, lecz przy przykładzie nie zapisano osobnej oceny. Rozpoznanie drzew w samym przykładzie jest sformułowane jako przypuszczenie."
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/10/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/czerwiec-dodatkowy/10",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/10/cke/przyklady.md",
+        "blob_sha": "2f0aea56d72e51de705f1dfac5881055ba2c5a0f",
+        "pozycja": 1
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 2,
+      "maks_pkt": 2,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Streszczenie ujmuje temat piękna, jego rolę, historyczne sposoby rozumienia oraz końcowy wniosek o rozwijaniu tej wartości od dzieciństwa.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "sceny_kandydaci": [],
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/15/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/czerwiec-dodatkowy/15",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/przyklady.md",
+        "blob_sha": "3403a52786a1750d97777d61eb9a927068172bef",
+        "pozycja": 1
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 2,
+      "maks_pkt": 2,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Kamienie na szaniec",
+      "bohaterowie": [
+        "Rudy"
+      ],
+      "opis_odpowiedzi": "Rudy walczy o ojczyznę, pozostaje wierny przekonaniom i mimo tortur nie wydaje przyjaciół, licząc się z możliwością śmierci.",
+      "rodzaj_opisu_zdarzenia": "konkretna-scena-z-motywacja",
+      "sceny_kandydaci": [
+        "kamienie-na-szaniec/rudy-nie-wydaje-przyjaciol"
+      ],
+      "etykiety_otwarte": [
+        "piekno-postawy-zyciowej",
+        "wiernosc-przyjaciolom",
+        "wiernosc-przekonaniom",
+        "poswiecenie"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/18/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/czerwiec-dodatkowy/18",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/18/cke/przyklady.md",
+        "blob_sha": "b9e9d69c539c499548f516bcc979140e5444edbc",
+        "pozycja": 1
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 3,
+      "maks_pkt": 3,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Ogłoszenie podaje organizatora, odbiorców, spotkanie, czas i miejsce oraz zapowiada opowieść o książce i pytania do autora.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "sceny_kandydaci": [],
+      "etykiety_otwarte": []
+    }
+  ]
+}
