@@ -10,7 +10,7 @@ wersje_arkusza:
 czas_minut: 150
 suma_punktow: 45
 strona: opracowania/polski-2026.md
-status: oczekuje
+status: zweryfikowano
 zadania:
 - '01'
 - '02'
@@ -36,98 +36,175 @@ dokumenty:
     sha256: bbe5554ddbf605d4bf024fa12e0b0cef7e10af100594a2de3602ecab6460ede3
     liczba_stron: 24
     data_publikacji: null
-    status: oczekuje
+    status: zweryfikowano
     pokrycie:
       1:
-        status: oczekuje
-        fragmenty: []
-      2:
-        status: oczekuje
-        fragmenty: []
-      3:
-        status: oczekuje
-        fragmenty: []
-      4:
-        status: oczekuje
-        fragmenty: []
-      5:
-        status: oczekuje
-        fragmenty: []
-      6:
-        status: oczekuje
+        status: zweryfikowano
         fragmenty:
+        - plik: cke/arkusz/instrukcja.md
+          pozycja: 1
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja.md
+          pozycja: 1
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/lista-lektur.md
+          pozycja: 1
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/lista-lektur.md
+          pozycja: 1
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/przyjaciel-automateusza.md
+          pozycja: 1
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/przyjaciel-automateusza.md
+          pozycja: 1
         - plik: zadania/01/cke/polecenie.md
           pozycja: 10
         - plik: zadania/02/cke/polecenie.md
           pozycja: 20
       7:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/polecenie.md
+          pozycja: 310
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 410
+        - plik: zadania/05/cke/polecenie.md
+          pozycja: 510
       8:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/polecenie.md
+          pozycja: 610
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 710
       9:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/podpunkty/01/cke/polecenie.md
+          pozycja: 801
+        - plik: zadania/08/podpunkty/02/cke/polecenie.md
+          pozycja: 802
       10:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 910
       11:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 1000
+        - plik: zadania/10/podpunkty/01/cke/polecenie.md
+          pozycja: 1001
+        - plik: zadania/10/podpunkty/02/cke/polecenie.md
+          pozycja: 1002
       12:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/czy-mozemy-ksztaltowac-nasza-przyszlosc.md
+          pozycja: 1
       13:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/czy-mozemy-ksztaltowac-nasza-przyszlosc.md
+          pozycja: 1
+        - plik: zadania/11/cke/polecenie.md
+          pozycja: 1110
+        - plik: zadania/12/cke/polecenie.md
+          pozycja: 1210
+        - plik: zadania/13/cke/polecenie.md
+          pozycja: 1310
       14:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 1410
+        - plik: zadania/15/cke/polecenie.md
+          pozycja: 1510
+        - plik: zadania/16/cke/polecenie.md
+          pozycja: 1610
       15:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/polecenie.md
+          pozycja: 1710
       16:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 1800
+        - plik: zadania/18/tematy/01/cke/polecenie.md
+          pozycja: 1801
+        - plik: zadania/18/tematy/02/cke/polecenie.md
+          pozycja: 1802
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1900
       17:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1900
       18:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1900
       19:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1900
       20:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1900
+        - plik: cke/arkusz/tabela-dla-egzaminatora.md
+          pozycja: 1910
       21:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
       22:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
       23:
-        status: oczekuje
+        status: nie_wystepuje
         fragmenty: []
+        uwaga: Pusta strona.
       24:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/oznaczenie-arkusza.md
+          pozycja: 1
   klucz:
     pdf: pdf/jezyk-polski/2026/jezyk-polski-2026-egzamin-osmoklasisty-odpowiedzi.pdf
     sha256: 2f58831add03a8f25741004b864209801d7321bdd83cc41a8dbff15c69f989a9
     liczba_stron: 29
     data_publikacji: '2026-06-19'
-    status: oczekuje
+    status: zweryfikowano
     pokrycie:
       1:
-        status: oczekuje
+        status: zweryfikowano
         fragmenty:
         - plik: cke/klucz/metryka.md
           pozycja: 1
       2:
-        status: oczekuje
+        status: zweryfikowano
         fragmenty:
         - plik: cke/klucz/uwagi-ogolne.md
           pozycja: 1
@@ -148,86 +225,289 @@ dokumenty:
         - plik: cke/klucz/przypis-02.md
           pozycja: 99
       3:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/wymagania.md
+          pozycja: 300
+        - plik: zadania/03/cke/zasady-oceniania.md
+          pozycja: 301
+        - plik: zadania/03/cke/rozwiazania.md
+          pozycja: 302
+        - plik: zadania/04/cke/wymagania.md
+          pozycja: 400
+        - plik: zadania/04/cke/zasady-oceniania.md
+          pozycja: 401
+        - plik: zadania/04/cke/przyklady.md
+          pozycja: 404
       4:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/cke/wymagania.md
+          pozycja: 500
+        - plik: zadania/05/cke/zasady-oceniania.md
+          pozycja: 501
+        - plik: zadania/05/cke/rozwiazania.md
+          pozycja: 502
+        - plik: zadania/06/cke/wymagania.md
+          pozycja: 600
+        - plik: zadania/06/cke/zasady-oceniania.md
+          pozycja: 601
+        - plik: zadania/06/cke/rozwiazania.md
+          pozycja: 602
+        - plik: zadania/07/cke/wymagania.md
+          pozycja: 700
+        - plik: zadania/07/cke/zasady-oceniania.md
+          pozycja: 701
       5:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/rozwiazania.md
+          pozycja: 702
+        - plik: zadania/08/cke/wymagania.md
+          pozycja: 800
+        - plik: zadania/08/podpunkty/01/cke/zasady-oceniania.md
+          pozycja: 801
+        - plik: zadania/08/podpunkty/02/cke/zasady-oceniania.md
+          pozycja: 801
+        - plik: zadania/08/podpunkty/01/cke/rozwiazania.md
+          pozycja: 802
+        - plik: zadania/08/podpunkty/02/cke/uwagi.md
+          pozycja: 803
       6:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/podpunkty/02/cke/przyklady.md
+          pozycja: 804
+        - plik: zadania/09/cke/wymagania.md
+          pozycja: 900
+        - plik: zadania/09/cke/zasady-oceniania.md
+          pozycja: 901
+        - plik: zadania/09/cke/przyklady.md
+          pozycja: 904
       7:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/przyklady.md
+          pozycja: 904
+        - plik: zadania/10/cke/wymagania.md
+          pozycja: 1000
+        - plik: zadania/10/podpunkty/01/cke/zasady-oceniania.md
+          pozycja: 1001
+        - plik: zadania/10/podpunkty/02/cke/zasady-oceniania.md
+          pozycja: 1001
+        - plik: zadania/10/podpunkty/01/cke/rozwiazania.md
+          pozycja: 1002
+        - plik: zadania/10/podpunkty/02/cke/przyklady.md
+          pozycja: 1004
       8:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/podpunkty/02/cke/przyklady.md
+          pozycja: 1004
+        - plik: zadania/11/cke/wymagania.md
+          pozycja: 1100
+        - plik: zadania/11/cke/zasady-oceniania.md
+          pozycja: 1101
+        - plik: zadania/11/cke/rozwiazania.md
+          pozycja: 1102
+        - plik: zadania/12/cke/wymagania.md
+          pozycja: 1200
+        - plik: zadania/12/cke/zasady-oceniania.md
+          pozycja: 1201
+        - plik: zadania/12/cke/rozwiazania.md
+          pozycja: 1202
+        - plik: zadania/13/cke/wymagania.md
+          pozycja: 1300
       9:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/zasady-oceniania.md
+          pozycja: 1301
+        - plik: zadania/13/cke/rozwiazania.md
+          pozycja: 1302
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 1400
+        - plik: zadania/14/cke/zasady-oceniania.md
+          pozycja: 1401
+        - plik: zadania/14/cke/przyklady.md
+          pozycja: 1404
+        - plik: zadania/15/cke/wymagania.md
+          pozycja: 1500
       10:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/zasady-oceniania.md
+          pozycja: 1501
+        - plik: zadania/15/cke/uwagi.md
+          pozycja: 1503
+        - plik: zadania/15/cke/przyklady.md
+          pozycja: 1504
+        - plik: zadania/16/cke/wymagania.md
+          pozycja: 1600
       11:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/zasady-oceniania.md
+          pozycja: 1601
+        - plik: zadania/16/cke/rozwiazania.md
+          pozycja: 1602
+        - plik: zadania/17/cke/wymagania.md
+          pozycja: 1700
+        - plik: zadania/17/cke/zasady-oceniania.md
+          pozycja: 1701
       12:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/uwagi.md
+          pozycja: 1703
+        - plik: zadania/17/cke/przyklady.md
+          pozycja: 1704
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 1801
       13:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/01/cke/wymagania.md
+          pozycja: 1800
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 1801
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 1802
+        - plik: zadania/18/tematy/01/cke/polecenie.md
+          pozycja: 1803
+        - plik: zadania/18/tematy/01/cke/uwagi.md
+          pozycja: 1803
       14:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/01/cke/wymagania.md
+          pozycja: 1800
       15:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/01/cke/realizacja-tematu.md
+          pozycja: 1810
       16:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/01/cke/realizacja-tematu.md
+          pozycja: 1810
+        - plik: zadania/18/tematy/01/cke/elementy-retoryczne.md
+          pozycja: 1820
+        - plik: zadania/18/cke/kompetencje-literackie.md
+          pozycja: 1830
       17:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/kompetencje-literackie.md
+          pozycja: 1830
+        - plik: zadania/18/cke/kompozycja.md
+          pozycja: 1840
+        - plik: zadania/18/cke/styl.md
+          pozycja: 1850
       18:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/styl.md
+          pozycja: 1850
+        - plik: zadania/18/cke/jezyk.md
+          pozycja: 1860
       19:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/02/cke/uwagi.md
+          pozycja: 1803
+        - plik: zadania/18/tematy/02/cke/polecenie.md
+          pozycja: 1804
+        - plik: zadania/18/cke/jezyk.md
+          pozycja: 1860
+        - plik: zadania/18/cke/ortografia.md
+          pozycja: 1870
+        - plik: zadania/18/cke/interpunkcja.md
+          pozycja: 1880
       20:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/02/cke/wymagania.md
+          pozycja: 1800
       21:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/02/cke/realizacja-tematu.md
+          pozycja: 1810
+        - plik: zadania/18/tematy/02/cke/elementy-tworcze.md
+          pozycja: 1820
       22:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/02/cke/elementy-tworcze.md
+          pozycja: 1820
+        - plik: zadania/18/cke/kompetencje-literackie.md
+          pozycja: 1830
+        - plik: zadania/18/cke/kompozycja.md
+          pozycja: 1840
       23:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/kompozycja.md
+          pozycja: 1840
+        - plik: zadania/18/cke/styl.md
+          pozycja: 1850
+        - plik: zadania/18/cke/jezyk.md
+          pozycja: 1860
       24:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/jezyk.md
+          pozycja: 1860
+        - plik: zadania/18/cke/ortografia.md
+          pozycja: 1870
       25:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/interpunkcja.md
+          pozycja: 1880
       26:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/specyficzne-trudnosci.md
+          pozycja: 1
       27:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/ortografia-2026.md
+          pozycja: 1
       28:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/ortografia-2026.md
+          pozycja: 1
       29:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/ortografia-2026.md
+          pozycja: 1
     warianty:
     - X
     - Y
+uklad_arkusza:
+- plik: cke/arkusz/instrukcja.md
+  zastepuje: instrukcja-arkusza
+- plik: cke/arkusz/lista-lektur.md
+  zastepuje: lista-lektur
+- plik: cke/arkusz/przyjaciel-automateusza.md
+  zastepuje: tekst-lema
+- plik: cke/arkusz/czy-mozemy-ksztaltowac-nasza-przyszlosc.md
+  zastepuje: tekst-hawkinga
+- plik: cke/arkusz/miejsce-na-wypracowanie.md
+  po_zadaniu: '18'
+  id: miejsce-na-wypracowanie
+- plik: cke/arkusz/tabela-dla-egzaminatora.md
+  po_zadaniu: '18'
+  id: tabela-dla-egzaminatora
+- plik: cke/arkusz/brudnopis.md
+  po_zadaniu: '18'
+  id: brudnopis
+- plik: cke/arkusz/oznaczenie-arkusza.md
+  po_zadaniu: '18'
+  id: oznaczenie-arkusza

@@ -1,0 +1,1 @@
+**Napisz <u>przemówienie</u> skierowane do swoich rówieśników, w którym przekonasz ich, że każdy może kształtować swoją przyszłość. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.**

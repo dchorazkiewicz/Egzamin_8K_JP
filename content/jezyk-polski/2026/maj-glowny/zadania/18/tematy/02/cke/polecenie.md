@@ -1,0 +1,1 @@
+**Napisz <u>opowiadanie</u> o spotkaniu z bohaterem wybranej lektury obowiązkowej. Podczas wspólnej przygody znaleźliście przedmiot o niezwykłych właściwościach, dzięki któremu Wasza przygoda zakończyła się pomyślnie. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.**

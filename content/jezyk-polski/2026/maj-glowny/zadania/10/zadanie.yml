@@ -9,28 +9,32 @@ sekcje:
   naglowek: Polecenie
   strony_pdf:
   - 11
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
 - typ: rozwiazania
   dokument: klucz
   naglowek: Odpowiedź CKE
-  strony_pdf: &id001
-  - 7
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 - typ: zasady-oceniania
   dokument: klucz
   naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 - typ: wymagania
   dokument: klucz
   naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf:
+  - 7
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
 - typ: przyklady
   dokument: klucz
   naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 lektury_z_dotychczasowego_opracowania:
 - tytul: Kamienie na szaniec
   rola: rozpoznanie fragmentu

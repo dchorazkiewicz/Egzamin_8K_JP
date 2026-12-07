@@ -1,6 +1,1 @@
-**Która z podanych informacji jest <u>niezgodna</u> z treścią przytoczonego fragmentu utworu _Przyjaciel Automateusza_? Wybierz właściwą odpowiedź spośród podanych.**
-
-**A.** Wynalazca zamierzał kontynuować pracę nad miniaturyzowaniem elektrycznych przyjaciół.<br>
-**B.** Wynalazca obiecał Automateuszowi, że elektryczny przyjaciel będzie mu zawsze wierny, niezależnie od okoliczności.<br>
-**C.** Wynalazca wyposażył elektrycznego przyjaciela w umiejętność wspierania swojego towarzysza podróży.<br>
-**D.** Wynalazca wyjaśnił Automateuszowi, że na cenę elektrycznego przyjaciela wpływa jego waga.
+<p><strong>Która z podanych informacji jest <u>niezgodna</u> z treścią przytoczonego fragmentu utworu <em>Przyjaciel Automateusza</em>? Wybierz właściwą odpowiedź spośród podanych.</strong></p><div class="e8-full-options"><div><b>A.</b><span>Wynalazca zamierzał kontynuować pracę nad miniaturyzowaniem elektrycznych przyjaciół.</span></div><div><b>B.</b><span>Wynalazca obiecał Automateuszowi, że elektryczny przyjaciel będzie mu zawsze wierny, niezależnie od okoliczności.</span></div><div><b>C.</b><span>Wynalazca wyposażył elektrycznego przyjaciela w umiejętność wspierania swojego towarzysza podróży.</span></div><div><b>D.</b><span>Wynalazca wyjaśnił Automateuszowi, że na cenę elektrycznego przyjaciela wpływa jego waga.</span></div></div><p><strong><em>PRZENIEŚ ROZWIĄZANIA ZADAŃ 1. I 2. NA KARTĘ ODPOWIEDZI!</em></strong></p>

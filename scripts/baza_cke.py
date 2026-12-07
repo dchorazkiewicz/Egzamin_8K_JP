@@ -50,13 +50,13 @@ def inside(folder, name):
 
 def source_renderer(files, folder):
     def render(body):
+        html = templates.filters["md"](body)
         def rebase_image(match):
-            alt, target = match.groups()
+            target = match[1]
             require(files.get_file_from_path(target) is not None, folder, f"brak grafiki {target}")
-            return f"![{alt}]({posixpath.relpath(target, folder)})"
+            return f'src="{posixpath.relpath(target, folder)}"'
 
-        body = re.sub(r"!\[([^\]]*)\]\((assets/[\w./-]+)\)", rebase_image, body)
-        return templates.filters["md"](body)
+        return Markup(re.sub(r'src="(assets/[\w./-]+)"', rebase_image, html))
 
     return render
 
@@ -112,6 +112,32 @@ def fold_previous_explanation(soup, question, card):
         details.append(sibling.extract())
 
 
+def place_exam_fragments(soup, root, layout, common, render_source):
+    last_after = {}
+    for item in layout:
+        path = item["plik"]
+        require(path in common, path, "fragment układu poza manifestem arkusza")
+        body = render_source(common.pop(path))
+        if target_id := item.get("zastepuje"):
+            target = root.find(id=target_id)
+            require(target is not None, path, f"brak miejsca w arkuszu: {target_id}")
+        else:
+            number = item["po_zadaniu"]
+            previous = last_after.get(number)
+            if previous is None:
+                previous = root.find(id=f"zadanie-{number}")
+            require(previous is not None, path, f"brak zadania {number}")
+            target = soup.new_tag("section", id=item["id"])
+            target["class"] = ["e8-source-text"]
+            previous.insert_after(target)
+            last_after[number] = target
+        target.clear()
+        fragment = soup.new_tag("div")
+        fragment["class"] = ["e8-cke-tresc"]
+        fragment.append(BeautifulSoup(body, "html.parser"))
+        target.append(fragment)
+
+
 def render_session(files, config, exam, tasks, common):
     page = exam["strona"]
     archive = files.get_file_from_path(f"archiwum/{PurePosixPath(page).name}")
@@ -123,6 +149,7 @@ def render_session(files, config, exam, tasks, common):
     cards = root.select(".e8-article-card, .e8-m-task, .e8-en-lesson")
     expected = [f"zadanie-{task['numer']}" for task in tasks]
     require([card.get("id") for card in cards] == expected, page, "inna numeracja lub kolejność zadań")
+    layout = exam.get("uklad_arkusza", [])
     for task, card in zip(tasks, cards):
         question = card.select_one(".e8-article-question, .e8-m-question, .e8-en-question")
         require(question is not None, page, f"brak treści zadania {task['numer']}")
@@ -131,7 +158,8 @@ def render_session(files, config, exam, tasks, common):
         replace = full_question(task) and "e8-en-question" not in question["class"]
         rendered = templates.get_template("cke-uzupelnienie.html").render(
             task=task, nodes=list(walk(task)), replace=replace, source_md=render_source,
-            source_link=lambda section: source_link(exam, section), labels=LABELS,
+            source_link=lambda section: source_link(exam, section),
+            inline_sources=not layout,
         )
         additions = BeautifulSoup(rendered, "html.parser")
         if replace:
@@ -146,8 +174,29 @@ def render_session(files, config, exam, tasks, common):
                 question.append(source.extract())
         for addition in reversed(list(additions.contents)):
             question.insert_after(addition)
+        if layout:
+            number = card.select_one(".e8-article-number")
+            number.h3.string = f"Zadanie {task['numer']}."
+            for label in number.select("small"):
+                label.decompose()
+            for link in card.select('a[href^="../../pdf/"]'):
+                link.decompose()
+    if layout:
+        place_exam_fragments(soup, root, layout, common["arkusz"], render_source)
+        hero_title = root.select_one(".e8-longread-hero h1")
+        hero_title.string = "Język polski – egzamin ósmoklasisty"
+        lead = root.select_one(".e8-longread-lead")
+        lead.string = "11 maja 2026 r. · Arkusz egzaminacyjny i zasady oceniania CKE"
+        intro = root.select_one(".e8-article-intro p")
+        intro.string = "Pod każdym poleceniem rozwiń odpowiedź lub przykłady, zasady oceniania i wymagania CKE."
+        rail_source = root.select_one(".e8-rail-pdf")
+        rail_source["href"] = "#dokumenty-cke"
+        rail_source.string = "Dokumenty źródłowe"
+        footer = root.select_one(".e8-longread-footer p")
+        footer.string = "Spis zadań pozwala wrócić do wybranego polecenia lub klucza CKE."
     notice = templates.get_template("cke-wspolne.html").render(
-        exam=exam, common=common, source_md=render_source, labels=LABELS,
+        exam=exam, common={name: fragments.values() for name, fragments in common.items()},
+        source_md=render_source, labels=LABELS,
     )
     hero = root.select_one(".e8-longread-hero, .e8-m-hero")
     if hero:
@@ -245,6 +294,10 @@ def on_files(files, *, config):
             children = [child for child in task["dzieci"] if child["typ"] == "podpunkt"]
             if children and all(child.get("punkty") is not None for child in children):
                 require(sum(child["punkty"] for child in children) == task["punkty"], path, f"zła punktacja podpunktów {task['numer']}")
+            if exam["status"] == "zweryfikowano":
+                require(all(entry["status"] in ("zweryfikowano", "nie_wystepuje")
+                            for node in walk(task) for entry in node["sekcje"]),
+                        path, f"zadanie {task['numer']} ma niesprawdzoną sekcję")
         common = {}
         for name, document in exam["dokumenty"].items():
             pdf = inside(Path(config.docs_dir), document["pdf"])
@@ -254,13 +307,17 @@ def on_files(files, *, config):
             shared = {}
             for page in coverage.values():
                 require(page["status"] in STATUSES, path, f"nieznany status strony {name}")
+                if exam["status"] == "zweryfikowano":
+                    complete = page["status"] == "zweryfikowano" and bool(page["fragmenty"])
+                    empty = page["status"] == "nie_wystepuje" and bool(page.get("uwaga"))
+                    require(complete or empty, path, f"niezweryfikowana strona dokumentu {name}")
                 for item in page["fragmenty"]:
                     relative = item["plik"]
                     fragment = inside(folder, relative)
                     require(fragment.is_file(), fragment, "brak fragmentu wskazanego w manifeście")
                     if relative.startswith("cke/"):
                         shared.setdefault(relative, fragment.read_text(encoding="utf-8"))
-            common[name] = list(shared.values())
+            common[name] = shared
         anchors = render_session(files, config, exam, tasks, common)
         redirect(files, config, exam["archiwum"] + "index.html", exam["url"])
         for task, anchor in zip(tasks, anchors):

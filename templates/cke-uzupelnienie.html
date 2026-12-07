@@ -1,13 +1,15 @@
 {% macro fragment(entry, heading=true) %}
   {% if heading %}<h4>{{ entry.naglowek }}</h4>{% endif %}
   <div class="e8-cke-tresc">{{ source_md(entry.tresc) }}</div>
+  {% if inline_sources | default(true) %}
   <p class="e8-cke-ref"><a href="{{ source_link(entry) }}">PDF CKE{% if entry.strony_pdf %}, s. {{ entry.strony_pdf | join(", ") }}{% endif %}</a></p>
+  {% endif %}
 {% endmacro %}
 {% set original = nodes | map(attribute="sekcje") | sum(start=[]) | selectattr("tresc", "defined") | list %}
 {% if replace %}
 <div class="e8-cke-polecenie">
 {% for node in nodes %}
-  {% if node != task %}<h4>{{ "Temat" if node.typ == "temat" else "Podpunkt" }} {{ node.numer }}</h4>{% endif %}
+  {% if node != task and (inline_sources | default(true) or node.typ == "temat") %}<h4>{{ "Temat" if node.typ == "temat" else "Podpunkt" }} {{ node.numer }}{% if node.typ == "temat" and not (inline_sources | default(true)) %}.{% endif %}</h4>{% endif %}
   {% for entry in node.sekcje if entry.typ == "polecenie" and entry.tresc is defined %}{{ fragment(entry, false) }}{% endfor %}
 {% endfor %}
 </div>
@@ -16,19 +18,25 @@
 {% if key %}
 <div class="e8-cke-uzupelnienia" role="group" aria-label="Klucz CKE">
   {% set writing = task.typ == "wypracowanie" %}
+  {% set examples = key | selectattr("typ", "equalto", "przyklady") | list %}
+  {% set examples_title = "Przykłady odpowiedzi i uwagi CKE" %}
+  {% if writing %}
+    {% set examples_title = "Przykładowe realizacje i uwagi CKE" if examples else "Uwagi CKE" %}
+  {% endif %}
   {% set key_types = key | map(attribute="typ") | reject("in", ["rozwiazania", "przyklady", "uwagi", "wymagania"]) | list %}
   {% set groups = [
     ("Odpowiedź CKE", ["rozwiazania"]),
     ("Kryteria oceniania wypracowania" if writing else "Zasady oceniania", key_types),
     ("Wymagania podstawy programowej", ["wymagania"]),
-    ("Przykładowe realizacje i uwagi CKE" if writing else "Przykłady odpowiedzi i uwagi CKE", ["przyklady", "uwagi"])
+    (examples_title, ["przyklady", "uwagi"])
   ] %}
   {% for name, kinds in groups %}
     {% if key | selectattr("typ", "in", kinds) | list %}
     <details class="e8-cke-official"><summary>{{ name }}</summary>
       {% for node in nodes %}
-        {% for entry in node.sekcje if entry.dokument == "klucz" and entry.typ in kinds and entry.tresc is defined %}
-          {% if node != task %}<p><strong>{{ "Temat" if node.typ == "temat" else "Podpunkt" }} {{ node.numer }}</strong></p>{% endif %}
+        {% set entries = node.sekcje | selectattr("dokument", "equalto", "klucz") | selectattr("typ", "in", kinds) | selectattr("tresc", "defined") | list %}
+        {% if node != task and entries %}<h4>{{ "Temat" if node.typ == "temat" else "Podpunkt" }} {{ node.numer }}</h4>{% endif %}
+        {% for entry in entries %}
           {{ fragment(entry) }}
         {% endfor %}
       {% endfor %}

@@ -9,10 +9,45 @@ sekcje:
   naglowek: Polecenie
   strony_pdf:
   - 16
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
 - typ: kryteria
   dokument: klucz
   naglowek: Kryteria oceniania
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi CKE
   strony_pdf:
   - 13
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf:
+  - 13
+  - 14
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: realizacja-tematu
+  dokument: klucz
+  naglowek: 1. Realizacja tematu wypowiedzi
+  strony_pdf:
+  - 15
+  - 16
+  status: zweryfikowano
+  plik: cke/realizacja-tematu.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: elementy-retoryczne
+  dokument: klucz
+  naglowek: 2. Elementy retoryczne
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/elementy-retoryczne.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
