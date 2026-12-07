@@ -1,0 +1,118 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "dobor": "Trzy zadania o analogicznym poleceniu: wybór bohatera i uzasadnienie konkretną sytuacją; po jednym z każdej sesji 2026. Nie wszystkie zadania literackie roku.",
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2026/styczen-probny/07.2",
+      "sesja": "2026/styczen-probny",
+      "jednostka": "7.2",
+      "problem": "Rozpoznanie bohatera, którego określenie jako lisa jest uzasadnione (przebiegłość).",
+      "etykiety": [
+        "przebieglosc"
+      ],
+      "wybor": "dowolna lektura obowiązkowa",
+      "typ": "otwarte",
+      "maks_punktow": 2,
+      "czynnosci": [
+        "dobor-lektury-i-bohatera",
+        "uzasadnienie",
+        "przywolanie-konkretnej-sytuacji"
+      ],
+      "zasady_podstawowe": {
+        "0": "Odpowiedź niepoprawna, niepełna lub brak odpowiedzi.",
+        "1": "Tytuł i bohater, poprawne uzasadnienie bez sytuacji.",
+        "2": "Tytuł i bohater, poprawne uzasadnienie zilustrowane sytuacją z lektury."
+      },
+      "zastrzezenie": "Skrót zasad, nie pełna rubryka: uwagi i wyjątki pozostają w źródle; na etapie pilota nie analizowano wszystkich uwag.",
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/polecenie.md",
+          "blob_sha": "46a0903db0f624bc34aad9105ad2b68705315794"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/zasady-oceniania.md",
+          "blob_sha": "d21771f567088cca15ac4b9c4cd85e2a15c8d3f4"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/przyklady.md",
+          "blob_sha": "4e0cf660e821f39bb01df001f26183327bada7e7"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/15",
+      "sesja": "2026/maj-glowny",
+      "jednostka": "15",
+      "problem": "Bohater, który w postępowaniu nie poddaje się.",
+      "etykiety": [
+        "wytrwalosc-niepoddawanie-sie"
+      ],
+      "wybor": "dowolna lektura obowiązkowa",
+      "typ": "otwarte",
+      "maks_punktow": 2,
+      "czynnosci": [
+        "dobor-lektury-i-bohatera",
+        "uzasadnienie",
+        "przywolanie-konkretnej-sytuacji"
+      ],
+      "zasady_podstawowe": {
+        "0": "Odpowiedź niepoprawna, niepełna lub brak odpowiedzi.",
+        "1": "Tytuł i bohater, poprawne uzasadnienie bez sytuacji.",
+        "2": "Tytuł i bohater, poprawne uzasadnienie zilustrowane sytuacją z lektury."
+      },
+      "zastrzezenie": "Skrót zasad, nie pełna rubryka: uwagi i wyjątki pozostają w źródle; na etapie pilota nie analizowano wszystkich uwag.",
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/polecenie.md",
+          "blob_sha": "e084199f973abf6c588de3c9ad7ced131766e9be"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/zasady-oceniania.md",
+          "blob_sha": "380b2c68133980527eeea4a48b60fec2da04e290"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/przyklady.md",
+          "blob_sha": "4755b42f274a5e355f23f7909c52a287ac2af425"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/15",
+      "sesja": "2026/czerwiec-dodatkowy",
+      "jednostka": "15",
+      "problem": "Piękno postawy życiowej, nie urody.",
+      "etykiety": [
+        "ocena-postawy-zyciowej"
+      ],
+      "wybor": "lektura obowiązkowa inna niż W pustyni i w puszczy",
+      "typ": "otwarte",
+      "maks_punktow": 2,
+      "czynnosci": [
+        "dobor-lektury-i-bohatera",
+        "uzasadnienie",
+        "przywolanie-konkretnej-sytuacji"
+      ],
+      "zasady_podstawowe": {
+        "0": "Odpowiedź niepoprawna, niepełna lub brak odpowiedzi.",
+        "1": "Tytuł i bohater, poprawne uzasadnienie bez sytuacji.",
+        "2": "Tytuł i bohater, poprawne uzasadnienie zilustrowane sytuacją z lektury."
+      },
+      "zastrzezenie": "Skrót zasad, nie pełna rubryka: uwagi i wyjątki pozostają w źródle; na etapie pilota nie analizowano wszystkich uwag.",
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/polecenie.md",
+          "blob_sha": "189c844bbfa6f9cc651bf763b047f6a6c69c58b1"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/zasady-oceniania.md",
+          "blob_sha": "2d4759b434afdefed5119a48be1c98ea94e2aee5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/przyklady.md",
+          "blob_sha": "3403a52786a1750d97777d61eb9a927068172bef"
+        }
+      ]
+    }
+  ]
+}
