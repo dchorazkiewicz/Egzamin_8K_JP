@@ -106,18 +106,7 @@
     if (record.links.exam && record.links.answers) {
       const fileName = decodeURIComponent(new URL(record.links.exam).pathname.split("/").pop() || "");
       const stem = fileName.replace(/\.pdf$/i, "");
-      const published = window.e8Opracowania?.[stem] || {
-        "matematyka-2026-egzamin-osmoklasisty": {
-          url:"../opracowania/matematyka-2026/",
-          title:"Czytaj rozwiązania →",
-          aria:"Pełne rozwiązania HTML krok po kroku — matematyka 2026"
-        },
-        "jezyk-angielski-2026-egzamin-osmoklasisty": {
-          url:"../opracowania/angielski-2026/",
-          title:"Czytaj i odsłuchaj →",
-          aria:"Pilotażowe opracowanie HTML z odsłuchem — język angielski 2026"
-        }
-      }[stem];
+      const published = window.e8Opracowania?.[stem];
       if (published) {
         const a = el("a", "e8-file-link e8-file-link-study", published.title);
         a.href = new URL(published.url, location.href).href;

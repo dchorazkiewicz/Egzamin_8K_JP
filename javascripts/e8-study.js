@@ -24,9 +24,8 @@
     const base=new URL("../pdf/"+subject+"/"+year+"/",location.href);
     const pdf=new URL(name+".pdf",base).href;
     const keyPdf=new URL(name+"-odpowiedzi.pdf",base).href;
-    const isMath=subject==="matematyka" && year==="2026" && name==="matematyka-2026-egzamin-osmoklasisty";
-    const isPolish=subject==="jezyk-polski" && year==="2026" && name==="jezyk-polski-2026-egzamin-osmoklasisty";
-    const tasks=isMath ? (window.E8_STUDY_MATH_2026||[]) : isPolish ? (window.E8_STUDY_POLISH_2026||[]) : [];
+    const isPolish=subject==="jezyk-polski";
+    const tasks=window.e8WidokPorownawczy?.[name] || [];
     root.innerHTML=[
       '<section class="e8-study-hero">',
       ' <div><a class="e8-study-back" href="../pdfs/">← Powrót do katalogu</a>',
