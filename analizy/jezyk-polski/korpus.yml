@@ -1,0 +1,250 @@
+{
+  "wersja": 1,
+  "data": "2026-12-07",
+  "zrodlo_drzewo": "a618976b12154c2bb64fba2d11cac6a25c71c09f",
+  "zakres": "Inwentaryzacja plików, nie kontrola kompletności merytorycznej",
+  "sesje": [
+    {
+      "id": "jezyk-polski/2017/grudzien-probny",
+      "manifest": "content/jezyk-polski/2017/grudzien-probny/egzamin.yml",
+      "liczba_zadan": 21,
+      "tematy": 2,
+      "pliki_przykladow": 10,
+      "moduly_tematow": [
+        "content/jezyk-polski/2017/grudzien-probny/zadania/21/tematy/01/cke/01-polecenie.md",
+        "content/jezyk-polski/2017/grudzien-probny/zadania/21/tematy/02/cke/01-polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2018/grudzien-probny",
+      "manifest": "content/jezyk-polski/2018/grudzien-probny/egzamin.yml",
+      "liczba_zadan": 20,
+      "tematy": 2,
+      "pliki_przykladow": 11,
+      "moduly_tematow": [
+        "content/jezyk-polski/2018/grudzien-probny/zadania/20/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2018/grudzien-probny/zadania/20/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2019/czerwiec-dodatkowy",
+      "manifest": "content/jezyk-polski/2019/czerwiec-dodatkowy/egzamin.yml",
+      "liczba_zadan": 22,
+      "tematy": 2,
+      "pliki_przykladow": 8,
+      "moduly_tematow": [
+        "content/jezyk-polski/2019/czerwiec-dodatkowy/zadania/22/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2019/czerwiec-dodatkowy/zadania/22/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2019/kwiecien-glowny",
+      "manifest": "content/jezyk-polski/2019/kwiecien-glowny/egzamin.yml",
+      "liczba_zadan": 22,
+      "tematy": 2,
+      "pliki_przykladow": 9,
+      "moduly_tematow": [
+        "content/jezyk-polski/2019/kwiecien-glowny/zadania/22/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2019/kwiecien-glowny/zadania/22/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2020/czerwiec-glowny",
+      "manifest": "content/jezyk-polski/2020/czerwiec-glowny/egzamin.yml",
+      "liczba_zadan": 22,
+      "tematy": 2,
+      "pliki_przykladow": 10,
+      "moduly_tematow": [
+        "content/jezyk-polski/2020/czerwiec-glowny/zadania/22/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2020/czerwiec-glowny/zadania/22/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2020/lipiec-dodatkowy",
+      "manifest": "content/jezyk-polski/2020/lipiec-dodatkowy/egzamin.yml",
+      "liczba_zadan": 22,
+      "tematy": 2,
+      "pliki_przykladow": 7,
+      "moduly_tematow": [
+        "content/jezyk-polski/2020/lipiec-dodatkowy/zadania/22/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2020/lipiec-dodatkowy/zadania/22/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2020/marzec-probny",
+      "manifest": "content/jezyk-polski/2020/marzec-probny/egzamin.yml",
+      "liczba_zadan": 22,
+      "tematy": 2,
+      "pliki_przykladow": 7,
+      "moduly_tematow": [
+        "content/jezyk-polski/2020/marzec-probny/zadania/22/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2020/marzec-probny/zadania/22/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2021/czerwiec-dodatkowy",
+      "manifest": "content/jezyk-polski/2021/czerwiec-dodatkowy/egzamin.yml",
+      "liczba_zadan": 20,
+      "tematy": 2,
+      "pliki_przykladow": 6,
+      "moduly_tematow": [
+        "content/jezyk-polski/2021/czerwiec-dodatkowy/zadania/20/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2021/czerwiec-dodatkowy/zadania/20/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2021/maj-glowny",
+      "manifest": "content/jezyk-polski/2021/maj-glowny/egzamin.yml",
+      "liczba_zadan": 19,
+      "tematy": 2,
+      "pliki_przykladow": 8,
+      "moduly_tematow": [
+        "content/jezyk-polski/2021/maj-glowny/zadania/19/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2021/maj-glowny/zadania/19/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2021/marzec-probny",
+      "manifest": "content/jezyk-polski/2021/marzec-probny/egzamin.yml",
+      "liczba_zadan": 20,
+      "tematy": 2,
+      "pliki_przykladow": 7,
+      "moduly_tematow": [
+        "content/jezyk-polski/2021/marzec-probny/zadania/20/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2021/marzec-probny/zadania/20/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2022/czerwiec-dodatkowy",
+      "manifest": "content/jezyk-polski/2022/czerwiec-dodatkowy/egzamin.yml",
+      "liczba_zadan": 18,
+      "tematy": 2,
+      "pliki_przykladow": 7,
+      "moduly_tematow": [
+        "content/jezyk-polski/2022/czerwiec-dodatkowy/zadania/18/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2022/czerwiec-dodatkowy/zadania/18/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2022/maj-glowny",
+      "manifest": "content/jezyk-polski/2022/maj-glowny/egzamin.yml",
+      "liczba_zadan": 19,
+      "tematy": 2,
+      "pliki_przykladow": 9,
+      "moduly_tematow": [
+        "content/jezyk-polski/2022/maj-glowny/zadania/19/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2022/maj-glowny/zadania/19/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2023/czerwiec-dodatkowy",
+      "manifest": "content/jezyk-polski/2023/czerwiec-dodatkowy/egzamin.yml",
+      "liczba_zadan": 19,
+      "tematy": 2,
+      "pliki_przykladow": 8,
+      "moduly_tematow": [
+        "content/jezyk-polski/2023/czerwiec-dodatkowy/zadania/19/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2023/czerwiec-dodatkowy/zadania/19/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2023/maj-glowny",
+      "manifest": "content/jezyk-polski/2023/maj-glowny/egzamin.yml",
+      "liczba_zadan": 19,
+      "tematy": 2,
+      "pliki_przykladow": 7,
+      "moduly_tematow": [
+        "content/jezyk-polski/2023/maj-glowny/zadania/19/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2023/maj-glowny/zadania/19/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2024/czerwiec-dodatkowy",
+      "manifest": "content/jezyk-polski/2024/czerwiec-dodatkowy/egzamin.yml",
+      "liczba_zadan": 20,
+      "tematy": 2,
+      "pliki_przykladow": 7,
+      "moduly_tematow": [
+        "content/jezyk-polski/2024/czerwiec-dodatkowy/zadania/20/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2024/czerwiec-dodatkowy/zadania/20/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2024/grudzien-probny",
+      "manifest": "content/jezyk-polski/2024/grudzien-probny/egzamin.yml",
+      "liczba_zadan": 18,
+      "tematy": 2,
+      "pliki_przykladow": 6,
+      "moduly_tematow": [
+        "content/jezyk-polski/2024/grudzien-probny/zadania/18/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2024/grudzien-probny/zadania/18/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2024/maj-glowny",
+      "manifest": "content/jezyk-polski/2024/maj-glowny/egzamin.yml",
+      "liczba_zadan": 18,
+      "tematy": 2,
+      "pliki_przykladow": 8,
+      "moduly_tematow": [
+        "content/jezyk-polski/2024/maj-glowny/zadania/18/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2024/maj-glowny/zadania/18/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2025/czerwiec-dodatkowy",
+      "manifest": "content/jezyk-polski/2025/czerwiec-dodatkowy/egzamin.yml",
+      "liczba_zadan": 18,
+      "tematy": 2,
+      "pliki_przykladow": 5,
+      "moduly_tematow": [
+        "content/jezyk-polski/2025/czerwiec-dodatkowy/zadania/18/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2025/czerwiec-dodatkowy/zadania/18/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2025/maj-glowny",
+      "manifest": "content/jezyk-polski/2025/maj-glowny/egzamin.yml",
+      "liczba_zadan": 19,
+      "tematy": 2,
+      "pliki_przykladow": 7,
+      "moduly_tematow": [
+        "content/jezyk-polski/2025/maj-glowny/zadania/19/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2025/maj-glowny/zadania/19/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy",
+      "manifest": "content/jezyk-polski/2026/czerwiec-dodatkowy/egzamin.yml",
+      "liczba_zadan": 19,
+      "tematy": 2,
+      "pliki_przykladow": 6,
+      "moduly_tematow": [
+        "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/19/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny",
+      "manifest": "content/jezyk-polski/2026/maj-glowny/egzamin.yml",
+      "liczba_zadan": 18,
+      "tematy": 2,
+      "pliki_przykladow": 7,
+      "moduly_tematow": [
+        "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/02/cke/polecenie.md"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny",
+      "manifest": "content/jezyk-polski/2026/styczen-probny/egzamin.yml",
+      "liczba_zadan": 20,
+      "tematy": 2,
+      "pliki_przykladow": 8,
+      "moduly_tematow": [
+        "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/01/cke/polecenie.md",
+        "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/02/cke/polecenie.md"
+      ]
+    }
+  ]
+}
