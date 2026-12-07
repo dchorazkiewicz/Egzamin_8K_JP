@@ -1,0 +1,832 @@
+{
+  "status": "slownik_roboczy",
+  "uwaga": "Tytuły i postacie z wykazów historycznych oraz przejrzanych arkuszy. Dopasowanie tekstowe, nie automatyczna klasyfikacja obowiązkowości. Dla tytułów niejednoznacznych wymagaj oznaczenia tytułu lub kontekstu. Imiona niejednoznaczne wymagają kontekstu utworu.",
+  "utwory": [
+    {
+      "id": "akademia-pana-kleksa",
+      "tytul": "Akademia Pana Kleksa",
+      "pattern": "akademi\\w* pana kleksa",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Ambroży Kleks",
+          "pattern": "(?:pan[auem]?\\s+)?Kleks(?:a|owi|em|ie)?",
+          "context": true
+        },
+        {
+          "name": "Adaś Niezgódka",
+          "pattern": "(?:Adaś|Adasia|Adasiowi)\\s+Niezgódk\\w*",
+          "context": false
+        }
+      ]
+    },
+    {
+      "id": "kajko-i-kokosz",
+      "tytul": "Kajko i Kokosz. Szkoła latania",
+      "pattern": "kajk\\w* i kokosz\\w*(?:[. ,]+szkoł\\w* latania)?",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Kajko",
+          "pattern": "Kajk(?:o|a|iem|owi)",
+          "context": true
+        },
+        {
+          "name": "Kokosz",
+          "pattern": "Kokosz(?:a|owi|em|u)?",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "opowiesci-z-narnii",
+      "tytul": "Opowieści z Narnii. Lew, czarownica i stara szafa",
+      "pattern": "opowieś[ćc]\\w* z narnii|lew,? czarownica i stara szafa",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Aslan",
+          "pattern": "Aslan(?:a|owi|em|ie)?",
+          "context": false
+        },
+        {
+          "name": "Łucja",
+          "pattern": "Łucj\\w*",
+          "context": true
+        },
+        {
+          "name": "Edmund",
+          "pattern": "Edmund\\w*",
+          "context": true
+        },
+        {
+          "name": "Biała Czarownica",
+          "pattern": "Biał\\w* Czarownic\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "chlopcy-z-placu-broni",
+      "tytul": "Chłopcy z Placu Broni",
+      "pattern": "chłopc\\w* z placu broni",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Ernest Nemeczek",
+          "pattern": "Nemeczk?\\w*|Nemeczek",
+          "context": false
+        },
+        {
+          "name": "Jan Boka",
+          "pattern": "(?:Jan\\w*\\s+)?Bok(?:a|i|ę|ą|o|ę|om|ami|ach)",
+          "context": true
+        },
+        {
+          "name": "Feri Acz",
+          "pattern": "Feri\\s+Acz\\w*|Acz(?:a|owi|em)?",
+          "context": true
+        },
+        {
+          "name": "Gereb",
+          "pattern": "Gereb\\w*",
+          "context": false
+        }
+      ]
+    },
+    {
+      "id": "hobbit",
+      "tytul": "Hobbit, czyli tam i z powrotem",
+      "pattern": "hobbit(?:a|em|owi|cie|y|ów)?(?:,? czyli tam i z powrotem)?",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Bilbo Baggins",
+          "pattern": "Bilb(?:o|a|em|owi)|Baggins\\w*",
+          "context": false
+        },
+        {
+          "name": "Gandalf",
+          "pattern": "Gandalf\\w*",
+          "context": false
+        },
+        {
+          "name": "Thorin",
+          "pattern": "Thorin\\w*",
+          "context": false
+        },
+        {
+          "name": "Gollum",
+          "pattern": "Gollum\\w*",
+          "context": false
+        },
+        {
+          "name": "Smaug",
+          "pattern": "Smaug\\w*",
+          "context": false
+        }
+      ]
+    },
+    {
+      "id": "opowiesc-wigilijna",
+      "tytul": "Opowieść wigilijna",
+      "pattern": "opowieś[ćc]\\w* wigilijn\\w*",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Ebenezer Scrooge",
+          "pattern": "Scrooge[’'’]?\\w*|Ebenezer\\w*",
+          "context": false
+        },
+        {
+          "name": "Jakub Marley",
+          "pattern": "Marley\\w*",
+          "context": false
+        },
+        {
+          "name": "Bob Cratchit",
+          "pattern": "Cratchit\\w*",
+          "context": false
+        },
+        {
+          "name": "Tim",
+          "pattern": "(?:mał\\w*\\s+)?Tim(?:a|owi|em)?",
+          "context": true
+        },
+        {
+          "name": "Fred",
+          "pattern": "Fred(?:a|owi|em|zie)?",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "zemsta",
+      "tytul": "Zemsta",
+      "pattern": "zemst(?:a|y|ę|ą|ie)",
+      "short": true,
+      "postacie": [
+        {
+          "name": "Cześnik Raptusiewicz",
+          "pattern": "Cześnik\\w*|Raptusiewicz\\w*",
+          "context": false
+        },
+        {
+          "name": "Rejent Milczek",
+          "pattern": "Rejent\\w*|Milcz(?:ek|k\\w*)",
+          "context": true
+        },
+        {
+          "name": "Papkin",
+          "pattern": "Papkin\\w*",
+          "context": false
+        },
+        {
+          "name": "Dyndalski",
+          "pattern": "Dyndalsk\\w*",
+          "context": false
+        },
+        {
+          "name": "Klara",
+          "pattern": "Klar(?:a|y|ę|ą|ze)",
+          "context": true
+        },
+        {
+          "name": "Wacław",
+          "pattern": "Wacław\\w*",
+          "context": true
+        },
+        {
+          "name": "Podstolina",
+          "pattern": "Podstolin\\w*",
+          "context": false
+        }
+      ]
+    },
+    {
+      "id": "kamienie-na-szaniec",
+      "tytul": "Kamienie na szaniec",
+      "pattern": "kamieni\\w* na szaniec",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Rudy (Jan Bytnar)",
+          "pattern": "Rud(?:y|ego|emu|ym)|(?:Jan\\w*\\s+)?Bytnar\\w*",
+          "context": true
+        },
+        {
+          "name": "Zośka (Tadeusz Zawadzki)",
+          "pattern": "Zoś(?:ka|ki|kę|ką|ce)|(?:Tadeusz\\w*\\s+)?Zawadzk\\w*",
+          "context": true
+        },
+        {
+          "name": "Alek (Aleksy Dawidowski)",
+          "pattern": "Ale(?:k|ka|kowi|kiem|ku)|(?:Aleks\\w*\\s+)?Dawidowsk\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "pan-tadeusz",
+      "tytul": "Pan Tadeusz",
+      "pattern": "pan(?:a|em|u|ie)? tadeusz\\w*",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Jacek Soplica / ksiądz Robak",
+          "pattern": "(?:Jacek|Jacka|Jackiem|Jackowi)\\s+Soplic\\w*|ksi(?:ądz|ędz\\w*|ęż\\w*)\\s+Robak\\w*|Robak(?:a|iem|owi|u)?",
+          "context": false
+        },
+        {
+          "name": "Tadeusz Soplica",
+          "pattern": "Tadeusz\\w*(?:\\s+Soplic\\w*)?",
+          "context": true
+        },
+        {
+          "name": "Zosia",
+          "pattern": "Zosi(?:a|ę|ą|i|e)",
+          "context": true
+        },
+        {
+          "name": "Gerwazy",
+          "pattern": "Gerwaz\\w*",
+          "context": false
+        },
+        {
+          "name": "Stolnik Horeszko",
+          "pattern": "Stolnik\\w*|Horeszk\\w*",
+          "context": true
+        },
+        {
+          "name": "Sędzia",
+          "pattern": "Sędzi(?:a|ego|emu|ą|e)",
+          "context": true
+        },
+        {
+          "name": "Hrabia",
+          "pattern": "Hrabi\\w*",
+          "context": true
+        },
+        {
+          "name": "Wojski",
+          "pattern": "Wojsk\\w*",
+          "context": true
+        },
+        {
+          "name": "Telimena",
+          "pattern": "Telimen\\w*",
+          "context": false
+        },
+        {
+          "name": "Jankiel",
+          "pattern": "Jankiel\\w*",
+          "context": false
+        },
+        {
+          "name": "Protazy",
+          "pattern": "Protaz\\w*",
+          "context": false
+        }
+      ]
+    },
+    {
+      "id": "reduta-ordona",
+      "tytul": "Reduta Ordona",
+      "pattern": "redut\\w* ordona",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Ordon",
+          "pattern": "Ordon\\w*",
+          "context": false
+        }
+      ]
+    },
+    {
+      "id": "switezianka",
+      "tytul": "Świtezianka",
+      "pattern": "świteziank\\w*",
+      "short": true,
+      "postacie": [
+        {
+          "name": "Strzelec",
+          "pattern": "Strzel(?:ec|ca|cowi|cem|cu)",
+          "context": true
+        },
+        {
+          "name": "Świtezianka",
+          "pattern": "Świteziank\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "dziady",
+      "tytul": "Dziady cz. II",
+      "pattern": "dziad(?:y|ów|ach|ami|om)(?:\\s*(?:cz\\.?|częś[ćc]\\w*)\\s*(?:ii|2))?",
+      "short": true,
+      "postacie": [
+        {
+          "name": "Guślarz",
+          "pattern": "Guślarz\\w*",
+          "context": false
+        },
+        {
+          "name": "Józio i Rózia",
+          "pattern": "Józi(?:o|a|owi|em)|Rózi(?:a|i|ę|ą)",
+          "context": true
+        },
+        {
+          "name": "Zosia (duch)",
+          "pattern": "Zosi(?:a|ę|ą|i|e)",
+          "context": true
+        },
+        {
+          "name": "Widmo złego pana",
+          "pattern": "(?:Widm\\w*\\s+)?[Zz]ł\\w*\\s+[Pp]an\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "artysta",
+      "tytul": "Artysta",
+      "pattern": "artyst(?:a|y|ę|ą|o|ach|ami|om|ów)",
+      "short": true,
+      "postacie": [
+        {
+          "name": "Kogut",
+          "pattern": "[Kk]ogut\\w*",
+          "context": true
+        },
+        {
+          "name": "Lis (Artysta)",
+          "pattern": "[Ll]is(?:a|em|owi|ie)?",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "maly-ksiaze",
+      "tytul": "Mały Książę",
+      "pattern": "mał(?:y|ego|emu|ym) ksi(?:ążę|ęcia|ęciu|ęciem|ążęta)",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Mały Książę",
+          "pattern": "Mał(?:y|ego|emu|ym) Ksi(?:ążę|ęcia|ęciu|ęciem)",
+          "context": false
+        },
+        {
+          "name": "Lis (Mały Książę)",
+          "pattern": "[Ll]is(?:a|em|owi|ie)?",
+          "context": true
+        },
+        {
+          "name": "Róża",
+          "pattern": "[Rr]óż(?:a|y|ę|ą|o|e)",
+          "context": true
+        },
+        {
+          "name": "Pilot",
+          "pattern": "[Pp]ilot\\w*",
+          "context": true
+        },
+        {
+          "name": "Żmija",
+          "pattern": "[Żż]mij\\w*",
+          "context": true
+        },
+        {
+          "name": "Latarnik (Mały Książę)",
+          "pattern": "[Ll]atarnik\\w*",
+          "context": true
+        },
+        {
+          "name": "Bankier",
+          "pattern": "[Bb]ankier\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "latarnik",
+      "tytul": "Latarnik",
+      "pattern": "latarnik\\w*",
+      "short": true,
+      "postacie": [
+        {
+          "name": "Skawiński",
+          "pattern": "Skawińsk\\w*",
+          "context": false
+        }
+      ]
+    },
+    {
+      "id": "quo-vadis",
+      "tytul": "Quo vadis",
+      "pattern": "quo\\s+vadis",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Marek Winicjusz",
+          "pattern": "Winicjusz\\w*",
+          "context": false
+        },
+        {
+          "name": "Ligia",
+          "pattern": "Ligi(?:a|i|ę|ą|o)",
+          "context": false
+        },
+        {
+          "name": "Petroniusz",
+          "pattern": "Petroniusz\\w*",
+          "context": false
+        },
+        {
+          "name": "Neron",
+          "pattern": "Neron\\w*",
+          "context": false
+        },
+        {
+          "name": "Chilon Chilonides",
+          "pattern": "Chilon\\w*",
+          "context": false
+        },
+        {
+          "name": "Ursus",
+          "pattern": "Ursus\\w*",
+          "context": true
+        },
+        {
+          "name": "Święty Piotr",
+          "pattern": "(?:św\\.?|święt\\w*)\\s+Piotr\\w*",
+          "context": true
+        },
+        {
+          "name": "Glaukus",
+          "pattern": "Glauk\\w*",
+          "context": false
+        }
+      ]
+    },
+    {
+      "id": "balladyna",
+      "tytul": "Balladyna",
+      "pattern": "balladyn\\w*",
+      "short": true,
+      "postacie": [
+        {
+          "name": "Balladyna",
+          "pattern": "Balladyn\\w*",
+          "context": true
+        },
+        {
+          "name": "Alina",
+          "pattern": "Alin(?:a|y|ie|ę|ą|o)",
+          "context": true
+        },
+        {
+          "name": "Kirkor",
+          "pattern": "Kirkor\\w*",
+          "context": false
+        },
+        {
+          "name": "Grabiec",
+          "pattern": "Grab(?:iec|c\\w*)",
+          "context": false
+        },
+        {
+          "name": "Goplana",
+          "pattern": "Goplan\\w*",
+          "context": false
+        },
+        {
+          "name": "Pustelnik",
+          "pattern": "[Pp]ustelnik\\w*",
+          "context": true
+        },
+        {
+          "name": "Fon Kostryn",
+          "pattern": "(?:[Ff]on|[Vv]on)\\s+Kostryn\\w*|Kostryn\\w*",
+          "context": false
+        },
+        {
+          "name": "Wdowa",
+          "pattern": "[Ww]dow\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "syzyfowe-prace",
+      "tytul": "Syzyfowe prace",
+      "pattern": "syzyfow\\w* prac\\w*",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Marcin Borowicz",
+          "pattern": "Borowicz\\w*",
+          "context": false
+        },
+        {
+          "name": "Andrzej Radek",
+          "pattern": "Rad(?:ek|k\\w*)",
+          "context": true
+        },
+        {
+          "name": "Bernard Zygier",
+          "pattern": "Zygier\\w*",
+          "context": false
+        },
+        {
+          "name": "Biruta (Anna Stogowska)",
+          "pattern": "Birut\\w*|Stogowsk\\w*",
+          "context": false
+        }
+      ]
+    },
+    {
+      "id": "szatan-z-siodmej-klasy",
+      "tytul": "Szatan z siódmej klasy",
+      "pattern": "szatan\\w* z siódmej klasy",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Adaś Cisowski",
+          "pattern": "Adaś|Adasi\\w*|Cisowsk\\w*",
+          "context": true
+        },
+        {
+          "name": "Profesor Gąsowski",
+          "pattern": "Gąsowsk\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "w-pustyni-i-w-puszczy",
+      "tytul": "W pustyni i w puszczy",
+      "pattern": "w pustyni i w puszczy",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Staś Tarkowski",
+          "pattern": "Staś|Stasi\\w*|Tarkowsk\\w*",
+          "context": true
+        },
+        {
+          "name": "Nel Rawlison",
+          "pattern": "Nel|Rawlison\\w*",
+          "context": true
+        },
+        {
+          "name": "Kali",
+          "pattern": "Kali(?:ego|emu|m)?",
+          "context": true
+        },
+        {
+          "name": "Mea",
+          "pattern": "Mea|Mei|Meę|Meą",
+          "context": true
+        },
+        {
+          "name": "Saba",
+          "pattern": "Sab(?:a|y|ę|ą|ie)",
+          "context": true
+        },
+        {
+          "name": "King",
+          "pattern": "King\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "tajemniczy-ogrod",
+      "tytul": "Tajemniczy ogród",
+      "pattern": "tajemnicz\\w* ogr(?:ód|od\\w*)",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Mary Lennox",
+          "pattern": "Mary|Lennox\\w*",
+          "context": true
+        },
+        {
+          "name": "Colin Craven",
+          "pattern": "Colin\\w*|Craven\\w*",
+          "context": true
+        },
+        {
+          "name": "Dickon",
+          "pattern": "Dickon\\w*",
+          "context": false
+        }
+      ]
+    },
+    {
+      "id": "przyjaciel-automateusza",
+      "tytul": "Przyjaciel Automateusza",
+      "pattern": "przyjaciel\\w* automateusza",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Automateusz",
+          "pattern": "Automateusz\\w*",
+          "context": false
+        },
+        {
+          "name": "Wuch",
+          "pattern": "Wuch\\w*",
+          "context": true
+        },
+        {
+          "name": "Wynalazca",
+          "pattern": "[Ww]ynalazc\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "katarynka",
+      "tytul": "Katarynka",
+      "pattern": "katarynk\\w*",
+      "short": true,
+      "postacie": [
+        {
+          "name": "Pan Tomasz",
+          "pattern": "[Pp]an\\w*\\s+Tomasz\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "mikolajek",
+      "tytul": "Mikołajek",
+      "pattern": "mikołaj(?:ek|k\\w*)",
+      "short": true,
+      "postacie": []
+    },
+    {
+      "id": "kopciuszek",
+      "tytul": "Kopciuszek",
+      "pattern": "kopciusze?k\\w*",
+      "short": true,
+      "postacie": []
+    },
+    {
+      "id": "powrot-taty",
+      "tytul": "Powrót taty",
+      "pattern": "powr(?:ót|ot\\w*) taty",
+      "short": false,
+      "postacie": []
+    },
+    {
+      "id": "pani-twardowska",
+      "tytul": "Pani Twardowska",
+      "pattern": "pani twardowsk\\w*",
+      "short": false,
+      "postacie": []
+    },
+    {
+      "id": "bajka-o-rybaku-i-rybce",
+      "tytul": "Bajka o rybaku i rybce",
+      "pattern": "bajk\\w* o rybaku i rybce",
+      "short": false,
+      "postacie": []
+    },
+    {
+      "id": "w-pamietniku-zofii-bobrowny",
+      "tytul": "W pamiętniku Zofii Bobrówny",
+      "pattern": "w pamiętniku zofii bobrówny",
+      "short": false,
+      "postacie": []
+    },
+    {
+      "id": "zona-modna",
+      "tytul": "Żona modna",
+      "pattern": "żon\\w* modn\\w*",
+      "short": false,
+      "postacie": []
+    },
+    {
+      "id": "smierc-pulkownika",
+      "tytul": "Śmierć pułkownika",
+      "pattern": "śmier[ćc]\\w* pułkownika",
+      "short": false,
+      "postacie": []
+    },
+    {
+      "id": "tedy-i-owedy",
+      "tytul": "Tędy i owędy",
+      "pattern": "tędy i owędy",
+      "short": false,
+      "postacie": []
+    },
+    {
+      "id": "mazurek-dabrowskiego",
+      "tytul": "Mazurek Dąbrowskiego",
+      "pattern": "mazur(?:ek|k\\w*) dąbrowskiego",
+      "short": false,
+      "postacie": []
+    },
+    {
+      "id": "rota",
+      "tytul": "Rota",
+      "pattern": "rot(?:a|y|ę|ą|o)",
+      "short": true,
+      "postacie": []
+    },
+    {
+      "id": "krzyzacy",
+      "tytul": "Krzyżacy",
+      "pattern": "krzyżac\\w*|krzyżak\\w*",
+      "short": true,
+      "postacie": [
+        {
+          "name": "Zbyszko z Bogdańca",
+          "pattern": "Zbyszk\\w*",
+          "context": true
+        },
+        {
+          "name": "Danusia",
+          "pattern": "Danusi\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "potop",
+      "tytul": "Potop",
+      "pattern": "potop\\w*",
+      "short": true,
+      "postacie": [
+        {
+          "name": "Andrzej Kmicic",
+          "pattern": "Kmicic\\w*",
+          "context": false
+        },
+        {
+          "name": "Oleńka",
+          "pattern": "Oleńk\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "janko-muzykant",
+      "tytul": "Janko Muzykant",
+      "pattern": "jank\\w* muzykant\\w*",
+      "short": false,
+      "postacie": []
+    },
+    {
+      "id": "stary-czlowiek-i-morze",
+      "tytul": "Stary człowiek i morze",
+      "pattern": "star\\w* człowiek\\w* i morze",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Santiago",
+          "pattern": "Santiago",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "list-do-ludozercow",
+      "tytul": "List do ludożerców",
+      "pattern": "list\\w* do ludożerców",
+      "short": false,
+      "postacie": []
+    },
+    {
+      "id": "dar",
+      "tytul": "Dar (Czesław Miłosz)",
+      "pattern": "dar(?:u|em|ze)?",
+      "short": true,
+      "postacie": []
+    },
+    {
+      "id": "treny",
+      "tytul": "Treny Jana Kochanowskiego",
+      "pattern": "tren(?:y|u|em|ie)?\\s+(?:i|v|vii|viii|vi|ix|x|xi|xix|[0-9]+)\\b",
+      "short": false,
+      "postacie": [
+        {
+          "name": "Urszulka",
+          "pattern": "Urszul\\w*",
+          "context": true
+        }
+      ]
+    },
+    {
+      "id": "polpancerze-praktyczne",
+      "tytul": "Półpancerze praktyczne",
+      "pattern": "półpancerz\\w* praktyczn\\w*",
+      "short": false,
+      "postacie": []
+    }
+  ]
+}
