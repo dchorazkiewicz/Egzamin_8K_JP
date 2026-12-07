@@ -32,8 +32,10 @@
       ],
       "opis_odpowiedzi": "Profesorowi wydaje się, że treść listu nie pasuje do znanego mu Adasia.",
       "rodzaj_opisu_zdarzenia": "wyjasnienie-przyczyny",
-      "scena_kandydat": "szatan-z-siodmej-klasy/zaszyfrowany-list",
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": [
+        "szatan-z-siodmej-klasy/zaszyfrowany-list"
+      ]
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/03/przyklad-02",
@@ -54,8 +56,10 @@
       ],
       "opis_odpowiedzi": "Profesor jest zaskoczony formą listu.",
       "rodzaj_opisu_zdarzenia": "wskazanie-przyczyny",
-      "scena_kandydat": "szatan-z-siodmej-klasy/zaszyfrowany-list",
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": [
+        "szatan-z-siodmej-klasy/zaszyfrowany-list"
+      ]
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/03/przyklad-03",
@@ -76,8 +80,8 @@
       ],
       "opis_odpowiedzi": "Odpowiedź powtarza informację o zdumieniu profesora.",
       "rodzaj_opisu_zdarzenia": "powtorzenie-polecenia",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/03/przyklad-04",
@@ -98,8 +102,8 @@
       ],
       "opis_odpowiedzi": "Odpowiedź wskazuje list bez wyjaśnienia, co w nim zdziwiło profesora.",
       "rodzaj_opisu_zdarzenia": "ogolnik",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/07.1/przyklad-01",
@@ -121,9 +125,11 @@
       ],
       "opis_odpowiedzi": "Uwięziony Adaś w pomysłowy sposób przekazuje ostrzeżenie rodzinie Gąsowskich.",
       "rodzaj_opisu_zdarzenia": "konkretne-zachowanie",
-      "scena_kandydat": "szatan-z-siodmej-klasy/zaszyfrowany-list",
       "etykiety_otwarte": [
         "spryt-i-pomyslowosc"
+      ],
+      "sceny_kandydaci": [
+        "szatan-z-siodmej-klasy/zaszyfrowany-list"
       ]
     },
     {
@@ -148,11 +154,13 @@
       ],
       "opis_odpowiedzi": "Rejent planuje małżeństwo syna z Podstoliną, żeby pokrzyżować zamiary Cześnika.",
       "rodzaj_opisu_zdarzenia": "konkretny-plan-i-motywacja",
-      "scena_kandydat": "zemsta/plan-malzenstwa-waclawa-z-podstolina",
       "etykiety_otwarte": [
         "spryt-i-przebieglosc",
         "podstep",
         "konflikt"
+      ],
+      "sceny_kandydaci": [
+        "zemsta/plan-malzenstwa-waclawa-z-podstolina"
       ]
     },
     {
@@ -176,11 +184,13 @@
       ],
       "opis_odpowiedzi": "Wojski zamierza zakończyć kłótnię Domejki i Dowejki; nie podano sposobu realizacji.",
       "rodzaj_opisu_zdarzenia": "wzmianka-o-zdarzeniu",
-      "scena_kandydat": "pan-tadeusz/spor-domejki-i-dowejki",
       "etykiety_otwarte": [
         "spryt-i-przebieglosc"
       ],
-      "uwaga_analityczna": "Interpretacja według kryterium: odpowiedź nie rozwija sytuacji ilustrującej cechę."
+      "uwaga_analityczna": "Interpretacja według kryterium: odpowiedź nie rozwija sytuacji ilustrującej cechę.",
+      "sceny_kandydaci": [
+        "pan-tadeusz/spor-domejki-i-dowejki"
+      ]
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/07.2/przyklad-03",
@@ -202,11 +212,13 @@
       ],
       "opis_odpowiedzi": "Ukąszenie Małego Księcia przez żmiję nazwane jest podstępnym.",
       "rodzaj_opisu_zdarzenia": "zdarzenie-z-nieuzasadniona-interpretacja",
-      "scena_kandydat": "maly-ksiaze/ukaszenie-przez-zmije",
       "etykiety_otwarte": [
         "spryt-i-przebieglosc"
       ],
-      "uwaga_analityczna": "Ocena dotyczy takiego uzasadnienia przebiegłości; klucz nie zawiera osobnej diagnozy tej odpowiedzi."
+      "uwaga_analityczna": "Ocena dotyczy takiego uzasadnienia przebiegłości; klucz nie zawiera osobnej diagnozy tej odpowiedzi.",
+      "sceny_kandydaci": [
+        "maly-ksiaze/ukaszenie-przez-zmije"
+      ]
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/11.2/przyklad-01",
@@ -228,11 +240,13 @@
       ],
       "opis_odpowiedzi": "Marley ostrzega Scrooge’a przed konsekwencjami skąpstwa i życia dla pieniędzy, powołując się na własną karę.",
       "rodzaj_opisu_zdarzenia": "zdarzenie-i-motywacja",
-      "scena_kandydat": "opowiesc-wigilijna/ostrzezenie-marleya",
       "etykiety_otwarte": [
         "przestroga-przed-skutkami-bledow",
-        "skąpstwo",
+        "skapstwo",
         "konsekwencje-postepowania"
+      ],
+      "sceny_kandydaci": [
+        "opowiesc-wigilijna/ostrzezenie-marleya"
       ]
     },
     {
@@ -255,11 +269,13 @@
       ],
       "opis_odpowiedzi": "Ostrzeżenie zredukowane do nadchodzącej wizyty duchów.",
       "rodzaj_opisu_zdarzenia": "zdarzenie-bez-wyjasnienia-celu",
-      "scena_kandydat": "opowiesc-wigilijna/ostrzezenie-marleya",
       "etykiety_otwarte": [
         "przestroga-przed-skutkami-bledow"
       ],
-      "uwaga_analityczna": "Interpretacja: informacja o wizycie duchów nie wyjaśnia właściwego celu ostrzeżenia."
+      "uwaga_analityczna": "Interpretacja: informacja o wizycie duchów nie wyjaśnia właściwego celu ostrzeżenia.",
+      "sceny_kandydaci": [
+        "opowiesc-wigilijna/ostrzezenie-marleya"
+      ]
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/12/przyklad-01",
@@ -278,8 +294,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Streszczenie ujmuje rolę śmiechu, jego korzyści zdrowotne, psychiczne i społeczne oraz końcową zachętę.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/12/przyklad-02",
@@ -298,8 +314,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Streszczenie poprawnie wskazuje temat, lecz pozostawia skutki śmiechu bardzo ogólne.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/12/przyklad-03",
@@ -318,8 +334,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Streszczenie zawęża temat całego tekstu do klaunoterapii.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/16/przyklad-01",
@@ -343,10 +359,12 @@
       ],
       "opis_odpowiedzi": "Cześnik dyktuje Dyndalskiemu list rzekomo od Klary; powtarzany zwrot grzecznościowy zostaje bezmyślnie wpisany do tekstu.",
       "rodzaj_opisu_zdarzenia": "konkretna-scena-z-wyjasnieniem",
-      "scena_kandydat": "zemsta/dyktowanie-listu-dyndalskiemu",
       "etykiety_otwarte": [
         "komizm-sytuacji",
         "komizm-slowny"
+      ],
+      "sceny_kandydaci": [
+        "zemsta/dyktowanie-listu-dyndalskiemu"
       ]
     },
     {
@@ -368,10 +386,12 @@
       ],
       "opis_odpowiedzi": "Kogut chce wystąpić jako lew, lecz jego pianie nie przypomina ryku; na tej rozbieżności polega komizm.",
       "rodzaj_opisu_zdarzenia": "konkretna-scena-z-wyjasnieniem",
-      "scena_kandydat": "artysta/kogut-udaje-lwa",
       "etykiety_otwarte": [
         "komizm-sytuacji",
         "rozbieznosc-ambicji-i-rzeczywistosci"
+      ],
+      "sceny_kandydaci": [
+        "artysta/kogut-udaje-lwa"
       ]
     },
     {
@@ -388,17 +408,14 @@
       "status": "zero",
       "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
       "utwor": "Zemsta",
-      "bohaterowie": [
-        "Cześnik",
-        "Rejent"
-      ],
+      "bohaterowie": [],
       "opis_odpowiedzi": "Ogólna wzmianka o sąsiadach robiących sobie na złość.",
       "rodzaj_opisu_zdarzenia": "ogolna-charakterystyka-konfliktu",
-      "scena_kandydat": null,
       "etykiety_otwarte": [
         "komizm-sytuacji"
       ],
-      "uwaga_analityczna": "Interpretacja: brak konkretnej sytuacji i wyjaśnienia mechanizmu komizmu."
+      "uwaga_analityczna": "W przykładzie CKE nie nazwano bohaterów. Interpretacja według kryterium: brak konkretnej sytuacji i wyjaśnienia mechanizmu komizmu.",
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/18/przyklad-01",
@@ -417,8 +434,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Dwa zdania ilustrują różne znaczenia słowa staw: zbiornik wodny oraz połączenie kości.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     },
     {
       "id": "jezyk-polski/2026/styczen-probny/19/przyklad-01",
@@ -437,8 +454,8 @@
       "bohaterowie": [],
       "opis_odpowiedzi": "Zaproszenie określa organizatora, odbiorców, wydarzenie, czas i miejsce, a także zachęca tematyką i warsztatami.",
       "rodzaj_opisu_zdarzenia": "nie-dotyczy",
-      "scena_kandydat": null,
-      "etykiety_otwarte": []
+      "etykiety_otwarte": [],
+      "sceny_kandydaci": []
     }
   ]
 }
