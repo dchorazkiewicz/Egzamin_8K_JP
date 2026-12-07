@@ -79452,7 +79452,7 @@
                 11
               ],
               "naglowek": "Przykładowe rozwiązania ocenione na 2 punkty",
-              "plik": "cke/przyklady.md",
+              "plik": "cke/przyklad-01.md",
               "status": "zweryfikowano",
               "kontrola": "Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron PDF."
             },
@@ -79463,7 +79463,7 @@
                 11
               ],
               "naglowek": "II sposób",
-              "plik": "cke/przyklady.md",
+              "plik": "cke/przyklad-02.md",
               "status": "zweryfikowano",
               "kontrola": "Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron PDF."
             },
@@ -79474,7 +79474,7 @@
                 11
               ],
               "naglowek": "III sposób (metoda prób i błędów)",
-              "plik": "cke/przyklady.md",
+              "plik": "cke/przyklad-03.md",
               "status": "zweryfikowano",
               "kontrola": "Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron PDF."
             },
@@ -79485,7 +79485,7 @@
                 11
               ],
               "naglowek": "IV sposób",
-              "plik": "cke/przyklady.md",
+              "plik": "cke/przyklad-04.md",
               "status": "zweryfikowano",
               "kontrola": "Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron PDF."
             },
@@ -86102,7 +86102,7 @@
               "naglowek": "Polecenie",
               "dokument": "arkusz",
               "strony_pdf": [
-                19
+                18
               ],
               "plik": "cke/polecenie.md",
               "status": "zweryfikowano",
@@ -86167,7 +86167,7 @@
               "naglowek": "Polecenie",
               "dokument": "arkusz",
               "strony_pdf": [
-                20
+                19
               ],
               "plik": "cke/polecenie.md",
               "status": "zweryfikowano",
@@ -86243,7 +86243,7 @@
               "naglowek": "Polecenie",
               "dokument": "arkusz",
               "strony_pdf": [
-                21
+                20
               ],
               "plik": "cke/polecenie.md",
               "status": "zweryfikowano",
@@ -86320,7 +86320,7 @@
               "naglowek": "Polecenie",
               "dokument": "arkusz",
               "strony_pdf": [
-                22
+                21
               ],
               "plik": "cke/polecenie.md",
               "status": "zweryfikowano",
@@ -86385,7 +86385,7 @@
               "naglowek": "Polecenie",
               "dokument": "arkusz",
               "strony_pdf": [
-                23
+                22
               ],
               "plik": "cke/polecenie.md",
               "status": "zweryfikowano",
@@ -86460,7 +86460,7 @@
               "naglowek": "Polecenie",
               "dokument": "arkusz",
               "strony_pdf": [
-                24
+                23
               ],
               "plik": "cke/polecenie.md",
               "status": "zweryfikowano",
@@ -94810,6 +94810,7 @@
                 12
               ],
               "naglowek": "Uwaga",
+              "podkreslony_naglowek": true,
               "plik": "cke/uwagi.md",
               "status": "zweryfikowano",
               "kontrola": "Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron PDF."
