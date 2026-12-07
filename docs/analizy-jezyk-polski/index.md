@@ -47,6 +47,10 @@ hide:
       <div class="la-heading"><div><div class="la-eyebrow">04 / MAPA ARGUMENTÓW</div><h2>Problem × lektura</h2><p>Każda liczba to liczba wybranych historii, które można rozważyć przy danym problemie. To propozycje zastosowań, nie gwarancja punktów.</p></div></div>
       <div id="la-scene-heat" class="la-scroll"></div>
       <p class="la-note">Kliknięcie komórki wybiera sceny w banku historii poniżej. Dowody CKE są pokazane oddzielnie przy każdej historii.</p>
+      <h3>Powroty wybranych historii w kluczach CKE</h3>
+      <p class="la-note">Liczba różnych zadań powiązanych z każdą historią w zapisanej macierzy. To wybrane, udokumentowane powiązania, a nie pełny spis wszystkich użyć.</p>
+      <div id="la-proof-heat" class="la-scroll"></div>
+      <div id="la-proof-detail" class="la-detail" aria-live="polite"></div>
     </section>
     <section class="la-panel" id="la-historie">
       <div class="la-heading"><div><div class="la-eyebrow">05 / KONKRETNE HISTORIE</div><h2>Bank wydarzeń i zastosowań</h2><p>Najpierw poznaj historię. Potem zobacz, jak można jej użyć do uzasadnienia różnych tez.</p></div><div class="la-controls"><label>Problem<select id="la-scene-problem"><option value="all">Wszystkie problemy</option></select></label><label>Lektura<select id="la-scene-work"><option value="all">Wszystkie utwory</option></select></label></div></div>
