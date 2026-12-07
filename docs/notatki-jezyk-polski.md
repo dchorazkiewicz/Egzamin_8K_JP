@@ -1,7 +1,7 @@
 # Notatki — Język polski
 
-Struktura: `docs/notes/<przedmiot>/<rok>/...` (osobno od `docs/pdf/`).
+## Opracowania 2026
 
-???+ info "2026"
-    - [Próbny egzamin ósmoklasisty (JP) — styczeń 2026 (arkusz)](notes/jezyk-polski/2026/04-probny-styczen-2026-arkusz.md)
-    - [Próbny egzamin ósmoklasisty (JP) — styczeń 2026 (klucz / ocenianie)](notes/jezyk-polski/2026/05-probny-styczen-2026-klucz.md)
+- [Egzamin próbny ze stycznia](opracowania/polski-2026-styczen.md)
+- [Egzamin główny z maja](opracowania/polski-2026.md)
+- [Termin dodatkowy z czerwca](opracowania/polski-2026-czerwiec.md)

@@ -114,6 +114,16 @@
           title:"Czytaj opracowanie →",
           aria:"Pełne opracowanie HTML — język polski, egzamin główny 2026"
         },
+        "jezyk-polski-2026-styczen-egzamin-osmoklasisty-probny": {
+          url:"../opracowania/polski-2026-styczen/",
+          title:"Czytaj opracowanie →",
+          aria:"Opracowanie HTML — język polski, egzamin próbny ze stycznia 2026"
+        },
+        "jezyk-polski-2026-czerwiec-egzamin-osmoklasisty-dodatkowy": {
+          url:"../opracowania/polski-2026-czerwiec/",
+          title:"Czytaj opracowanie →",
+          aria:"Opracowanie HTML — język polski, termin dodatkowy z czerwca 2026"
+        },
         "matematyka-2026-egzamin-osmoklasisty": {
           url:"../opracowania/matematyka-2026/",
           title:"Czytaj rozwiązania →",

@@ -15,8 +15,8 @@ PDF-y są dokumentami źródłowymi, a **strona HTML jest właściwym środowisk
 ## Jak tworzymy opracowania?
 
 1. Sprawdzamy arkusz, **wersję X/Y**, zasady oceniania i transkrypcję/nagranie (jeśli dotyczy).
-2. Oglądamy PDF wizualnie, aby nie zgubić pogrubień, kursywy, podkreśleń, geometrii ani ilustracji.
-3. Ręcznie opracowujemy zadania do semantycznego HTML. Dla materiałów wymagających odrębnych praw autorskich używamy krótkich cytatów albo jawnie oznaczonych adaptacji i linkujemy oryginał.
+2. Każdy PDF, w tym arkusze, klucze i rozwiązania, analizujemy wyłącznie wizualnie, strona po stronie. Z obrazu strony odczytujemy treść, układ tabel, powiązania podpisów i ilustracji oraz zakres pogrubień, kursywy i podkreśleń. Obowiązuje zakaz OCR-u i automatycznej ekstrakcji tekstu, także przy kontroli.
+3. Ręcznie przepisujemy treść arkusza do HTML, zachowując oryginalne brzmienie i formatowanie. Zdjęcia, diagramy i ilustracje kadrujemy z wyrenderowanych stron do PNG i wstawiamy przy odpowiednich zadaniach. Jeśli fragmentu nie można zamieścić, wskazujemy właściwą stronę PDF-u.
 4. Każdą odpowiedź porównujemy z kluczem odpowiedniej wersji CKE, uwzględniając zasady oceniania zadań otwartych.
 5. Dodajemy wyjaśnienia, różnice między dystraktorami, przykłady, typowe błędy.
 6. Dla angielskiego dodajemy odsłuch przez **SpeechSynthesis**, używając głosu angielskiego z urządzenia ucznia. Dodano **wybór głosu i próbkę przed odsłuchem**, bo domyślne głosy mogą być robotyczne. Jakość głosu zależy od przeglądarki/systemu; sam Web Speech API nie gwarantuje głosu neuralnego. To **nie jest oryginalna ścieżka audio CKE**.
