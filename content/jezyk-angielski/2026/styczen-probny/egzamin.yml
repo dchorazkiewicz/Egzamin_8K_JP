@@ -1,0 +1,510 @@
+id: jezyk-angielski/2026/styczen-probny
+wersja_schematu: 1
+przedmiot: jezyk-angielski
+rok: 2026
+sesja: styczen-probny
+data: '2026-01-14'
+kod_cke: OJAP-100-2602
+wersje_arkusza:
+- Standardowa
+czas_minut: 110
+suma_punktow: 55
+strona: opracowania/angielski-2026-styczen.md
+status: zweryfikowano
+renderowanie: modulowe
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+dokumenty:
+  arkusz:
+    pdf: pdf/jezyk-angielski/2026/jezyk-angielski-2026-styczen-egzamin-osmoklasisty-probny.pdf
+    sha256: c88b8d9348d8d5d5ccfeae9309f2121f616dd69fb5afcc2794039b6f12602ca6
+    liczba_stron: 20
+    data_publikacji: null
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja-arkusza.md
+          pozycja: 1
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja-karta.md
+          pozycja: 1
+        oznaczenie_strony: Strona 2 z 18 · OJAP-100-2602
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 1
+        oznaczenie_strony: Strona 3 z 18 · OJAP-100-2602
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/02/cke/polecenie.md
+          pozycja: 2
+        oznaczenie_strony: Strona 4 z 18 · OJAP-100-2602
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 2
+        - plik: cke/arkusz/przeniesienie-05.md
+          pozycja: 3
+        oznaczenie_strony: Strona 5 z 18 · OJAP-100-2602
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/przeniesienie-06.md
+          pozycja: 2
+        oznaczenie_strony: Strona 6 z 18 · OJAP-100-2602
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/polecenie.md
+          pozycja: 1
+        oznaczenie_strony: Strona 7 z 18 · OJAP-100-2602
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 1
+        oznaczenie_strony: Strona 8 z 18 · OJAP-100-2602
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/przeniesienie-09.md
+          pozycja: 2
+        oznaczenie_strony: Strona 9 z 18 · OJAP-100-2602
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/przeniesienie-10.md
+          pozycja: 2
+        oznaczenie_strony: Strona 10 z 18 · OJAP-100-2602
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/przeniesienie-11.md
+          pozycja: 2
+        oznaczenie_strony: Strona 11 z 18 · OJAP-100-2602
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 1
+        oznaczenie_strony: Strona 12 z 18 · OJAP-100-2602
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 1
+        oznaczenie_strony: Strona 13 z 18 · OJAP-100-2602
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/przeniesienie-14.md
+          pozycja: 2
+        oznaczenie_strony: Strona 14 z 18 · OJAP-100-2602
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/12/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/przeniesienie-15.md
+          pozycja: 2
+        oznaczenie_strony: Strona 15 z 18 · OJAP-100-2602
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 2
+        oznaczenie_strony: Strona 16 z 18 · OJAP-100-2602
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/tabela-punktow.md
+          pozycja: 2
+        oznaczenie_strony: Strona 17 z 18 · OJAP-100-2602
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        oznaczenie_strony: Strona 18 z 18 · OJAP-100-2602
+      19:
+        status: nie_wystepuje
+        fragmenty: []
+        uwaga: Pusta strona.
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/oznaczenie-arkusza.md
+          pozycja: 1
+    kontrola: Porównanie modułów z obrazami kolejnych stron PDF. Sprawdzono numerację,
+      wyróżnienia, tabele, przykłady i ilustracje.
+  klucz:
+    pdf: pdf/jezyk-angielski/2026/jezyk-angielski-2026-styczen-egzamin-osmoklasisty-probny-odpowiedzi.pdf
+    sha256: d8b8b8a53b0ea686b1150481e043a4c50fd2e92e877f8eba98f7bee2a8f86ad0
+    liczba_stron: 23
+    data_publikacji: '2026-01-15'
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/metryka.md
+          pozycja: 1
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/01/cke/zasady-wspolne.md
+          pozycja: 2
+        - plik: zadania/02/cke/zasady-wspolne.md
+          pozycja: 3
+        - plik: zadania/03/cke/zasady-wspolne.md
+          pozycja: 4
+        - plik: zadania/04/cke/zasady-wspolne.md
+          pozycja: 5
+        - plik: zadania/05/cke/zasady-wspolne.md
+          pozycja: 6
+        - plik: zadania/06/cke/zasady-wspolne.md
+          pozycja: 7
+        - plik: zadania/07/cke/zasady-wspolne.md
+          pozycja: 8
+        - plik: zadania/08/cke/zasady-wspolne.md
+          pozycja: 9
+        - plik: zadania/09/cke/zasady-wspolne.md
+          pozycja: 10
+        - plik: zadania/10/cke/zasady-wspolne.md
+          pozycja: 11
+        - plik: zadania/11/cke/zasady-wspolne.md
+          pozycja: 12
+        - plik: zadania/12/cke/zasady-wspolne.md
+          pozycja: 13
+        - plik: zadania/13/cke/zasady-wspolne.md
+          pozycja: 14
+        oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
+          2026 r. · Strona 2 z 23
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/04/cke/zasady-wspolne.md
+          pozycja: 2
+        - plik: zadania/06/cke/zasady-wspolne.md
+          pozycja: 3
+        - plik: zadania/10/cke/zasady-wspolne.md
+          pozycja: 4
+        oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 3 z 23
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/rozwiazania.md
+          pozycja: 1
+        - plik: zadania/02/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/04/cke/wymagania.md
+          pozycja: 3
+        - plik: cke/klucz/przypis-01.md
+          pozycja: 4
+        oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
+          2026 r. · Strona 4 z 23
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/04/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/04/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/04/cke/przyklady-akceptowanych.md
+          pozycja: 3
+        - plik: zadania/04/cke/przyklady-niepoprawnych.md
+          pozycja: 4
+        oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 5 z 23
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/04/cke/uwagi.md
+          pozycja: 1
+        - plik: zadania/04/cke/przyklady-dostosowanie.md
+          pozycja: 2
+        oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
+          2026 r. · Strona 6 z 23
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/rozwiazania.md
+          pozycja: 1
+        - plik: zadania/05/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/06/cke/wymagania.md
+          pozycja: 3
+        oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 7 z 23
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/06/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/06/cke/przyklady-akceptowanych.md
+          pozycja: 3
+        - plik: zadania/06/cke/przyklady-niepoprawnych.md
+          pozycja: 4
+        oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
+          2026 r. · Strona 8 z 23
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/uwagi.md
+          pozycja: 1
+        - plik: zadania/06/cke/przyklady-dostosowanie.md
+          pozycja: 2
+        oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 9 z 23
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/rozwiazania.md
+          pozycja: 1
+        - plik: zadania/08/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/09/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/10/cke/wymagania.md
+          pozycja: 4
+        oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
+          2026 r. · Strona 10 z 23
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/10/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/10/cke/przyklady-akceptowanych.md
+          pozycja: 3
+        - plik: zadania/10/cke/przyklady-niepoprawnych.md
+          pozycja: 4
+        oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 11 z 23
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/rozwiazania.md
+          pozycja: 1
+        - plik: zadania/12/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/13/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/13/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/13/cke/przyklady-akceptowanych.md
+          pozycja: 5
+        oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
+          2026 r. · Strona 12 z 23
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/przyklady-niepoprawnych.md
+          pozycja: 1
+        - plik: zadania/13/cke/uwagi.md
+          pozycja: 2
+        - plik: zadania/13/cke/przyklady-dostosowanie.md
+          pozycja: 3
+        oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 13 z 23
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/wypowiedz-pisemna.md
+          pozycja: 1
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 2
+        oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
+          2026 r. · Strona 14 z 23
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/14/cke/tresc.md
+          pozycja: 2
+        oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 15 z 23
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/tresc.md
+          pozycja: 1
+        oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
+          2026 r. · Strona 16 z 23
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/spojnosc.md
+          pozycja: 1
+        - plik: zadania/14/cke/zakres.md
+          pozycja: 2
+        oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 17 z 23
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/zakres.md
+          pozycja: 1
+        - plik: zadania/14/cke/poprawnosc.md
+          pozycja: 2
+        - plik: zadania/14/cke/uwagi-dodatkowe.md
+          pozycja: 3
+        oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
+          2026 r. · Strona 18 z 23
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/uwagi-dodatkowe.md
+          pozycja: 1
+        oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 19 z 23
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/oznaczanie-bledow.md
+          pozycja: 1
+        - plik: zadania/14/cke/liczenie-wyrazow.md
+          pozycja: 2
+        oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
+          2026 r. · Strona 20 z 23
+      21:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/uszczegolowienia.md
+          pozycja: 1
+        - plik: zadania/14/cke/uszczegolowienie-1.md
+          pozycja: 2
+        oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 21 z 23
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/przyklady-1.md
+          pozycja: 1
+        - plik: zadania/14/cke/uszczegolowienie-2.md
+          pozycja: 2
+        oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
+          2026 r. · Strona 22 z 23
+      23:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/przyklady-2.md
+          pozycja: 1
+        - plik: zadania/14/cke/uszczegolowienie-3.md
+          pozycja: 2
+        - plik: zadania/14/cke/przyklady-3.md
+          pozycja: 3
+        oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 23 z 23
+    kontrola: Porównanie modułów z obrazami kolejnych stron PDF. Sprawdzono numerację,
+      wyróżnienia, tabele, przykłady i ilustracje.
+  transkrypcja:
+    pdf: pdf/jezyk-angielski/2026/jezyk-angielski-2026-styczen-egzamin-osmoklasisty-probny-transkrypcja.pdf
+    sha256: 6537ed391de69de4732a77f5e13c23485165b09a71fbea681cdb565c25abb2bb
+    liczba_stron: 3
+    data_publikacji: null
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/transkrypcja/metryka.md
+          pozycja: 1
+        - plik: zadania/01/cke/zapis-nagrania.md
+          pozycja: 2
+        oznaczenie_strony: Strona 1 z 3
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/transkrypcja/metryka.md
+          pozycja: 1
+        - plik: zadania/02/cke/zapis-nagrania.md
+          pozycja: 2
+        - plik: zadania/03/cke/zapis-nagrania.md
+          pozycja: 3
+        oznaczenie_strony: Strona 2 z 3
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/transkrypcja/metryka.md
+          pozycja: 1
+        - plik: zadania/04/cke/zapis-nagrania.md
+          pozycja: 2
+        oznaczenie_strony: Strona 3 z 3
+    kontrola: Porównanie modułów z obrazami kolejnych stron PDF. Sprawdzono numerację,
+      wyróżnienia, tabele, przykłady i ilustracje.
+uklad_arkusza:
+- plik: cke/arkusz/instrukcja-arkusza.md
+  id: instrukcja-arkusza
+  przed_zadaniem: '1'
+- plik: cke/arkusz/instrukcja-karta.md
+  id: instrukcja-karta
+  przed_zadaniem: '1'
+- plik: cke/arkusz/przeniesienie-05.md
+  id: przeniesienie-05
+  po_zadaniu: '4'
+- plik: cke/arkusz/przeniesienie-06.md
+  id: przeniesienie-06
+  po_zadaniu: '5'
+- plik: cke/arkusz/przeniesienie-09.md
+  id: przeniesienie-09
+  po_zadaniu: '7'
+- plik: cke/arkusz/przeniesienie-10.md
+  id: przeniesienie-10
+  po_zadaniu: '8'
+- plik: cke/arkusz/przeniesienie-11.md
+  id: przeniesienie-11
+  po_zadaniu: '9'
+- plik: cke/arkusz/przeniesienie-14.md
+  id: przeniesienie-14
+  po_zadaniu: '11'
+- plik: cke/arkusz/przeniesienie-15.md
+  id: przeniesienie-15
+  po_zadaniu: '12'
+- plik: cke/arkusz/tabela-punktow.md
+  id: tabela-punktow
+  po_zadaniu: '14'
+- plik: cke/arkusz/brudnopis.md
+  id: brudnopis
+  po_zadaniu: '14'
+- plik: cke/arkusz/oznaczenie-arkusza.md
+  id: oznaczenie-arkusza
+  po_zadaniu: '14'
+kontrola: Porównanie wizualne arkusza, klucza i transkrypcji. Dodatkowo niezależne
+  porównanie arkusza s. 12–13 i klucza s. 11 w zadaniu 10.

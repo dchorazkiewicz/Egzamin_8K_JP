@@ -1,0 +1,10 @@
+<table>
+<thead><tr><th scope="col">• opisz, jak powitaliście tego ucznia w Waszej klasie / <span lang="uk" style="color:#507e32">опиши, як привітали цього учня у вашому класі</span></th></tr></thead>
+<tbody>
+<tr><td><strong>Wymagania szczegółowe:</strong><br>V.2) Uczeń opowiada o czynnościach […] i wydarzeniach z przeszłości […].<br>V.3) Uczeń przedstawia fakty z przeszłości […].</td></tr>
+<tr><td><ul><li>Z treści pracy musi jasno wynikać, że piszący opisuje czynność/czynności wykonane przez siebie samego i/lub przez co najmniej jednego z uczniów/nauczycieli i że są one związane z <u>powitaniem nowego kolegi w klasie</u>, np. <em>My friends showed him our classroom.</em> („odniósł się”).</li><li>Akceptowana jest komunikatywna wypowiedź, w której uczeń opisuje czynność/czynności wykonane z myślą o powitaniu nowego kolegi, ale wykraczające poza kontekst szkolny, np. <em>After classes, we showed him our town.</em> („odniósł się i rozwinął”).</li><li><u>Nie akceptuje się</u> takiej realizacji tego podpunktu polecenia, w której uczeń opisuje:
+<ol type="a"><li>emocje uczniów/nauczycieli, jakie towarzyszyły pojawieniu się nowego kolegi w klasie, np. <em>We were very happy.</em> („nie odniósł się”)</li>
+<li>emocje nowego ucznia wywołane powitaniem przygotowanym przez uczniów/nauczycieli tej klasy, np. <em>Our new friend was very surprised !</em> („nie odniósł się”),</li></ol>
+ALE może to być <u>element rozwijający</u>, <strong>pod warunkiem że</strong> uczeń realizuje kluczowy element polecenia, czyli opisuje powitanie nowego kolegi, np. <em>We were very happy and gave him a gift.</em> („odniósł się i rozwinął”), <em>We gave him a gift. He was very surprised!</em> („odniósł się i rozwinął”).</li><li>Informacje o okolicznościach, w jakich miało miejsce powitanie nowego kolegi (np. czas, miejsce), stanowią <u>element rozwijający</u> ten podpunkt polecenia, np. <em>During the break, we showed him our library.</em> („odniósł się i rozwinął”).</li></ul></td></tr>
+</tbody>
+</table>

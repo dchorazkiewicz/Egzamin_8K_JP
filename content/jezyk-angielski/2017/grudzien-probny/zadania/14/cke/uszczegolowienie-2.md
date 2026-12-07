@@ -1,0 +1,8 @@
+<table><thead><tr><th scope="col">• o jakich trudnościach w wykonywaniu tego zawodu dowiedziałeś(-aś) się na spotkaniu</th></tr></thead><tbody><tr><td><b>Wymagania z <em>Podstawy programowej – wersja II.1.</em>:</b><br>V.2. Uczeń opowiada o czynnościach, doświadczeniach […];<br>V.6. Uczeń […] przedstawia opinie innych osób;<br>VII.3. Uczeń […] przekazuje informacje i wyjaśnienia.</td></tr><tr><td><ul>
+<li>Przez „trudności w wykonywaniu tego zawodu” rozumie się:
+<ol type="a"><li>czynności typowe dla danej grupy zawodowej, np. <em lang="en">They have to work at night.</em> („odniósł się”). <em lang="en">Her job is to look after children – it’s not easy.</em> („odniósł się”), ALE <em lang="en">Her job is to look after children.</em> („nie odniósł się”)</li>
+<li>cechy przypisywane danemu zawodowi, np. <em lang="en">Policeman’s job is very dangerous.</em> („odniósł się”),</li></ol>
+które wskazują na <u>uciążliwy</u> charakter wykonywanego zawodu.</li>
+<li>Informacje odnoszące się do trudności w wykonywaniu danego zawodu mogą zostać przedstawione zarówno jako informacje przekazane na spotkaniu przez zaproszonego gościa, np. <em lang="en">The builder told us that he must work in cold and rainy weather.</em>, jak również jako wniosek samego piszącego ze spotkania, np. <em lang="en">I learned that a builder’s job is very hard and tiring.</em></li>
+<li>Nie jest wymagany czas przeszły dla przytoczenia trudności, o których mówił zaproszony gość, np. <em lang="en">He thinks his job is dangerous.</em> („odniósł się”), <em lang="en">He thinks that he shouldn’t work so many hours because it’s dangerous.</em> („odniósł się i rozwinął”).</li>
+</ul></td></tr></tbody></table>

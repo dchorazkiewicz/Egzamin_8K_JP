@@ -1,0 +1,10 @@
+
+<table>
+<thead><tr><th rowspan="3">Zadanie</th><th colspan="2">Podstawa programowa</th><th colspan="2">Poprawna odpowiedź</th></tr>
+<tr><th rowspan="2">Wymaganie ogólne</th><th rowspan="2">Wymagania szczegółowe</th><th colspan="2">Wersja arkusza</th></tr>
+<tr><th>X</th><th>Y</th></tr></thead>
+<tbody>
+<tr><th scope="row">8.1.</th><td rowspan="3"><p>II. Rozumienie wypowiedzi.</p><p><em>Uczeń rozumie […] proste wypowiedzi pisemne […].</em></p></td><td rowspan="3">III.5) Uczeń rozpoznaje związki między poszczególnymi częściami tekstu.</td><td>D</td><td>C</td></tr>
+<tr><th scope="row">8.2.</th><td>A</td><td>D</td></tr>
+<tr><th scope="row">8.3.</th><td>B</td><td>A</td></tr>
+</tbody></table>

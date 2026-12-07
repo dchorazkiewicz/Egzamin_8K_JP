@@ -1,0 +1,326 @@
+rok: 2017
+sesja: grudzien-probny
+data: Grudzień 2017
+kod_cke: EO_1
+czas_minut: 90
+suma_punktow: 60
+strona: opracowania/angielski-2017-grudzien.md
+wersje_arkusza:
+- EO_1
+status: zweryfikowano
+uklad_arkusza:
+- plik: cke/arkusz/instrukcja-arkusza.md
+  id: instrukcja-arkusza
+  przed_zadaniem: 1
+dokumenty:
+  arkusz:
+    pdf: pdf/jezyk-angielski/2017/jezyk-angielski-2017-grudzien-egzamin-osmoklasisty-probny.pdf
+    liczba_stron: 14
+    sha256: 8782917cc94480b4650b0341b801eb123c7eea6c9224ca733ff3c277f9eee925
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja-arkusza.md
+          pozycja: 1
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 1
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/02/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/03/cke/polecenie.md
+          pozycja: 2
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/05/cke/polecenie.md
+          pozycja: 2
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/polecenie.md
+          pozycja: 1
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 1
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/polecenie-ciag-dalszy.md
+          pozycja: 1
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/cke/polecenie.md
+          pozycja: 1
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 1
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 1
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/czat.md
+          pozycja: 1
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/12/cke/polecenie.md
+          pozycja: 2
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/polecenie.md
+          pozycja: 1
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 1
+    kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+  klucz:
+    pdf: pdf/jezyk-angielski/2017/jezyk-angielski-2017-grudzien-egzamin-osmoklasisty-probny-odpowiedzi.pdf
+    liczba_stron: 19
+    formy_arkusza:
+    - EO_1
+    - EO_4
+    - EO_5
+    - EO_6
+    sha256: b8eda89ea04f807c93806ab46efa8b8c4f6a0b967aca2a8efedbab89816a0d2b
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/metryka.md
+          pozycja: 1
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/01/cke/zasady-wspolne.md
+          pozycja: 2
+        - plik: zadania/02/cke/zasady-wspolne.md
+          pozycja: 3
+        - plik: zadania/03/cke/zasady-wspolne.md
+          pozycja: 4
+        - plik: zadania/04/cke/zasady-wspolne.md
+          pozycja: 5
+        - plik: zadania/05/cke/zasady-wspolne.md
+          pozycja: 6
+        - plik: zadania/06/cke/zasady-wspolne.md
+          pozycja: 7
+        - plik: zadania/07/cke/zasady-wspolne.md
+          pozycja: 8
+        - plik: zadania/08/cke/zasady-wspolne.md
+          pozycja: 9
+        - plik: zadania/09/cke/zasady-wspolne.md
+          pozycja: 10
+        - plik: zadania/10/cke/zasady-wspolne.md
+          pozycja: 11
+        - plik: zadania/11/cke/zasady-wspolne.md
+          pozycja: 12
+        - plik: zadania/12/cke/zasady-wspolne.md
+          pozycja: 13
+        - plik: zadania/13/cke/zasady-wspolne.md
+          pozycja: 14
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/rozwiazania.md
+          pozycja: 1
+        - plik: zadania/02/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/03/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/03/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/03/cke/przyklady-niepoprawne.md
+          pozycja: 5
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/04/cke/rozwiazania.md
+          pozycja: 1
+        - plik: zadania/05/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/06/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/06/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/06/cke/przyklady-niepoprawne.md
+          pozycja: 5
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/rozwiazania.md
+          pozycja: 1
+        - plik: zadania/08/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/09/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/09/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/09/cke/przyklady-niepoprawne.md
+          pozycja: 5
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/10/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/10/cke/przyklady-niepoprawne.md
+          pozycja: 3
+        - plik: zadania/11/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/12/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/13/cke/rozwiazania.md
+          pozycja: 6
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 1
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/tresc.md
+          pozycja: 1
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/tresc.md
+          pozycja: 1
+        - plik: zadania/14/cke/spojnosc.md
+          pozycja: 2
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/zakres.md
+          pozycja: 1
+        - plik: zadania/14/cke/poprawnosc.md
+          pozycja: 2
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/oznaczanie-bledow.md
+          pozycja: 1
+        - plik: zadania/14/cke/liczenie-slow.md
+          pozycja: 2
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/uwagi-dodatkowe.md
+          pozycja: 1
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/uszczegolowienia.md
+          pozycja: 1
+        - plik: zadania/14/cke/uszczegolowienie-1.md
+          pozycja: 2
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/uszczegolowienie-1.md
+          pozycja: 1
+        - plik: zadania/14/cke/przyklady-1.md
+          pozycja: 2
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/uszczegolowienie-2.md
+          pozycja: 1
+        - plik: zadania/14/cke/przyklady-2.md
+          pozycja: 2
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/uszczegolowienie-3.md
+          pozycja: 1
+        - plik: zadania/14/cke/przyklady-3.md
+          pozycja: 2
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/wypowiedz-1.md
+          pozycja: 1
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/wypowiedz-2.md
+          pozycja: 1
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/wypowiedz-3.md
+          pozycja: 1
+    kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+  transkrypcja:
+    pdf: pdf/jezyk-angielski/2017/jezyk-angielski-2017-grudzien-egzamin-osmoklasisty-probny-transkrypcja.pdf
+    liczba_stron: 2
+    sha256: e6827364791d804e7fe9ecebccdeab3b5d3ea9e855773d2a12973e22573d2f29
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/transkrypcja/metryka.md
+          pozycja: 1
+        - plik: zadania/01/cke/zapis-nagrania.md
+          pozycja: 2
+        - plik: zadania/02/cke/zapis-nagrania.md
+          pozycja: 3
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/transkrypcja/metryka.md
+          pozycja: 1
+        - plik: zadania/02/cke/zapis-nagrania.md
+          pozycja: 2
+        - plik: zadania/03/cke/zapis-nagrania.md
+          pozycja: 3
+        - plik: zadania/04/cke/zapis-nagrania.md
+          pozycja: 4
+    kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+wersja_schematu: 1
+przedmiot: jezyk-angielski
+id: jezyk-angielski/2017/grudzien-probny
+renderowanie: modulowe
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.

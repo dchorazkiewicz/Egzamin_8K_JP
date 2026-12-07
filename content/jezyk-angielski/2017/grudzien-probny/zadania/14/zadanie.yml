@@ -1,0 +1,165 @@
+numer: '14'
+typ: wypracowanie
+punkty: 10
+tytul: Zadanie 14
+id: jezyk-angielski/2017/grudzien-probny/14
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 14
+  naglowek: Polecenie
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 7
+  naglowek: Wypowiedź pisemna
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 8
+  - 9
+  naglowek: Treść
+  plik: cke/tresc.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 9
+  naglowek: Spójność i logika wypowiedzi
+  plik: cke/spojnosc.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 10
+  naglowek: Zakres środków językowych
+  plik: cke/zakres.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 10
+  naglowek: Poprawność środków językowych
+  plik: cke/poprawnosc.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 11
+  naglowek: Oznaczanie błędów w wypowiedzi pisemnej
+  plik: cke/oznaczanie-bledow.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 11
+  naglowek: Uwagi dotyczące zasad liczenia słów w wypowiedziach zdających
+  plik: cke/liczenie-slow.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 12
+  naglowek: Uwagi dodatkowe
+  plik: cke/uwagi-dodatkowe.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 13
+  naglowek: Uszczegółowienia do zadania 14.
+  plik: cke/uszczegolowienia.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 13
+  - 14
+  naglowek: Podpunkt 1
+  plik: cke/uszczegolowienie-1.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 14
+  naglowek: Podpunkt 1
+  plik: cke/przyklady-1.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 15
+  naglowek: Podpunkt 2
+  plik: cke/uszczegolowienie-2.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 15
+  naglowek: Podpunkt 2
+  plik: cke/przyklady-2.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 16
+  naglowek: Podpunkt 3
+  plik: cke/uszczegolowienie-3.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 16
+  naglowek: Podpunkt 3
+  plik: cke/przyklady-3.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 17
+  naglowek: Przykładowa oceniona wypowiedź 1.
+  plik: cke/wypowiedz-1.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 18
+  naglowek: Przykładowa oceniona wypowiedź 2.
+  plik: cke/wypowiedz-2.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 19
+  naglowek: Przykładowa oceniona wypowiedź 3.
+  plik: cke/wypowiedz-3.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf: []
+  naglowek: Odpowiedź CKE
+  status: nie_wystepuje

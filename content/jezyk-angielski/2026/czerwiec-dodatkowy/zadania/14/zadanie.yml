@@ -1,0 +1,158 @@
+id: jezyk-angielski/2026/czerwiec-dodatkowy/14
+numer: '14'
+typ: wypracowanie
+punkty: 10
+tytul: Zadanie 14
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Czystopis
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/czystopis.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Wypowiedź pisemna
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/wypowiedz-pisemna.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania określone w podstawie programowej
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Treść
+  strony_pdf:
+  - 15
+  - 16
+  status: zweryfikowano
+  plik: cke/tresc.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Spójność i logika wypowiedzi
+  strony_pdf:
+  - 16
+  - 17
+  status: zweryfikowano
+  plik: cke/spojnosc.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zakres środków językowych
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/zakres.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Poprawność środków językowych
+  strony_pdf:
+  - 18
+  status: zweryfikowano
+  plik: cke/poprawnosc.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Uwagi dodatkowe
+  strony_pdf:
+  - 18
+  - 19
+  status: zweryfikowano
+  plik: cke/uwagi-dodatkowe.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Oznaczanie błędów w wypowiedzi pisemnej
+  strony_pdf:
+  - 19
+  status: zweryfikowano
+  plik: cke/oznaczanie-bledow.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Uwagi dotyczące zasad liczenia wyrazów w wypowiedziach uczniów
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/liczenie-wyrazow.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Uszczegółowienia do zadania 14.
+  strony_pdf:
+  - 21
+  status: zweryfikowano
+  plik: cke/uszczegolowienia.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Podpunkt 1
+  strony_pdf:
+  - 21
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-1.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Podpunkt 1
+  strony_pdf:
+  - 21
+  status: zweryfikowano
+  plik: cke/przyklady-1.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Podpunkt 2
+  strony_pdf:
+  - 22
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-2.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Podpunkt 2
+  strony_pdf:
+  - 22
+  status: zweryfikowano
+  plik: cke/przyklady-2.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Podpunkt 3
+  strony_pdf:
+  - 23
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-3.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Podpunkt 3
+  strony_pdf:
+  - 23
+  status: zweryfikowano
+  plik: cke/przyklady-3.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.

@@ -1,0 +1,55 @@
+id: jezyk-angielski/2025/maj-glowny/14
+numer: '14'
+typ: wypracowanie
+punkty: 10
+tytul: Zadanie 14
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 16
+  - 17
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf:
+  - 15
+  - 16
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 16
+  - 17
+  - 18
+  - 19
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf:
+  - 22
+  - 23
+  - 24
+  - 25
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi CKE
+  strony_pdf:
+  - 20
+  - 21
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.

@@ -1,0 +1,46 @@
+numer: '6'
+typ: otwarte
+punkty: 3
+tytul: Zadanie 6
+id: jezyk-angielski/2017/grudzien-probny/06
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 5
+  naglowek: Polecenie
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 4
+  naglowek: Wymagania podstawy programowej
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 4
+  naglowek: Zasady oceniania
+  plik: cke/rozwiazania.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 4
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  plik: cke/przyklady-niepoprawne.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 2
+  naglowek: Zasady oceniania
+  plik: cke/zasady-wspolne.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.

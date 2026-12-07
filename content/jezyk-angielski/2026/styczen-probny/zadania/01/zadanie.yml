@@ -1,0 +1,48 @@
+id: jezyk-angielski/2026/styczen-probny/01
+numer: '1'
+typ: zamkniete
+punkty: 5
+tytul: Zadanie 1
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 3
+  - 4
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  naglowek: Wymagania i poprawne odpowiedzi
+  strony_pdf:
+  - 4
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zapis-nagrania
+  dokument: transkrypcja
+  naglowek: Transkrypcja nagrania CKE
+  strony_pdf:
+  - 1
+  status: zweryfikowano
+  plik: cke/zapis-nagrania.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 2
+  status: zweryfikowano
+  plik: cke/zasady-wspolne.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje

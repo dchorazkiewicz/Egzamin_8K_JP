@@ -1,0 +1,62 @@
+id: jezyk-angielski/2026/czerwiec-dodatkowy/10
+numer: '10'
+typ: otwarte
+punkty: 3
+tytul: Zadanie 10
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 12
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Dialog
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/dialog.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania określone w podstawie programowej
+  strony_pdf:
+  - 10
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uszczegółowienia
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź oczekiwana
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi akceptowanych
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/przyklady-akceptowane.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/przyklady-niepoprawne.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
