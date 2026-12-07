@@ -4,6 +4,8 @@ Repozytorium zawiera zestawy PDF egzaminu ósmoklasisty z języka polskiego, mat
 
 **Strona:** https://dchorazkiewicz.github.io/Egzamin_8K_JP/
 
+[Lektury PDF i EPUB oraz katalog źródeł do opracowań](lektury/README.md)
+
 ## Nad czym pracujemy?
 
 PDF-y są dokumentami źródłowymi, a **strona HTML jest właściwym środowiskiem do nauki**: teksty i polecenia tam, gdzie można je zamieścić, warianty odpowiedzi, poprawne rozwiązania z klucza CKE, wyjaśnienia krok po kroku oraz pułapki. Nie chodzi o automatyczny eksport PDF → Markdown.

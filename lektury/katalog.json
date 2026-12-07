@@ -1,0 +1,2057 @@
+{
+  "sprawdzono": "2026-12-07",
+  "zrodla_doboru": {
+    "arkusze": "Arkusze, klucze i wykazy CKE z języka polskiego zgromadzone w repozytorium",
+    "informator_cke": "https://bip.cke.gov.pl/attachments/download/9925",
+    "podstawa_programowa": "https://api.sejm.gov.pl/eli/acts/DU/2024/996/text.html",
+    "wolne_lektury": "https://wolnelektury.pl/info/lektury-szkolne/",
+    "zasady_wykorzystania_wolnych_lektur": "https://wolnelektury.pl/info/zasady-wykorzystania/"
+  },
+  "publikacje": [
+    {
+      "id": "balladyna",
+      "dzial": "arkusz",
+      "tytul": "Balladyna",
+      "autor": "Juliusz Słowacki",
+      "przeklad": "",
+      "podstawa_doboru": "2023 główny; 2022 dodatkowy",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/balladyna/",
+      "prawa": "Domena publiczna - Juliusz Słowacki zm. 1849",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/balladyna.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/balladyna.pdf",
+          "sha256": "0fc3dd64e438c490dc0affbf67fe95164f78597760fdb1987b8569ca875f0b74",
+          "bajty": 886211
+        },
+        "epub": {
+          "plik": "epub/balladyna.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/balladyna.epub",
+          "sha256": "c5b0cffc5ae4fbc8635055943949a727186bbe67670a12942357b5185069708f",
+          "bajty": 423959
+        }
+      }
+    },
+    {
+      "id": "jowisz-i-owce",
+      "dzial": "arkusz",
+      "tytul": "Jowisz i owce",
+      "autor": "Ignacy Krasicki",
+      "przeklad": "",
+      "podstawa_doboru": "2024 grudzień próbny, zadanie 14",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/jowisz-i-owce/",
+      "prawa": "Domena publiczna - Ignacy Krasicki zm. 1801",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/jowisz-i-owce.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/jowisz-i-owce.pdf",
+          "sha256": "29b12661082fecaaf2f21463af928f2a4ee5f7c2fbe40afb458f23f3900b2fe6",
+          "bajty": 203750
+        },
+        "epub": {
+          "plik": "epub/jowisz-i-owce.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/jowisz-i-owce.epub",
+          "sha256": "96b2909bc24068e826217b7db4869974e96c9b4d8aed8cd923f0dc2f617146d7",
+          "bajty": 141618
+        }
+      }
+    },
+    {
+      "id": "saint-exupery-maly-ksiaze",
+      "dzial": "arkusz",
+      "tytul": "Mały Książę",
+      "autor": "Antoine de Saint Exupéry",
+      "przeklad": "Agata Kozak",
+      "podstawa_doboru": "2019 główny; 2020 dodatkowy",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/saint-exupery-maly-ksiaze/",
+      "prawa": "Licencja Wolnej Sztuki 1.3",
+      "adres_licencji": "http://artlibre.org/licence/lal/pl/",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/saint-exupery-maly-ksiaze.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/saint-exupery-maly-ksiaze.pdf",
+          "sha256": "91e79ee71e617ce8e1abd8da670bc976bdcd727e3f4535ea52d910427a4a58ac",
+          "bajty": 3146232
+        },
+        "epub": {
+          "plik": "epub/saint-exupery-maly-ksiaze.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/saint-exupery-maly-ksiaze.epub",
+          "sha256": "9196eda3fbdab294dd2ace647d0ee0fdf25c98c8d01d438fd7fbb2393e44c4a9",
+          "bajty": 883552
+        }
+      }
+    },
+    {
+      "id": "pan-tadeusz",
+      "dzial": "arkusz",
+      "tytul": "Pan Tadeusz, czyli ostatni zajazd na Litwie",
+      "autor": "Adam Mickiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "2021 główny; także inne arkusze",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/pan-tadeusz/",
+      "prawa": "Domena publiczna - Adam Mickiewicz zm. 1855",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/pan-tadeusz.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/pan-tadeusz.pdf",
+          "sha256": "f046301c6c5e2a8d9102f5d24c78c7770f94700561a7eb8f9294756792f76d2c",
+          "bajty": 1194144
+        },
+        "epub": {
+          "plik": "epub/pan-tadeusz.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/pan-tadeusz.epub",
+          "sha256": "089eb722ba953a89d4ce1f545773e6c27b014c835be624e57ca71ef494900421",
+          "bajty": 610909
+        }
+      }
+    },
+    {
+      "id": "quo-vadis",
+      "dzial": "arkusz",
+      "tytul": "Quo vadis",
+      "autor": "Henryk Sienkiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "2020 główny; 2024 dodatkowy; 2018 próbny",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/quo-vadis/",
+      "prawa": "Domena publiczna - H. Sienkiewicz zm. 1916",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/quo-vadis.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/quo-vadis.pdf",
+          "sha256": "871f581356208b635966e12b9fb75019cff4ba783004e3d1cb942565dc9932fe",
+          "bajty": 1915286
+        },
+        "epub": {
+          "plik": "epub/quo-vadis.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/quo-vadis.epub",
+          "sha256": "a7a92a0b052083e073b3dceee951cd93db63ea0ca92ca63f96bf24e5fd3e1bb8",
+          "bajty": 857388
+        }
+      }
+    },
+    {
+      "id": "reduta-ordona",
+      "dzial": "arkusz",
+      "tytul": "Reduta Ordona",
+      "autor": "Adam Mickiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "2023 główny, zadanie 7; 2024 główny, zadanie 7",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/reduta-ordona/",
+      "prawa": "Domena publiczna - Adam Mickiewicz zm. 1855",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/reduta-ordona.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/reduta-ordona.pdf",
+          "sha256": "58311dd893c26b6622fa2b848ff0b63bdb421246d916ffcced96b55aae93b19a",
+          "bajty": 532189
+        },
+        "epub": {
+          "plik": "epub/reduta-ordona.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/reduta-ordona.epub",
+          "sha256": "d0ad798caa85c9cbb6bcb8f528b7ad26fbbb0699ea78d57f79aeed10bed01aad",
+          "bajty": 279308
+        }
+      }
+    },
+    {
+      "id": "smierc-pulkownika",
+      "dzial": "arkusz",
+      "tytul": "Śmierć Pułkownika",
+      "autor": "Adam Mickiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "2023 główny, zadanie 7",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/smierc-pulkownika/",
+      "prawa": "Domena publiczna - Adam Mickiewicz zm. 1855",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/smierc-pulkownika.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/smierc-pulkownika.pdf",
+          "sha256": "94bb45c18d4dc557735aaab023180bf0209e418f0b583ecfb10d072b803ead9c",
+          "bajty": 369703
+        },
+        "epub": {
+          "plik": "epub/smierc-pulkownika.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/smierc-pulkownika.epub",
+          "sha256": "acfc077f734350ec6335483bd3d0297721853f49b15287831d1871fed142b545",
+          "bajty": 248976
+        }
+      }
+    },
+    {
+      "id": "syzyfowe-prace",
+      "dzial": "arkusz",
+      "tytul": "Syzyfowe prace",
+      "autor": "Stefan Żeromski",
+      "przeklad": "",
+      "podstawa_doboru": "2019 główny, temat wypracowania; 2018 próbny, przykład CKE",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/syzyfowe-prace/",
+      "prawa": "Domena publiczna - Stefan Żeromski zm. 1925",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/syzyfowe-prace.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/syzyfowe-prace.pdf",
+          "sha256": "04f19a38994b69d070640617d3c3f611d4bee34e317e8e6aea24759e5329cac8",
+          "bajty": 1093370
+        },
+        "epub": {
+          "plik": "epub/syzyfowe-prace.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/syzyfowe-prace.epub",
+          "sha256": "b0531974a26fc1e42ba61c7284199fc07ea29c621549f4c03eb458d1d76f89a6",
+          "bajty": 535298
+        }
+      }
+    },
+    {
+      "id": "makuszynski-szatan-z-siodmej-klasy",
+      "dzial": "arkusz",
+      "tytul": "Szatan z siódmej klasy",
+      "autor": "Kornel Makuszyński",
+      "przeklad": "",
+      "podstawa_doboru": "2026 styczeń próbny",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/makuszynski-szatan-z-siodmej-klasy/",
+      "prawa": "Domena publiczna - Kornel Makuszyński zm. 1953",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/makuszynski-szatan-z-siodmej-klasy.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/makuszynski-szatan-z-siodmej-klasy.pdf",
+          "sha256": "2cc2a468d2fbccef64e7bd6e0d3efb41602bdf1db52aaa63357535d749fadb29",
+          "bajty": 1220499
+        },
+        "epub": {
+          "plik": "epub/makuszynski-szatan-z-siodmej-klasy.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/makuszynski-szatan-z-siodmej-klasy.epub",
+          "sha256": "b95587c07aa50dbd4c908b4f1e04d2d966115e730194fc90a1455ee036b9b200",
+          "bajty": 556992
+        }
+      }
+    },
+    {
+      "id": "tajemniczy-ogrod",
+      "dzial": "arkusz",
+      "tytul": "Tajemniczy ogród",
+      "autor": "Frances Hodgson Burnett",
+      "przeklad": "Jadwiga Włodarkiewiczowa",
+      "podstawa_doboru": "2025 dodatkowy",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/tajemniczy-ogrod/",
+      "prawa": "Domena publiczna - Jadwiga Włodarkiewiczowa zm. 1943",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/tajemniczy-ogrod.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/tajemniczy-ogrod.pdf",
+          "sha256": "56537fcdc7c4bf109af9d7db31805760406f3122f3b1dad38c5c7e9cd6be6bf1",
+          "bajty": 956102
+        },
+        "epub": {
+          "plik": "epub/tajemniczy-ogrod.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/tajemniczy-ogrod.epub",
+          "sha256": "32c10a5983459a98a1e78edd32239ac7b440ccf6354564c49928ea0d48531dcc",
+          "bajty": 472131
+        }
+      }
+    },
+    {
+      "id": "treny-tren-viii",
+      "dzial": "arkusz",
+      "tytul": "Tren VIII. (Wielkieś mi uczyniła pustki w domu moim...)",
+      "autor": "Jan Kochanowski",
+      "przeklad": "",
+      "podstawa_doboru": "2021 główny, zadanie 7.1; również w pełnym tomie Treny",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/treny-tren-viii/",
+      "prawa": "Domena publiczna - Jan Kochanowski zm. 1584",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/treny-tren-viii.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/treny-tren-viii.pdf",
+          "sha256": "4d3030cc58fc1c9ead0236636b79a826bd64bd5271f982bf86d9d1d5f074d833",
+          "bajty": 587897
+        },
+        "epub": {
+          "plik": "epub/treny-tren-viii.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/treny-tren-viii.epub",
+          "sha256": "983cf09cc06902235498f1264f64d5bd46b3a11bf660cb03afd363c5415f7ec5",
+          "bajty": 326453
+        }
+      }
+    },
+    {
+      "id": "treny",
+      "dzial": "arkusz",
+      "tytul": "Treny",
+      "autor": "Jan Kochanowski",
+      "przeklad": "",
+      "podstawa_doboru": "Cały cykl, w tym Tren VIII z zadania 7.1 arkusza głównego 2021 oraz treny I, V i VII z wykazów",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/treny/",
+      "prawa": "Domena publiczna - Jan Kochanowski zm. 1584",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/treny.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/treny.pdf",
+          "sha256": "7254b04b204005b1cbaf612486fb8d6449e0b02ee7e67e26dddbe2114a6ad023",
+          "bajty": 741997
+        },
+        "epub": {
+          "plik": "epub/treny.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/treny.epub",
+          "sha256": "6e176c451c58b668a7735da3aac7a6f64971b82c45e763d5797198cb703bc8dd",
+          "bajty": 364423
+        }
+      }
+    },
+    {
+      "id": "w-pustyni-i-w-puszczy",
+      "dzial": "arkusz",
+      "tytul": "W pustyni i w puszczy",
+      "autor": "Henryk Sienkiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "2026 dodatkowy; także przykładowe odpowiedzi w 2020",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/w-pustyni-i-w-puszczy/",
+      "prawa": "Domena publiczna - H. Sienkiewicz zm. 1916",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/w-pustyni-i-w-puszczy.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/w-pustyni-i-w-puszczy.pdf",
+          "sha256": "cd5311d7c4a6a4d45c53433cd1997a3ad8cf949173f6781cd6f4c154fd346fb0",
+          "bajty": 1201143
+        },
+        "epub": {
+          "plik": "epub/w-pustyni-i-w-puszczy.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/w-pustyni-i-w-puszczy.epub",
+          "sha256": "c2a4f3f94fd3ab55cbe74521f6cb7eff0c00608d669f77eb4c756a22f3a3539c",
+          "bajty": 577178
+        }
+      }
+    },
+    {
+      "id": "zemsta",
+      "dzial": "arkusz",
+      "tytul": "Zemsta",
+      "autor": "Aleksander Fredro",
+      "przeklad": "",
+      "podstawa_doboru": "2022 główny; 2023 dodatkowy",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/zemsta/",
+      "prawa": "Domena publiczna - Aleksander Fredro zm. 1876",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/zemsta.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/zemsta.pdf",
+          "sha256": "af373fab3a028b2a3915be6108b02a095ba21c9a314903fc2e3561b5885242ea",
+          "bajty": 496143
+        },
+        "epub": {
+          "plik": "epub/zemsta.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/zemsta.epub",
+          "sha256": "0973fdd5189e1ca5e7be2b4dd7491787e0d46f250118c1ad58b9ff7229aed38c",
+          "bajty": 256945
+        }
+      }
+    },
+    {
+      "id": "satyry-czesc-pierwsza-zona-modna",
+      "dzial": "arkusz",
+      "tytul": "Żona modna",
+      "autor": "Ignacy Krasicki",
+      "przeklad": "",
+      "podstawa_doboru": "2020 główny, zadanie 7",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/satyry-czesc-pierwsza-zona-modna/",
+      "prawa": "Domena publiczna - Ignacy Krasicki zm. 1801",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/satyry-czesc-pierwsza-zona-modna.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/satyry-czesc-pierwsza-zona-modna.pdf",
+          "sha256": "d5e860f33af9cfbee8d166ba9f61e95f6179402949e7efffee171afa152c4211",
+          "bajty": 487882
+        },
+        "epub": {
+          "plik": "epub/satyry-czesc-pierwsza-zona-modna.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/satyry-czesc-pierwsza-zona-modna.epub",
+          "sha256": "05c61b1864ea04d5467103ccc2dcca77800bd4637ecbe310ac7dec36ac757aa3",
+          "bajty": 314695
+        }
+      }
+    },
+    {
+      "id": "dziady-dziady-poema-dziady-czesc-ii",
+      "dzial": "klucz",
+      "tytul": "Dziady, część II",
+      "autor": "Adam Mickiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "2021 główny, zadania 9 i 15",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/dziady-dziady-poema-dziady-czesc-ii/",
+      "prawa": "Domena publiczna - Adam Mickiewicz zm. 1855",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/dziady-dziady-poema-dziady-czesc-ii.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/dziady-dziady-poema-dziady-czesc-ii.pdf",
+          "sha256": "362ddd5ac2ff01a08ea42ba99aede6a6d4523076009cd8c97d0c4a5fdb8e197c",
+          "bajty": 505709
+        },
+        "epub": {
+          "plik": "epub/dziady-dziady-poema-dziady-czesc-ii.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/dziady-dziady-poema-dziady-czesc-ii.epub",
+          "sha256": "e932d26dc69abfffa4b52a6a2a85750a6bf415662d5d6edae8eeb04f072aad96",
+          "bajty": 282229
+        }
+      }
+    },
+    {
+      "id": "janko-muzykant",
+      "dzial": "klucz",
+      "tytul": "Janko Muzykant",
+      "autor": "Henryk Sienkiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "2020 główny, zadanie 12",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/janko-muzykant/",
+      "prawa": "Domena publiczna - Henryk Sienkiewicz zm. 1916",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/janko-muzykant.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/janko-muzykant.pdf",
+          "sha256": "7c667037018b1fe64709cceadcdbe10d71c022764a341368edca71f53280b2a7",
+          "bajty": 441253
+        },
+        "epub": {
+          "plik": "epub/janko-muzykant.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/janko-muzykant.epub",
+          "sha256": "e198216b0efbda5ef4810d5b856f2ea5854f0b14655a04c6c4d2021e51567ce9",
+          "bajty": 259981
+        }
+      }
+    },
+    {
+      "id": "krzyzacy",
+      "dzial": "klucz",
+      "tytul": "Krzyżacy",
+      "autor": "Henryk Sienkiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "2020 główny, zadanie 12; PDF i EPUB obejmują oba tomy",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/krzyzacy/",
+      "prawa": "Domena publiczna - Henryk Sienkiewicz zm. 1916",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/krzyzacy.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/krzyzacy.pdf",
+          "sha256": "a4c0cda007d771a8cd78e6c9254e22e0ac78c0824574a76e57a156c773ab071d",
+          "bajty": 2812684
+        },
+        "epub": {
+          "plik": "epub/krzyzacy.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/krzyzacy.epub",
+          "sha256": "94a0f3eb7f9b5a183357c5e21a8742855467227d595a468475835fbc1ed99e3b",
+          "bajty": 1178817
+        }
+      }
+    },
+    {
+      "id": "latarnik",
+      "dzial": "klucz",
+      "tytul": "Latarnik",
+      "autor": "Henryk Sienkiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "2020 główny, zadanie 12; 2025 dodatkowy, zadanie 7",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/latarnik/",
+      "prawa": "Domena publiczna - Henryk Sienkiewicz zm. 1916",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/latarnik.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/latarnik.pdf",
+          "sha256": "be1ff7f6728772a0f09d3cf31877487efb7c2b02cb07c196b60bbca1d2a41ad8",
+          "bajty": 425336
+        },
+        "epub": {
+          "plik": "epub/latarnik.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/latarnik.epub",
+          "sha256": "c884c13ff9b1f276355dba5660c1324d5732e583f44a0cbbbe10fa74aae49d7c",
+          "bajty": 242038
+        }
+      }
+    },
+    {
+      "id": "dickens-opowiesc-wigilijna",
+      "dzial": "klucz",
+      "tytul": "Opowieść wigilijna",
+      "autor": "Charles Dickens",
+      "przeklad": "nieznany",
+      "podstawa_doboru": "2018 próbny i inne klucze",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/dickens-opowiesc-wigilijna/",
+      "prawa": "Domena publiczna",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/dickens-opowiesc-wigilijna.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/dickens-opowiesc-wigilijna.pdf",
+          "sha256": "3307a36373162440d2d9d6a0dbe87ef346e803c3752db37894ee05d5fdca7a72",
+          "bajty": 758737
+        },
+        "epub": {
+          "plik": "epub/dickens-opowiesc-wigilijna.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/dickens-opowiesc-wigilijna.epub",
+          "sha256": "b97a7809a98550468bde17d982de2d8b1ea58e22d5ecf6e34499e759c6cbb8d0",
+          "bajty": 403607
+        }
+      }
+    },
+    {
+      "id": "potop",
+      "dzial": "klucz",
+      "tytul": "Potop",
+      "autor": "Henryk Sienkiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "2020 główny, zadanie 12; PDF i EPUB obejmują trzy tomy",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/potop/",
+      "prawa": "Domena publiczna - Henryk Sienkiewicz zm. 1916",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/potop.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/potop.pdf",
+          "sha256": "0369bfba62f96a19f54f9026cd9a3b350beeb88483144453a646afa8fc7ae7cd",
+          "bajty": 4489255
+        },
+        "epub": {
+          "plik": "epub/potop.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/potop.epub",
+          "sha256": "d90a9da9233e8ee3fe714221dc7d891bee3d8a6c32e42f3372df4981092c1495",
+          "bajty": 1691197
+        }
+      }
+    },
+    {
+      "id": "ballady-i-romanse-switezianka",
+      "dzial": "klucz",
+      "tytul": "Świtezianka",
+      "autor": "Adam Mickiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "2017 próbny, zadanie 7; 2024 próbny, zadanie 10",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/ballady-i-romanse-switezianka/",
+      "prawa": "Domena publiczna - Adam Mickiewicz zm. 1855",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/ballady-i-romanse-switezianka.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/ballady-i-romanse-switezianka.pdf",
+          "sha256": "50927f9173a4ff9d0e1057c782d9b73812292519e544cbf36135d2535f0e6c4f",
+          "bajty": 407396
+        },
+        "epub": {
+          "plik": "epub/ballady-i-romanse-switezianka.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/ballady-i-romanse-switezianka.epub",
+          "sha256": "c0eb0007f9617f77802a5a9c27deb84b71b25d0d8546fb89c19d28beac8f2e57",
+          "bajty": 245517
+        }
+      }
+    },
+    {
+      "id": "baczynski-1942-1943-1944",
+      "dzial": "zakres",
+      "tytul": "1942, 1943, 1944",
+      "autor": "Krzysztof Kamil Baczyński",
+      "przeklad": "",
+      "podstawa_doboru": "Wiersze autora wskazanego w podstawie programowej",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/baczynski-1942-1943-1944/",
+      "prawa": "Domena publiczna - Krzysztof Kamil Baczyński zm. 1944",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/baczynski-1942-1943-1944.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/baczynski-1942-1943-1944.pdf",
+          "sha256": "7d8202ef32c5c11c6f0b5a7fb811d6a4ce0825ee265b22554e5ee5a05c1b70c9",
+          "bajty": 504704
+        },
+        "epub": {
+          "plik": "epub/baczynski-1942-1943-1944.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/baczynski-1942-1943-1944.epub",
+          "sha256": "5a9bf42b66c0e1ec09e0fd16ca868ce6216a74abfe9829840b0ee37f3e4a23c4",
+          "bajty": 321659
+        }
+      }
+    },
+    {
+      "id": "puszkin-bajka-o-rybaku-i-rybce",
+      "dzial": "zakres",
+      "tytul": "Bajka o rybaku i rybce",
+      "autor": "Aleksander Puszkin",
+      "przeklad": "Renata Lis",
+      "podstawa_doboru": "Wykazy CKE, lektury dopuszczone do odwołań",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/puszkin-bajka-o-rybaku-i-rybce/",
+      "prawa": "Licencja Wolnej Sztuki 1.3",
+      "adres_licencji": "http://artlibre.org/licence/lal/pl/",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/puszkin-bajka-o-rybaku-i-rybce.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/puszkin-bajka-o-rybaku-i-rybce.pdf",
+          "sha256": "82e74fad111146eaf2a6ee0ff322600a3b022c77cbe9420454dd583b6fa80ef5",
+          "bajty": 668418
+        },
+        "epub": {
+          "plik": "epub/puszkin-bajka-o-rybaku-i-rybce.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/puszkin-bajka-o-rybaku-i-rybce.epub",
+          "sha256": "9b5914703677c8635f30fbe4d9e0e08553e4de9c7ecf8766b4d22f29b75c7f59",
+          "bajty": 400516
+        }
+      }
+    },
+    {
+      "id": "bajki-i-przypowiesci",
+      "dzial": "zakres",
+      "tytul": "Bajki i przypowieści",
+      "autor": "Ignacy Krasicki",
+      "przeklad": "",
+      "podstawa_doboru": "Wybrane bajki Krasickiego; zbiór",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/bajki-i-przypowiesci/",
+      "prawa": "Domena publiczna - Ignacy Krasicki zm. 1801",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/bajki-i-przypowiesci.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/bajki-i-przypowiesci.pdf",
+          "sha256": "4a7ee6ce8f3f2167dca4d1ee5801058f507110da62e6aaefe6b2f64aa5111a39",
+          "bajty": 607631
+        },
+        "epub": {
+          "plik": "epub/bajki-i-przypowiesci.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/bajki-i-przypowiesci.epub",
+          "sha256": "b51d722013e454a163e8240718b27d2ab1e80ab14539b73a97a28dd7cf78965e",
+          "bajty": 390191
+        }
+      }
+    },
+    {
+      "id": "bajki-nowe",
+      "dzial": "zakres",
+      "tytul": "Bajki nowe",
+      "autor": "Ignacy Krasicki",
+      "przeklad": "",
+      "podstawa_doboru": "Wybrane bajki Krasickiego; zbiór",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/bajki-nowe/",
+      "prawa": "Domena publiczna - Ignacy Krasicki zm. 1801",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/bajki-nowe.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/bajki-nowe.pdf",
+          "sha256": "da13f1f387b750c319c97bc92599b6fb93f5133de07df7ea18a41307874a5257",
+          "bajty": 470365
+        },
+        "epub": {
+          "plik": "epub/bajki-nowe.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/bajki-nowe.epub",
+          "sha256": "2620ab6c23823180fe76e8bf3430ae3ce3f74c017ab2bc1b599927e30856ce31",
+          "bajty": 313904
+        }
+      }
+    },
+    {
+      "id": "andersen-basnie",
+      "dzial": "zakres",
+      "tytul": "Baśnie",
+      "autor": "Hans Christian Andersen",
+      "przeklad": "Cecylia Niewiadomska",
+      "podstawa_doboru": "Wybór baśni europejskich",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/andersen-basnie/",
+      "prawa": "Domena publiczna - tłumacz Cecylia Niewiadomska zm. 1925",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/andersen-basnie.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/andersen-basnie.pdf",
+          "sha256": "440aa8028850dcb61a75dd0bc1d331dbf57efe68a0b66ef95086f2ac88e925e9",
+          "bajty": 1179966
+        },
+        "epub": {
+          "plik": "epub/andersen-basnie.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/andersen-basnie.epub",
+          "sha256": "0fe98f6112a6b007ea078c0dd53c76c9705fe0bb7082eda0bb240a0510c16455",
+          "bajty": 581506
+        }
+      }
+    },
+    {
+      "id": "legendy-warszawskie-bazyliszek",
+      "dzial": "zakres",
+      "tytul": "Bazyliszek",
+      "autor": "Artur Oppman",
+      "przeklad": "",
+      "podstawa_doboru": "Wybór legend polskich",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/legendy-warszawskie-bazyliszek/",
+      "prawa": "Domena publiczna - Artur Oppman zm. 1931",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/legendy-warszawskie-bazyliszek.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/legendy-warszawskie-bazyliszek.pdf",
+          "sha256": "9179a0d74b4221ef45d2d770e06712b39480b97d7d70097be5705f78226b4a06",
+          "bajty": 516668
+        },
+        "epub": {
+          "plik": "epub/legendy-warszawskie-bazyliszek.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/legendy-warszawskie-bazyliszek.epub",
+          "sha256": "1d438655ea3002909d81bd3f769fd55a986a4c451151728b8b60ca43cb7ec4e6",
+          "bajty": 302616
+        }
+      }
+    },
+    {
+      "id": "czerwony-kapturek",
+      "dzial": "zakres",
+      "tytul": "Czerwony Kapturek",
+      "autor": "Jacob i Wilhelm Grimm",
+      "przeklad": "Marceli Tarnowski",
+      "podstawa_doboru": "Wybór baśni europejskich",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/czerwony-kapturek/",
+      "prawa": "Domena publiczna - Marceli Tarnowski zm. 1945",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/czerwony-kapturek.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/czerwony-kapturek.pdf",
+          "sha256": "3c3aaf0ce2defd0149ee83f98c82224cf2896071ed14392072b151cd9c36b14f",
+          "bajty": 421419
+        },
+        "epub": {
+          "plik": "epub/czerwony-kapturek.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/czerwony-kapturek.epub",
+          "sha256": "c4e21b02e0447962dd54a328081cef25793eeeedfa1955fe3f034c34087631da",
+          "bajty": 256463
+        }
+      }
+    },
+    {
+      "id": "fraszki",
+      "dzial": "zakres",
+      "tytul": "Fraszki",
+      "autor": "Jan Kochanowski",
+      "przeklad": "",
+      "podstawa_doboru": "Wybór fraszek z wykazów CKE; wydanie zbiorcze",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/fraszki/",
+      "prawa": "Domena publiczna - Jan Kochanowski zm. 1584",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/fraszki.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/fraszki.pdf",
+          "sha256": "b3b86f1ccb924ed9d677b3cf3e0076371783c92e8c92c8dd261702d42468ebe1",
+          "bajty": 647722
+        },
+        "epub": {
+          "plik": "epub/fraszki.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/fraszki.epub",
+          "sha256": "5fe1057ff73d81ea6562babb0184436c4df60e96294ebe669b91a507c08f50a8",
+          "bajty": 513108
+        }
+      }
+    },
+    {
+      "id": "genesis-ksiega-rodzaju-bereszit",
+      "dzial": "zakres",
+      "tytul": "Genesis. Księga Rodzaju. Bereszit",
+      "autor": "",
+      "przeklad": "Izaak Cylkow",
+      "podstawa_doboru": "Wolne Lektury, przekład Księgi Rodzaju z opisem stworzenia świata i człowieka",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/genesis-ksiega-rodzaju-bereszit/",
+      "prawa": "Domena publiczna",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/genesis-ksiega-rodzaju-bereszit.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/genesis-ksiega-rodzaju-bereszit.pdf",
+          "sha256": "c251caa6cb90b544b76d5444b08fff30fa9101a9933a93c6bfd11e916a5bff67",
+          "bajty": 1205931
+        },
+        "epub": {
+          "plik": "epub/genesis-ksiega-rodzaju-bereszit.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/genesis-ksiega-rodzaju-bereszit.epub",
+          "sha256": "c050c8e93215ff1558d9968c9e14afe53a74f6d58f614989be31a4653079a187",
+          "bajty": 516048
+        }
+      }
+    },
+    {
+      "id": "jas-i-malgosia",
+      "dzial": "zakres",
+      "tytul": "Jaś i Małgosia",
+      "autor": "Jacob i Wilhelm Grimm",
+      "przeklad": "Marceli Tarnowski",
+      "podstawa_doboru": "Wybór baśni europejskich",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/jas-i-malgosia/",
+      "prawa": "Domena publiczna - Marceli Tarnowski zm. 1945",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/jas-i-malgosia.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/jas-i-malgosia.pdf",
+          "sha256": "9580f08bfdf6b10f96f5343af85cb8e49700a0de2caf5da362b74eb0b6b82c1a",
+          "bajty": 484008
+        },
+        "epub": {
+          "plik": "epub/jas-i-malgosia.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/jas-i-malgosia.epub",
+          "sha256": "3b48fc5b547c1becbdacb5976bc6b3585e10074b4620619bcbab54a345e35959",
+          "bajty": 295542
+        }
+      }
+    },
+    {
+      "id": "katarynka",
+      "dzial": "zakres",
+      "tytul": "Katarynka",
+      "autor": "Bolesław Prus",
+      "przeklad": "",
+      "podstawa_doboru": "Wykazy CKE, lektury dopuszczone do odwołań; także lista uzupełniająca",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/katarynka/",
+      "prawa": "Domena publiczna - Bolesław Prus zm. 1912",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/katarynka.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/katarynka.pdf",
+          "sha256": "3f44385682bc06ee13cc186de7a1823301b2d106006efbd9937354c6f515dcfe",
+          "bajty": 565523
+        },
+        "epub": {
+          "plik": "epub/katarynka.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/katarynka.epub",
+          "sha256": "db2fd2c3da7f0c6548e92c8e619fb6f8341a59f1fd7f98f22438b7b65990f8b1",
+          "bajty": 299634
+        }
+      }
+    },
+    {
+      "id": "katechizm-polskiego-dziecka",
+      "dzial": "zakres",
+      "tytul": "Katechizm polskiego dziecka (zbiór)",
+      "autor": "Władysław Bełza",
+      "przeklad": "",
+      "podstawa_doboru": "Wybór polskiej poezji patriotycznej",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/katechizm-polskiego-dziecka/",
+      "prawa": "Domena publiczna - Władysław Bełza zm. 1913",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/katechizm-polskiego-dziecka.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/katechizm-polskiego-dziecka.pdf",
+          "sha256": "7b0538e6661a46303bde4568138cdae905e483ceda233fb0fa6d2fb799b01c73",
+          "bajty": 461365
+        },
+        "epub": {
+          "plik": "epub/katechizm-polskiego-dziecka.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/katechizm-polskiego-dziecka.epub",
+          "sha256": "51f0e40a9483ec4f86a98478acb025a365b2de82ab6da929935e6814a9188cdf",
+          "bajty": 277918
+        }
+      }
+    },
+    {
+      "id": "klechdy-polskie",
+      "dzial": "zakres",
+      "tytul": "Klechdy polskie",
+      "autor": "Bolesław Leśmian",
+      "przeklad": "",
+      "podstawa_doboru": "Wybór baśni i legend polskich",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/klechdy-polskie/",
+      "prawa": "Domena publiczna - Bolesław Leśmian zm. 1937",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/klechdy-polskie.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/klechdy-polskie.pdf",
+          "sha256": "25b5a0aa4e8db19a8ee73f6697ec6d91785008be6a7f870d202156d3ee437388",
+          "bajty": 824427
+        },
+        "epub": {
+          "plik": "epub/klechdy-polskie.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/klechdy-polskie.epub",
+          "sha256": "04cc423f0fe0d1d8ceffc2f9ae1fd9483a2444741d38d8deae854c78e67497b3",
+          "bajty": 389330
+        }
+      }
+    },
+    {
+      "id": "perrault-kopciuszek",
+      "dzial": "zakres",
+      "tytul": "Kopciuszek",
+      "autor": "Charles Perrault",
+      "przeklad": "Oskar Hedemann",
+      "podstawa_doboru": "Wykazy CKE, lektury dopuszczone do odwołań",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/perrault-kopciuszek/",
+      "prawa": "Licencja Wolnej Sztuki 1.3",
+      "adres_licencji": "http://artlibre.org/licence/lal/pl/",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/perrault-kopciuszek.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/perrault-kopciuszek.pdf",
+          "sha256": "014aaf2f99d0e2f49557a0336e836922e4fd82d4c18c0ed9cf5ca52e2a05f915",
+          "bajty": 648032
+        },
+        "epub": {
+          "plik": "epub/perrault-kopciuszek.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/perrault-kopciuszek.epub",
+          "sha256": "f60b081119cbb9985c76b49772afdb0ecbb9ce8af7dc2567a35db7153a7d379e",
+          "bajty": 339170
+        }
+      }
+    },
+    {
+      "id": "kopciuszek",
+      "dzial": "zakres",
+      "tytul": "Kopciuszek",
+      "autor": "Jacob i Wilhelm Grimm",
+      "przeklad": "Bolesław Londyński",
+      "podstawa_doboru": "Wybór baśni europejskich; wersja braci Grimm",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/kopciuszek/",
+      "prawa": "Domena publiczna - Bolesław Londyński zm. 1928",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/kopciuszek.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/kopciuszek.pdf",
+          "sha256": "06416274b32aa328be8e2608c4d23f35c3b28433438bb6a41317b5f5bf05b7c3",
+          "bajty": 530866
+        },
+        "epub": {
+          "plik": "epub/kopciuszek.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/kopciuszek.epub",
+          "sha256": "7af601fb72fb17339db1e8a408674c18a4f966e1242b1c079927e9bb768663d7",
+          "bajty": 319652
+        }
+      }
+    },
+    {
+      "id": "lesmian-laka-tom",
+      "dzial": "zakres",
+      "tytul": "Łąka (tom)",
+      "autor": "Bolesław Leśmian",
+      "przeklad": "",
+      "podstawa_doboru": "Wiersze autora wskazanego w podstawie programowej",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/lesmian-laka-tom/",
+      "prawa": "Domena publiczna - Bolesław Leśmian zm. 1937",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/lesmian-laka-tom.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/lesmian-laka-tom.pdf",
+          "sha256": "898c49c6beaf7d82121058d195632816af63293ef52cffb7d63be9207679de5d",
+          "bajty": 860044
+        },
+        "epub": {
+          "plik": "epub/lesmian-laka-tom.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/lesmian-laka-tom.epub",
+          "sha256": "75ca43c539e0e110ea67c03fbf6fac4a3130bc6c4001702fee06d3c9c9e8816d",
+          "bajty": 482716
+        }
+      }
+    },
+    {
+      "id": "niewiadomska-legendy-polskie",
+      "dzial": "zakres",
+      "tytul": "Legendy polskie",
+      "autor": "Cecylia Niewiadomska",
+      "przeklad": "",
+      "podstawa_doboru": "Wybór legend polskich, m.in. o Lechu, Piaście, Kraku i Wandzie",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/niewiadomska-legendy-polskie/",
+      "prawa": "Domena publiczna - Cecylia Niewiadomska zm. 1925",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/niewiadomska-legendy-polskie.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/niewiadomska-legendy-polskie.pdf",
+          "sha256": "e15dc74209def91fe6bcbd2a5aa010aa8909fa71d92e5dce11dd41f7effdacbf",
+          "bajty": 439997
+        },
+        "epub": {
+          "plik": "epub/niewiadomska-legendy-polskie.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/niewiadomska-legendy-polskie.epub",
+          "sha256": "d0870bc1d548f64b2d48bf3d50481a9cd6283e591ae93d2502e897ba70596e1c",
+          "bajty": 287671
+        }
+      }
+    },
+    {
+      "id": "tuwim-lokomotywa-i-inne-wiersze-dla-dzieci",
+      "dzial": "zakres",
+      "tytul": "Lokomotywa i inne wiersze dla dzieci",
+      "autor": "Julian Tuwim",
+      "przeklad": "",
+      "podstawa_doboru": "Wiersze autora wskazanego w podstawie programowej",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/tuwim-lokomotywa-i-inne-wiersze-dla-dzieci/",
+      "prawa": "Domena publiczna - Julian Tuwim zm. 1953",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/tuwim-lokomotywa-i-inne-wiersze-dla-dzieci.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/tuwim-lokomotywa-i-inne-wiersze-dla-dzieci.pdf",
+          "sha256": "035fb90a416e0150129406f11078de9622b889480157236eff29529985697d11",
+          "bajty": 612894
+        },
+        "epub": {
+          "plik": "epub/tuwim-lokomotywa-i-inne-wiersze-dla-dzieci.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/tuwim-lokomotywa-i-inne-wiersze-dla-dzieci.epub",
+          "sha256": "aa0aa66f80c103b061d78daf9e0df3e21bc73c520baaacd612d39963cd8c1275",
+          "bajty": 339012
+        }
+      }
+    },
+    {
+      "id": "mazurek-dabrowskiego",
+      "dzial": "zakres",
+      "tytul": "Mazurek Dąbrowskiego",
+      "autor": "Józef Wybicki",
+      "przeklad": "",
+      "podstawa_doboru": "Wykazy CKE, klasy IV–VI",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/mazurek-dabrowskiego/",
+      "prawa": "Domena publiczna - Józef Wybicki zm. 1822",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/mazurek-dabrowskiego.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/mazurek-dabrowskiego.pdf",
+          "sha256": "e61c50db943c95768d115ddb697035c6c79b5343a46de991ee389374ba8b16fb",
+          "bajty": 421724
+        },
+        "epub": {
+          "plik": "epub/mazurek-dabrowskiego.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/mazurek-dabrowskiego.epub",
+          "sha256": "ff2a96842531492e36dcde448e8e99be55c7088af6e3ad5ef4150f0bc052631b",
+          "bajty": 263931
+        }
+      }
+    },
+    {
+      "id": "zipper-opowiadania-z-mitologii-grekow-i-rzymian",
+      "dzial": "zakres",
+      "tytul": "Opowiadania z mitologii Greków i Rzymian",
+      "autor": "Albert Zipper",
+      "przeklad": "",
+      "podstawa_doboru": "Powstanie świata oraz mity o Prometeuszu, Syzyfie, Demeter i Korze, Dedalu i Ikarze, Heraklesie, Tezeuszu i Ariadnie oraz Orfeuszu i Eurydyce",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/zipper-opowiadania-z-mitologii-grekow-i-rzymian/",
+      "prawa": "Domena publiczna - Albert Zipper zm. 1936",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/zipper-opowiadania-z-mitologii-grekow-i-rzymian.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/zipper-opowiadania-z-mitologii-grekow-i-rzymian.pdf",
+          "sha256": "3a148b4d4de04774efeaa4eb467414bc166fb7ace2c2286d7e3dd2243b2838bc",
+          "bajty": 1039423
+        },
+        "epub": {
+          "plik": "epub/zipper-opowiadania-z-mitologii-grekow-i-rzymian.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/zipper-opowiadania-z-mitologii-grekow-i-rzymian.epub",
+          "sha256": "2a782c111e9c57cd540d52a78d8565bef12263e814b062737e8b6025c0e9b2f4",
+          "bajty": 556924
+        }
+      }
+    },
+    {
+      "id": "ballady-i-romanse-pani-twardowska",
+      "dzial": "zakres",
+      "tytul": "Pani Twardowska",
+      "autor": "Adam Mickiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "Wykazy CKE, lektury dopuszczone do odwołań",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/ballady-i-romanse-pani-twardowska/",
+      "prawa": "Domena publiczna - Adam Mickiewicz zm. 1855",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/ballady-i-romanse-pani-twardowska.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/ballady-i-romanse-pani-twardowska.pdf",
+          "sha256": "862c5ff27aba856d4b3b55bc8de0aa6cfead664ce91129cf92968289408af306",
+          "bajty": 362867
+        },
+        "epub": {
+          "plik": "epub/ballady-i-romanse-pani-twardowska.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/ballady-i-romanse-pani-twardowska.epub",
+          "sha256": "023a25967c5f545fc169387b014c66d536042a666e971b7052252e76b89e56dd",
+          "bajty": 221825
+        }
+      }
+    },
+    {
+      "id": "piesni",
+      "dzial": "zakres",
+      "tytul": "Pieśni",
+      "autor": "Jan Kochanowski",
+      "przeklad": "",
+      "podstawa_doboru": "Wybrana pieśń z wykazów CKE; wydanie zbiorcze",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/piesni/",
+      "prawa": "Domena publiczna - Jan Kochanowski zm. 1584",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/piesni.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/piesni.pdf",
+          "sha256": "279b62e29b3f64886b991654b080e84c0cd1aecdf6ecc687ad2f8ae73a2dcb58",
+          "bajty": 632717
+        },
+        "epub": {
+          "plik": "epub/piesni.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/piesni.epub",
+          "sha256": "4b9dd903e56c008e63840845121df08c9ed7d3c669f2edc550676597f67fb333",
+          "bajty": 366145
+        }
+      }
+    },
+    {
+      "id": "ballady-i-romanse-powrot-taty",
+      "dzial": "zakres",
+      "tytul": "Powrót taty",
+      "autor": "Adam Mickiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "Wykazy CKE, lektury dopuszczone do odwołań",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/ballady-i-romanse-powrot-taty/",
+      "prawa": "Domena publiczna - Adam Mickiewicz zm. 1855",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/ballady-i-romanse-powrot-taty.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/ballady-i-romanse-powrot-taty.pdf",
+          "sha256": "0e3deb19c61291f755ac8259e06b94d58d0c6bfcf9b263483dbbf7fd37d28497",
+          "bajty": 364263
+        },
+        "epub": {
+          "plik": "epub/ballady-i-romanse-powrot-taty.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/ballady-i-romanse-powrot-taty.epub",
+          "sha256": "dc670eeff494b8f62a7414940e9cc226df94b9a5a426179f0aaa31a1be69b74e",
+          "bajty": 237117
+        }
+      }
+    },
+    {
+      "id": "rota",
+      "dzial": "zakres",
+      "tytul": "Rota",
+      "autor": "Maria Konopnicka",
+      "przeklad": "",
+      "podstawa_doboru": "Wykazy CKE, klasy IV–VI",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/rota/",
+      "prawa": "Domena publiczna - Maria Konopnicka zm. 1910",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/rota.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/rota.pdf",
+          "sha256": "90f486b2482e72f2472918952c03e1b08d46dc1781e28e996c77a14fccfb58a1",
+          "bajty": 364063
+        },
+        "epub": {
+          "plik": "epub/rota.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/rota.epub",
+          "sha256": "389b62f57e60a13d023358e6aa5ab603d5a620eba0720c5b5f5763fedfaf2127",
+          "bajty": 223965
+        }
+      }
+    },
+    {
+      "id": "sniezka",
+      "dzial": "zakres",
+      "tytul": "Śnieżka",
+      "autor": "Jacob i Wilhelm Grimm",
+      "przeklad": "Marceli Tarnowski",
+      "podstawa_doboru": "Wybór baśni europejskich",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/sniezka/",
+      "prawa": "Domena publiczna - Marceli Tarnowski zm. 1945",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/sniezka.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/sniezka.pdf",
+          "sha256": "72818987590a3d8b53edb08b98a24728c790fbb5253eeaadb9bad987262703ec",
+          "bajty": 567968
+        },
+        "epub": {
+          "plik": "epub/sniezka.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/sniezka.epub",
+          "sha256": "dd4a7113558cbaf44860a75d19149e8c439005c2169ddf4890df4415d29347f2",
+          "bajty": 324454
+        }
+      }
+    },
+    {
+      "id": "sonety-krymskie",
+      "dzial": "zakres",
+      "tytul": "Sonety krymskie",
+      "autor": "Adam Mickiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "Wykazy CKE, wybrany sonet; wydanie zbiorcze",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/sonety-krymskie/",
+      "prawa": "Domena publiczna - Adam Mickiewicz zm. 1855",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/sonety-krymskie.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/sonety-krymskie.pdf",
+          "sha256": "8a7639fa1a37eeb210efc1a0f4c6abfae46665698a531475105db42de1924471",
+          "bajty": 393463
+        },
+        "epub": {
+          "plik": "epub/sonety-krymskie.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/sonety-krymskie.epub",
+          "sha256": "871c10163e70f382fa3cecd0739ab8840ecad622ba45353a1aa5c4b0f6ee089a",
+          "bajty": 242876
+        }
+      }
+    },
+    {
+      "id": "legendy-warszawskie-syrena",
+      "dzial": "zakres",
+      "tytul": "Syrena",
+      "autor": "Artur Oppman",
+      "przeklad": "",
+      "podstawa_doboru": "Wybór legend polskich",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/legendy-warszawskie-syrena/",
+      "prawa": "Domena publiczna - Artur Oppman zm. 1931",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/legendy-warszawskie-syrena.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/legendy-warszawskie-syrena.pdf",
+          "sha256": "66a6da2134a1d27cff309d1d1cac8f937bb0d5a189349dc9326b2191a341cd93",
+          "bajty": 360463
+        },
+        "epub": {
+          "plik": "epub/legendy-warszawskie-syrena.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/legendy-warszawskie-syrena.epub",
+          "sha256": "a4f10495e266aa8017b4036a4ecc8308b7ac76d9d3bedaa56fccfe60e9e6bbdd",
+          "bajty": 234307
+        }
+      }
+    },
+    {
+      "id": "treny-tren-i",
+      "dzial": "zakres",
+      "tytul": "Tren I. (Wszytki płacze, wszytki łzy Heraklitowe)",
+      "autor": "Jan Kochanowski",
+      "przeklad": "",
+      "podstawa_doboru": "Wykazy CKE, lektury dopuszczone do odwołań; również w pełnym tomie Treny",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/treny-tren-i/",
+      "prawa": "Domena publiczna - Jan Kochanowski zm. 1584",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/treny-tren-i.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/treny-tren-i.pdf",
+          "sha256": "031cc1a2e29dd067a94bc50e6d343ab9cb837f5794822d18742f73b5f8dbd081",
+          "bajty": 319289
+        },
+        "epub": {
+          "plik": "epub/treny-tren-i.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/treny-tren-i.epub",
+          "sha256": "3af004464e7101717543c3ecf806e7befc852993592f2703e23ea6586c048f1c",
+          "bajty": 212099
+        }
+      }
+    },
+    {
+      "id": "treny-tren-v",
+      "dzial": "zakres",
+      "tytul": "Tren V. (Jako oliwka mała pod wysokim sadem...)",
+      "autor": "Jan Kochanowski",
+      "przeklad": "",
+      "podstawa_doboru": "Wykazy CKE, lektury dopuszczone do odwołań; również w pełnym tomie Treny",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/treny-tren-v/",
+      "prawa": "Domena publiczna - Jan Kochanowski zm. 1584",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/treny-tren-v.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/treny-tren-v.pdf",
+          "sha256": "9c04eeaefae5f5c890ba95b472f830c6432c0b0be9f1e610fbe3e55109fce80f",
+          "bajty": 241437
+        },
+        "epub": {
+          "plik": "epub/treny-tren-v.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/treny-tren-v.epub",
+          "sha256": "29ab6f8fbc9c16675097a3185e9ef80113f1c76aef1fc015d43679757996c673",
+          "bajty": 182203
+        }
+      }
+    },
+    {
+      "id": "treny-tren-vii",
+      "dzial": "zakres",
+      "tytul": "Tren VII. (Nieszczęsne ochędóstwo, żałosne ubiory...)",
+      "autor": "Jan Kochanowski",
+      "przeklad": "",
+      "podstawa_doboru": "Wykazy CKE, klasy VII i VIII; również w pełnym tomie Treny",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/treny-tren-vii/",
+      "prawa": "Domena publiczna - Jan Kochanowski zm. 1584",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/treny-tren-vii.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/treny-tren-vii.pdf",
+          "sha256": "4d3c80c8d864de5ebb4ab165bb2f3de021a751c6d7fe4806c5888e82a4c73528",
+          "bajty": 397462
+        },
+        "epub": {
+          "plik": "epub/treny-tren-vii.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/treny-tren-vii.epub",
+          "sha256": "07c2a63d297e916c555fb03d36bd241be81837fac55fb155c0d2324bcb43d3bb",
+          "bajty": 260643
+        }
+      }
+    },
+    {
+      "id": "uwspolczesniona-biblia-gdanska",
+      "dzial": "zakres",
+      "tytul": "Uwspółcześniona Biblia Gdańska",
+      "autor": "Fundacja Wrota Nadziei (przekład, © 2018)",
+      "przeklad": "",
+      "podstawa_doboru": "Rdz 1–3; Mt 13,1–23 (siewca), Mt 25,1–30 (panny i talenty), Łk 10,25–37 (miłosierny Samarytanin)",
+      "serwis": "eBible.org",
+      "strona": "https://ebible.org/find/details.php?id=polubg",
+      "prawa": "CC BY-ND 4.0",
+      "adres_licencji": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/uwspolczesniona-biblia-gdanska.pdf",
+          "url": "https://ebible.org/pdf/polubg/polubg_a4.pdf",
+          "sha256": "e9ac3b675b3a689b10a6d120d3df3883ec011dd45298b27e1df7df2124d1ac37",
+          "bajty": 9432049
+        },
+        "epub": {
+          "plik": "epub/uwspolczesniona-biblia-gdanska.epub",
+          "url": "https://ebible.org/epub/polubg.epub",
+          "sha256": "3119c1277ca64cb166eafca3631d2f22bec5c6eda11f362cc73eb852a6450e6e",
+          "bajty": 2313721
+        }
+      }
+    },
+    {
+      "id": "w-pamietniku-zofii-bobrowny",
+      "dzial": "zakres",
+      "tytul": "W pamiętniku Zofii Bobrówny",
+      "autor": "Juliusz Słowacki",
+      "przeklad": "",
+      "podstawa_doboru": "Wykazy CKE, lektury dopuszczone do odwołań",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/w-pamietniku-zofii-bobrowny/",
+      "prawa": "Domena publiczna - Juliusz Słowacki zm. 1849",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/w-pamietniku-zofii-bobrowny.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/w-pamietniku-zofii-bobrowny.pdf",
+          "sha256": "746ea381da42ac62e36c25731b785267db079783988fb127089bf65a2e4a75e6",
+          "bajty": 580135
+        },
+        "epub": {
+          "plik": "epub/w-pamietniku-zofii-bobrowny.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/w-pamietniku-zofii-bobrowny.epub",
+          "sha256": "6280e87d646c9d7fa42aeb465b57a066a2ca81e583b9ed5eeb52764131cc5c89",
+          "bajty": 307882
+        }
+      }
+    },
+    {
+      "id": "galczynski-zaczarowana-dorozka",
+      "dzial": "zakres",
+      "tytul": "Zaczarowana dorożka",
+      "autor": "Konstanty Ildefons Gałczyński",
+      "przeklad": "",
+      "podstawa_doboru": "Wiersz autora wskazanego w podstawie programowej",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/galczynski-zaczarowana-dorozka/",
+      "prawa": "Domena publiczna - Konstanty Ildefons Gałczyński zm. 1953",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/galczynski-zaczarowana-dorozka.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/galczynski-zaczarowana-dorozka.pdf",
+          "sha256": "e86701e313e532388778247fc86991864d470c24a97bbcae6831a7715742b188",
+          "bajty": 514145
+        },
+        "epub": {
+          "plik": "epub/galczynski-zaczarowana-dorozka.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/galczynski-zaczarowana-dorozka.epub",
+          "sha256": "f0f1ad1527e89b56e1db188e8d3e8f06e02e79d6e245e9cef789e3231ede66ac",
+          "bajty": 333673
+        }
+      }
+    },
+    {
+      "id": "legendy-warszawskie-zlota-kaczka",
+      "dzial": "zakres",
+      "tytul": "Złota kaczka",
+      "autor": "Artur Oppman",
+      "przeklad": "",
+      "podstawa_doboru": "Wybór legend polskich",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/legendy-warszawskie-zlota-kaczka/",
+      "prawa": "Domena publiczna - Artur Oppman zm. 1931",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/legendy-warszawskie-zlota-kaczka.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/legendy-warszawskie-zlota-kaczka.pdf",
+          "sha256": "0150915f4af49b20e2db4094df019e3dcecaca8cd5e00589a5b246af59c710f2",
+          "bajty": 354559
+        },
+        "epub": {
+          "plik": "epub/legendy-warszawskie-zlota-kaczka.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/legendy-warszawskie-zlota-kaczka.epub",
+          "sha256": "25eab4404baa789fa0eed0fe65ec92850345f350273c835cba2fb283bea69b70",
+          "bajty": 233472
+        }
+      }
+    },
+    {
+      "id": "carroll-alicja-w-krainie-czarow",
+      "dzial": "uzupelniajace",
+      "tytul": "Alicja w Krainie Czarów",
+      "autor": "Lewis Carroll",
+      "przeklad": "Jarek Westermark",
+      "podstawa_doboru": "Podstawa programowa, przykładowa lektura uzupełniająca klas IV–VIII",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/carroll-alicja-w-krainie-czarow/",
+      "prawa": "Licencja Wolnej Sztuki 1.3.",
+      "adres_licencji": "https://artlibre.org/licence/lal/pl/",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/carroll-alicja-w-krainie-czarow.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/carroll-alicja-w-krainie-czarow.pdf",
+          "sha256": "6e14fb5e389d9af3e2121d2d42cbd436ab12fe4bdc161cca892fde36c4ec4a0a",
+          "bajty": 8591323
+        },
+        "epub": {
+          "plik": "epub/carroll-alicja-w-krainie-czarow.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/carroll-alicja-w-krainie-czarow.epub",
+          "sha256": "bdc345f4d6e10488f7b6190e1608954f6324130dc2c40581f1849eba40d604ba",
+          "bajty": 5424606
+        }
+      }
+    },
+    {
+      "id": "montgomery-ania-z-zielonego-wzgorza",
+      "dzial": "uzupelniajace",
+      "tytul": "Ania z Zielonego Wzgórza",
+      "autor": "Lucy Maud Montgomery",
+      "przeklad": "Jacek Illg, Tomasz Illg",
+      "podstawa_doboru": "Podstawa programowa, przykładowa lektura uzupełniająca klas IV–VIII",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/montgomery-ania-z-zielonego-wzgorza/",
+      "prawa": "Licencja Wolnej Sztuki 1.3.",
+      "adres_licencji": "https://artlibre.org/licence/lal/pl/",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/montgomery-ania-z-zielonego-wzgorza.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/montgomery-ania-z-zielonego-wzgorza.pdf",
+          "sha256": "643888b9b758319aaa9748a023b549911a4c0e754c2834329dcb9523931042d2",
+          "bajty": 1098637
+        },
+        "epub": {
+          "plik": "epub/montgomery-ania-z-zielonego-wzgorza.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/montgomery-ania-z-zielonego-wzgorza.epub",
+          "sha256": "ae67d1773874eedc3bc80ed998494b7e202b4b2e533f0f9aeb2883a952f77b39",
+          "bajty": 552672
+        }
+      }
+    },
+    {
+      "id": "makuszynski-awantura-o-basie",
+      "dzial": "uzupelniajace",
+      "tytul": "Awantura o Basię",
+      "autor": "Kornel Makuszyński",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, wybrana powieść Kornela Makuszyńskiego",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/makuszynski-awantura-o-basie/",
+      "prawa": "Domena publiczna - Kornel Makuszyński zm. 1953",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/makuszynski-awantura-o-basie.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/makuszynski-awantura-o-basie.pdf",
+          "sha256": "0f617ad03d6c486cbf2350be9f4a6caa586d2fee975a349d20b1411ea383a324",
+          "bajty": 827720
+        },
+        "epub": {
+          "plik": "epub/makuszynski-awantura-o-basie.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/makuszynski-awantura-o-basie.epub",
+          "sha256": "db4b51abca33fb772b8b121b75861aab78bb55947381b9f21df7526a913233a9",
+          "bajty": 402861
+        }
+      }
+    },
+    {
+      "id": "korczak-bankructwo-malego-dzeka",
+      "dzial": "uzupelniajace",
+      "tytul": "Bankructwo małego Dżeka",
+      "autor": "Janusz Korczak",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, przykładowa lektura uzupełniająca klas IV–VIII",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/korczak-bankructwo-malego-dzeka/",
+      "prawa": "Domena publiczna - Janusz Korczak zm. 1942",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/korczak-bankructwo-malego-dzeka.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/korczak-bankructwo-malego-dzeka.pdf",
+          "sha256": "fe92c90f9517b144f82908edd6ac59bd85a130f499e6cc1eb33a059f05deef1d",
+          "bajty": 829691
+        },
+        "epub": {
+          "plik": "epub/korczak-bankructwo-malego-dzeka.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/korczak-bankructwo-malego-dzeka.epub",
+          "sha256": "1cbe471c0228e70af513f5213408e8379dad29f2a7ff062d9cdbe7c793d10bcc",
+          "bajty": 392840
+        }
+      }
+    },
+    {
+      "id": "makuszynski-bezgrzeszne-lata",
+      "dzial": "uzupelniajace",
+      "tytul": "Bezgrzeszne lata",
+      "autor": "Kornel Makuszyński",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, wybrana powieść Kornela Makuszyńskiego",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/makuszynski-bezgrzeszne-lata/",
+      "prawa": "Domena publiczna - Kornel Makuszyński zm. 1953",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/makuszynski-bezgrzeszne-lata.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/makuszynski-bezgrzeszne-lata.pdf",
+          "sha256": "acd1d6675d8d0b27c89a66afaa1c8a859739673e543c5fc772d3dfe89fdcfbcf",
+          "bajty": 829785
+        },
+        "epub": {
+          "plik": "epub/makuszynski-bezgrzeszne-lata.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/makuszynski-bezgrzeszne-lata.epub",
+          "sha256": "1d97add3335a1d16de293f4241a0aad5d739062c7ed22a93bb4f1b57d663f649",
+          "bajty": 405334
+        }
+      }
+    },
+    {
+      "id": "klechdy-sezamowe",
+      "dzial": "uzupelniajace",
+      "tytul": "Klechdy sezamowe",
+      "autor": "Bolesław Leśmian",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, przykładowa lektura uzupełniająca klas IV–VIII",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/klechdy-sezamowe/",
+      "prawa": "Domena publiczna - Bolesław Leśmian zm. 1937",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/klechdy-sezamowe.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/klechdy-sezamowe.pdf",
+          "sha256": "ad3d916b284d8bca6c69bb62d02943d2051b2ccd47d4a283fc1374287235d442",
+          "bajty": 938355
+        },
+        "epub": {
+          "plik": "epub/klechdy-sezamowe.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/klechdy-sezamowe.epub",
+          "sha256": "f6ccc8150abd12af7854352bce45bb17662e3ee8ac23d4d0955e4c6e9efd2e8f",
+          "bajty": 422859
+        }
+      }
+    },
+    {
+      "id": "krol-macius-pierwszy",
+      "dzial": "uzupelniajace",
+      "tytul": "Król Maciuś Pierwszy",
+      "autor": "Janusz Korczak",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, przykładowa lektura uzupełniająca klas IV–VIII",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/krol-macius-pierwszy/",
+      "prawa": "Domena publiczna - Janusz Korczak zm. 1942",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/krol-macius-pierwszy.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/krol-macius-pierwszy.pdf",
+          "sha256": "60d3c60f6aa30c7f5f8d62f919c7ce872eeea04ec3732e8fe274148300ba99d6",
+          "bajty": 1047998
+        },
+        "epub": {
+          "plik": "epub/krol-macius-pierwszy.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/krol-macius-pierwszy.epub",
+          "sha256": "bb5e7fbe6648819e0926ce3659e0bb6e19a53c4d97d31d3203c40513b24061e1",
+          "bajty": 455265
+        }
+      }
+    },
+    {
+      "id": "ksiega-dzungli",
+      "dzial": "uzupelniajace",
+      "tytul": "Księga dżungli",
+      "autor": "Rudyard Kipling",
+      "przeklad": "Franciszek Mirandola",
+      "podstawa_doboru": "Podstawa programowa, przykładowa lektura uzupełniająca klas IV–VIII",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/ksiega-dzungli/",
+      "prawa": "Domena publiczna - Rudyard Kipling zm. 1936",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/ksiega-dzungli.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/ksiega-dzungli.pdf",
+          "sha256": "df2cbc30c927aee6f5e6bce5cc5ca039ae3fb2335a45a03ba1150d581aa095c7",
+          "bajty": 829795
+        },
+        "epub": {
+          "plik": "epub/ksiega-dzungli.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/ksiega-dzungli.epub",
+          "sha256": "43b91c27f3dd16a799b3bea866f33883f9fa73db7cb3f63681d68721232787d1",
+          "bajty": 433063
+        }
+      }
+    },
+    {
+      "id": "mala-ksiezniczka",
+      "dzial": "uzupelniajace",
+      "tytul": "Mała księżniczka",
+      "autor": "Frances Hodgson Burnett",
+      "przeklad": "Józef Birkenmajer",
+      "podstawa_doboru": "Podstawa programowa dopuszcza inną powieść Frances Hodgson Burnett",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/mala-ksiezniczka/",
+      "prawa": "Domena publiczna - Józef Birkenmajer zm. 1939",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/mala-ksiezniczka.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/mala-ksiezniczka.pdf",
+          "sha256": "b49ccbc2dc266143bd14f5aac488d365e7687d7057e848d68aa639f06100e700",
+          "bajty": 916022
+        },
+        "epub": {
+          "plik": "epub/mala-ksiezniczka.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/mala-ksiezniczka.epub",
+          "sha256": "9f5c9b6445214744ca3f80a0a6c766c85f5dcb5bda10042bce4184304d70e7a5",
+          "bajty": 443991
+        }
+      }
+    },
+    {
+      "id": "makuszynski-o-dwoch-takich-co-ukradli-ksiezyc",
+      "dzial": "uzupelniajace",
+      "tytul": "O dwóch takich, co ukradli księżyc",
+      "autor": "Kornel Makuszyński",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, wybrana powieść Kornela Makuszyńskiego",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/makuszynski-o-dwoch-takich-co-ukradli-ksiezyc/",
+      "prawa": "Domena publiczna - Kornel Makuszyński zm. 1953",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/makuszynski-o-dwoch-takich-co-ukradli-ksiezyc.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/makuszynski-o-dwoch-takich-co-ukradli-ksiezyc.pdf",
+          "sha256": "ba272930173bb57be8c741e2016bd731a2fbca468b71a28c30c8d450ba190fc1",
+          "bajty": 870843
+        },
+        "epub": {
+          "plik": "epub/makuszynski-o-dwoch-takich-co-ukradli-ksiezyc.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/makuszynski-o-dwoch-takich-co-ukradli-ksiezyc.epub",
+          "sha256": "88fc04707e048455332387d80e1bca3778dd9da38aaa79aad96c9ff28a52f191",
+          "bajty": 426759
+        }
+      }
+    },
+    {
+      "id": "makuszynski-panna-z-mokra-glowa",
+      "dzial": "uzupelniajace",
+      "tytul": "Panna z mokrą głową",
+      "autor": "Kornel Makuszyński",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, wybrana powieść Kornela Makuszyńskiego",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/makuszynski-panna-z-mokra-glowa/",
+      "prawa": "Domena publiczna - Kornel Makuszyński zm. 1953",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/makuszynski-panna-z-mokra-glowa.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/makuszynski-panna-z-mokra-glowa.pdf",
+          "sha256": "9011c6d04c486cc05c53dbeb848c867fea9395f70b8be3a0307203504bf1c3b8",
+          "bajty": 805461
+        },
+        "epub": {
+          "plik": "epub/makuszynski-panna-z-mokra-glowa.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/makuszynski-panna-z-mokra-glowa.epub",
+          "sha256": "bc7babdc1995a64aa77ca1560b367a166a99c8c26520ffeb48a1dadd0d6ea337",
+          "bajty": 395229
+        }
+      }
+    },
+    {
+      "id": "prus-placowka",
+      "dzial": "uzupelniajace",
+      "tytul": "Placówka",
+      "autor": "Bolesław Prus",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, przykładowa lektura uzupełniająca klas IV–VIII",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/prus-placowka/",
+      "prawa": "Domena publiczna - Bolesław Prus zm. 1912",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/prus-placowka.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/prus-placowka.pdf",
+          "sha256": "9b7caa2aed3c8f3c0200f82055a55e1559e3dd8566bb9a15ab2e351ef7f4caad",
+          "bajty": 946106
+        },
+        "epub": {
+          "plik": "epub/prus-placowka.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/prus-placowka.epub",
+          "sha256": "0122e2f33cb8861c57c3c239eaad6f8bac6136eb2364d353393e6f3aa32252a3",
+          "bajty": 440764
+        }
+      }
+    },
+    {
+      "id": "przygody-tomka-sawyera",
+      "dzial": "uzupelniajace",
+      "tytul": "Przygody Tomka Sawyera",
+      "autor": "Mark Twain",
+      "przeklad": "Jan Biliński",
+      "podstawa_doboru": "Podstawa programowa, przykładowa lektura uzupełniająca klas IV–VIII",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/przygody-tomka-sawyera/",
+      "prawa": "Domena publiczna - Jan Biliński (tłum.) zm. 1939",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/przygody-tomka-sawyera.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/przygody-tomka-sawyera.pdf",
+          "sha256": "4cf78f975ed708093be5ec4a75887e02d4cab78741dd730eef9829a870ce1853",
+          "bajty": 929037
+        },
+        "epub": {
+          "plik": "epub/przygody-tomka-sawyera.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/przygody-tomka-sawyera.epub",
+          "sha256": "5160f4fb5d7b596596200a26494d1170d3647767babdb565467cd88bf0be2ea7",
+          "bajty": 489965
+        }
+      }
+    },
+    {
+      "id": "sienkiewicz-sad-ozyrysa",
+      "dzial": "uzupelniajace",
+      "tytul": "Sąd Ozyrysa",
+      "autor": "Henryk Sienkiewicz",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, przykładowa lektura uzupełniająca klas IV–VIII",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/sienkiewicz-sad-ozyrysa/",
+      "prawa": "Domena publiczna - Henryk Sienkiewicz, zm. 1916",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/sienkiewicz-sad-ozyrysa.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/sienkiewicz-sad-ozyrysa.pdf",
+          "sha256": "3e58be8d1a0cbc68a58d5da377b3ba043048a825fc20b7faae87782b9f8aa817",
+          "bajty": 597383
+        },
+        "epub": {
+          "plik": "epub/sienkiewicz-sad-ozyrysa.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/sienkiewicz-sad-ozyrysa.epub",
+          "sha256": "ed8eb67da09925ff1f03f4879e8b0a8fe67cd35510dd0a07ef6cb8fb973401a0",
+          "bajty": 355656
+        }
+      }
+    },
+    {
+      "id": "makuszynski-szalenstwa-panny-ewy",
+      "dzial": "uzupelniajace",
+      "tytul": "Szaleństwa panny Ewy",
+      "autor": "Kornel Makuszyński",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, wybrana powieść Kornela Makuszyńskiego",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/makuszynski-szalenstwa-panny-ewy/",
+      "prawa": "Domena publiczna - Kornel Makuszyński zm. 1953",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/makuszynski-szalenstwa-panny-ewy.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/makuszynski-szalenstwa-panny-ewy.pdf",
+          "sha256": "107708ba34a906a6d72ea458d229d7c78f310ee8a271765e2560419afabc4727",
+          "bajty": 1074713
+        },
+        "epub": {
+          "plik": "epub/makuszynski-szalenstwa-panny-ewy.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/makuszynski-szalenstwa-panny-ewy.epub",
+          "sha256": "bdb60aa6e8698f1f66302bed85e2c8b6acd61797210240cf9e1dcb660852deb6",
+          "bajty": 474491
+        }
+      }
+    },
+    {
+      "id": "aleksander-dumas-trzej-muszkieterowie",
+      "dzial": "uzupelniajace",
+      "tytul": "Trzej muszkieterowie",
+      "autor": "Aleksander Dumas (ojciec)",
+      "przeklad": "nieznany",
+      "podstawa_doboru": "Podstawa programowa, przykładowa lektura uzupełniająca klas IV–VIII",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/aleksander-dumas-trzej-muszkieterowie/",
+      "prawa": "Domena publiczna - tłumacz nieznany, wydanie z roku 1927",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/aleksander-dumas-trzej-muszkieterowie.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/aleksander-dumas-trzej-muszkieterowie.pdf",
+          "sha256": "81384b043787ae44cd2d199ee8a46837a6d493c4392f8eb9c45d83be6ebf0c97",
+          "bajty": 1997803
+        },
+        "epub": {
+          "plik": "epub/aleksander-dumas-trzej-muszkieterowie.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/aleksander-dumas-trzej-muszkieterowie.epub",
+          "sha256": "b0c78d56fdd02cb4b6108cada84b9f8fb4b3ac616c72adbd5662843cfa7a0063",
+          "bajty": 866646
+        }
+      }
+    },
+    {
+      "id": "makuszynski-wyprawa-pod-psem",
+      "dzial": "uzupelniajace",
+      "tytul": "Wyprawa pod psem",
+      "autor": "Kornel Makuszyński",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, wybrana powieść Kornela Makuszyńskiego",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/makuszynski-wyprawa-pod-psem/",
+      "prawa": "Domena publiczna - Kornel Makuszyński zm. 1953",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/makuszynski-wyprawa-pod-psem.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/makuszynski-wyprawa-pod-psem.pdf",
+          "sha256": "29c926b3f4ad44ed4dcbaf7968cf57839e3fa7a2e06a2698d0bf55320096d1cf",
+          "bajty": 993866
+        },
+        "epub": {
+          "plik": "epub/makuszynski-wyprawa-pod-psem.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/makuszynski-wyprawa-pod-psem.epub",
+          "sha256": "b067310f468d954a718a9d5c4ecce222d167eb5f00ef1eb2ad1a9f7df9fc81df",
+          "bajty": 505222
+        }
+      }
+    },
+    {
+      "id": "prus-zemsta",
+      "dzial": "uzupelniajace",
+      "tytul": "Zemsta",
+      "autor": "Bolesław Prus",
+      "przeklad": "",
+      "podstawa_doboru": "Podstawa programowa, przykładowa lektura uzupełniająca klas IV–VIII",
+      "serwis": "Wolne Lektury",
+      "strona": "https://wolnelektury.pl/katalog/lektura/prus-zemsta/",
+      "prawa": "Domena publiczna - Bolesław Prus zm. 1912",
+      "adres_licencji": "",
+      "pliki": {
+        "pdf": {
+          "plik": "pdf/prus-zemsta.pdf",
+          "url": "https://wolnelektury.pl/media/book/pdf/prus-zemsta.pdf",
+          "sha256": "0d8b2c0c2a935317bd06f748227f7c70cb970fb43c4079c0f29d354ecd6488a2",
+          "bajty": 541079
+        },
+        "epub": {
+          "plik": "epub/prus-zemsta.epub",
+          "url": "https://wolnelektury.pl/media/book/epub/prus-zemsta.epub",
+          "sha256": "c8f2176cdb258642e1587886ca31c23a4d0049c398378880afb7458f9b92411d",
+          "bajty": 320285
+        }
+      }
+    }
+  ],
+  "braki_w_arkuszach_i_wykazach_cke": [
+    {
+      "tytul": "Akademia Pana Kleksa",
+      "autor": "Jan Brzechwa",
+      "podstawa_doboru": "Wykaz CKE",
+      "transkrypcja": null,
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Kajko i Kokosz. Szkoła latania",
+      "autor": "Janusz Christa",
+      "podstawa_doboru": "Wykaz CKE",
+      "transkrypcja": null,
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Opowieści z Narnii. Lew, czarownica i stara szafa",
+      "autor": "C.S. Lewis",
+      "podstawa_doboru": "Wykaz CKE",
+      "transkrypcja": null,
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Chłopcy z Placu Broni",
+      "autor": "Ferenc Molnár",
+      "podstawa_doboru": "Wykaz CKE i tekst główny arkusza z maja 2025",
+      "transkrypcja": "../content/jezyk-polski/2025/maj-glowny/cke/arkusz/chlopcy-z-placu-broni.md",
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Hobbit, czyli tam i z powrotem",
+      "autor": "J.R.R. Tolkien",
+      "podstawa_doboru": "Wykaz CKE i tekst główny arkusza z grudnia 2024",
+      "transkrypcja": "../content/jezyk-polski/2024/grudzien-probny/cke/arkusz/hobbit.md",
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Kamienie na szaniec",
+      "autor": "Aleksander Kamiński",
+      "podstawa_doboru": "Wykaz CKE i tekst główny arkusza z maja 2024",
+      "transkrypcja": "../content/jezyk-polski/2024/maj-glowny/cke/arkusz/kamienie-na-szaniec.md",
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Artysta",
+      "autor": "Sławomir Mrożek",
+      "podstawa_doboru": "Wykaz CKE, arkusz główny 2020, zadanie 8",
+      "transkrypcja": "../content/jezyk-polski/2020/czerwiec-glowny/zadania/08/cke/polecenie.md",
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Mikołajek",
+      "autor": "René Goscinny i Jean-Jacques Sempé",
+      "podstawa_doboru": "Wykaz CKE, wybór opowiadań",
+      "transkrypcja": null,
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Tędy i owędy",
+      "autor": "Melchior Wańkowicz",
+      "podstawa_doboru": "Wykaz CKE, wybrany reportaż",
+      "transkrypcja": null,
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Ziele na kraterze",
+      "autor": "Melchior Wańkowicz",
+      "podstawa_doboru": "Starsze wykazy CKE i podstawa programowa",
+      "transkrypcja": null,
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Felix, Net i Nika oraz Gang Niewidzialnych Ludzi",
+      "autor": "Rafał Kosik",
+      "podstawa_doboru": "Starszy wykaz CKE i podstawa programowa",
+      "transkrypcja": null,
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Półpancerze praktyczne",
+      "autor": "Sławomir Mrożek",
+      "podstawa_doboru": "Tekst główny arkusza próbnego z grudnia 2017",
+      "transkrypcja": "../content/jezyk-polski/2017/grudzien-probny/cke/arkusz/polpancerze-praktyczne.md",
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Przyjaciel Automateusza",
+      "autor": "Stanisław Lem",
+      "podstawa_doboru": "Tekst główny arkusza z maja 2026, ze zbioru Bajki robotów",
+      "transkrypcja": "../content/jezyk-polski/2026/maj-glowny/cke/arkusz/przyjaciel-automateusza.md",
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "List do ludożerców",
+      "autor": "Tadeusz Różewicz",
+      "podstawa_doboru": "Arkusz próbny z grudnia 2017, zadanie 21",
+      "transkrypcja": "../content/jezyk-polski/2017/grudzien-probny/zadania/21/tematy/01/cke/01-polecenie.md",
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Dar",
+      "autor": "Czesław Miłosz",
+      "podstawa_doboru": "Arkusz główny 2024, zadanie 15",
+      "transkrypcja": "../content/jezyk-polski/2024/maj-glowny/zadania/15/cke/polecenie.md",
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Stary człowiek i morze",
+      "autor": "Ernest Hemingway",
+      "podstawa_doboru": "Klucz próbny z grudnia 2018, przykład odpowiedzi do zadania 20, oraz podstawa programowa",
+      "transkrypcja": "../content/jezyk-polski/2018/grudzien-probny/zadania/20/tematy/01/cke/przyklady.md",
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    },
+    {
+      "tytul": "Oskar i pani Róża",
+      "autor": "Éric-Emmanuel Schmitt",
+      "podstawa_doboru": "Klucz próbny z grudnia 2018, przykład odpowiedzi do zadania 20, oraz podstawa programowa",
+      "transkrypcja": "../content/jezyk-polski/2018/grudzien-probny/zadania/20/tematy/02/cke/przyklady.md",
+      "status": "Nie znaleziono pełnego polskiego wydania z potwierdzoną zgodą na redystrybucję."
+    }
+  ]
+}

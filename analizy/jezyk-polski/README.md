@@ -13,4 +13,6 @@ Celem jest przygotowanie do argumentowania i pisania wypracowań, a nie klasyfik
 
 Uzupełniać macierz, sprawdzając sceny w lekturach. Dla każdej sceny zapisać tylko niezbędne informacje: lektura, bohater, przebieg zdarzenia, jego znaczenie oraz problemy, do których pasuje. Oddzielać przykłady faktycznie zaakceptowane przez CKE od proponowanych zastosowań. Nie wyciągać rankingu lektur z liczby wzmianek ani nie przewidywać egzaminu 2029 na podstawie historii. Uwzględnić wykaz lektur obowiązujący w roku egzaminu.
 
+Przy opracowywaniu własnych propozycji argumentów i interpretacji można korzystać z [katalogu lektur i źródeł do rozwiązań autorskich](../../lektury/README.md#źródła-do-rozwiązań-autorskich).
+
 Pozostałe pliki wcześniejszego pilotażu są zapleczem badawczym. Nie rozwijamy szczegółowej klasyfikacji gramatyki, interpunkcji ani wszystkich podpunktów. Nie są materiałami przeznaczonymi do czytania przez ucznia. Nie zmieniamy transkryptów CKE ani generatora arkuszy.
