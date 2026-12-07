@@ -9,7 +9,7 @@ sekcje:
   naglowek: Polecenie
   strony_pdf:
   - 9
-  status: oczekuje
+  status: nie_wystepuje
 - typ: rozwiazania
   dokument: klucz
   naglowek: Odpowiedź CKE

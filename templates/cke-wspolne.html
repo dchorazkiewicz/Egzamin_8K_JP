@@ -1,0 +1,17 @@
+<div id="dokumenty-cke" class="e8-cke-common">
+  <p class="e8-cke-notice">{% if exam.status != "zweryfikowano" %}Transkrypcja CKE jest niepełna. Dotychczasowe opracowanie i przepisane fragmenty klucza są oznaczone osobno.{% endif %} Dokumenty źródłowe w PDF:
+    {% for name, document in exam.dokumenty.items() %}
+      <a href="../../{{ document.pdf }}">{{ labels[name] }} · PDF</a>{% if not loop.last %} · {% endif %}
+    {% endfor %}
+  </p>
+  {% if common.klucz %}
+  <details class="e8-cke-official"><summary>Uwagi i informacje wspólne z klucza CKE</summary>
+    {% for body in common.klucz %}<div class="e8-cke-tresc">{{ source_md(body) }}</div>{% endfor %}
+  </details>
+  {% endif %}
+  {% for name in ["arkusz", "transkrypcja"] if common.get(name) %}
+  <details class="e8-cke-official"><summary>{{ labels[name] }} · przepisane informacje wspólne</summary>
+    {% for body in common[name] %}<div class="e8-cke-tresc">{{ source_md(body) }}</div>{% endfor %}
+  </details>
+  {% endfor %}
+</div>

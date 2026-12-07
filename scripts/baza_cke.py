@@ -1,10 +1,11 @@
-"""Load modular CKE data and render session, task, and document pages."""
+"""Add transcribed CKE fragments to the continuous exam pages."""
 from hashlib import sha256
 import json
 from pathlib import Path, PurePosixPath
 import posixpath
 import re
 
+from bs4 import BeautifulSoup
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 from markdown import markdown
 from markupsafe import Markup
@@ -47,24 +48,115 @@ def inside(folder, name):
     return path
 
 
-def add_page(files, config, uri, template, title, **values):
-    require(files.get_file_from_path(uri) is None, uri, "powtórzony adres")
-    source = PurePosixPath(uri)
-    folder = (source.parent if source.name == "index.md" else source.with_suffix("")).as_posix()
-    relative = lambda target: posixpath.relpath(target.rstrip("/"), folder) + ("/" if target.endswith("/") else "")
-
-    def render_source(body):
+def source_renderer(files, folder):
+    def render(body):
         def rebase_image(match):
             alt, target = match.groups()
-            require(files.get_file_from_path(target) is not None, uri, f"brak grafiki {target}")
-            return f"![{alt}]({relative(target)})"
+            require(files.get_file_from_path(target) is not None, folder, f"brak grafiki {target}")
+            return f"![{alt}]({posixpath.relpath(target, folder)})"
 
         body = re.sub(r"!\[([^\]]*)\]\((assets/[\w./-]+)\)", rebase_image, body)
         return templates.filters["md"](body)
 
-    content = templates.get_template(template).render(title=title, rel=relative, source_md=render_source, **values)
-    metadata = yaml.safe_dump({"title": title}, allow_unicode=True)
-    files.append(File.generated(config, uri, content=f"---\n{metadata}---\n\n{content}"))
+    return render
+
+
+def redirect(files, config, uri, target):
+    folder = PurePosixPath(uri).parent
+    destination, separator, anchor = target.partition("#")
+    href = posixpath.relpath(destination, folder) + "/" + separator + anchor
+    files.append(File.generated(config, uri, content=templates.get_template("cke-redirect.html").render(href=href)))
+
+
+def transpiled_sections(node):
+    return [entry for entry in node["sekcje"] if "tresc" in entry]
+
+
+def full_question(node):
+    own = [entry for entry in node["sekcje"] if entry["typ"] == "polecenie"]
+    return bool(own) and all(
+        "tresc" in entry or entry["status"] == "nie_wystepuje" for entry in own
+    ) and all(full_question(child) for child in node["dzieci"])
+
+
+def walk(node):
+    yield node
+    for child in node["dzieci"]:
+        yield from walk(child)
+
+
+def source_link(exam, section):
+    pdf = "../../" + exam["dokumenty"][section["dokument"]]["pdf"]
+    return pdf + (f"#page={section['strony_pdf'][0]}" if section["strony_pdf"] else "")
+
+
+def fold_previous_explanation(soup, question, card):
+    # The previously published HTML remains accessible as editorial material.
+    container = question.parent
+    footer = container.select_one(".e8-article-source, .e8-m-taskfoot, .e8-en-lesson-links")
+    require(footer and footer.parent == container, card.get("id"), "brak odnośników dotychczasowego zadania")
+    tail = []
+    for sibling in question.next_siblings:
+        if sibling == footer:
+            break
+        tail.append(sibling)
+    if not any(getattr(item, "name", None) for item in tail):
+        return
+    details = soup.new_tag("details")
+    details["class"] = ["e8-cke-editorial"]
+    summary = soup.new_tag("summary")
+    summary.string = "Odpowiedź i wyjaśnienie · dotychczasowe opracowanie"
+    details.append(summary)
+    footer.insert_before(details)
+    for sibling in tail:
+        details.append(sibling.extract())
+
+
+def render_session(files, config, exam, tasks, common):
+    page = exam["strona"]
+    archive = files.get_file_from_path(f"archiwum/{PurePosixPath(page).name}")
+    require(archive is not None, page, "brak dotychczasowego opracowania")
+    soup = BeautifulSoup(archive.content_string, "html.parser")
+    root = soup.select_one(".e8-longread")
+    require(root is not None, page, "brak głównej treści arkusza")
+    render_source = source_renderer(files, PurePosixPath(page).with_suffix("").as_posix())
+    cards = root.select(".e8-article-card, .e8-m-task, .e8-en-lesson")
+    expected = [f"zadanie-{task['numer']}" for task in tasks]
+    require([card.get("id") for card in cards] == expected, page, "inna numeracja lub kolejność zadań")
+    for task, card in zip(tasks, cards):
+        question = card.select_one(".e8-article-question, .e8-m-question, .e8-en-lesson-body > p")
+        require(question is not None, page, f"brak treści zadania {task['numer']}")
+        fold_previous_explanation(soup, question, card)
+        replace = full_question(task) and question.name != "p"
+        rendered = templates.get_template("cke-uzupelnienie.html").render(
+            task=task, nodes=list(walk(task)), replace=replace, source_md=render_source,
+            source_link=lambda section: source_link(exam, section), labels=LABELS,
+        )
+        additions = BeautifulSoup(rendered, "html.parser")
+        if replace:
+            heading = question.select_one(".e8-article-smalltitle, .e8-m-caption")
+            if heading:
+                heading.extract()
+            question.clear()
+            if heading:
+                question.append(heading)
+            source = additions.select_one(".e8-cke-polecenie")
+            if source:
+                question.append(source.extract())
+        for addition in reversed(list(additions.contents)):
+            question.insert_after(addition)
+    notice = templates.get_template("cke-wspolne.html").render(
+        exam=exam, common=common, source_md=render_source, labels=LABELS,
+    )
+    hero = root.select_one(".e8-longread-hero, .e8-m-hero")
+    if hero:
+        hero.insert_after(BeautifulSoup(notice, "html.parser"))
+    else:
+        root.insert(0, BeautifulSoup(notice, "html.parser"))
+    script = str(soup.find("script") or "")
+    files.append(File.generated(config, page, content=script + "\n" + str(root)))
+    files.remove(archive)
+    return expected
 
 
 def read_sections(entries, owner, exam):
@@ -152,39 +244,29 @@ def on_files(files, *, config):
             children = [child for child in task["dzieci"] if child["typ"] == "podpunkt"]
             if children and all(child.get("punkty") is not None for child in children):
                 require(sum(child["punkty"] for child in children) == task["punkty"], path, f"zła punktacja podpunktów {task['numer']}")
-        add_page(files, config, exam["strona"], "cke-sesja.html", exam["tytul"], exam=exam, zadania=tasks, labels=LABELS)
-        for i, task in enumerate(tasks):
-            prev = tasks[i-1] if i else None
-            following = tasks[i+1] if i+1 < len(tasks) else None
-
-            def render_task(node, parent=None):
-                title = f"{'Temat' if node['typ'] == 'temat' else 'Zadanie'} {node['numer']} · {exam['tytul']}"
-                add_page(files, config, node["url"]+"index.md", "cke-zadanie.html", title,
-                         exam=exam, zadanie=node, parent=parent, previous=prev, following=following, labels=LABELS)
-                for child in node["dzieci"]:
-                    render_task(child, node)
-
-            render_task(task)
+        common = {}
         for name, document in exam["dokumenty"].items():
             pdf = inside(Path(config.docs_dir), document["pdf"])
             require(pdf.is_file() and sha256(pdf.read_bytes()).hexdigest() == document["sha256"], path, f"brak PDF-u lub inna suma SHA256: {pdf}")
             coverage = document["pokrycie"]
             require(list(coverage) == list(range(1, document["liczba_stron"]+1)), path, f"niepełny manifest stron dokumentu {name}")
-            seen = set()
-            pages = []
-            for number, page in coverage.items():
-                require(page["status"] in STATUSES, path, f"nieznany status strony {name} {number}")
-                blocks = []
+            shared = {}
+            for page in coverage.values():
+                require(page["status"] in STATUSES, path, f"nieznany status strony {name}")
                 for item in page["fragmenty"]:
                     relative = item["plik"]
-                    if relative not in seen:
-                        fragment = inside(folder, relative)
-                        require(fragment.is_file(), fragment, "brak fragmentu wskazanego w manifeście")
-                        blocks.append(fragment.read_text(encoding="utf-8"))
-                        seen.add(relative)
-                pages.append(dict(page, numer=number, tresci=blocks))
-            add_page(files, config, f"{session}/dokumenty/{name}/index.md", "cke-dokument.html",
-                     f"{LABELS[name]} · {exam['tytul']}", exam=exam, dokument=document, strony=pages)
+                    fragment = inside(folder, relative)
+                    require(fragment.is_file(), fragment, "brak fragmentu wskazanego w manifeście")
+                    if relative.startswith("cke/"):
+                        shared.setdefault(relative, fragment.read_text(encoding="utf-8"))
+            common[name] = list(shared.values())
+        anchors = render_session(files, config, exam, tasks, common)
+        redirect(files, config, exam["archiwum"] + "index.html", exam["url"])
+        for task, anchor in zip(tasks, anchors):
+            for node in walk(task):
+                redirect(files, config, node["url"] + "index.html", exam["url"] + "#" + anchor)
+        for name in exam["dokumenty"]:
+            redirect(files, config, f"{session}/dokumenty/{name}/index.html", exam["url"] + "#dokumenty-cke")
         index.append({"id": exam["id"], "url": exam["url"], "plik": path.relative_to(ROOT).as_posix(),
                       "status": exam["status"], "zadania": [node_index(task) for task in tasks]})
     files.append(File.generated(config, "indeks-cke.json", content=json.dumps(

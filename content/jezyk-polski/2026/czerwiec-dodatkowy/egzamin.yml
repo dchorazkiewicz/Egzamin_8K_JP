@@ -61,7 +61,9 @@ dokumenty:
         fragmenty: []
       8:
         status: oczekuje
-        fragmenty: []
+        fragmenty:
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 1
       9:
         status: oczekuje
         fragmenty: []
@@ -131,7 +133,13 @@ dokumenty:
         fragmenty: []
       5:
         status: oczekuje
-        fragmenty: []
+        fragmenty:
+        - plik: zadania/07/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/07/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/07/cke/rozwiazania.md
+          pozycja: 4
       6:
         status: oczekuje
         fragmenty: []

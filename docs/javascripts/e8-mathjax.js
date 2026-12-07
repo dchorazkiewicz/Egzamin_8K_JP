@@ -2,16 +2,14 @@
 (function () {
   "use strict";
   function init() {
-    const root = document.querySelector(".e8-math-longread, .e8-cke-math");
+    const root = document.querySelector(".e8-math-longread");
     if (!root) return;
     const status = document.createElement("p");
     status.id = "e8-mathjax-status";
     status.setAttribute("role", "status");
     status.className = "e8-mathjax-status";
     status.textContent = "Przygotowywanie czytelnego zapisu wzorów…";
-    const intro = root.querySelector(".e8-m-intro");
-    if (intro) intro.append(status);
-    else root.querySelector("h1")?.after(status);
+    root.querySelector(".e8-m-intro")?.append(status);
 
     window.MathJax = {
       tex: {
@@ -46,7 +44,7 @@
           }
         }).then(() => {
           const rendered = root.querySelectorAll(".e8-m-eq mjx-container").length;
-          if (root.matches(".e8-math-longread") && rendered < 74) {
+          if (rendered < 74) {
             status.textContent = "Uwaga: wyrenderowano " + rendered + " z 74 wzorów. Spróbuj ponownie odświeżyć stronę.";
             status.classList.add("is-error");
           } else {

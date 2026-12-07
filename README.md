@@ -33,9 +33,9 @@ Każda sesja ma osobny katalog `content/<przedmiot>/<rok>/<sesja>/`.
 - Pliki Markdown w `cke/` przechowują transkrypcję źródła. Treść oficjalna, materiały autorskie i status ich kontroli są rozdzielone.
 - Każde wyjaśnienie, ćwiczenie albo wypracowanie w `autorskie/` ma własny plik z metadanymi. Generator wykrywa te pliki samodzielnie i wyświetla materiały o statusie `opublikowany`.
 
-`scripts/baza_cke.py` generuje spis sesji, osobne strony zadań, podpunktów i tematów, widoki dokumentów w kolejności stron PDF oraz `indeks-cke.json`. Adresy sesji z wcześniejszej wersji pozostają aktywne, a stare kotwice zadań prowadzą do nowych stron.
+MkDocs składa jeden przewijany widok na sesję. Spis prowadzi do kotwic na tej samej stronie. Po poleceniu znajdują się dostępne moduły klucza CKE oraz oddzielnie oznaczone materiały autorskie. Gotowe fragmenty pochodzą z `content/`, a generator publikuje także indeks `indeks-cke.json`. Dawne adresy pojedynczych zadań przekierowują do kotwic w odpowiednim arkuszu.
 
-W trakcie migracji strony źródłowe i sekcje z brakami oznaczamy jako `oczekuje`. Powiązane PDF-y są w `docs/pdf/`. Dotychczasowe opracowania są dostępne pod adresem archiwum danej sesji i oznaczone jako wymagające kontroli. Zbiorcze pliki sesji służą wyłącznie temu widokowi archiwalnemu. Rozszerzenia do nowej bazy trafiają do modułów wskazanych wyżej.
+W trakcie uzupełniania transkrypcji zachowujemy dotychczasowe opracowania na tych samych stronach. Oznaczenie transkrypcji jako kompletnej wymaga wizualnego porównania całości z PDF-em CKE. Pełne oryginały pozostają w `docs/pdf/`.
 
 ## Uruchomienie lokalne
 

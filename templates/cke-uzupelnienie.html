@@ -1,0 +1,54 @@
+{% macro fragment(entry, heading=true) %}
+  {% if heading %}<h4>{{ entry.naglowek }}</h4>{% endif %}
+  <div class="e8-cke-tresc">{{ source_md(entry.tresc) }}</div>
+  <p class="e8-cke-ref"><a href="{{ source_link(entry) }}">PDF CKE{% if entry.strony_pdf %}, s. {{ entry.strony_pdf | join(", ") }}{% endif %}</a></p>
+{% endmacro %}
+{% set original = nodes | map(attribute="sekcje") | sum(start=[]) | selectattr("tresc", "defined") | list %}
+{% if replace %}
+<div class="e8-cke-polecenie">
+{% for node in nodes %}
+  {% if node != task %}<h4>{{ "Temat" if node.typ == "temat" else "Podpunkt" }} {{ node.numer }}</h4>{% endif %}
+  {% for entry in node.sekcje if entry.typ == "polecenie" and entry.tresc is defined %}{{ fragment(entry, false) }}{% endfor %}
+{% endfor %}
+</div>
+{% endif %}
+{% if original %}
+<div class="e8-cke-uzupelnienia">
+  {% set key_types = original | map(attribute="typ") | reject("in", ["polecenie", "rozwiazania", "przyklady"]) | list %}
+  {% set groups = [
+    ("Odpowiedź / rozwiązanie CKE", ["rozwiazania"]),
+    ("Zasady oceniania i wymagania", key_types),
+    ("Przykłady odpowiedzi CKE", ["przyklady"])
+  ] %}
+  {% for name, kinds in groups %}
+    {% if original | selectattr("typ", "in", kinds) | list %}
+    <details class="e8-cke-official"><summary>{{ name }}</summary>
+      {% for node in nodes %}
+        {% for entry in node.sekcje if entry.typ in kinds and entry.tresc is defined %}
+          {% if node != task %}<p><strong>{{ "Temat" if node.typ == "temat" else "Podpunkt" }} {{ node.numer }}</strong></p>{% endif %}
+          {{ fragment(entry) }}
+        {% endfor %}
+      {% endfor %}
+    </details>
+    {% endif %}
+  {% endfor %}
+  {% if not replace and original | selectattr("typ", "equalto", "polecenie") | list %}
+  <details class="e8-cke-official"><summary>Przepisane fragmenty polecenia CKE</summary>
+    {% for entry in original if entry.typ == "polecenie" %}{{ fragment(entry) }}{% endfor %}
+  </details>
+  {% endif %}
+</div>
+{% endif %}
+{% for node in nodes %}
+  {% for entry in node.sekcje if entry.status == "ograniczenie_prawne" %}
+    <p class="e8-cke-ref">{{ entry.opis }} · <a href="{{ source_link(entry) }}">Oryginał CKE</a></p>
+  {% endfor %}
+{% endfor %}
+{% set materials = nodes | map(attribute="materialy") | sum(start=[]) | selectattr("status", "equalto", "opublikowany") | list %}
+{% if materials %}
+<details class="e8-cke-editorial"><summary>Materiały autorskie</summary>
+  {% for item in materials %}
+    <article><h4>{{ item.tytul }}</h4><p>Autorskie · {{ item.autor }}</p>{{ source_md(item.tresc) }}</article>
+  {% endfor %}
+</details>
+{% endif %}
