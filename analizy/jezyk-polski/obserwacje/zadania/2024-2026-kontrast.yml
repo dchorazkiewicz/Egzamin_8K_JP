@@ -1,0 +1,162 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "dobor": "Cztery celowo dobrane zadania kontrastowe: interpretacja poezji, przyjaźń, komizm, interpretacja ilustracji.",
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2024/maj-glowny/15.2",
+      "sesja": "2024/maj-glowny",
+      "jednostka": "15.2",
+      "problem": "Czy pogląd Alaina o tworzeniu własnego szczęścia można odnieść do wiersza Dar?",
+      "etykiety": [
+        "szczescie-i-sprawczosc",
+        "interpretacja-tekstu"
+      ],
+      "maks_punktow": 1,
+      "wybor": "wskazany wiersz Dar",
+      "czynnosci": [
+        "stanowisko",
+        "uzasadnienie-na-podstawie-tekstu"
+      ],
+      "zasady_podstawowe": {
+        "0": "Odpowiedź niepoprawna albo brak odpowiedzi.",
+        "1": "Poprawna odpowiedź."
+      },
+      "uwaga": "Dopuszczone stanowiska tak i nie; przykłady nie są wydarzeniami fabularnymi.",
+      "typ": "otwarte",
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2024/maj-glowny/zadania/15/podpunkty/02/cke/polecenie.md",
+          "blob_sha": "d0d25e4d5e2cb91e325d7f0b503db7638df36f3b"
+        },
+        {
+          "plik": "content/jezyk-polski/2024/maj-glowny/zadania/15/podpunkty/02/cke/zasady-oceniania.md",
+          "blob_sha": "8358ce9da2f7a9b9141119bc3dea3c295f4e3761"
+        },
+        {
+          "plik": "content/jezyk-polski/2024/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+          "blob_sha": "5848c7229ea4bc7abe9d6a9f4eb45d780b9b913c"
+        }
+      ],
+      "zastrzezenie": "Skrót zasad i klasyfikacja analityczna, nie zastępują źródła."
+    },
+    {
+      "id": "jezyk-polski/2025/maj-glowny/15.2",
+      "sesja": "2025/maj-glowny",
+      "jednostka": "15.2",
+      "problem": "Co jest potrzebne, aby zyskać przyjaciela?",
+      "etykiety": [
+        "warunki-budowania-przyjazni"
+      ],
+      "maks_punktow": 1,
+      "wybor": "Mały Książę (identyfikacja utworu w podpunkcie 15.1)",
+      "czynnosci": [
+        "wniosek-z-calego-utworu",
+        "przywolanie-konkretnej-sytuacji"
+      ],
+      "zasady_podstawowe": {
+        "0": "Odpowiedź niepoprawna, niepełna lub brak odpowiedzi.",
+        "1": "Poprawna odpowiedź zilustrowana przykładem z utworu."
+      },
+      "typ": "otwarte",
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2025/maj-glowny/zadania/15/podpunkty/02/cke/polecenie.md",
+          "blob_sha": "187ac9cda5c6ae73b503b704d98662b96cc054a1"
+        },
+        {
+          "plik": "content/jezyk-polski/2025/maj-glowny/zadania/15/podpunkty/02/cke/zasady-oceniania.md",
+          "blob_sha": "3347e03810d4927a8fd66b139c48c121c01f3743"
+        },
+        {
+          "plik": "content/jezyk-polski/2025/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+          "blob_sha": "f3c45bbb49a96adc3acb80141b0243a80c2f66a2"
+        },
+        {
+          "plik": "content/jezyk-polski/2025/maj-glowny/zadania/15/cke/polecenie.md",
+          "blob_sha": "9c9b2525eedd76d497a04af8bdea7bbee903124c"
+        },
+        {
+          "plik": "content/jezyk-polski/2025/maj-glowny/zadania/15/podpunkty/01/cke/rozwiazania.md",
+          "blob_sha": "86ab0ad9cb433e5e711ff0a44c00b57ab00b964e"
+        }
+      ],
+      "zastrzezenie": "Skrót zasad i klasyfikacja analityczna, nie zastępują źródła."
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/16",
+      "sesja": "2026/styczen-probny",
+      "jednostka": "16",
+      "problem": "Rozpoznanie i wyjaśnienie komizmu konkretnej sytuacji z jednej z dwóch lektur.",
+      "etykiety": [
+        "komizm"
+      ],
+      "maks_punktow": 1,
+      "wybor": "Zemsta lub Artysta (utwory zaprezentowane na rycinie w transkrypcie)",
+      "czynnosci": [
+        "dobor-lektury",
+        "przywolanie-konkretnej-sytuacji",
+        "wyjasnienie-mechanizmu-komizmu"
+      ],
+      "zasady_podstawowe": {
+        "0": "Odpowiedź niepoprawna, niepełna lub brak odpowiedzi.",
+        "1": "Wybór jednej lektury, poprawna sytuacja i wyjaśnienie komizmu."
+      },
+      "typ": "otwarte",
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/polecenie.md",
+          "blob_sha": "ebd4a25d4e7f7ba0e2afbd45c2e178a0d54546e5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/zasady-oceniania.md",
+          "blob_sha": "a94d4facd89ece57a099d5f841b852d3409c77a5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/przyklady.md",
+          "blob_sha": "31f6dd5dc7f3390f45cd7e527feeb3a14bc85b1e"
+        }
+      ],
+      "zastrzezenie": "Skrót zasad i klasyfikacja analityczna, nie zastępują źródła."
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09",
+      "sesja": "2026/maj-glowny",
+      "jednostka": "9",
+      "problem": "Powiązanie dwóch wybranych fotografii z przyjaźnią w Małym Księciu.",
+      "etykiety": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "maks_punktow": 2,
+      "wybor": "Mały Książę; dwa spośród sześciu zdjęć",
+      "czynnosci": [
+        "wybor-ilustracji",
+        "przywolanie-kontekstu-lektury",
+        "wyjasnienie-zwiazku-z-problemem"
+      ],
+      "zasady_podstawowe": {
+        "0": "Odpowiedź niepoprawna, niepełna lub brak odpowiedzi.",
+        "1": "Poprawne powiązanie jednego zdjęcia.",
+        "2": "Poprawne powiązanie dwóch zdjęć."
+      },
+      "uwaga": "Klucz wymienia sześć poprawnych wyjaśnień jednostkowych, nie sześć pełnych odpowiedzi za 2 pkt.",
+      "typ": "otwarte",
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/polecenie.md",
+          "blob_sha": "14ded1b8ae416a2fabbbf5bdd13f1e7a8cfe586f"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/zasady-oceniania.md",
+          "blob_sha": "d07d8491e58ab017d4a0fa6c0ad9733e471ec208"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+          "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974"
+        }
+      ],
+      "zastrzezenie": "Skrót zasad i klasyfikacja analityczna, nie zastępują źródła."
+    }
+  ]
+}
