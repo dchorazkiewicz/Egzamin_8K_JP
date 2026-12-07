@@ -1,0 +1,622 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "sesja": "2026/maj-glowny",
+  "zakres": "Wszystkie siedem modułów przykładów CKE w majowym arkuszu; nie uwzględnia autorskich przykładów. Punktacja tylko gdy jawna. Identyfikatory scen są kandydatami na podstawie odpowiedzi CKE, nie zweryfikowanymi kartami fabuły.",
+  "liczba_plikow": 7,
+  "liczba_przykladow": 26,
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2026/maj-glowny/04/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/04",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/04/cke/przyklady.md",
+        "blob_sha": "3825ed29464df6480bb0e47e39dc35038966ae47",
+        "pozycja": 1
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 1,
+      "maks_pkt": 1,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "utwor": "Przyjaciel Automateusza",
+      "bohaterowie": [
+        "Wynalazca",
+        "Automateusz"
+      ],
+      "opis_odpowiedzi": "Reklamowanie zalet produktu skłania Automateusza do kupienia Wucha.",
+      "rodzaj_opisu_zdarzenia": "ciag-przyczynowo-skutkowy",
+      "scena_kandydat": "przyjaciel-automateusza/sprzedaz-wucha",
+      "etykiety_otwarte": [
+        "perswazja-i-wplyw-na-decyzje"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/04/przyklad-02",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/04",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/04/cke/przyklady.md",
+        "blob_sha": "3825ed29464df6480bb0e47e39dc35038966ae47",
+        "pozycja": 2
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 1,
+      "maks_pkt": 1,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "utwor": "Przyjaciel Automateusza",
+      "bohaterowie": [
+        "Wynalazca",
+        "Automateusz"
+      ],
+      "opis_odpowiedzi": "Wynalazca wskazuje zalety elektroprzyjaciela i przystępną cenę.",
+      "rodzaj_opisu_zdarzenia": "konkretne-zachowanie",
+      "scena_kandydat": "przyjaciel-automateusza/sprzedaz-wucha",
+      "etykiety_otwarte": [
+        "perswazja-i-wplyw-na-decyzje"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/04/przyklad-03",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/04",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/04/cke/przyklady.md",
+        "blob_sha": "3825ed29464df6480bb0e47e39dc35038966ae47",
+        "pozycja": 3
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 1,
+      "maks_pkt": 1,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "utwor": "Przyjaciel Automateusza",
+      "bohaterowie": [
+        "Wynalazca",
+        "Automateusz"
+      ],
+      "opis_odpowiedzi": "Wynalazca przekonał robota do zakupu elektroprzyjaciela.",
+      "rodzaj_opisu_zdarzenia": "konkretny-skutek",
+      "scena_kandydat": "przyjaciel-automateusza/sprzedaz-wucha",
+      "etykiety_otwarte": [
+        "perswazja-i-wplyw-na-decyzje"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/04/przyklad-04",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/04",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/04/cke/przyklady.md",
+        "blob_sha": "3825ed29464df6480bb0e47e39dc35038966ae47",
+        "pozycja": 4
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 0,
+      "maks_pkt": 1,
+      "status": "zero",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "utwor": "Przyjaciel Automateusza",
+      "bohaterowie": [
+        "Wynalazca"
+      ],
+      "opis_odpowiedzi": "Odpowiedź wskazuje jedynie mały rozmiar urządzeń.",
+      "rodzaj_opisu_zdarzenia": "szczegol-bez-powiazania",
+      "scena_kandydat": null,
+      "etykiety_otwarte": [],
+      "uwaga_analityczna": "Wniosek analityczny: podany szczegół nie wyjaśnia perswazji."
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/08.2/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/08.2",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "9f622cda3e2bc173e7bc6dc0f417cd8d4437011c",
+        "pozycja": 1
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 2,
+      "maks_pkt": 2,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Połączenie trzech zdań za pomocą i oraz więc.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "scena_kandydat": null,
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/08.2/przyklad-02",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/08.2",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "9f622cda3e2bc173e7bc6dc0f417cd8d4437011c",
+        "pozycja": 2
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 2,
+      "maks_pkt": 2,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Połączenie zdań z konstrukcją a ponieważ oraz więc.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "scena_kandydat": null,
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/08.2/przyklad-03",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/08.2",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "9f622cda3e2bc173e7bc6dc0f417cd8d4437011c",
+        "pozycja": 3
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 2,
+      "maks_pkt": 2,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Połączenie zdań przez którzy oraz więc.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "scena_kandydat": null,
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/08.2/przyklad-04",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/08.2",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "9f622cda3e2bc173e7bc6dc0f417cd8d4437011c",
+        "pozycja": 4
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 1,
+      "maks_pkt": 2,
+      "status": "czesciowy",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Połączenie zdań z a ponieważ, bez drugiego wymaganego spójnika z ramki.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "scena_kandydat": null,
+      "etykiety_otwarte": [],
+      "uwaga_analityczna": "Interpretacja według kryterium: użycie tylko jednego spójnika z ramki."
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/08.2/przyklad-05",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/08.2",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "9f622cda3e2bc173e7bc6dc0f417cd8d4437011c",
+        "pozycja": 5
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 0,
+      "maks_pkt": 2,
+      "status": "zero",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Połączenie informacji przecinkami bez wymaganych spójników.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "scena_kandydat": null,
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/09",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 1
+      },
+      "typ_przykladu": "skladnik",
+      "punkty_cke": null,
+      "maks_pkt": 2,
+      "status": "akceptowalny-skladnik-bez-osobnej-oceny",
+      "wartosc_poprawnego_skladnika_wg_zasad": 1,
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Mały Książę",
+      "bohaterowie": [
+        "Lis",
+        "Mały Książę"
+      ],
+      "opis_odpowiedzi": "Zdjęcie 1: barwa zboża przypomina Lisowi włosy przyjaciela.",
+      "rodzaj_opisu_zdarzenia": "symbol-i-relacja",
+      "scena_kandydat": "maly-ksiaze/zboze-i-lis",
+      "etykiety_otwarte": [
+        "przyjazn",
+        "symbolika-zboza"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-02",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/09",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 2
+      },
+      "typ_przykladu": "skladnik",
+      "punkty_cke": null,
+      "maks_pkt": 2,
+      "status": "akceptowalny-skladnik-bez-osobnej-oceny",
+      "wartosc_poprawnego_skladnika_wg_zasad": 1,
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Mały Książę",
+      "bohaterowie": [
+        "Mały Książę",
+        "Pilot"
+      ],
+      "opis_odpowiedzi": "Zdjęcie 2: spotkanie z Pilotem na pustyni i pogłębianie więzi dzięki rozmowom oraz przeżyciom.",
+      "rodzaj_opisu_zdarzenia": "ciag-zdarzen",
+      "scena_kandydat": "maly-ksiaze/spotkanie-z-pilotem-na-pustyni",
+      "etykiety_otwarte": [
+        "przyjazn",
+        "budowanie-wiezi"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-03",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/09",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 3
+      },
+      "typ_przykladu": "skladnik",
+      "punkty_cke": null,
+      "maks_pkt": 2,
+      "status": "akceptowalny-skladnik-bez-osobnej-oceny",
+      "wartosc_poprawnego_skladnika_wg_zasad": 1,
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Mały Książę",
+      "bohaterowie": [
+        "Mały Książę"
+      ],
+      "opis_odpowiedzi": "Zdjęcie 3: ptaki umożliwiły bohaterowi wyruszenie z planety w poszukiwaniu przyjaciela.",
+      "rodzaj_opisu_zdarzenia": "konkretne-zdarzenie",
+      "scena_kandydat": "maly-ksiaze/odlot-z-planety",
+      "etykiety_otwarte": [
+        "przyjazn",
+        "poszukiwanie-przyjaciela"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-04",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/09",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 4
+      },
+      "typ_przykladu": "skladnik",
+      "punkty_cke": null,
+      "maks_pkt": 2,
+      "status": "akceptowalny-skladnik-bez-osobnej-oceny",
+      "wartosc_poprawnego_skladnika_wg_zasad": 1,
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Mały Książę",
+      "bohaterowie": [
+        "Mały Książę",
+        "Żmija",
+        "Róża"
+      ],
+      "opis_odpowiedzi": "Zdjęcie 4: ukąszenie przez żmiję ma w nadziei bohatera pozwolić mu wrócić do Róży.",
+      "rodzaj_opisu_zdarzenia": "zdarzenie-i-motywacja",
+      "scena_kandydat": "maly-ksiaze/ukaszenie-przez-zmije",
+      "etykiety_otwarte": [
+        "przyjazn",
+        "powrot-do-rozy"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-05",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/09",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 5
+      },
+      "typ_przykladu": "skladnik",
+      "punkty_cke": null,
+      "maks_pkt": 2,
+      "status": "akceptowalny-skladnik-bez-osobnej-oceny",
+      "wartosc_poprawnego_skladnika_wg_zasad": 1,
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Mały Książę",
+      "bohaterowie": [
+        "Mały Książę",
+        "Róża"
+      ],
+      "opis_odpowiedzi": "Zdjęcie 5: opuszczenie Róży i podróż po planetach w poszukiwaniu przyjaciela.",
+      "rodzaj_opisu_zdarzenia": "ciag-zdarzen",
+      "scena_kandydat": "maly-ksiaze/opuszczenie-rozy-i-podroz",
+      "etykiety_otwarte": [
+        "przyjazn",
+        "poszukiwanie-przyjaciela"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-06",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/09",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 6
+      },
+      "typ_przykladu": "skladnik",
+      "punkty_cke": null,
+      "maks_pkt": 2,
+      "status": "akceptowalny-skladnik-bez-osobnej-oceny",
+      "wartosc_poprawnego_skladnika_wg_zasad": 1,
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Mały Książę",
+      "bohaterowie": [
+        "Lis",
+        "Mały Książę"
+      ],
+      "opis_odpowiedzi": "Zdjęcie 6: Lis wyjaśnia bohaterowi znaczenie przyjaźni.",
+      "rodzaj_opisu_zdarzenia": "konkretne-zachowanie",
+      "scena_kandydat": "maly-ksiaze/rozmowa-z-lisem-o-przyjazni",
+      "etykiety_otwarte": [
+        "przyjazn",
+        "uczenie-sie-od-innych"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/10.2/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/10.2",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "517ed2727f044f8ab29a9997dca6d4a3967e806c",
+        "pozycja": 1
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 1,
+      "maks_pkt": 1,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Kamienie na szaniec",
+      "bohaterowie": [
+        "Rudy"
+      ],
+      "opis_odpowiedzi": "Stanowisko twierdzące; wynalazki służą przede wszystkim ojczyźnie i przyczyniają się do sukcesów Małego Sabotażu.",
+      "rodzaj_opisu_zdarzenia": "dzialania-i-motywacja",
+      "scena_kandydat": "kamienie-na-szaniec/wynalazki-rudego-w-malym-sabotazu",
+      "etykiety_otwarte": [
+        "ambicja-i-motywacja-dzialania",
+        "sluzba-ojczyznie"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/10.2/przyklad-02",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/10.2",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "517ed2727f044f8ab29a9997dca6d4a3967e806c",
+        "pozycja": 2
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 1,
+      "maks_pkt": 1,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Kamienie na szaniec",
+      "bohaterowie": [
+        "Rudy"
+      ],
+      "opis_odpowiedzi": "Stanowisko przeczące; wynalazki jako sposób wyrażenia sprzeciwu wobec okupantów.",
+      "rodzaj_opisu_zdarzenia": "dzialania-i-motywacja",
+      "scena_kandydat": "kamienie-na-szaniec/wynalazki-rudego",
+      "etykiety_otwarte": [
+        "ambicja-i-motywacja-dzialania",
+        "sprzeciw-wobec-okupacji"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/10.2/przyklad-03",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/10.2",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "517ed2727f044f8ab29a9997dca6d4a3967e806c",
+        "pozycja": 3
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 0,
+      "maks_pkt": 1,
+      "status": "zero",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Kamienie na szaniec",
+      "bohaterowie": [
+        "Rudy"
+      ],
+      "opis_odpowiedzi": "Stanowisko twierdzące; uzasadnienie ograniczone do inteligencji, zdolności i ambicji chłopca.",
+      "rodzaj_opisu_zdarzenia": "ogolna-charakterystyka",
+      "scena_kandydat": null,
+      "etykiety_otwarte": [
+        "ambicja-i-motywacja-dzialania"
+      ],
+      "uwaga_analityczna": "Interpretacja: nie wykazano związku wynalazków z konkretną motywacją w utworze."
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/14/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/14",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/14/cke/przyklady.md",
+        "blob_sha": "84f6519e539284633fc0745a3bd198c3dbbca17d",
+        "pozycja": 1
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 1,
+      "maks_pkt": 1,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Akapit o pracy naukowej rozwija wątek dziecięcej ciekawości autora.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "scena_kandydat": null,
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/14/przyklad-02",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/14",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/14/cke/przyklady.md",
+        "blob_sha": "84f6519e539284633fc0745a3bd198c3dbbca17d",
+        "pozycja": 2
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 1,
+      "maks_pkt": 1,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Oba akapity ukazują znaczenie dociekliwości.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "scena_kandydat": null,
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/14/przyklad-03",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/14",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/14/cke/przyklady.md",
+        "blob_sha": "84f6519e539284633fc0745a3bd198c3dbbca17d",
+        "pozycja": 3
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 0,
+      "maks_pkt": 1,
+      "status": "zero",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Wskazanie jedynie kolejności akapitów.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "scena_kandydat": null,
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/14/przyklad-04",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/14",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/14/cke/przyklady.md",
+        "blob_sha": "84f6519e539284633fc0745a3bd198c3dbbca17d",
+        "pozycja": 4
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 0,
+      "maks_pkt": 1,
+      "status": "zero",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Podanie ogólnego stwierdzenia o trwałości dociekliwości bez wykazania związku akapitów.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "scena_kandydat": null,
+      "etykiety_otwarte": []
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/15/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/15",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/przyklady.md",
+        "blob_sha": "4755b42f274a5e355f23f7909c52a287ac2af425",
+        "pozycja": 1
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 2,
+      "maks_pkt": 2,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Pan Tadeusz",
+      "bohaterowie": [
+        "Jacek Soplica"
+      ],
+      "opis_odpowiedzi": "Jacek Soplica po zbrodni przez lata odkupuje winy jako emisariusz, troszczy się o młodych i wyznaje winy.",
+      "rodzaj_opisu_zdarzenia": "ciag-zdarzen",
+      "scena_kandydat": "pan-tadeusz/odkupienie-win-jacka-soplicy",
+      "etykiety_otwarte": [
+        "niepoddawanie-sie",
+        "odkupienie-win"
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/15/przyklad-02",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/15",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/przyklady.md",
+        "blob_sha": "4755b42f274a5e355f23f7909c52a287ac2af425",
+        "pozycja": 2
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 1,
+      "maks_pkt": 2,
+      "status": "czesciowy",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Kamienie na szaniec",
+      "bohaterowie": [
+        "Zośka"
+      ],
+      "opis_odpowiedzi": "Zośka mimo wojny nie rezygnuje i uczestniczy w różnych akcjach sabotażowych, bez wskazania konkretnej akcji.",
+      "rodzaj_opisu_zdarzenia": "ogolna-charakterystyka-dzialan",
+      "scena_kandydat": null,
+      "etykiety_otwarte": [
+        "niepoddawanie-sie"
+      ],
+      "uwaga_analityczna": "CKE odróżnia poprawne uzasadnienie bez zilustrowania sytuacją od uzasadnienia ze wskazaną sytuacją."
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/15/przyklad-03",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/15",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/przyklady.md",
+        "blob_sha": "4755b42f274a5e355f23f7909c52a287ac2af425",
+        "pozycja": 3
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 0,
+      "maks_pkt": 2,
+      "status": "zero",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "utwor": "Mały Książę",
+      "bohaterowie": [
+        "Mały Książę",
+        "Róża"
+      ],
+      "opis_odpowiedzi": "Mały Książę ma problemy z Różą i według odpowiedzi nie poddaje się; bez rozwinięcia związku.",
+      "rodzaj_opisu_zdarzenia": "ogolnik",
+      "scena_kandydat": null,
+      "etykiety_otwarte": [
+        "niepoddawanie-sie"
+      ],
+      "uwaga_analityczna": "Klucz nie podaje indywidualnej diagnozy tej odpowiedzi; nie można z niego wnioskować, że utwór nie nadaje się do tego problemu."
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/17/przyklad-01",
+      "zadanie_id": "jezyk-polski/2026/maj-glowny/17",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/17/cke/przyklady.md",
+        "blob_sha": "311898fbac57b83b17a2f321dd3080c06e07f185",
+        "pozycja": 1
+      },
+      "typ_przykladu": "odpowiedz",
+      "punkty_cke": 3,
+      "maks_pkt": 3,
+      "status": "pelny",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "utwor": null,
+      "bohaterowie": [],
+      "opis_odpowiedzi": "Ogłoszenie zawiera organizatora, odbiorców, wydarzenie, czas i miejsce oraz zachęty powiązane z wykładem i warsztatami.",
+      "rodzaj_opisu_zdarzenia": "nie-dotyczy",
+      "scena_kandydat": null,
+      "etykiety_otwarte": []
+    }
+  ]
+}
