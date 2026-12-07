@@ -1,0 +1,141 @@
+{
+  "wersja": "0.1",
+  "status": "pelny_spis_tematow_pilot_kodowania",
+  "zrodla": [
+    "analizy/jezyk-polski/obserwacje/tematy/2017-2019.yml",
+    "analizy/jezyk-polski/obserwacje/tematy/2020-2021.yml",
+    "analizy/jezyk-polski/obserwacje/tematy/2022-2023.yml",
+    "analizy/jezyk-polski/obserwacje/tematy/2024.yml",
+    "analizy/jezyk-polski/obserwacje/tematy/2025-2026.yml"
+  ],
+  "liczba_sesji": 22,
+  "liczba_tematow": 44,
+  "unikalne_id": 44,
+  "brakujace_moduly": [],
+  "nadmiarowe_moduly": [],
+  "formy": {
+    "opowiadanie": 22,
+    "rozprawka": 14,
+    "przemówienie": 6,
+    "list otwarty": 1,
+    "wypowiedź argumentacyjna (forma nie nazwana w poleceniu)": 1
+  },
+  "rodzaje": {
+    "problem_argumentacyjny": 22,
+    "warunek_fabularny": 22
+  },
+  "terminy": {
+    "glowny": {
+      "sesje": 8,
+      "tematy": 16,
+      "formy": {
+        "opowiadanie": 8,
+        "rozprawka": 5,
+        "przemówienie": 3
+      }
+    },
+    "dodatkowy": {
+      "sesje": 8,
+      "tematy": 16,
+      "formy": {
+        "opowiadanie": 8,
+        "rozprawka": 6,
+        "przemówienie": 2
+      }
+    },
+    "probny": {
+      "sesje": 6,
+      "tematy": 12,
+      "formy": {
+        "opowiadanie": 6,
+        "rozprawka": 3,
+        "list otwarty": 1,
+        "przemówienie": 1,
+        "wypowiedź argumentacyjna (forma nie nazwana w poleceniu)": 1
+      }
+    }
+  },
+  "argumentacyjne": {
+    "n": 22,
+    "etykiety": {
+      "podziw-dla-cech-czlowieka": 2,
+      "pomaganie-innym": 2,
+      "cel-i-pokonywanie-trudnosci": 1,
+      "czyny-jako-swiadectwo-postawy": 1,
+      "dazenie-do-porozumienia": 1,
+      "ksiazki-zrodlem-madrosci": 1,
+      "marzenia-i-beztroska": 1,
+      "mlodosc": 1,
+      "naprawianie-bledow": 1,
+      "nauka-od-bohatera": 1,
+      "odkrywanie-czegos-nowego": 1,
+      "optymizm": 1,
+      "postepowanie-zgodne-z-wartosciami": 1,
+      "powrot-do-bliskich-miejsc": 1,
+      "przyjazn-i-pokonywanie-trudnosci": 1,
+      "przyjazn-mimo-roznic": 1,
+      "relacje-miedzyludzkie": 1,
+      "samopoznanie-w-trudnosci": 1,
+      "serce-czy-rozum": 1,
+      "wartosci-w-literaturze": 1,
+      "wplyw-na-wlasna-postawe": 1,
+      "wplyw-na-wlasna-przyszlosc": 1,
+      "wspolpraca-i-osiaganie-celu": 1
+    },
+    "dowolna_obowiazkowa_i_inny_utwor": 20,
+    "wybrane_postacie_dwoch_utworow": 1
+  },
+  "fabularne": {
+    "n": 22,
+    "etykiety": {
+      "spotkanie-bohaterow": 19,
+      "nauka-od-bohatera": 2,
+      "pomoc-w-rozwiazaniu-problemu": 2,
+      "przeniesienie-bohatera-do-naszego-swiata": 2,
+      "przeniesienie-do-swiata-lektury": 2,
+      "alternatywne-losy-bohatera": 1,
+      "czyn-godny-podziwu": 1,
+      "czynienie-swiata-lepszym": 1,
+      "druga-szansa": 1,
+      "honor": 1,
+      "naprawianie-bledow": 1,
+      "niezwykly-przedmiot": 1,
+      "odkrywanie-czegos-nowego": 1,
+      "odkrywanie-wlasnych-wartosci": 1,
+      "poczucie-humoru": 1,
+      "podejmowanie-ryzyka": 1,
+      "poznawanie-nowych-miejsc": 1,
+      "szczesliwe-zakonczenie-dzieki-humorowi": 1,
+      "szczesliwe-zakonczenie-dzieki-pomocy": 1,
+      "szczesliwe-zakonczenie-dzieki-przedmiotowi": 1,
+      "wartosc-doswiadczenia": 1,
+      "wspolne-dzialanie-w-slusznej-sprawie": 1,
+      "wykorzystanie-ilustracji": 1,
+      "wykorzystanie-zdobytej-wiedzy": 1,
+      "wyroznienie-za-madrosc": 1,
+      "wytrwalosc-i-osiaganie-celu": 1,
+      "zmiana-losu": 1
+    },
+    "wskazana_lektura": [
+      {
+        "id": "jezyk-polski/2017/grudzien-probny/21/temat-2",
+        "utwory": [
+          "Balladyna"
+        ]
+      },
+      {
+        "id": "jezyk-polski/2019/kwiecien-glowny/22/temat-2",
+        "utwory": [
+          "Mały Książę"
+        ]
+      }
+    ],
+    "dowolna_lektura": 20
+  },
+  "zasady": [
+    "Jednostka = temat, nie arkusz ani wzmianka w kluczu.",
+    "Etykiety otwarte, wielokrotne: sumy nie muszą równać się n.",
+    "Statystyka form oparta na brzmieniu poleceń, nie na przypuszczeniu o wymaganej formie.",
+    "Nie jest to ranking lektur ani prognoza egzaminu."
+  ]
+}
