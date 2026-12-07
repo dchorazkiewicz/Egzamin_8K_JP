@@ -540,15 +540,20 @@ dokumenty:
     - OPOP-400-2606
     - OPOP-500-2606
     - OPOP-600-2606
+renderowanie: modulowe
 uklad_arkusza:
 - plik: cke/arkusz/instrukcja.md
-  zastepuje: instrukcja-arkusza
+  id: instrukcja-arkusza
+  przed_zadaniem: '1'
 - plik: cke/arkusz/lista-lektur.md
-  zastepuje: lista-lektur
+  id: lista-lektur
+  przed_zadaniem: '1'
 - plik: cke/arkusz/w-pustyni-i-w-puszczy.md
-  zastepuje: w-pustyni-i-w-puszczy
+  id: w-pustyni-i-w-puszczy
+  przed_zadaniem: '1'
 - plik: cke/arkusz/do-czego-w-rozwoju-czlowieka-potrzebne-jest-piekno.md
-  zastepuje: do-czego-w-rozwoju-czlowieka-potrzebne-jest-piekno
+  id: do-czego-w-rozwoju-czlowieka-potrzebne-jest-piekno
+  przed_zadaniem: '10'
 - plik: cke/arkusz/miejsce-na-wypracowanie.md
   po_zadaniu: '19'
   id: miejsce-na-wypracowanie

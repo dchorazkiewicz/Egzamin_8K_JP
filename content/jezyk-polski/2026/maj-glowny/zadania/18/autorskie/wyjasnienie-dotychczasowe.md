@@ -4,7 +4,8 @@ cel: jezyk-polski/2026/maj-glowny/18
 tytul: Dotychczasowe opracowanie
 typ: wyjasnienie
 autor: Dotychczasowe opracowanie
-status: do_weryfikacji
+status: opublikowany
+pochodzenie: dotychczasowe
 data: '2026-05-11'
 ---
 
@@ -25,7 +26,6 @@ data: '2026-05-11'
 <li><strong>Interpunkcja – 0–1 pkt.</strong></li>
 </ol>
 <p><strong>Ważne:</strong> brak odwołania do lektury obowiązkowej lub wypowiedź całkowicie nie na temat skutkuje 0 pkt za pracę. Przy 180 słowach lub mniej CKE nie przyznaje punktów w większości kryteriów formalnych i językowych. Przykładowe wypracowania poniżej mają charakter dydaktyczny – nie są oficjalnie ocenionymi pracami na 20 punktów. Nie należy ich przepisywać na egzaminie.</p>
-<p><a href="../../pdf/jezyk-polski/2026/jezyk-polski-2026-egzamin-osmoklasisty-odpowiedzi.pdf#page=12" rel="noopener noreferrer" target="_blank">Pełne zasady oceniania CKE ↗</a></p>
 </div>
 
 <div class="e8-article-pitfall"><strong>Na co uważać</strong><p>W wypracowaniu ważna jest funkcjonalna znajomość lektury: odniesienie do konkretnego działania bohatera i jego znaczenia. Ogólne hasła oraz przypadkowo wymieniony tytuł nie wystarczą.</p></div>

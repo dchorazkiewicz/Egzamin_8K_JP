@@ -490,15 +490,20 @@ dokumenty:
     warianty:
     - X
     - Y
+renderowanie: modulowe
 uklad_arkusza:
 - plik: cke/arkusz/instrukcja.md
-  zastepuje: instrukcja-arkusza
+  id: instrukcja-arkusza
+  przed_zadaniem: '1'
 - plik: cke/arkusz/lista-lektur.md
-  zastepuje: lista-lektur
+  id: lista-lektur
+  przed_zadaniem: '1'
 - plik: cke/arkusz/przyjaciel-automateusza.md
-  zastepuje: tekst-lema
+  id: tekst-lema
+  przed_zadaniem: '1'
 - plik: cke/arkusz/czy-mozemy-ksztaltowac-nasza-przyszlosc.md
-  zastepuje: tekst-hawkinga
+  id: tekst-hawkinga
+  przed_zadaniem: '11'
 - plik: cke/arkusz/miejsce-na-wypracowanie.md
   po_zadaniu: '18'
   id: miejsce-na-wypracowanie
@@ -511,3 +516,7 @@ uklad_arkusza:
 - plik: cke/arkusz/oznaczenie-arkusza.md
   po_zadaniu: '18'
   id: oznaczenie-arkusza
+grupy_zadan:
+  "1": {id: blok-1, tytul: "Tekst, język i lektury"}
+  "11": {id: blok-11, tytul: Nauka i rozumowanie}
+  "17": {id: blok-17, tytul: Wypowiedź pisemna}

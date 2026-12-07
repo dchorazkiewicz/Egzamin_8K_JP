@@ -4,7 +4,8 @@ cel: jezyk-polski/2026/maj-glowny/15
 tytul: Dotychczasowe opracowanie
 typ: wyjasnienie
 autor: Dotychczasowe opracowanie
-status: do_weryfikacji
+status: opublikowany
+pochodzenie: dotychczasowe
 data: '2026-05-11'
 ---
 

@@ -6,13 +6,8 @@
   {% endif %}
 {% endmacro %}
 {% set original = nodes | map(attribute="sekcje") | sum(start=[]) | selectattr("tresc", "defined") | list %}
-{% if replace %}
-<div class="e8-cke-polecenie">
-{% for node in nodes %}
-  {% if node != task and (inline_sources | default(true) or node.typ == "temat") %}<h4>{{ "Temat" if node.typ == "temat" else "Podpunkt" }} {{ node.numer }}{% if node.typ == "temat" and not (inline_sources | default(true)) %}.{% endif %}</h4>{% endif %}
-  {% for entry in node.sekcje if entry.typ == "polecenie" and entry.tresc is defined %}{{ fragment(entry, false) }}{% endfor %}
-{% endfor %}
-</div>
+{% if replace and (show_question | default(true)) %}
+{% include "cke-polecenie.html" %}
 {% endif %}
 {% set key = original | selectattr("dokument", "equalto", "klucz") | list %}
 {% if key %}
@@ -56,6 +51,15 @@
   {% endfor %}
 {% endfor %}
 {% set materials = nodes | map(attribute="materialy") | sum(start=[]) | selectattr("status", "equalto", "opublikowany") | list %}
+{% set previous = materials | selectattr("pochodzenie", "defined") | selectattr("pochodzenie", "equalto", "dotychczasowe") | list %}
+{% if previous %}
+<details class="e8-cke-editorial"><summary>Dotychczasowe opracowanie</summary>
+  {% for item in previous %}
+    <article><h4>{{ item.tytul }}</h4>{{ source_md(item.tresc) }}</article>
+  {% endfor %}
+</details>
+{% endif %}
+{% set materials = materials | reject("in", previous) | list %}
 {% if materials %}
 <details class="e8-cke-editorial"><summary>Materiały autorskie</summary>
   {% for item in materials %}

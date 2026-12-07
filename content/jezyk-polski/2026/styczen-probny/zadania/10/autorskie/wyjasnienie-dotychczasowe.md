@@ -4,7 +4,8 @@ cel: jezyk-polski/2026/styczen-probny/10
 tytul: Dotychczasowe opracowanie
 typ: wyjasnienie
 autor: Dotychczasowe opracowanie
-status: do_weryfikacji
+status: opublikowany
+pochodzenie: dotychczasowe
 data: '2026-01-12'
 ---
 

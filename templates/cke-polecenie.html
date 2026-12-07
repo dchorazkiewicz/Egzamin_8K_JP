@@ -1,0 +1,11 @@
+<div class="e8-cke-polecenie">
+{% for node in nodes %}
+  {% if node != task and (inline_sources | default(true) or node.typ == "temat") %}<h4>{{ "Temat" if node.typ == "temat" else "Podpunkt" }} {{ node.numer }}{% if node.typ == "temat" and not (inline_sources | default(true)) %}.{% endif %}</h4>{% endif %}
+  {% for entry in node.sekcje if entry.typ == "polecenie" and entry.tresc is defined %}
+    <div class="e8-cke-tresc">{{ source_md(entry.tresc) }}</div>
+    {% if inline_sources | default(true) %}
+    <p class="e8-cke-ref"><a href="{{ source_link(entry) }}">PDF CKE{% if entry.strony_pdf %}, s. {{ entry.strony_pdf | join(", ") }}{% endif %}</a></p>
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+</div>

@@ -1,0 +1,65 @@
+<script>document.body.classList.add("e8-longread-page");</script>
+<div class="e8-longread">
+  <section class="e8-longread-hero">
+    <div class="e8-longread-top">
+      <span class="e8-longread-pill">{{ exam.data }}</span>
+      <a href="../../pdfs/?subject=jezyk-polski">← Wróć do arkuszy</a>
+    </div>
+    <div class="e8-longread-hero-grid">
+      <div>
+        <p class="e8-longread-overline">{{ exam.kod_cke }}</p>
+        <h1>{{ exam.tytul }}</h1>
+        <p class="e8-longread-lead">Arkusz egzaminacyjny i zasady oceniania CKE</p>
+        <a class="e8-longread-start" href="#zadanie-{{ tasks[0].numer }}">Przejdź do zadań ↓</a>
+      </div>
+      <div class="e8-longread-hero-mark" aria-hidden="true">
+        <span>{{ tasks | length }}</span><small>ZADAŃ</small><i>{{ exam.suma_punktow }} pkt</i>
+      </div>
+    </div>
+  </section>
+  {% include "cke-wspolne.html" %}
+  <div class="e8-longread-body">
+    <aside class="e8-longread-rail" id="spis-zadan">
+      <div class="e8-longread-rail-inner">
+        <h2>Spis zadań</h2>
+        <nav aria-label="Spis zadań">
+          {% for id, title in navigation %}
+          <a class="e8-rail-group" href="#{{ id }}">{{ title }}</a>
+          {% endfor %}
+          <div class="e8-rail-numbers">
+          {% for task in tasks %}
+            <a href="#zadanie-{{ task.numer }}">{{ "%02d" | format(task.numer | int) }}</a>
+          {% endfor %}
+          </div>
+        </nav>
+        <a class="e8-rail-pdf" href="#dokumenty-cke">Dokumenty źródłowe</a>
+      </div>
+    </aside>
+    <div class="e8-longread-main">
+    {% for block in blocks %}
+      {% if block.task is defined %}
+      {% set task = block.task %}
+      {% set nodes = block.nodes %}
+      <section class="e8-article-card" id="zadanie-{{ task.numer }}">
+        <header class="e8-article-cardtop">
+          <div class="e8-article-number">
+            <span aria-hidden="true">{{ "%02d" | format(task.numer | int) }}</span>
+            <h3>Zadanie {{ task.numer }}.</h3>
+          </div>
+          <span class="e8-article-points">0–{{ task.punkty }} pkt</span>
+        </header>
+        <div class="e8-article-question">{% include "cke-polecenie.html" %}</div>
+        {% include "cke-uzupelnienie.html" %}
+        <div class="e8-article-source"><a href="#spis-zadan">↑ Spis zadań</a></div>
+      </section>
+      {% elif block.title is defined %}
+      <div class="e8-article-grouphead" id="{{ block.id }}"><h2>{{ block.title }}</h2></div>
+      {% else %}
+      <section class="e8-source-text" id="{{ block.id }}">
+        <div class="e8-cke-tresc">{{ source_md(block.body) }}</div>
+      </section>
+      {% endif %}
+    {% endfor %}
+    </div>
+  </div>
+</div>

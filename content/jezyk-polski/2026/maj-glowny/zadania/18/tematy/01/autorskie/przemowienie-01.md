@@ -4,7 +4,8 @@ cel: jezyk-polski/2026/maj-glowny/18/temat-1
 tytul: Temat 1 — autorski przykład przemówienia
 typ: przemówienie
 autor: Dotychczasowe opracowanie
-status: do_weryfikacji
+status: opublikowany
+pochodzenie: dotychczasowe
 data: '2026-05-11'
 ---
 

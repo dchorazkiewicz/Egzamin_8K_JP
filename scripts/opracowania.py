@@ -101,8 +101,30 @@ def render_exam(arkusz, answers, materials, site_path):
 def on_files(files, *, config):
     catalog = {}
     comparisons = {}
+    modular = set()
+    for path in sorted(CONTENT.glob("*/*/*/egzamin.yml")):
+        exam = read_yaml(path)
+        if exam.get("renderowanie") != "modulowe":
+            continue
+        modular.add(path.parent)
+        pdf = exam["dokumenty"]["arkusz"]["pdf"]
+        exam_stem = PurePosixPath(pdf).stem
+        catalog[exam_stem] = {
+            "url": "../" + PurePosixPath(exam["strona"]).with_suffix("").as_posix() + "/",
+            "title": "Czytaj opracowanie →",
+            "aria": f"Opracowanie · język polski · {exam['sesja']} · {exam['rok']}",
+        }
+        # The comparison view has its own legacy data and entry point.
+        answers_path = path.parent.with_suffix(".rozwiazania.yml")
+        if answers_path.is_file():
+            compared = [answer["widok_porownawczy"] for answer in read_yaml(answers_path)["zadania"].values()
+                        if "widok_porownawczy" in answer]
+            if compared:
+                comparisons[exam_stem] = compared
     for path in sorted(CONTENT.glob("*/*/*.arkusz.yml")):
         stem = path.name.removesuffix(".arkusz.yml")
+        if path.parent / stem in modular:
+            continue
         arkusz = read_yaml(path)
         if (arkusz["przedmiot"], str(arkusz["rok"]), arkusz["sesja"]) != (path.parent.parent.name, path.parent.name, stem):
             raise PluginError(f"{path}: przedmiot, rok i sesja muszą odpowiadać ścieżce pliku")

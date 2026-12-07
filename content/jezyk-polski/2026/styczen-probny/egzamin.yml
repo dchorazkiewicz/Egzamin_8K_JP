@@ -495,15 +495,20 @@ dokumenty:
         - plik: cke/klucz/oznaczanie-bledow.md
           pozycja: 1
     kontrola: Porównano każdą stronę z obrazem PDF, sprawdzając kolejność, kompletność i wyróżnienia.
+renderowanie: modulowe
 uklad_arkusza:
 - plik: cke/arkusz/instrukcja-arkusza.md
-  zastepuje: instrukcja-arkusza
+  id: instrukcja-arkusza
+  przed_zadaniem: '1'
 - plik: cke/arkusz/lista-lektur.md
-  zastepuje: lista-lektur
+  id: lista-lektur
+  przed_zadaniem: '1'
 - plik: cke/arkusz/szatan-z-siodmej-klasy.md
-  zastepuje: szatan-z-siodmej-klasy
+  id: szatan-z-siodmej-klasy
+  przed_zadaniem: '1'
 - plik: cke/arkusz/smiej-sie-na-zdrowie.md
-  zastepuje: smiej-sie-na-zdrowie
+  id: smiej-sie-na-zdrowie
+  przed_zadaniem: '12'
 - plik: cke/arkusz/przeniesienie-07.md
   po_zadaniu: '4'
   id: przeniesienie-07

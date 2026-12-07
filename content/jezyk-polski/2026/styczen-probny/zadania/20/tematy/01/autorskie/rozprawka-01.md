@@ -4,7 +4,8 @@ cel: jezyk-polski/2026/styczen-probny/20/temat-1
 tytul: Autorski przykład · rozprawka
 typ: rozprawka
 autor: Dotychczasowe opracowanie
-status: do_weryfikacji
+status: opublikowany
+pochodzenie: dotychczasowe
 data: '2026-01-12'
 ---
 

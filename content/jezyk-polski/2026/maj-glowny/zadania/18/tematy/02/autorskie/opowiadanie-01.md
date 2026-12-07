@@ -4,7 +4,8 @@ cel: jezyk-polski/2026/maj-glowny/18/temat-2
 tytul: Temat 2 — autorski przykład opowiadania
 typ: opowiadanie
 autor: Dotychczasowe opracowanie
-status: do_weryfikacji
+status: opublikowany
+pochodzenie: dotychczasowe
 data: '2026-05-11'
 ---
 

@@ -163,7 +163,59 @@ def describe_transcript(soup, root, exam):
         footer.p.string = "Spis zadań pozwala wrócić do wybranego polecenia lub klucza CKE."
 
 
+def render_module_page(files, config, exam, tasks, common):
+    page = exam["strona"]
+    numbers = {str(task["numer"]) for task in tasks}
+    before = {number: [] for number in numbers}
+    after = {number: [] for number in numbers}
+    ids = {"spis-zadan", "dokumenty-cke", *(f"zadanie-{number}" for number in numbers)}
+    for item in exam["uklad_arkusza"]:
+        positions = {"przed_zadaniem", "po_zadaniu"} & item.keys()
+        require(len(positions) == 1, page, "fragment arkusza musi mieć jedno miejsce w kolejności zadań")
+        position = positions.pop()
+        number = str(item[position])
+        path, anchor = item["plik"], item["id"]
+        require(number in numbers and path in common["arkusz"] and anchor not in ids,
+                page, f"nieprawidłowe miejsce lub powtórzona kotwica fragmentu {path}")
+        ids.add(anchor)
+        destination = before if position == "przed_zadaniem" else after
+        destination[number].append({"id": anchor, "body": common["arkusz"].pop(path)})
+
+    groups = exam.get("grupy_zadan", {})
+    require(groups.keys() <= numbers, page, "grupa przypisana do nieistniejącego zadania")
+    navigation = [
+        (anchor, title) for anchor, title in (
+            ("instrukcja-arkusza", "Instrukcja CKE"), ("lista-lektur", "Lista lektur")
+        ) if anchor in ids
+    ]
+    blocks = []
+    for task in tasks:
+        number = str(task["numer"])
+        require(full_question(task), page, f"niepełne polecenie zadania {number}")
+        if group := groups.get(number):
+            anchor, title = group["id"], group["tytul"]
+            require(anchor not in ids, page, f"powtórzona kotwica grupy {anchor}")
+            ids.add(anchor)
+            navigation.append((anchor, title))
+            blocks.append({"id": anchor, "title": title})
+        blocks.extend(before[number])
+        blocks.append({"task": task, "nodes": list(walk(task))})
+        blocks.extend(after[number])
+
+    html = templates.get_template("cke-polski.html").render(
+        exam=exam, tasks=tasks, blocks=blocks, navigation=navigation,
+        common={name: fragments.values() for name, fragments in common.items()},
+        source_md=source_renderer(files, PurePosixPath(page).with_suffix("").as_posix()),
+        source_link=lambda section: source_link(exam, section),
+        labels=LABELS, inline_sources=False, replace=True, show_question=False,
+    )
+    files.append(File.generated(config, page, content=html))
+    return [f"zadanie-{task['numer']}" for task in tasks]
+
+
 def render_session(files, config, exam, tasks, common):
+    if exam.get("renderowanie") == "modulowe":
+        return render_module_page(files, config, exam, tasks, common)
     page = exam["strona"]
     archive = files.get_file_from_path(f"archiwum/{PurePosixPath(page).name}")
     require(archive is not None, page, "brak dotychczasowego opracowania")

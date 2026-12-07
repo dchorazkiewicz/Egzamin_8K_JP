@@ -4,7 +4,8 @@ cel: jezyk-polski/2026/czerwiec-dodatkowy/19/temat-2
 tytul: Autorski przykład · opowiadanie
 typ: opowiadanie
 autor: Dotychczasowe opracowanie
-status: do_weryfikacji
+status: opublikowany
+pochodzenie: dotychczasowe
 data: '2026-06-08'
 ---
 
