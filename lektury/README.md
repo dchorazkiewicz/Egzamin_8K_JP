@@ -12,6 +12,8 @@ Pozycje oznaczone „Wolne Lektury” pochodzą z serwisu Wolne Lektury. Kolumna
 
 Przypowieści ewangeliczne zawiera *Uwspółcześniona Biblia Gdańska*, przekład © 2018 Fundacja Wrota Nadziei, udostępniony przez eBible.org na [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/). Polski przekład Księgi Rodzaju Izaaka Cylkowa jest również dostępny jako osobna pozycja Wolnych Lektur. [Wydanie eBible.org](https://ebible.org/find/details.php?id=polubg)
 
+7 grudnia 2026 r. skopiowano 74 PDF-y i 74 EPUB-y do folderu `lektury` w „Moim dysku” Google Drive. Sprawdzono nazwy i rozmiary wszystkich kopii oraz pobranie obu formatów *Balladyny* przez połączenie z Dyskiem Google.
+
 ## Źródła do rozwiązań autorskich
 
 Korzystaj z tych źródeł przy pisaniu przykładowych odpowiedzi, wypracowań i analiz dla klas 7–8. Szukaj konkretnej sceny, zachowania bohatera albo motywu, który pomoże odpowiedzieć na polecenie. W razie potrzeby sięgnij po przystępne opracowanie dla szkoły średniej i wyjaśnij sprawę językiem zrozumiałym dla ósmoklasisty.
@@ -41,6 +43,25 @@ Cytaty i szczegóły wydarzeń sprawdzaj w tekście lektury. Jeśli korzystasz z
 - **Latarnik.** W zbiorczym opracowaniu Lektur Polskich napisano, że Skawiński po utracie posady zostawia *Pana Tadeusza* na stole. W zakończeniu utworu płynie z książką przyciśniętą do piersi. [Lektury Polskie](https://www.lektury-polskie.pl/lektura/latarnik-quo-vadis/) · [Tekst noweli](https://wolnelektury.pl/katalog/lektura/latarnik.html)
 
 W źródłach zapisuj podpis autora lub redakcji, jeśli artykuł go podaje. Sprawdzaj, do kogo odnosi się podpis „Autor”, ponieważ na Poezja.org może on wskazywać autora lektury. [Przykład z podpisem autora opracowania](https://poezja.org/wz/interpretacja/6699/Czego_nauczyl_cie_Maly_Ksiaze_Rozprawka_na_podstawie_Malego_Ksiecia) · [Przykład z podpisem redakcji KLP.pl](https://klp.pl/maly-ksiaze/a-10999.html)
+
+## Dziesięć lektur do powtórki motywów
+
+Zestawienie z 7 grudnia 2026 r. Liczba oznacza różne zastosowania przypisane scenom danej lektury w roboczej macierzy, opartej na przeglądzie 22 arkuszy z lat 2017–2026. Przy dziewięciu zastosowaniach *Balladyna* jest wyżej dzięki większej liczbie powiązań z zadaniami CKE. Remis na miejscach 9–10 pozostaje. [Macierz scen](../analizy/jezyk-polski/macierze/sceny-literackie.yml)
+
+| Lektura | Zastosowania w macierzy | Pełny PDF i EPUB w katalogu |
+| --- | ---: | --- |
+| Kamienie na szaniec | 18 | Brak |
+| Mały Książę | 16 | Tak |
+| Pan Tadeusz | 15 | Tak |
+| Zemsta Aleksandra Fredry | 12 | Tak |
+| Quo vadis | 10 | Tak |
+| Balladyna | 9 | Tak |
+| Opowieść wigilijna | 9 | Tak |
+| Hobbit, czyli tam i z powrotem | 6 | Brak |
+| Latarnik | 5 | Tak |
+| Artysta | 5 | Brak |
+
+Do powtórki korzystaj z siedmiu pełnych tekstów w katalogu. *Kamienie na szaniec*, *Hobbita* i zbiór opowiadań Mrożka z *Artystą* można szukać w bibliotece szkolnej lub publicznej. [Lista braków i odsyłacze do arkuszy](#brak-plików-dla-niżej-wymienionych-utworów)
 
 ## Utwory w arkuszach (15)
 
