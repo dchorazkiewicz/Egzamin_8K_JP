@@ -1,0 +1,901 @@
+{
+  "status": "pierwsza_selekcja",
+  "zakres": "Przekrojowy przegląd 22 arkuszy 2017–2026 i wybranych przykładów CKE, ukierunkowany na przygotowanie do pisania. Nie jest pełną listą wszystkich wystąpień. Przykłady z klucza (w tym wzory bez punktacji) oddzielono od własnych propozycji użycia w wypracowaniach. Zdarzenia są roboczymi opisami opartymi na kluczach; przed nauką sprawdzić w lekturze. Historyczne wystąpienie nie rozstrzyga obowiązkowości w roku egzaminu 2029.",
+  "uwagi": [
+    "Sesje oznaczono nazwami stron; sam rok oznacza termin główny. Wzór = odpowiedź przykładowa bez jawnej oceny przy tym przykładzie. Składnik = poprawne wyjaśnienie jednej ilustracji, nie pełne zadanie.",
+    "Nie wliczamy do dowodów odpowiedzi za zero ani odpowiedzi częściowych. Liczymy wskazane zadania, nie liczbę wersji odpowiedzi czy elementów graficznych.",
+    "W czerwcu 2021 zad. 10 przykład o wrażliwości ma niespójne imię: w polu bohatera Tadeusz Zawadzki, w uzasadnieniu Alek. Nie przypisano go do konkretnej postaci do czasu kontroli."
+  ],
+  "rekordy": [
+    {
+      "id": "pan-tadeusz/odkupienie-win",
+      "lektura": "Pan Tadeusz",
+      "bohater": "Jacek Soplica / ksiądz Robak",
+      "sytuacja": "Po zabójstwie Stolnika i uznaniu za zdrajcę Jacek pracuje jako emisariusz, służy ojczyźnie i stara się odkupić winy.",
+      "dowody_cke": [
+        {
+          "sesja": "2020",
+          "zadanie": "6.2",
+          "problem": "stawianie czoła wyzwaniom",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2020/#zadanie-6"
+        },
+        {
+          "sesja": "2020-lipiec",
+          "zadanie": "17.2",
+          "problem": "honor",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2020-lipiec/#zadanie-17"
+        },
+        {
+          "sesja": "2021-marzec",
+          "zadanie": "16",
+          "problem": "realizacja wyznaczonego celu",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2021-marzec/#zadanie-16"
+        },
+        {
+          "sesja": "2026",
+          "zadanie": "15",
+          "problem": "niepoddawanie się",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-15"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "naprawianie-bledow",
+        "przemiana",
+        "wplyw-na-przyszlosc",
+        "wytrwalosc",
+        "odpowiedzialnosc",
+        "patriotyzm"
+      ]
+    },
+    {
+      "id": "pan-tadeusz/spowiedz-soplicy",
+      "lektura": "Pan Tadeusz",
+      "bohater": "Jacek Soplica, Gerwazy",
+      "sytuacja": "Jacek przyznaje się do błędów przed Gerwazym i Sędzią, opowiadając o próbach ich odpokutowania; Gerwazy rezygnuje z zemsty.",
+      "dowody_cke": [
+        {
+          "sesja": "2021",
+          "zadanie": "15",
+          "problem": "odwaga cywilna",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2021/#zadanie-15"
+        },
+        {
+          "sesja": "2020-marzec",
+          "zadanie": "4.2",
+          "problem": "przyczyna rezygnacji z zemsty",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2020-marzec/#zadanie-4"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "przyznanie-sie-do-winy",
+        "naprawianie-bledow",
+        "przebaczenie",
+        "porozumienie",
+        "odwaga"
+      ]
+    },
+    {
+      "id": "pan-tadeusz/spor-o-zamek",
+      "lektura": "Pan Tadeusz",
+      "bohater": "Sędzia, Hrabia, Tadeusz, Zosia",
+      "sytuacja": "Spór o zamek prowadzi do zajazdu i niewoli szlachty; konflikt wygasa, a zaręczyny Tadeusza i Zosi łączą rody.",
+      "dowody_cke": [
+        {
+          "sesja": "2022",
+          "zadanie": "8",
+          "problem": "zgoda buduje, niezgoda rujnuje",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2022/#zadanie-8"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "konflikt",
+        "zgoda",
+        "porozumienie",
+        "skutki-wyborow"
+      ]
+    },
+    {
+      "id": "pan-tadeusz/powrot-do-soplicowa",
+      "lektura": "Pan Tadeusz",
+      "bohater": "Tadeusz, Zosia",
+      "sytuacja": "Tadeusz przyjeżdża bryczką do Soplicowa i odkrywa, że jego dawny pokój zamieszkuje Zosia.",
+      "dowody_cke": [
+        {
+          "sesja": "2019-czerwiec",
+          "zadanie": "11",
+          "problem": "rozpoznanie elementów plakatu odnoszących się do pierwszej księgi",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2019-czerwiec/#zadanie-11"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "powrot-do-bliskich-miejsc",
+        "przywiazanie-do-domu"
+      ]
+    },
+    {
+      "id": "kamienie-na-szaniec/rudy-nie-wydaje-przyjaciol",
+      "lektura": "Kamienie na szaniec",
+      "bohater": "Rudy (Jan Bytnar)",
+      "sytuacja": "Mimo tortur i zagrożenia życia Rudy nie wydaje przyjaciół.",
+      "dowody_cke": [
+        {
+          "sesja": "2019-czerwiec",
+          "zadanie": "18",
+          "problem": "postawa zasługująca na podziw ze względu na wartości",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2019-czerwiec/#zadanie-18"
+        },
+        {
+          "sesja": "2025",
+          "zadanie": "7",
+          "problem": "godna postawa w zagrożeniu",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2025/#zadanie-7"
+        },
+        {
+          "sesja": "2026-czerwiec",
+          "zadanie": "15",
+          "problem": "piękno postawy życiowej",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026-czerwiec/#zadanie-15"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "wiernosc",
+        "honor",
+        "przyjazn",
+        "odwaga",
+        "poswiecenie",
+        "czyny-jako-swiadectwo-postawy"
+      ]
+    },
+    {
+      "id": "kamienie-na-szaniec/arsenal",
+      "lektura": "Kamienie na szaniec",
+      "bohater": "Zośka, Alek, Rudy i przyjaciele",
+      "sytuacja": "Przyjaciele organizują odbicie Rudego z rąk okupantów, podejmując ryzyko w imię ratowania kolegi.",
+      "dowody_cke": [
+        {
+          "sesja": "2024",
+          "zadanie": "10",
+          "problem": "powiązanie więźniarki z akcją pod Arsenałem",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2024/#zadanie-10"
+        },
+        {
+          "sesja": "2024-grudzien",
+          "zadanie": "7.2",
+          "problem": "podjęcie trudnego zadania",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2024-grudzien/#zadanie-7"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "przyjazn",
+        "pomoc",
+        "wspolpraca",
+        "odwaga",
+        "poswiecenie",
+        "cel-i-trudnosci"
+      ]
+    },
+    {
+      "id": "kamienie-na-szaniec/zośka-odpowiedzialnosc",
+      "lektura": "Kamienie na szaniec",
+      "bohater": "Zośka (Tadeusz Zawadzki)",
+      "sytuacja": "Zośka starannie przygotowuje akcje, mając świadomość odpowiedzialności za życie dowodzonych ludzi; klucz wskazuje Sieczychy.",
+      "dowody_cke": [
+        {
+          "sesja": "2023",
+          "zadanie": "16",
+          "problem": "odpowiedzialność",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2023/#zadanie-16"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "odpowiedzialnosc",
+        "rozwaga",
+        "przywodztwo",
+        "wspolpraca"
+      ]
+    },
+    {
+      "id": "kamienie-na-szaniec/kopernik",
+      "lektura": "Kamienie na szaniec",
+      "bohater": "Alek (Aleksy Dawidowski)",
+      "sytuacja": "Alek usuwa niemiecką tablicę z pomnika Kopernika mimo niebezpieczeństwa i trudności wykonania zadania.",
+      "dowody_cke": [
+        {
+          "sesja": "2024",
+          "zadanie": "5",
+          "problem": "podjęcie czynu wymagającego odwagi i wysiłku",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2024/#zadanie-5"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "odwaga",
+        "patriotyzm",
+        "sprzeciw",
+        "cel-i-trudnosci"
+      ]
+    },
+    {
+      "id": "kamienie-na-szaniec/wynalazki-rudego",
+      "lektura": "Kamienie na szaniec",
+      "bohater": "Rudy",
+      "sytuacja": "Rudy wykorzystuje uzdolnienia techniczne, m.in. tworząc wieczne pióro, aby wspierać Mały Sabotaż i walkę o ojczyznę.",
+      "dowody_cke": [
+        {
+          "sesja": "2026",
+          "zadanie": "10.2",
+          "problem": "motywacja do tworzenia wynalazków; dopuszczono dwa stanowiska",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-10"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "ambicja",
+        "pomyslowosc",
+        "sluzba-innym",
+        "patriotyzm",
+        "wartosci"
+      ]
+    },
+    {
+      "id": "maly-ksiaze/lis-i-roza",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, Lis, Róża",
+      "sytuacja": "Rozmowa z Lisem uświadamia chłopcu wyjątkowość jego Róży oraz znaczenie więzi i odpowiedzialności; bohater chce do niej wrócić.",
+      "dowody_cke": [
+        {
+          "sesja": "2023-czerwiec",
+          "zadanie": "18",
+          "problem": "wpływ rozmowy na decyzję o powrocie",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2023-czerwiec/#zadanie-18"
+        },
+        {
+          "sesja": "2024-czerwiec",
+          "zadanie": "7",
+          "problem": "skorzystanie z rady rozmówcy",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2024-czerwiec/#zadanie-7"
+        },
+        {
+          "sesja": "2024-grudzien",
+          "zadanie": "5",
+          "problem": "cenna nauka wyniesiona z podróży",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2024-grudzien/#zadanie-5"
+        },
+        {
+          "sesja": "2026",
+          "zadanie": "9",
+          "problem": "wyjaśnienie przyjaźni przez Lisa",
+          "ocena": "składnik",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "przyjazn",
+        "odpowiedzialnosc",
+        "nauka-od-bohatera",
+        "poznawanie-nowego",
+        "przemiana",
+        "wartosci"
+      ]
+    },
+    {
+      "id": "maly-ksiaze/oswajanie",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, Lis",
+      "sytuacja": "Lis prosi o regularne odwiedziny; chłopiec ma stopniowo się zbliżać, ponieważ stworzenie więzi wymaga czasu i cierpliwości.",
+      "dowody_cke": [
+        {
+          "sesja": "2025",
+          "zadanie": "15.2",
+          "problem": "co jest niezbędne, aby zyskać przyjaciela",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2025/#zadanie-15"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "przyjazn",
+        "cierpliwosc",
+        "budowanie-wiezi",
+        "odpowiedzialnosc"
+      ]
+    },
+    {
+      "id": "maly-ksiaze/podroz",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, Róża, Lis",
+      "sytuacja": "Chłopiec opuszcza Różę, szuka przyjaciela na kolejnych planetach, nie traci nadziei; na Ziemi odkrywa wyjątkowość własnej Róży.",
+      "dowody_cke": [
+        {
+          "sesja": "2017-grudzien",
+          "zadanie": "14",
+          "problem": "wierność",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2017-grudzien/#zadanie-14"
+        },
+        {
+          "sesja": "2019-czerwiec",
+          "zadanie": "12.2",
+          "problem": "przyczyna opuszczenia planety",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2019-czerwiec/#zadanie-12"
+        },
+        {
+          "sesja": "2023",
+          "zadanie": "16",
+          "problem": "optymizm",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2023/#zadanie-16"
+        },
+        {
+          "sesja": "2026",
+          "zadanie": "9",
+          "problem": "poszukiwanie przyjaciela",
+          "ocena": "składnik",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "optymizm",
+        "wytrwalosc",
+        "poznawanie-nowego",
+        "wiernosc",
+        "relacje"
+      ]
+    },
+    {
+      "id": "maly-ksiaze/pilot-i-studnia",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, Pilot",
+      "sytuacja": "Pilot spotyka chłopca na pustyni; rozmawiają, budują przyjaźń i wspólnie szukają wody.",
+      "dowody_cke": [
+        {
+          "sesja": "2021",
+          "zadanie": "9",
+          "problem": "symbol samolotu",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2021/#zadanie-9"
+        },
+        {
+          "sesja": "2024-grudzien",
+          "zadanie": "10",
+          "problem": "znaczenie studni",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2024-grudzien/#zadanie-10"
+        },
+        {
+          "sesja": "2025",
+          "zadanie": "11",
+          "problem": "powiązanie karty ze studnią z lekturą",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2025/#zadanie-11"
+        },
+        {
+          "sesja": "2025-czerwiec",
+          "zadanie": "7",
+          "problem": "pustynia i los bohatera",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2025-czerwiec/#zadanie-7"
+        },
+        {
+          "sesja": "2026",
+          "zadanie": "9",
+          "problem": "przyjaźń z Pilotem",
+          "ocena": "składnik",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "przyjazn-mimo-roznic",
+        "wspolpraca",
+        "pomoc",
+        "relacje",
+        "cel-i-trudnosci"
+      ]
+    },
+    {
+      "id": "opowiesc-wigilijna/przemiana-scroogea",
+      "lektura": "Opowieść wigilijna",
+      "bohater": "Ebenezer Scrooge",
+      "sytuacja": "Duchy ukazują bohaterowi jego przeszłość, teraźniejszość i przyszłe konsekwencje postępowania; Scrooge zmienia się, pomaga Cratchitom i poprawia relacje z rodziną.",
+      "dowody_cke": [
+        {
+          "sesja": "2019",
+          "zadanie": "5.2",
+          "problem": "kierowanie się sercem zamiast wyglądem",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2019/#zadanie-5"
+        },
+        {
+          "sesja": "2020-marzec",
+          "zadanie": "6",
+          "problem": "dramatyczne losy bohatera",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2020-marzec/#zadanie-6"
+        },
+        {
+          "sesja": "2020-lipiec",
+          "zadanie": "11.2",
+          "problem": "zmiana relacji z siostrzeńcem",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2020-lipiec/#zadanie-11"
+        },
+        {
+          "sesja": "2022-czerwiec",
+          "zadanie": "14",
+          "problem": "zmiana życia pod wpływem niespodziewanego wydarzenia",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2022-czerwiec/#zadanie-14"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "przemiana",
+        "naprawianie-bledow",
+        "pomoc",
+        "relacje",
+        "wplyw-na-przyszlosc",
+        "samopoznanie",
+        "wartosci"
+      ]
+    },
+    {
+      "id": "opowiesc-wigilijna/marley",
+      "lektura": "Opowieść wigilijna",
+      "bohater": "Marley, Scrooge",
+      "sytuacja": "Marley ostrzega dawnego wspólnika przed skutkami skąpstwa i życia dla pieniędzy, odwołując się do własnej kary.",
+      "dowody_cke": [
+        {
+          "sesja": "2026-styczen",
+          "zadanie": "11.2",
+          "problem": "cel ostrzeżenia Marleya",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026-styczen/#zadanie-11"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "konsekwencje-wyborow",
+        "nauka-od-bohatera",
+        "naprawianie-bledow",
+        "wartosci"
+      ]
+    },
+    {
+      "id": "zemsta/plan-rejenta",
+      "lektura": "Zemsta",
+      "bohater": "Rejent, Wacław, Podstolina, Cześnik",
+      "sytuacja": "Rejent chce ożenić syna z Podstoliną, aby pokrzyżować plany Cześnika.",
+      "dowody_cke": [
+        {
+          "sesja": "2026-styczen",
+          "zadanie": "7.2",
+          "problem": "przebiegłość",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026-styczen/#zadanie-7"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "spryt",
+        "podstep",
+        "konflikt",
+        "skutki-wyborow"
+      ]
+    },
+    {
+      "id": "zemsta/pojednanie",
+      "lektura": "Zemsta",
+      "bohater": "Cześnik, Rejent, Klara, Wacław",
+      "sytuacja": "Spór sąsiadów ustępuje po ślubie Klary i Wacława; zakończenie przynosi pojednanie.",
+      "dowody_cke": [
+        {
+          "sesja": "2020-marzec",
+          "zadanie": "7.2",
+          "problem": "zakończenie konfliktu",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2020-marzec/#zadanie-7"
+        },
+        {
+          "sesja": "2021-marzec",
+          "zadanie": "10",
+          "problem": "miłość Klary i Wacława i konflikt sąsiadów na okładce",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2021-marzec/#zadanie-10"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "porozumienie",
+        "zgoda",
+        "konflikt",
+        "relacje",
+        "milosc"
+      ]
+    },
+    {
+      "id": "zemsta/dyktowanie-listu",
+      "lektura": "Zemsta",
+      "bohater": "Cześnik, Dyndalski",
+      "sytuacja": "Cześnik dyktuje list rzekomo od Klary, a Dyndalski bezmyślnie zapisuje także powtarzany zwrot grzecznościowy.",
+      "dowody_cke": [
+        {
+          "sesja": "2026-styczen",
+          "zadanie": "16",
+          "problem": "komizm sytuacji",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026-styczen/#zadanie-16"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "komizm",
+        "spryt",
+        "konflikt",
+        "rozbieznosc-zamiaru-i-skutku"
+      ]
+    },
+    {
+      "id": "zemsta/papkin",
+      "lektura": "Zemsta",
+      "bohater": "Papkin, Klara",
+      "sytuacja": "Papkin przechwala się walecznością, chociaż jest tchórzliwy; zabiega o Klarę, która stawia mu niemożliwe wymaganie zdobycia krokodyla.",
+      "dowody_cke": [
+        {
+          "sesja": "2026-czerwiec",
+          "zadanie": "6.3",
+          "problem": "czy Papkin odpowiada wzorcowi rycerza (dwie dopuszczalne odpowiedzi)",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026-czerwiec/#zadanie-6"
+        },
+        {
+          "sesja": "2024-grudzien",
+          "zadanie": "10",
+          "problem": "testament Papkina i motyle przeznaczone Klarze",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2024-grudzien/#zadanie-10"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "odwaga-i-tchorzostwo",
+        "pozory",
+        "komizm",
+        "relacje"
+      ]
+    },
+    {
+      "id": "balladyna/maliny-i-zbrodnie",
+      "lektura": "Balladyna",
+      "bohater": "Balladyna, Alina",
+      "sytuacja": "Rywalizacja o małżeństwo z Kirkorem prowadzi do zabójstwa Aliny, po którym Balladyna popełnia kolejne zbrodnie w dążeniu do władzy.",
+      "dowody_cke": [
+        {
+          "sesja": "2021",
+          "zadanie": "9",
+          "problem": "symbol malin",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2021/#zadanie-9"
+        },
+        {
+          "sesja": "2022-czerwiec",
+          "zadanie": "7",
+          "problem": "maliny i zbrodnie w dążeniu do władzy",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2022-czerwiec/#zadanie-7"
+        },
+        {
+          "sesja": "2023",
+          "zadanie": "5",
+          "problem": "tajemnica popełnionych zbrodni",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2023/#zadanie-5"
+        },
+        {
+          "sesja": "2023",
+          "zadanie": "10",
+          "problem": "symbol korony i krwi",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2023/#zadanie-10"
+        },
+        {
+          "sesja": "2024-grudzien",
+          "zadanie": "10",
+          "problem": "dzban malin i zabójstwo Aliny",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2024-grudzien/#zadanie-10"
+        },
+        {
+          "sesja": "2025-czerwiec",
+          "zadanie": "7",
+          "problem": "las i zabójstwo Aliny",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2025-czerwiec/#zadanie-7"
+        },
+        {
+          "sesja": "2026-czerwiec",
+          "zadanie": "9",
+          "problem": "malina, korona i zbrodnie na plakatach",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026-czerwiec/#zadanie-9"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "ambicja",
+        "rywalizacja",
+        "wladza",
+        "wybory-moralne",
+        "konsekwencje-wyborow",
+        "przemiana-negatywna"
+      ]
+    },
+    {
+      "id": "balladyna/wyrok",
+      "lektura": "Balladyna",
+      "bohater": "Balladyna",
+      "sytuacja": "Jako królowa wydaje wyroki dotyczące zbrodni, które sama popełniła; ginie od pioruna.",
+      "dowody_cke": [
+        {
+          "sesja": "2021",
+          "zadanie": "9",
+          "problem": "symbol pioruna i samodzielnie wydanego wyroku",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2021/#zadanie-9"
+        },
+        {
+          "sesja": "2022-czerwiec",
+          "zadanie": "6.2",
+          "problem": "zakończenie dramatu",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2022-czerwiec/#zadanie-6"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "odpowiedzialnosc",
+        "konsekwencje-wyborow",
+        "sprawiedliwosc",
+        "wina-i-kara"
+      ]
+    },
+    {
+      "id": "quo-vadis/petroniusz",
+      "lektura": "Quo vadis",
+      "bohater": "Petroniusz, Neron, Winicjusz",
+      "sytuacja": "Petroniusz zręcznie krytykuje Nerona, unikając jego gniewu; doradza Winicjuszowi i przewiduje konsekwencje decyzji.",
+      "dowody_cke": [
+        {
+          "sesja": "2018-grudzien",
+          "zadanie": "18",
+          "problem": "zdrowy rozsądek",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2018-grudzien/#zadanie-18"
+        },
+        {
+          "sesja": "2020",
+          "zadanie": "6.1",
+          "problem": "skuteczność mówcy",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2020/#zadanie-6"
+        },
+        {
+          "sesja": "2023",
+          "zadanie": "16",
+          "problem": "rozwaga",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2023/#zadanie-16"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "rozwaga",
+        "serce-czy-rozum",
+        "pomoc",
+        "perswazja",
+        "skutki-wyborow"
+      ]
+    },
+    {
+      "id": "quo-vadis/winicjusz",
+      "lektura": "Quo vadis",
+      "bohater": "Marek Winicjusz, Ligia",
+      "sytuacja": "Winicjusz początkowo ulega zauroczeniu, poznaje charakter Ligii i zmienia postępowanie; próbuje ją ocalić w niebezpieczeństwie.",
+      "dowody_cke": [
+        {
+          "sesja": "2019",
+          "zadanie": "5.2",
+          "problem": "kierowanie się sercem",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2019/#zadanie-5"
+        },
+        {
+          "sesja": "2020-marzec",
+          "zadanie": "6",
+          "problem": "dramatyczne losy i próba uwolnienia Ligii",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2020-marzec/#zadanie-6"
+        },
+        {
+          "sesja": "2024",
+          "zadanie": "7",
+          "problem": "bohaterska próba ratowania Ligii w pożarze",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2024/#zadanie-7"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "milosc",
+        "przemiana",
+        "odwaga",
+        "poswiecenie",
+        "relacje"
+      ]
+    },
+    {
+      "id": "hobbit/pajaki",
+      "lektura": "Hobbit, czyli tam i z powrotem",
+      "bohater": "Bilbo Baggins",
+      "sytuacja": "Bilbo mimo niebezpieczeństwa ratuje krasnoludy schwytane przez pająki, wykorzystując pierścień i miecz.",
+      "dowody_cke": [
+        {
+          "sesja": "2025",
+          "zadanie": "7",
+          "problem": "godna postawa w zagrożeniu",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2025/#zadanie-7"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "odwaga",
+        "pomoc",
+        "przyjazn",
+        "spryt",
+        "samopoznanie",
+        "przemiana"
+      ]
+    },
+    {
+      "id": "latarnik/pan-tadeusz",
+      "lektura": "Latarnik",
+      "bohater": "Skawiński",
+      "sytuacja": "Lektura Pana Tadeusza budzi silne wspomnienia i tęsknotę za ojczyzną; bohater zapomina zapalić latarnię.",
+      "dowody_cke": [
+        {
+          "sesja": "2020",
+          "zadanie": "12",
+          "problem": "powiązanie książki z fabułą",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2020/#zadanie-12"
+        },
+        {
+          "sesja": "2024-grudzien",
+          "zadanie": "10",
+          "problem": "znaczenie Pana Tadeusza dla Skawińskiego",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2024-grudzien/#zadanie-10"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "tesknota",
+        "wplyw-literatury",
+        "serce-czy-rozum",
+        "obowiazek",
+        "konsekwencje-wyborow"
+      ]
+    },
+    {
+      "id": "artysta/kogut",
+      "lektura": "Artysta",
+      "bohater": "Kogut",
+      "sytuacja": "Kogut chce zostać przyjęty do cyrku jako lew, chociaż nie potrafi zachowywać się jak lew; odrzuca propozycję występowania jako kogut.",
+      "dowody_cke": [
+        {
+          "sesja": "2020",
+          "zadanie": "8.2",
+          "problem": "porównanie ambicji i postawy Koguta z Neronem",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2020/#zadanie-8"
+        },
+        {
+          "sesja": "2020",
+          "zadanie": "22",
+          "problem": "przykładowe przemówienie o nauce z książek",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2020/#zadanie-22"
+        },
+        {
+          "sesja": "2026-styczen",
+          "zadanie": "16",
+          "problem": "komizm",
+          "ocena": "1/1",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026-styczen/#zadanie-16"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "ambicja",
+        "autentycznosc",
+        "pozory",
+        "komizm",
+        "nauka-od-bohatera"
+      ]
+    },
+    {
+      "id": "reduta-ordona/poswiecenie",
+      "lektura": "Reduta Ordona",
+      "bohater": "Ordon (postać w utworze)",
+      "sytuacja": "W utworze Ordon poświęca życie w obronie reduty, aby nie oddać jej nieprzyjacielowi.",
+      "dowody_cke": [
+        {
+          "sesja": "2017-grudzien",
+          "zadanie": "14",
+          "problem": "ofiarność",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2017-grudzien/#zadanie-14"
+        },
+        {
+          "sesja": "2024",
+          "zadanie": "7",
+          "problem": "bohaterski czyn",
+          "ocena": "2/2",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2024/#zadanie-7"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "odwaga",
+        "poswiecenie",
+        "patriotyzm",
+        "wartosci"
+      ]
+    },
+    {
+      "id": "syzyfowe-prace/rusyfikacja",
+      "lektura": "Syzyfowe prace",
+      "bohater": "Marcin Borowicz, Biruta",
+      "sytuacja": "Bohaterowie szkoły w Klerykowie są poddawani rusyfikacji; Marcin częściowo ulega jej wpływowi, podczas gdy Biruta zachowuje polską tożsamość.",
+      "dowody_cke": [
+        {
+          "sesja": "2019",
+          "zadanie": "21",
+          "problem": "interpretacja symboli na plakacie: rusyfikacja i polskość",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2019/#zadanie-21"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "tozsamosc",
+        "wplyw-otoczenia",
+        "wartosci",
+        "przemiana"
+      ]
+    },
+    {
+      "id": "switezianka/przysiega",
+      "lektura": "Świtezianka",
+      "bohater": "Strzelec",
+      "sytuacja": "Bohater łamie złożoną dziewczynie przysięgę i spotyka go kara.",
+      "dowody_cke": [
+        {
+          "sesja": "2017-grudzien",
+          "zadanie": "7.b",
+          "problem": "konsekwencja złamania przysięgi",
+          "ocena": "wzór",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2017-grudzien/#zadanie-7"
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "wiernosc",
+        "zdrada",
+        "wina-i-kara",
+        "konsekwencje-wyborow"
+      ]
+    }
+  ]
+}
