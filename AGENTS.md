@@ -1,164 +1,81 @@
-# AGENTS.md — Egzamin_8K_JP: obowiązujący standard bazy egzaminów
+# AGENTS.md — wierna transkrypcja egzaminów CKE
 
-## 1. Cel i decyzja architektoniczna
+## Cel
 
-Budujemy **wierną, kompletną, modularną reprezentację oryginalnych dokumentów CKE** oraz wygodny interfejs HTML do nauki zadanie po zadaniu. Uczeń i agent AI mają mieć dostęp do wszystkich informacji źródłowych bez ponownego analizowania PDF-u. HTML jest prezentacją danych, a nie ich jedynym magazynem.
+Przenieś arkusz egzaminacyjny i odpowiadający mu klucz CKE z PDF-ów do czytelnego HTML-u. Chodzi wyłącznie o wierne przeniesienie informacji i połączenie obu dokumentów w jednym miejscu. Nie twórz aplikacji do rozwiązywania testów. Niniejsza instrukcja zastępuje wcześniejsze sprzeczne wytyczne i szablony.
 
-Rozróżniamy trzy niezależne warstwy:
-1. Oryginalne PDF-y — niezmienione dokumenty referencyjne.
-2. Transkrypcja CKE — kompletna treść arkusza, klucza, transkrypcji nagrań i załączników, bez interpretacji.
-3. Materiały autorskie — objaśnienia, alternatywne rozwiązania, wypracowania, analizy, ćwiczenia. Dodawane niezależnie, nigdy zamiast treści CKE.
+## 1. Transkrypcja 1:1
 
-**Jednostką pracy jest zadanie, podpunkt lub temat wypracowania.** Ten standard zastępuje wcześniejszy wymóg jednej długiej przewijanej strony, trzy zbiorcze pliki sesji oraz stare szablony longread. Aktualizuj sprzeczne fragmenty README.md i Instrukcje.md. Nie uznawaj starego HTML/YAML za wzorzec kompletności.
+- Odczytuj każdy PDF wyłącznie wizualnie, strona po stronie. Nie używaj OCR ani automatycznej ekstrakcji tekstu, także podczas kontroli.
+- Przepisuj wszystko słowo w słowo, bez streszczania, parafrazowania, selekcji, poprawiania i interpretowania.
+- Z arkusza zachowaj instrukcje, listy lektur, teksty źródłowe, wszystkie zadania i podpunkty, warianty odpowiedzi, tematy wypracowań, przypisy, podpisy, numerację, wyróżnienia i grafiki. Zachowaj kolejność oryginału.
+- Z klucza zachowaj wszystkie wymagania ogólne i szczegółowe, oficjalne rozwiązania, zasady oceniania, wszystkie poziomy punktacji, wyjątki, uwagi, przypisy, alternatywne rozwiązania oraz wszystkie przykłady odpowiedzi, również błędne i częściowo poprawne. Przepisz pełne kryteria wypracowań, nie tylko maksymalną punktację. Zachowaj kolumny X/Y, jeśli występują.
+- Tabela ma pozostać tabelą, z pełnymi nagłówkami, wierszami i kolumnami. Zachowaj znaczące pogrubienia, kursywę, podkreślenia, akapity i zapis matematyczny. Oryginalne ilustracje i diagramy kadruj z obrazów stron PDF. Nie zastępuj ich własnymi grafikami.
+- Zachowaj wszystkie informacje, nie fizyczny układ kartek. Puste linie i miejsca na odpowiedzi nie wymagają odtwarzania jako formularze. Elementy techniczne arkusza (np. instrukcja wypełnienia karty odpowiedzi) pozostają dostępne jako treść dokumentu.
+- Przestrzegaj praw do reprodukcji materiałów w publicznym repozytorium. Jeżeli fragmentu nie wolno opublikować, wskaż jawnie brak i właściwą stronę oryginału. Nie zastępuj go parafrazą ani nie oznaczaj takiego transkryptu jako kompletnego.
 
-Zachowaj istniejący wygląd katalogu, typografię, kolorystykę i GitHub Pages. Na pierwszym etapie wykorzystaj istniejące Python/Jinja2/MkDocs; MkDocs to tylko publikacja. Nie zmieniaj technologii bez wykazania konkretnej potrzeby. Dane nie mogą zależeć od generatora ani frameworka.
+## 2. Jedna przewijana strona na jeden arkusz
 
-## 2. Bezwzględne zasady transkrypcji
+Cały arkusz ma być dostępny na jednej stronie HTML, w naturalnej kolejności: tekst źródłowy, kolejne zadania, następny tekst, kolejne zadania. Wszystkie polecenia, podpunkty i potrzebne ilustracje są od razu widoczne. Przewijanie ma być podstawowym sposobem przeglądania. Spis zadań może prowadzić do kotwic na tej samej stronie.
 
-- Każdy PDF analizuj **wyłącznie wizualnie**, strona po stronie, w kolejności, z powiększeniem szczegółów. Dotyczy arkuszy, kluczy, zasad oceniania, transkrypcji, rozwiązań i załączników. Żadnego OCR, pdftotext, get_text ani automatycznego wydobywania tekstu, także pomocniczo i podczas kontroli. Python może renderować strony, kadrować grafikę, walidować już przepisane dane i generować HTML.
-- Przepisuj ręcznie, słowo w słowo, bez streszczania, selekcji, uzupełniania z pamięci, parafrazy i korekty oryginału. Zachowuj akapity, wiersze poezji, interpunkcję, numerację, przypisy, podpisy, instrukcje, znaczące wyróżnienia, symbole, jednostki, luki i pola odpowiedzi. Ewentualny komentarz do błędu źródła należy wyłącznie do warstwy autorskiej.
-- Tabela pozostaje tabelą: wszystkie nagłówki, wiersze, kolumny, połączone komórki, oznaczenia oraz zakresy przypisania odpowiedzi. Wzory odwzorowuj wiernie LaTeX-em; podkreślenia, kursywę, pogrubienie i indeksy zachowuj semantycznie.
-- Grafiki wycinaj z wyrenderowanych oryginalnych stron do PNG; zachowaj podpisy, numerację i atrybucję. Nie zastępuj ich wygenerowanymi grafikami. Zachowaj relacje między elementami. Nie składaj całej strony z obrazków zamiast transkrypcji.
-- Reorganizacja na pliki i sekcje jest dozwolona, zmiana treści nie. Każdy fragment dokumentu musi być dostępny także w oryginalnej kolejności w widoku dokumentu.
-- Sprawdź prawa do reprodukcji, szczególnie tekstów literackich i ilustracji: repo i strona są publiczne. Nie commituj ani nie publikuj treści bez uprawnienia. Jeżeli istnieje ograniczenie, jawnie oznacz brak, jego zakres, stronę i link do oryginału; nie zastępuj fragmentu parafrazą udającą transkrypt. Pełny materiał można przechowywać w odpowiednio uprawnionym środowisku prywatnym. Takiego publicznego dokumentu nie oznaczaj jako bezstratnie kompletnego.
+Bezpośrednio pod każdym zadaniem umieść odpowiadający mu klucz CKE. Użyj prostych rozwijanych sekcji:
+- Odpowiedź / rozwiązanie CKE
+- Zasady oceniania i wymagania
+- Przykłady odpowiedzi CKE (jeżeli występują)
+- Materiały autorskie (jeżeli zostały dodane)
 
-## 3. Docelowy układ plików
+Krótkie odpowiedzi CKE można pokazać od razu. Obszerne tabele, kryteria i przykłady rozwijaj na żądanie, bez opuszczania strony. W szczególności duże kryteria wypracowań i poszczególne przykłady mogą mieć własne rozwinięcia. Sekcje nieobecne w źródle nie muszą być wyświetlane. Wspólne uwagi klucza i zasady dotyczące całego arkusza udostępnij w jednym miejscu na tej samej stronie.
 
-Przykład: polski, styczeń 2026. Analogicznie dla wszystkich sesji i przedmiotów.
+Nie twórz osobnych stron dla każdego zadania. Nie zmuszaj do klikania, aby przeczytać kolejne polecenie. Żadnych formularzy, wpisywania odpowiedzi, quizów, sprawdzania poprawności, oceniania użytkownika, zapisywania postępów ani blokowania dostępu do klucza. Rozwijanie służy wyłącznie czytelności.
+
+## 3. Prosty modularny zapis plików
+
+Rozdzielenie plików nie oznacza rozdzielenia strony. Przykładowy układ:
 
 ```text
-content/jezyk-polski/2026/styczen-probny/
+content/jezyk-polski/2026/maj-glowny/
   egzamin.yml
-  cke/
-    arkusz/
-      metryka.md
-      instrukcja.md
-      lista-lektur.md
-      teksty/
-        tekst-01.md
-        tekst-02.md
-      zalaczniki/
-    klucz/
-      metryka.md
-      uwagi-ogolne.md
-      przypisy.md
-      kryteria-wspolne/
-    transkrypcja/               # jeśli występuje
-      metryka.md
-      nagranie-01.md
-    grafiki/
+  arkusz-wspolne.md
+  klucz-wspolne.md
+  teksty/
+    tekst-01.md
+    tekst-02.md
+  grafiki/
   zadania/
     01/
-      zadanie.yml
-      cke/
-        polecenie.md
-        wymagania.md
-        zasady-oceniania.md
-        rozwiazania.md
+      polecenie.md
+      klucz-cke.md
+    02/
+      polecenie.md
+      klucz-cke.md
+    ...
+    18/
+      polecenie.md
+      klucz-cke.md
+      kryteria.md
+      przyklady-cke.md
       autorskie/
-        wyjasnienie-01.md
-    07/
-      zadanie.yml
-      cke/polecenie.md          # tylko część wspólna, jeśli występuje
-      podpunkty/
-        01/
-          zadanie.yml
-          cke/polecenie.md
-          cke/zasady-oceniania.md
-          cke/przyklady.md
-        02/
-          zadanie.yml
-          cke/polecenie.md
-          cke/zasady-oceniania.md
-          cke/uwagi.md
-          cke/przyklady.md
-          autorskie/
-            analiza-01.md
-    20/
-      zadanie.yml
-      cke/
-        polecenie.md           # instrukcje wspólne
-        wymagania.md
-        zasady-oceniania.md    # pełne zasady wspólne
-        kryteria/
-          01-realizacja-tematu.md
-          02-elementy-tworcze.md
-          02-elementy-retoryczne.md
-          03-kompetencje-literackie.md
-          ...                  # wszystkie kryteria i wyjątki
-      tematy/
-        01/
-          temat.yml
-          cke/polecenie.md
-          autorskie/
-            rozprawka-01.md
-            rozprawka-02.md
-            rozprawka-03.md
-        02/
-          temat.yml
-          cke/polecenie.md
-          autorskie/
-            opowiadanie-01.md
+        temat-01-przemowienie-01.md
+        temat-01-przemowienie-02.md
+        temat-02-opowiadanie-01.md
 ```
 
-Układ jest kontraktem semantycznym, nie zamkniętą listą dopuszczalnych sekcji. Jeśli źródło ma dodatkowy blok, dodaj go i zapisz jego pozycję. Wymagania wspólne dla zadania pozostają na poziomie zadania; wymagania specyficzne dla podpunktu trafiają do podpunktu. Analogicznie kryteria wspólne i kryteria konkretnego tematu. Nie duplikuj wspólnej treści, używaj odwołań. Nie wymyślaj sekcji nieobecnej w źródle.
+YAML służy do prostych metadanych i powiązań: przedmiot, rok, termin, kod, wersja arkusza, kolejność zadań i tekstów, strony PDF. Treść przechowuj w Markdown z semantycznym HTML tam, gdzie jest potrzebny (np. złożone tabele i wyróżnienia). Podpunkty oznaczaj ich oryginalnymi numerami w plikach danego zadania. Obszerny klucz możesz podzielić na logiczne pliki, ale nie rozbijaj krótkich treści bez potrzeby. Wspólnych tekstów i kryteriów nie duplikuj.
 
-### Kontrakt danych
+Powiąż arkusz i klucz według rzeczywistego numeru zadania, podpunktu, tematu i wersji. Uwzględnij fragmenty klucza przechodzące na kolejne strony. Zapisz zakres stron źródłowych. Agent AI powinien móc odczytać polecenie, cały odpowiadający mu klucz oraz powiązany tekst bez analizowania PDF-ów.
 
-- YAML to metadane i powiązania, nie magazyn HTML. Treść w UTF-8 Markdown; dla złożonych tabel, przypisów i wyróżnień używaj semantycznego HTML wewnątrz Markdown. Renderer musi wspierać tabele, listy, przypisy, HTML i MathJax. Nie umieszczaj CSS, nawigacji, skryptów i klas layoutu w danych źródłowych.
-- `egzamin.yml`: stabilne id, wersja schematu, przedmiot, rok, sesja, data, kod/formy CKE, dostępne wersje arkusza, czas, suma punktów, uporządkowana lista zadań, dokumenty źródłowe (PDF, data publikacji, liczba stron, SHA256), manifest pokrycia stron, uporządkowany indeks fragmentów każdego dokumentu. Nie zgaduj wersji.
-- `zadanie.yml` i `temat.yml`: stabilne id (np. jezyk-polski/2026/styczen-probny/07.2), numer wyświetlany, typ, punktacja, id rodzica, uporządkowane podpunkty/tematy, wersje/formy, odwołania do wspólnych tekstów, grafik i kryteriów; lista sekcji CKE wraz z plikami, oryginalnym nagłówkiem, stronami PDF i statusem. Oddziel numer fizycznej strony PDF (od 1) od numeru wydrukowanego, jeśli się różnią.
-- Każda sekcja ma status: `oczekuje`, `przepisano`, `zweryfikowano`, `nie_wystepuje` albo `ograniczenie_prawne`. Brak pliku nie może po cichu oznaczać „nie występuje”. Statusy transkrypcji i weryfikacji ustalaj oddzielnie dla arkusza, klucza i transkrypcji nagrań.
-- Manifest pokrycia dokumentu: każda strona i każdy istotny blok (w tym okładka, instrukcja, karta odpowiedzi, przypisy, tabele, nagłówki, stopki, brudnopis, strony puste) mają odwołanie do sekcji/zasobu lub jawny opis funkcji strony. Zachowaj treść i kolejność; powtarzalne elementy techniczne i puste linie można reprezentować raz z metadanymi liczby i położenia. Można je ukryć w widoku zadania, ale nie zgubić. Umożliwiaj odtworzenie logicznej kolejności całego dokumentu z manifestu.
-- Warianty X/Y i dostosowane formy arkusza: przechowuj wszystkie występujące w kluczu odpowiedzi i przypisania. Jeśli masz tylko arkusz X, nie generuj rzekomego arkusza Y. Wariant odpowiedzi i wersja polecenia muszą być jawnie powiązane.
+## 4. Miejsce na przyszłe materiały
 
-## 4. Co przepisać z klucza — bez wyjątków redakcyjnych
+Na razie wykonuj transkrypcję, nie twórz nowych rozwiązań ani komentarzy. Zachowaj istniejące materiały autorskie oddzielnie od CKE.
 
-Przy każdym zadaniu/podpunkcie zachowaj **całość** tego, co CKE rzeczywiście podaje, w tym:
-- zakres punktacji i pełne tabele wymagań ogólnych i szczegółowych podstawy programowej, klasy, numery, przypisy, odsyłacze;
-- zasady oceniania dla wszystkich poziomów punktacji, w tym 0 pkt, warunki łączne i alternatywne, brak odpowiedzi, błędy, wyjątki;
-- rozwiązanie/rozwiązania, wszystkie kolumny wariantów, dopuszczalne zapisy, wszystkie metody i schematy matematyczne, wszystkie kroki wraz z przypisaną punktacją;
-- wszystkie uwagi i wszystkie przykłady odpowiedzi, również częściowo poprawne i błędne, z oryginalną etykietą, kolejnością, polami i punktacją; nie dopisuj własnego wyjaśnienia do przykładu CKE;
-- dla wypracowań i pisania: pełne zasady ogólne, wszystkie tabele kryteriów, każdy próg punktowy, rozgałęzienia według formy wypowiedzi, liczby błędów i długości pracy, uwagi o dostosowaniach, definicje błędów, wszystkie przykłady i objaśnienia CKE, również poza głównym blokiem zadania. Zachowaj wymagania właściwe dla danego tematu i rocznika.
-- uwagi dokumentu dotyczące wszystkich zadań i przypisy zapisuj w części wspólnej i podłączaj do zadań, których dotyczą.
+Później każde nasze wypracowanie, objaśnienie lub alternatywne rozwiązanie będzie osobnym plikiem w katalogu autorskie/ właściwego zadania. Generator ma wykrywać te pliki automatycznie i pokazywać je w odpowiedniej sekcji na tej samej stronie. Materiały autorskie muszą być wyraźnie odróżnione od oficjalnych przykładów. Dodanie materiału nie wymaga edycji transkryptu.
 
-**Nie wolno zastąpić pełnej tabeli kryteriów listą maksymalnych punktów, pełnego klucza samą literą ani zestawu przykładów jednym przykładem.** Skrócony widok odpowiedzi może być generowany dodatkowo z kompletnego źródła.
+## 5. Wykonanie i kontrola
 
-### Przypadki referencyjne do odbioru
+Zachowaj dotychczasowy wygląd strony, katalog egzaminów i działającą publikację. Wykorzystaj istniejący generator i szablony, upraszczając je zgodnie z powyższymi zasadami. Nie zmieniaj technologii ani nie dodawaj funkcji niezwiązanych z transkrypcją. Pracuj bezpośrednio na main.
 
-Wzorce sprawdzone na obrazach stron źródłowych (nie kopiuj poniższych opisów zamiast dokumentu):
-- Polski styczeń 2026, zadanie 7: arkusz str. 9, klucz str. 4–5. Podpunkty 7.1 i 7.2 są oddzielnie oceniane. Str. 5 zawiera jeszcze końcowy przykład 7.1, następnie trzy poziomy punktacji 7.2, cztery uwagi i przykłady 2/1/0 pkt (Rejent, Wojski, żmija). Wszystkie muszą pozostać przypisane do właściwego podpunktu.
-- Polski styczeń 2026, zadanie 20: arkusz str. 17 — instrukcja wspólna i dwa odrębne tematy; klucz od str. 13 — dziesięć zasad ogólnych, dalsze wielostronicowe kryteria. Na str. 17 występują m.in. kompletne kryteria kompetencji literackich z alternatywami i wprowadzenie do kompozycji. Sprawdź wszystkie dalsze strony do końca dokumentu, w tym dostosowania.
-- Polski maj 2026, klucz str. 2: uwagi wspólne, tabele wymagań, punktacja, rozwiązania w wersjach X/Y i przypis określający zakres Y. W zadaniu 1 zapis X to FP, Y to PF; w zadaniu 2 X to B, Y to D. Nie wolno mieszać kolumn.
-- Źródła: https://arkusze.pl/osmoklasisty/jezyk-polski-2026-styczen-egzamin-osmoklasisty-probny.pdf ; https://arkusze.pl/osmoklasisty/jezyk-polski-2026-styczen-egzamin-osmoklasisty-probny-odpowiedzi.pdf ; https://arkusze.pl/osmoklasisty/jezyk-polski-2026-egzamin-osmoklasisty-odpowiedzi.pdf . Używaj PDF-ów z repo i sprawdź ich zgodność z dokumentem źródłowym.
+Sprawdź istniejące opracowania z oryginalnymi obrazami PDF-ów i uzupełnij wszystkie pominięcia. Stare streszczenia nie są transkrypcją. Najpierw doprowadź arkusze i klucze z polskiego 2026 do zgodności 1:1. Porównaj wizualnie wszystkie strony, w tym pełne tabele i przykłady klucza. Zachowaj oryginalne PDF-y. Nie usuwaj istniejących treści źródłowych ani materiałów autorskich w trakcie porządkowania.
 
-## 5. Materiały autorskie — niezależne rozszerzenia
+Warunek ukończenia: mogę otworzyć jeden arkusz w HTML-u, przewijać wszystkie jego zadania oraz odczytać pod każdym kompletny odpowiadający mu klucz CKE, bez konieczności otwierania PDF-ów. Braki zgłaszaj wprost.
 
-Jeden materiał = jeden plik Markdown w odpowiednim `autorskie/`. Front matter YAML: unikalny id, id zadania/tematu, tytuł, typ, autor, status (`roboczy`, `do_weryfikacji`, `opublikowany`), data, opcjonalne lektury i odwołania do kryteriów. Treść poniżej. Każde wypracowanie ma własny plik, każda alternatywna metoda osobny plik, każda analiza błędów osobny plik. Dopuszczaj materiały przekrojowe niezależne od zadania, z odwołaniami do wielu id. Nie modyfikuj transkryptu CKE w celu dodania materiału.
-
-Generator sam wykrywa pliki i porządkuje je deterministycznie (np. metadane kolejności, następnie id). Dodanie nowego wypracowania nie wymaga zmiany centralnego YAML-a, szablonu ani pliku innego autora. Waliduj id i odwołania. Publikuj tylko materiały oznaczone opublikowany, wyraźnie oznaczone „Autorskie”, z informacją o statusie oceny. Nie nazywaj autorskiego przykładu oficjalnym ani nie przypisuj mu punktacji bez pełnej oceny według rubryki. Przykłady służą treningowi, nie kopiowaniu na egzaminie.
-
-## 6. Interfejs HTML — praca nad jednym zadaniem
-
-- Katalog egzaminów i strona sesji (spis zadań, metryka, odnośniki do dokumentów). Każde zadanie ma własny trwały adres URL, np. /opracowania/polski-2026-styczen/zadania/07/. Wybór numeru, poprzednie/następne, powrót do spisu. Podpunkty w ramach zadania; dla każdego osobna kotwica i opcjonalnie osobny adres. Tematy wypracowań można otworzyć niezależnie.
-- Domyślnie pokazuj oryginalną treść jednego zadania, punktację, potrzebne grafiki i pola odpowiedzi. Teksty źródłowe dostępne z tego miejsca (rozwijane lub w osobnym panelu; łatwo wrócić do zadania). Nie przewijaj całego arkusza, nie pokazuj rozwiązań z góry.
-- Pod zadaniem niezależne zamknięte sekcje (np. native details/summary): „Odpowiedź CKE”, „Zasady oceniania i uwagi”, „Wymagania podstawy programowej”, „Przykłady CKE”, „Wyjaśnienia autorskie”, „Materiały dodatkowe”. Wszystkie sekcje prezentują oryginalne nagłówki i pełną treść, z odsyłaczem do właściwego zakresu stron. Otwieranie jednej nie musi zamykać pozostałych. Kryteria wypracowań rozwijane według kryterium i tematu. Przykłady CKE z ich punktacją; nie mieszaj ich z autorskimi.
-- Tryb dokumentu: dostęp do pełnego arkusza i pełnego klucza w kolejności oryginału, składanych z tych samych plików, bez kopiowania danych. Oryginalny PDF pozostaje dostępny do porównania, ale nie jest potrzebny podczas zwykłej nauki.
-- Zachowaj responsywność, dostępność klawiaturą, czytelne tabele (kontrolowany lokalny scroll), linki i przyciski. Angielski: oryginalna transkrypcja i audio odróżnione od TTS; SpeechSynthesis po świadomym kliknięciu, wybór głosu, próbka, Play/Stop, bez autoplay, lokalne preferencje, komunikat o braku wsparcia. Matematyka: wierny LaTeX/MathJax, osobno autorskie rachunki i kontrola.
-- Wygeneruj maszynowo czytelny indeks JSON z id, typem, ścieżkami do sekcji i zależnościami oraz opcjonalny tekstowy pakiet pojedynczego zadania zawierający jego kontekst i źródła. AI ma móc pobrać wyłącznie zadanie 7.2 i wszystkie powiązane kryteria/teksty bez sklejania arkusza. Indeks i pakiety są pochodne, nie edytowane ręcznie. Nie duplikuj zawartości w źródłach.
-
-## 7. Migracja i kontrola jakości — kolejność prac
-
-1. Zachowaj PDF-y i dotychczasowe materiały, nie kasuj starych danych przed potwierdzeniem migracji. Zapisz stan początkowy w Git; pracuj na osobnej gałęzi migracyjnej. Nie przenoś starych streszczeń do warstwy CKE pod etykietą „wierny transkrypt”.
-2. Zaimplementuj schemat, loader, walidator, generator stron zadań i pełnych dokumentów. Najpierw pilot: polski styczeń 2026, zadania 1, 7, 20 oraz ich wspólne dokumenty. Następnie maj zadania 1–2 (warianty X/Y).
-3. Z oryginałów wizualnie uzupełnij wszystkie brakujące sekcje; najpierw arkusz i klucz, dopiero potem przenieś materiały autorskie. Oznacz stare materiały jako wymagające weryfikacji. Nie dorabiaj nowych komentarzy, zanim warstwa źródłowa jest kompletna.
-4. Drugi przebieg wizualny: porównaj każdą stronę, pole, tabelę, wyróżnienie, grafikę i każdy podpunkt z transkryptem oraz z HTML. Sprawdź, czy bloki na granicy stron mają właściwe przypisanie. Każdy status zweryfikowano wymaga zapisania zakresu, daty i wyniku kontroli. Nie deklaruj kompletności z samego faktu istnienia plików lub przejścia builda.
-5. Automatyczna walidacja: unikalne id, poprawne odwołania i ścieżki, kolejność i kompletność sekcji zgodna z manifestem, warianty, zakresy stron, punktacja i brakujące zasoby; nie sumuj alternatywnych tematów ani nie licz dwa razy podpunktów. Błąd blokuje status kompletności. Testy nie zastępują kontroli wizualnej.
-6. Test akceptacyjny: otwórz pojedyncze zadanie bez ujawnionych odpowiedzi; rozwiń kompletny klucz; przejdź do podpunktu, tekstu źródłowego i kolejnego zadania; odtwórz pełny klucz z manifestu. Dodaj próbny osobny plik wypracowania i sprawdź, czy pojawia się bez edycji innego pliku; usuń testowy materiał. Przetestuj mobilnie i na desktopie, zachowaj istniejące linki (stare kotwice przekieruj do nowych stron lub utrzymaj zgodny widok).
-7. Dopiero po odbiorze pilota przeprowadź migrację wszystkich trzech sesji polskiego 2026. Następnie kolejne przedmioty/lata. Usuń nieużywane stare szablony/duplikaty dopiero po porównaniu treści i buildzie. Opublikuj przez istniejący workflow GitHub Pages dopiero po kontroli. Raportuj braki, nie ukrywaj ich pod statusem „kompletne”.
-
-## 8. Środowisko i zasady pracy
-
-Używaj lokalnego venv, nie globalnego pip. Zachowaj istniejące workflows, CSS, MathJax i funkcjonalny TTS tam, gdzie to możliwe. Zaktualizuj README i Instrukcje.md tak, aby nie odsyłały do starego modelu. Pliki PDF pozostają w docs/pdf/. Nie zmieniaj ich. Nie publikuj materiałów niezweryfikowanych jako gotowych do nauki. Nie wprowadzaj zmian niezwiązanych z migracją.
-
-**Najważniejsze kryterium: żadna informacja źródłowa nie może zostać utracona przez zmianę formy przechowywania lub prezentacji. Pełny transkrypt jest podstawą, wygodny HTML jego widokiem, a materiały autorskie rozszerzeniem.**
+**Wierność informacji, prostota i wygoda czytania. Nic ponad to.**
