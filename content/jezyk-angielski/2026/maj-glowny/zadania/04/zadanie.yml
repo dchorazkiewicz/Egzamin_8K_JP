@@ -2,36 +2,90 @@ id: jezyk-angielski/2026/maj-glowny/04
 numer: '4'
 typ: otwarte
 punkty: 3
-tytul: 'Zadanie 4: Szkoła jazdy na rolkach · notatka'
+tytul: Zadanie 4
 sekcje:
 - typ: polecenie
   dokument: arkusz
   naglowek: Polecenie
   strony_pdf:
   - 5
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: rozwiazania
   dokument: klucz
-  naglowek: Odpowiedź CKE
-  strony_pdf: &id001
+  naglowek: Odpowiedź oczekiwana
+  strony_pdf:
   - 5
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: zasady-oceniania
   dokument: klucz
-  naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: wymagania
   dokument: klucz
-  naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Wymagania określone w podstawie programowej
+  strony_pdf:
+  - 4
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: przyklady
   dokument: klucz
-  naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Przykłady odpowiedzi akceptowanych
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/przyklady-akceptowane.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zapis-nagrania
+  dokument: transkrypcja
+  naglowek: Transkrypcja nagrania CKE
+  strony_pdf:
+  - 3
+  status: zweryfikowano
+  plik: cke/zapis-nagrania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  strony_pdf:
+  - 6
+  status: zweryfikowano
+  plik: cke/przyklady-niepoprawne.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: 'Uwagi dotyczące oceniania prac uczniów ze specyficznymi trudnościami w uczeniu się: z dysleksją, z dysgrafią,
+    z dysortografią*'
+  strony_pdf:
+  - 7
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: 'Przykładowe akceptowane odpowiedzi do zadania 4. w pracach uczniów ze specyficznymi trudnościami w uczeniu się:
+    z dysleksją, z dysgrafią, z dysortografią'
+  strony_pdf:
+  - 7
+  status: zweryfikowano
+  plik: cke/przyklady-dostosowanie.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 podpunkty:
 - '01'
 - '02'
 - '03'
+wspolne_zasady_oceniania:
+  dokument: klucz
+  strony_pdf:
+  - 2
+  - 3
+  plik: cke/klucz/zasady-oceniania.md
+  kotwica: ocenianie-rozumienia-i-funkcji-jezykowych

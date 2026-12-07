@@ -7,10 +7,10 @@ data: '2026-05-12'
 kod_cke: OMAP-100-2605
 wersje_arkusza:
 - X
-czas_minut: null
+czas_minut: 125
 suma_punktow: 30
 strona: opracowania/matematyka-2026.md
-status: oczekuje
+status: zweryfikowano
 zadania:
 - '01'
 - '02'
@@ -38,162 +38,433 @@ dokumenty:
     sha256: d014ed18ec7b4a1d61ce2f9f983916dce6b9f002b04b604152fcab1e3f318ff6
     liczba_stron: 24
     data_publikacji: null
-    status: oczekuje
+    status: zweryfikowano
     pokrycie:
       1:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja.md
+          pozycja: 1
       2:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja.md
+          pozycja: 1
       3:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja.md
+          pozycja: 1
       4:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 11
+        - plik: zadania/02/cke/polecenie.md
+          pozycja: 21
+        - plik: zadania/03/cke/polecenie.md
+          pozycja: 31
       5:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis-5.md
+          pozycja: 1
       6:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 41
+        - plik: zadania/05/cke/polecenie.md
+          pozycja: 51
+        - plik: zadania/06/cke/polecenie.md
+          pozycja: 61
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 71
       7:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis-7.md
+          pozycja: 1
       8:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/cke/polecenie.md
+          pozycja: 81
+        - plik: zadania/08/podpunkty/01/cke/polecenie.md
+          pozycja: 82
+        - plik: zadania/08/podpunkty/02/cke/polecenie.md
+          pozycja: 83
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 91
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 101
       9:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis-9.md
+          pozycja: 1
       10:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/polecenie.md
+          pozycja: 111
+        - plik: zadania/12/cke/polecenie.md
+          pozycja: 121
       11:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis-11.md
+          pozycja: 1
       12:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/polecenie.md
+          pozycja: 131
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 141
       13:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis-13.md
+          pozycja: 1
       14:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/polecenie.md
+          pozycja: 151
+        - plik: zadania/16/cke/polecenie.md
+          pozycja: 161
+        - plik: zadania/17/cke/polecenie.md
+          pozycja: 171
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 181
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 191
+        - plik: zadania/20/cke/polecenie.md
+          pozycja: 201
       15:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis-15.md
+          pozycja: 1
       16:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/oznaczenie-arkusza.md
+          pozycja: 1
       17:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/karta-rozwiazan.md
+          pozycja: 1
       18:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/polecenie.md
+          pozycja: 151
       19:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/polecenie.md
+          pozycja: 161
       20:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/polecenie.md
+          pozycja: 171
       21:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 181
       22:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 191
       23:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/polecenie.md
+          pozycja: 201
       24:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis-karty.md
+          pozycja: 1
   klucz:
     pdf: pdf/matematyka/2026/matematyka-2026-egzamin-osmoklasisty-odpowiedzi.pdf
     sha256: 5d1b8113f159e06c5b84e7845c986e89bcf82a8619f44f189a5c88a831006c8b
     liczba_stron: 26
-    data_publikacji: null
-    status: oczekuje
+    data_publikacji: '2026-06-19'
+    status: zweryfikowano
     pokrycie:
       1:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/metryka.md
+          pozycja: 1
       2:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/wymagania.md
+          pozycja: 11
+        - plik: zadania/01/cke/zasady-oceniania.md
+          pozycja: 12
+        - plik: zadania/01/cke/rozwiazania.md
+          pozycja: 13
+        - plik: zadania/02/cke/wymagania.md
+          pozycja: 21
+        - plik: zadania/02/cke/zasady-oceniania.md
+          pozycja: 22
+        - plik: zadania/02/cke/rozwiazania.md
+          pozycja: 23
+        - plik: cke/klucz/przypisy.md
+          pozycja: 99
       3:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/wymagania.md
+          pozycja: 31
+        - plik: zadania/03/cke/zasady-oceniania.md
+          pozycja: 32
+        - plik: zadania/03/cke/rozwiazania.md
+          pozycja: 33
+        - plik: zadania/04/cke/wymagania.md
+          pozycja: 41
+        - plik: zadania/04/cke/zasady-oceniania.md
+          pozycja: 42
+        - plik: zadania/04/cke/rozwiazania.md
+          pozycja: 43
       4:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/cke/wymagania.md
+          pozycja: 51
+        - plik: zadania/05/cke/zasady-oceniania.md
+          pozycja: 52
+        - plik: zadania/05/cke/rozwiazania.md
+          pozycja: 53
+        - plik: zadania/06/cke/wymagania.md
+          pozycja: 61
+        - plik: zadania/06/cke/zasady-oceniania.md
+          pozycja: 62
+        - plik: zadania/06/cke/rozwiazania.md
+          pozycja: 63
       5:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/wymagania.md
+          pozycja: 71
+        - plik: zadania/07/cke/zasady-oceniania.md
+          pozycja: 72
+        - plik: zadania/07/cke/rozwiazania.md
+          pozycja: 73
+        - plik: zadania/08/cke/wymagania.md
+          pozycja: 81
+        - plik: zadania/08/cke/zasady-oceniania.md
+          pozycja: 82
+        - plik: zadania/08/cke/rozwiazania.md
+          pozycja: 83
       6:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/wymagania.md
+          pozycja: 91
+        - plik: zadania/09/cke/zasady-oceniania.md
+          pozycja: 92
+        - plik: zadania/09/cke/rozwiazania.md
+          pozycja: 93
+        - plik: zadania/10/cke/wymagania.md
+          pozycja: 101
+        - plik: zadania/10/cke/zasady-oceniania.md
+          pozycja: 102
+        - plik: zadania/10/cke/rozwiazania.md
+          pozycja: 103
       7:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/wymagania.md
+          pozycja: 111
+        - plik: zadania/11/cke/zasady-oceniania.md
+          pozycja: 112
+        - plik: zadania/11/cke/rozwiazania.md
+          pozycja: 113
+        - plik: zadania/12/cke/wymagania.md
+          pozycja: 121
+        - plik: zadania/12/cke/zasady-oceniania.md
+          pozycja: 122
+        - plik: zadania/12/cke/rozwiazania.md
+          pozycja: 123
       8:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/wymagania.md
+          pozycja: 131
+        - plik: zadania/13/cke/zasady-oceniania.md
+          pozycja: 132
+        - plik: zadania/13/cke/rozwiazania.md
+          pozycja: 133
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 141
+        - plik: zadania/14/cke/zasady-oceniania.md
+          pozycja: 142
+        - plik: zadania/14/cke/rozwiazania.md
+          pozycja: 143
       9:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/uwagi-ogolne.md
+          pozycja: 1
       10:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/wymagania.md
+          pozycja: 151
+        - plik: zadania/15/cke/zasady-oceniania.md
+          pozycja: 152
       11:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/zasady-oceniania.md
+          pozycja: 152
+        - plik: zadania/15/cke/uwagi.md
+          pozycja: 154
+        - plik: zadania/15/cke/przyklady.md
+          pozycja: 155
       12:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/przyklady.md
+          pozycja: 155
       13:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/przyklady.md
+          pozycja: 155
+        - plik: zadania/16/cke/wymagania.md
+          pozycja: 161
+        - plik: zadania/16/cke/zasady-oceniania.md
+          pozycja: 162
       14:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/zasady-oceniania.md
+          pozycja: 162
       15:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/zasady-oceniania.md
+          pozycja: 162
+        - plik: zadania/16/cke/uwagi.md
+          pozycja: 164
+        - plik: zadania/16/cke/przyklady.md
+          pozycja: 165
       16:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/przyklady.md
+          pozycja: 165
       17:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/przyklady.md
+          pozycja: 165
       18:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/wymagania.md
+          pozycja: 171
+        - plik: zadania/17/cke/zasady-oceniania.md
+          pozycja: 172
+        - plik: zadania/17/cke/przyklady.md
+          pozycja: 175
       19:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/przyklady.md
+          pozycja: 175
       20:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/wymagania.md
+          pozycja: 181
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 182
+        - plik: zadania/18/cke/uwagi.md
+          pozycja: 184
+        - plik: zadania/18/cke/przyklady.md
+          pozycja: 185
       21:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/przyklady.md
+          pozycja: 185
       22:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/przyklady.md
+          pozycja: 185
+        - plik: zadania/19/cke/wymagania.md
+          pozycja: 191
+        - plik: zadania/19/cke/zasady-oceniania.md
+          pozycja: 192
+        - plik: zadania/19/cke/uwagi.md
+          pozycja: 194
       23:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/uwagi.md
+          pozycja: 194
+        - plik: zadania/19/cke/przyklady.md
+          pozycja: 195
       24:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/wymagania.md
+          pozycja: 201
+        - plik: zadania/20/cke/zasady-oceniania.md
+          pozycja: 202
+        - plik: zadania/20/cke/uwagi.md
+          pozycja: 204
       25:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/przyklady.md
+          pozycja: 205
       26:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/przyklady.md
+          pozycja: 205
+uklad_arkusza:
+- plik: cke/arkusz/instrukcja.md
+  id: instrukcja
+  przed_zadaniem: '1'
+- plik: cke/arkusz/brudnopis-5.md
+  id: brudnopis-5
+  po_zadaniu: '3'
+- plik: cke/arkusz/brudnopis-7.md
+  id: brudnopis-7
+  po_zadaniu: '7'
+- plik: cke/arkusz/brudnopis-9.md
+  id: brudnopis-9
+  po_zadaniu: '10'
+- plik: cke/arkusz/brudnopis-11.md
+  id: brudnopis-11
+  po_zadaniu: '12'
+- plik: cke/arkusz/brudnopis-13.md
+  id: brudnopis-13
+  po_zadaniu: '14'
+- plik: cke/arkusz/brudnopis-15.md
+  id: brudnopis-15
+  po_zadaniu: '20'
+- plik: cke/arkusz/oznaczenie-arkusza.md
+  id: oznaczenie-arkusza
+  po_zadaniu: '14'
+- plik: cke/arkusz/karta-rozwiazan.md
+  id: karta-rozwiazan
+  przed_zadaniem: '15'
+- plik: cke/arkusz/brudnopis-karty.md
+  id: brudnopis-karty
+  po_zadaniu: '20'

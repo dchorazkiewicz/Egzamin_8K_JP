@@ -2,36 +2,79 @@ id: jezyk-angielski/2026/maj-glowny/13
 numer: '13'
 typ: otwarte
 punkty: 3
-tytul: 'Zadanie 13: Transformacje gramatyczne · trzy krótkie zdania'
+tytul: Zadanie 13
 sekcje:
 - typ: polecenie
   dokument: arkusz
   naglowek: Polecenie
   strony_pdf:
   - 16
-  status: oczekuje
-- typ: rozwiazania
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: wymagania-i-rozwiazania
   dokument: klucz
-  naglowek: Odpowiedź CKE
-  strony_pdf: &id001
+  naglowek: Wymagania i poprawne odpowiedzi
+  strony_pdf:
   - 14
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: zasady-oceniania
   dokument: klucz
-  naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: wymagania
   dokument: klucz
   naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 - typ: przyklady
   dokument: klucz
-  naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Przykłady odpowiedzi akceptowanych
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/przyklady-akceptowane.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/przyklady-niepoprawne.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: 'Uwagi dotyczące oceniania prac uczniów ze specyficznymi trudnościami w uczeniu się: z dysleksją,
+    z dysgrafią, z dysortografią*'
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: 'Przykładowe akceptowane odpowiedzi do zadania 13. w pracach uczniów ze specyficznymi trudnościami
+    w uczeniu się: z dysleksją, z dysgrafią, z dysortografią'
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/przyklady-dostosowanie.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 podpunkty:
 - '01'
 - '02'
 - '03'
+wspolne_zasady_oceniania:
+  dokument: klucz
+  strony_pdf:
+  - 2
+  - 3
+  plik: cke/klucz/zasady-oceniania.md
+  kotwica: ocenianie-srodkow-jezykowych

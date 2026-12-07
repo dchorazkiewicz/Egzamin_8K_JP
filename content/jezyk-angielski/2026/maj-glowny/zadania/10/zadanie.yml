@@ -2,36 +2,65 @@ id: jezyk-angielski/2026/maj-glowny/10
 numer: '10'
 typ: otwarte
 punkty: 3
-tytul: 'Zadanie 10: Przetwarzanie tekstów · niespodzianka dla Adama'
+tytul: Zadanie 10
 sekcje:
 - typ: polecenie
   dokument: arkusz
   naglowek: Polecenie
   strony_pdf:
   - 12
-  status: oczekuje
+  - 13
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: rozwiazania
   dokument: klucz
-  naglowek: Odpowiedź CKE
-  strony_pdf: &id001
+  naglowek: Odpowiedź oczekiwana
+  strony_pdf:
   - 12
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: zasady-oceniania
   dokument: klucz
-  naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 12
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: wymagania
   dokument: klucz
-  naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Wymagania określone w podstawie programowej
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: przyklady
   dokument: klucz
-  naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Przykłady odpowiedzi akceptowanych
+  strony_pdf:
+  - 12
+  status: zweryfikowano
+  plik: cke/przyklady-akceptowane.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/przyklady-niepoprawne.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 podpunkty:
 - '01'
 - '02'
 - '03'
+wspolne_zasady_oceniania:
+  dokument: klucz
+  strony_pdf:
+  - 2
+  - 3
+  plik: cke/klucz/zasady-oceniania.md
+  kotwica: ocenianie-rozumienia-i-funkcji-jezykowych

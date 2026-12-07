@@ -18,9 +18,10 @@
   {% if writing %}
     {% set examples_title = "Przykładowe realizacje i uwagi CKE" if examples else "Uwagi CKE" %}
   {% endif %}
-  {% set key_types = key | map(attribute="typ") | reject("in", ["rozwiazania", "przyklady", "uwagi", "wymagania"]) | list %}
+  {% set key_types = key | map(attribute="typ") | reject("in", ["rozwiazania", "przyklady", "uwagi", "wymagania", "wymagania-i-rozwiazania"]) | list %}
   {% set groups = [
     ("Odpowiedź CKE", ["rozwiazania"]),
+    ("Wymagania i odpowiedzi CKE", ["wymagania-i-rozwiazania"]),
     ("Kryteria oceniania wypracowania" if writing else "Zasady oceniania", key_types),
     ("Wymagania podstawy programowej", ["wymagania"]),
     (examples_title, ["przyklady", "uwagi"])
@@ -39,6 +40,12 @@
     {% endif %}
   {% endfor %}
 </div>
+{% endif %}
+{% set listening = original | selectattr("dokument", "equalto", "transkrypcja") | list %}
+{% if listening %}
+<details class="e8-cke-official e8-cke-listening"><summary>Transkrypcja nagrania CKE</summary>
+  {% for entry in listening %}{{ fragment(entry) }}{% endfor %}
+</details>
 {% endif %}
 {% if not replace and original | selectattr("typ", "equalto", "polecenie") | list %}
   <details class="e8-cke-official"><summary>Przepisane fragmenty polecenia CKE</summary>

@@ -2,32 +2,150 @@ id: jezyk-angielski/2026/maj-glowny/14
 numer: '14'
 typ: wypowiedz_pisemna
 punkty: 10
-tytul: 'Zadanie 14: Writing · e-mail o albumie dla cioci'
+tytul: Zadanie 14
 sekcje:
 - typ: polecenie
   dokument: arkusz
   naglowek: Polecenie
   strony_pdf:
   - 16
-  status: oczekuje
+  - 17
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: rozwiazania
   dokument: klucz
   naglowek: Odpowiedź CKE
-  strony_pdf: &id001
-  - 17
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 - typ: zasady-oceniania
   dokument: klucz
-  naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Wypowiedź pisemna
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/wypowiedz-pisemna.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: wymagania
   dokument: klucz
-  naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Wymagania określone w podstawie programowej
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: przyklady
   dokument: klucz
-  naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Podpunkt 1
+  strony_pdf:
+  - 24
+  status: zweryfikowano
+  plik: cke/przyklady-1.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Treść
+  strony_pdf:
+  - 17
+  - 18
+  status: zweryfikowano
+  plik: cke/tresc.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Spójność i logika wypowiedzi
+  strony_pdf:
+  - 18
+  - 19
+  status: zweryfikowano
+  plik: cke/spojnosc.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zakres środków językowych
+  strony_pdf:
+  - 19
+  status: zweryfikowano
+  plik: cke/zakres.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Poprawność środków językowych
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/poprawnosc.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Uwagi dodatkowe
+  strony_pdf:
+  - 20
+  - 21
+  status: zweryfikowano
+  plik: cke/uwagi-dodatkowe.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Oznaczanie błędów w wypowiedzi pisemnej
+  strony_pdf:
+  - 21
+  status: zweryfikowano
+  plik: cke/oznaczanie-bledow.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Uwagi dotyczące zasad liczenia wyrazów w wypowiedziach uczniów
+  strony_pdf:
+  - 22
+  status: zweryfikowano
+  plik: cke/liczenie-wyrazow.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Uszczegółowienia do zadania 14.
+  strony_pdf:
+  - 23
+  status: zweryfikowano
+  plik: cke/uszczegolowienia.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Podpunkt 1
+  strony_pdf:
+  - 23
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-1.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Podpunkt 2
+  strony_pdf:
+  - 24
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-2.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Podpunkt 2
+  strony_pdf:
+  - 24
+  status: zweryfikowano
+  plik: cke/przyklady-2.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Podpunkt 3
+  strony_pdf:
+  - 25
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-3.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Podpunkt 3
+  strony_pdf:
+  - 25
+  status: zweryfikowano
+  plik: cke/przyklady-3.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.

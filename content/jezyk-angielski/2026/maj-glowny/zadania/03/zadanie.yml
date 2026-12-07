@@ -2,37 +2,58 @@ id: jezyk-angielski/2026/maj-glowny/03
 numer: '3'
 typ: zamkniete
 punkty: 4
-tytul: 'Zadanie 3: Reakcje językowe w rozmowie'
+tytul: Zadanie 3
 sekcje:
 - typ: polecenie
   dokument: arkusz
   naglowek: Polecenie
   strony_pdf:
   - 5
-  status: oczekuje
-- typ: rozwiazania
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: wymagania-i-rozwiazania
   dokument: klucz
-  naglowek: Odpowiedź CKE
-  strony_pdf: &id001
+  naglowek: Wymagania i poprawne odpowiedzi
+  strony_pdf:
   - 8
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: zasady-oceniania
   dokument: klucz
-  naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 2
+  status: zweryfikowano
+  plik: cke/zasady-wspolne.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: wymagania
   dokument: klucz
   naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 - typ: przyklady
   dokument: klucz
   naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: zapis-nagrania
+  dokument: transkrypcja
+  naglowek: Transkrypcja nagrania CKE
+  strony_pdf:
+  - 3
+  status: zweryfikowano
+  plik: cke/zapis-nagrania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 podpunkty:
 - '01'
 - '02'
 - '03'
 - '04'
+wspolne_zasady_oceniania:
+  dokument: klucz
+  strony_pdf:
+  - 2
+  plik: cke/klucz/zasady-oceniania.md
+  kotwica: ocenianie-zadan-zamknietych

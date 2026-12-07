@@ -4,7 +4,9 @@
   <div class="e8-en-lesson-body">
     <div class="e8-en-question">
       {{ zadanie.polecenie_html | safe }}
-      {% for material in przyklady if material.typ == "odsluch" %}{{ material.tresc | markdown }}{% endfor %}
+      {% for material in przyklady if material.typ == "odsluch" %}
+      <div class="e8-en-editorial-audio">{{ material.tresc | markdown }}</div>
+      {% endfor %}
       {{ zadanie.warianty_html | default("") | safe }}
     </div>
     <div class="e8-en-lesson-section-title">Odpowiedzi zgodne z kluczem CKE · wersja {{ arkusz.wersja }}</div>

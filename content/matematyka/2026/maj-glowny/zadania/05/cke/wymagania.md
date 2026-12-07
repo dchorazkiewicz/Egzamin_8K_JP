@@ -1,0 +1,3 @@
+<table><thead><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymaganie szczegółowe</th></tr></thead><tbody>
+<tr><td>III. Wykorzystanie i interpretowanie reprezentacji.<br>2. Dobieranie modelu matematycznego do prostej sytuacji oraz budowanie go w różnych kontekstach, także w kontekście praktycznym.</td><td><strong>KLASY IV–VI</strong><br>VI. Elementy algebry. Uczeń:<br>2) stosuje oznaczenia literowe nieznanych wielkości liczbowych i zapisuje proste wyrażenia algebraiczne na podstawie informacji osadzonych w kontekście praktycznym […].<br><strong>KLASY VII i VIII</strong><br>V. Obliczenia procentowe. Uczeń:<br>5) stosuje obliczenia procentowe do rozwiązywania problemów w kontekście praktycznym […].</td></tr>
+</tbody></table>

@@ -9,9 +9,11 @@ sekcje:
   naglowek: Polecenie
   strony_pdf:
   - 8
-  status: oczekuje
+  status: zweryfikowano
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+  plik: cke/polecenie.md
 - typ: zasady-oceniania
   dokument: klucz
   naglowek: Zasady oceniania i uwagi
   strony_pdf: []
-  status: oczekuje
+  status: nie_wystepuje

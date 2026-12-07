@@ -9,24 +9,35 @@ sekcje:
   naglowek: Polecenie
   strony_pdf:
   - 6
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
 - typ: rozwiazania
   dokument: klucz
-  naglowek: Odpowiedź CKE
-  strony_pdf: &id001 []
-  status: oczekuje
+  naglowek: Rozwiązanie
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
 - typ: zasady-oceniania
   dokument: klucz
-  naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
 - typ: wymagania
   dokument: klucz
   naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
 - typ: przyklady
   dokument: klucz
   naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje

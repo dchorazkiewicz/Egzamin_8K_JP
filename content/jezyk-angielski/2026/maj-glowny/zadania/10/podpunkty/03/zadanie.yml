@@ -7,12 +7,10 @@ sekcje:
 - typ: polecenie
   dokument: arkusz
   naglowek: Polecenie
-  strony_pdf:
-  - 12
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 - typ: zasady-oceniania
   dokument: klucz
   naglowek: Zasady oceniania i uwagi
-  strony_pdf:
-  - 12
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje

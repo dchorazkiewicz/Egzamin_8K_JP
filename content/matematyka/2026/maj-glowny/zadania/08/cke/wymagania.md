@@ -1,0 +1,3 @@
+<table><thead><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymaganie szczegółowe</th></tr></thead><tbody>
+<tr><td>III. Wykorzystanie i interpretowanie reprezentacji.<br>1. Używanie prostych, dobrze znanych obiektów matematycznych, interpretowanie pojęć matematycznych i operowanie obiektami matematycznymi.</td><td><strong>KLASY VII i VIII</strong><br>III. Tworzenie wyrażeń algebraicznych z jedną i wieloma zmiennymi. Uczeń:<br>2) oblicza wartości liczbowe wyrażeń algebraicznych.<br>IV. Przekształcanie wyrażeń algebraicznych. Sumy algebraiczne i działania na nich. Uczeń:<br>3) mnoży sumy algebraiczne przez jednomian i dodaje wyrażenia powstałe z mnożenia sum algebraicznych przez jednomiany.</td></tr>
+</tbody></table>

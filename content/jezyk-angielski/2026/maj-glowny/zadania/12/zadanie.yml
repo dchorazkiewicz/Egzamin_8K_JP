@@ -2,36 +2,49 @@ id: jezyk-angielski/2026/maj-glowny/12
 numer: '12'
 typ: zamkniete
 punkty: 3
-tytul: 'Zadanie 12: Earth Day Project · wybór konstrukcji'
+tytul: Zadanie 12
 sekcje:
 - typ: polecenie
   dokument: arkusz
   naglowek: Polecenie
   strony_pdf:
   - 15
-  status: oczekuje
-- typ: rozwiazania
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: wymagania-i-rozwiazania
   dokument: klucz
-  naglowek: Odpowiedź CKE
-  strony_pdf: &id001
+  naglowek: Wymagania i poprawne odpowiedzi
+  strony_pdf:
   - 14
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: zasady-oceniania
   dokument: klucz
-  naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 2
+  status: zweryfikowano
+  plik: cke/zasady-wspolne.md
+  kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
 - typ: wymagania
   dokument: klucz
   naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 - typ: przyklady
   dokument: klucz
   naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 podpunkty:
 - '01'
 - '02'
 - '03'
+wspolne_zasady_oceniania:
+  dokument: klucz
+  strony_pdf:
+  - 2
+  plik: cke/klucz/zasady-oceniania.md
+  kotwica: ocenianie-zadan-zamknietych

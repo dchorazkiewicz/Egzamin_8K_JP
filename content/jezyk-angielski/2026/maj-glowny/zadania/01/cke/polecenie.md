@@ -1,0 +1,1 @@
+<p><strong>Usłyszysz dwukrotnie pięć tekstów. W zadaniach 1.1.–1.5., na podstawie informacji zawartych w nagraniu, z podanych odpowiedzi wybierz właściwą. Zakreśl jedną z liter: A, B albo C.</strong></p>

@@ -1,6 +1,6 @@
 # Egzamin Ósmoklasisty — materiały, arkusze i opracowania
 
-Repozytorium zawiera zestawy PDF egzaminu ósmoklasisty (język polski, matematyka, język angielski) oraz **autorskie, przewijane strony HTML**, na których można uczyć się z zadań i odpowiedzi.
+Repozytorium zawiera zestawy PDF egzaminu ósmoklasisty z języka polskiego, matematyki i języka angielskiego oraz przewijane strony HTML z zadaniami, kluczami CKE i materiałami autorskimi.
 
 **Strona:** https://dchorazkiewicz.github.io/Egzamin_8K_JP/
 
@@ -9,8 +9,8 @@ Repozytorium zawiera zestawy PDF egzaminu ósmoklasisty (język polski, matematy
 PDF-y są dokumentami źródłowymi, a **strona HTML jest właściwym środowiskiem do nauki**: teksty i polecenia tam, gdzie można je zamieścić, warianty odpowiedzi, poprawne rozwiązania z klucza CKE, wyjaśnienia krok po kroku oraz pułapki. Nie chodzi o automatyczny eksport PDF → Markdown.
 
 - **Polski 2026** · [próbny](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026-styczen/), [główny](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/), [dodatkowy](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026-czerwiec/).
-- **Angielski 2026:** [pilotażowe opracowanie 14 zadań](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/angielski-2026/) — odpowiedzi wersji X, komentarze oraz autorskie teksty ćwiczeniowe z przyciskami odsłuchu w przeglądarce.
-- **Matematyka 2026:** [pełne rozwiązania HTML](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/matematyka-2026/) — 20 zadań, 74 etapy rachunków, kolorowe bloki, schematy oraz wskazówki punktowe dla zadań otwartych (wersja X).
+- **Matematyka 2026** · [termin główny](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/matematyka-2026/).
+- **Angielski 2026** · [termin główny](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/angielski-2026/).
 
 ## Jak tworzymy opracowania?
 
@@ -18,9 +18,8 @@ PDF-y są dokumentami źródłowymi, a **strona HTML jest właściwym środowisk
 2. Każdy PDF, w tym arkusze, klucze i rozwiązania, analizujemy wyłącznie wizualnie, strona po stronie. Z obrazu strony odczytujemy treść, układ tabel, powiązania podpisów i ilustracji oraz zakres pogrubień, kursywy i podkreśleń. Obowiązuje zakaz OCR-u i automatycznej ekstrakcji tekstu, także przy kontroli.
 3. Ręcznie przepisujemy treść arkusza do HTML, zachowując oryginalne brzmienie i formatowanie. Zdjęcia, diagramy i ilustracje kadrujemy z wyrenderowanych stron do PNG i wstawiamy przy odpowiednich zadaniach. Jeśli fragmentu nie można zamieścić, wskazujemy właściwą stronę PDF-u.
 4. Każdą odpowiedź porównujemy z kluczem odpowiedniej wersji CKE, uwzględniając zasady oceniania zadań otwartych.
-5. Dodajemy wyjaśnienia, różnice między dystraktorami, przykłady, typowe błędy.
-6. Dla angielskiego dodajemy odsłuch przez **SpeechSynthesis**, używając głosu angielskiego z urządzenia ucznia. Dodano **wybór głosu i próbkę przed odsłuchem**, bo domyślne głosy mogą być robotyczne. Jakość głosu zależy od przeglądarki/systemu; sam Web Speech API nie gwarantuje głosu neuralnego. To **nie jest oryginalna ścieżka audio CKE**.
-7. Weryfikujemy układ i linki na urządzeniach mobilnych i desktopie, aktualizujemy `main` oraz publikowaną gałąź `gh-pages`.
+5. Zapisujemy oficjalne przykłady, uwagi i kryteria w modułach CKE przypisanych do zadań. Dotychczasowe materiały własne pozostają w sekcjach autorskich.
+6. Weryfikujemy kompletność treści, układ i linki na urządzeniach mobilnych i desktopie. Roboczą wersję oglądamy na localhost.
 
 Zasady redakcyjne określa [AGENTS.md](AGENTS.md). [Procedura dla agentów](Instrukcje.md) opisuje pracę nad jednym kompletem, strukturę zapisu i kontrolę gotowej strony.
 
@@ -41,17 +40,13 @@ W trakcie uzupełniania transkrypcji zachowujemy dotychczasowe opracowania na ty
 
 ```bash
 python -m pip install -r requirements.txt
-mkdocs serve
+mkdocs serve -a 127.0.0.1:8001
 ```
 
-Publikacja `gh-pages`:
+GitHub Actions automatycznie publikuje stronę po wypchnięciu na `main` zmian objętych [konfiguracją publikacji](.github/workflows/publish-site.yml).
 
-```bash
-mkdocs gh-deploy --force
-```
-
-**Status:** angielski 2026 ma kompletną mapę 14 zadań z odpowiedziami X i pilotażowe, autorskie teksty do odsłuchu. Nie należy mylić ich z dosłownym odtworzeniem całego oryginalnego arkusza i nagrań CKE. Pełne weryfikowanie każdej adaptacji pozostaje osobnym etapem.
+Angielski ma osobny moduł z transkrypcją nagrań CKE i zachowuje autorskie teksty do odsłuchu przez syntezę mowy.
 
 ### Standard matematyczny
 
-Opracowanie matematyki 2026 korzysta z **LaTeX + MathJax**: 20 zadań, 74 etapy obliczeń, 20 zestawów danych i 20 wyników końcowych. Rachunki są podzielone na logiczne kroki, w równaniach używane są poprawne ułamki, pierwiastki, potęgi, jednostki i znaki równości. Więcej reguł w [AGENTS.md](AGENTS.md).
+Matematyka 2026 renderuje przez MathJax wzory z arkusza i klucza CKE oraz zachowane rozwiązania autorskie.

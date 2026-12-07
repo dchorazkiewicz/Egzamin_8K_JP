@@ -141,24 +141,24 @@ def place_exam_fragments(soup, root, layout, common, render_source):
 
 
 def describe_transcript(soup, root, exam):
-    hero = root.select_one(".e8-longread-hero")
+    hero = root.select_one(".e8-longread-hero, .e8-m-hero")
     hero.h1.string = f"{LABELS[exam['przedmiot']]} – {LABELS[exam['sesja']].lower()} {exam['rok']}"
-    lead = hero.select_one(".e8-longread-lead")
+    lead = hero.select_one(".e8-longread-lead, .e8-m-herobody > div:first-child > div")
     lead.string = "Arkusz egzaminacyjny i zasady oceniania CKE"
     if overline := hero.select_one(".e8-longread-overline"):
         overline.string = exam["kod_cke"]
-    intro = root.select_one(".e8-article-intro p")
+    intro = root.select_one(".e8-article-intro p, .e8-en-note, .e8-m-intro")
     if intro:
         intro.string = "Pod każdym poleceniem rozwiń odpowiedź lub przykłady, zasady oceniania i wymagania CKE."
     for link in root.select(".e8-rail-pdf"):
         link.decompose()
-    sidebar = root.select_one(".e8-longread-rail-inner")
+    sidebar = root.select_one(".e8-longread-rail-inner, .e8-m-sidebar")
     if sidebar:
         link = soup.new_tag("a", href="#dokumenty-cke")
         link["class"] = ["e8-rail-pdf"]
         link.string = "Dokumenty źródłowe"
         sidebar.append(link)
-    if footer := root.select_one(".e8-longread-footer"):
+    if footer := root.select_one(".e8-longread-footer, .e8-m-end"):
         footer.strong.string = "Koniec arkusza"
         footer.p.string = "Spis zadań pozwala wrócić do wybranego polecenia lub klucza CKE."
 
@@ -231,8 +231,7 @@ def render_session(files, config, exam, tasks, common):
         question = card.select_one(".e8-article-question, .e8-m-question, .e8-en-question")
         require(question is not None, page, f"brak treści zadania {task['numer']}")
         fold_previous_explanation(soup, question, card)
-        # English questions include the existing listening controls.
-        replace = full_question(task) and "e8-en-question" not in question["class"]
+        replace = full_question(task) and (bool(layout) or "e8-en-question" not in question["class"])
         rendered = templates.get_template("cke-uzupelnienie.html").render(
             task=task, nodes=list(walk(task)), replace=replace, source_md=render_source,
             source_link=lambda section: source_link(exam, section),
@@ -240,6 +239,13 @@ def render_session(files, config, exam, tasks, common):
         )
         additions = BeautifulSoup(rendered, "html.parser")
         if replace:
+            if audio := question.select_one(".e8-en-editorial-audio"):
+                heading = soup.new_tag("summary")
+                heading.string = "Autorski tekst do odsłuchu"
+                audio.name = "details"
+                audio["class"].append("e8-cke-editorial")
+                audio.insert(0, heading)
+                question.insert_after(audio.extract())
             heading = question.select_one(".e8-article-smalltitle, .e8-m-caption")
             if heading:
                 heading.extract()
@@ -252,9 +258,9 @@ def render_session(files, config, exam, tasks, common):
         for addition in reversed(list(additions.contents)):
             question.insert_after(addition)
         if layout:
-            number = card.select_one(".e8-article-number")
+            number = card.select_one(".e8-article-number, .e8-m-titling, .e8-en-lesson-heading")
             number.h3.string = f"Zadanie {task['numer']}."
-            for label in number.select("small"):
+            for label in number.select("small, .e8-en-lesson-subtitle, .e8-m-kicker"):
                 label.decompose()
             for link in card.select('a[href^="../../pdf/"]'):
                 link.decompose()

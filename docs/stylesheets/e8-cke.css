@@ -60,3 +60,17 @@
   padding: .2rem .7rem;
 }
 .e8-source-text .e8-cke-tresc img { vertical-align: middle; }
+.e8-cke-listening dl {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: .25rem .65rem;
+}
+.e8-cke-listening dl > :is(dt, dd) { margin: 0; }
+.e8-longread .e8-cke-m-highlight { color: #157f70; }
+[data-md-color-scheme="slate"] .e8-longread .e8-cke-m-highlight { color: #d9fff2; }
+.e8-cke-paired-figures figcaption {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .75rem;
+  text-align: center;
+}
