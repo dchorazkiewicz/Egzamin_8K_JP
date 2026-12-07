@@ -1,0 +1,887 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "sesja": "2026/maj-glowny",
+  "zrodlo_drzewo": "c9929367416b09ec0103e44ec58a6f227e696213",
+  "odczyt": "Polecenia i panele CKE w wygenerowanym HTML, z kontrolą metadanych zadań wieloczęściowych; ścieżki do modułów CKE z main.",
+  "html_blob": "82efe3c5cbe0a668b9c0f5813705230d0e322168",
+  "liczba_zadan": 18,
+  "liczba_jednostek": 20,
+  "suma_pkt": 45,
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2026/maj-glowny/01",
+      "numer": "1",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Ocena zgodności dwóch twierdzeń o celu wizyty Automateusza i oczekiwanym wsparciu.",
+      "operacje": [
+        "ocena-zgodnosci-z-tekstem"
+      ],
+      "problemy_otwarte": [
+        "cel-dzialania",
+        "wsparcie-w-podrozy"
+      ],
+      "utwory": [
+        {
+          "tytul": "Przyjaciel Automateusza",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/01/cke/polecenie.md",
+          "blob_sha": "354956fb9cdb8cebcd626615f75f7ebd70b131d0"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/01/cke/rozwiazania.md",
+          "blob_sha": "b4396e861f2f62e0baaf1716418df7f495e86998"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/01/cke/wymagania.md",
+          "blob_sha": "35e2824ab867b0714a7c0aa547f5aeaffdd0708f"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/01/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/01/zadanie.yml",
+          "blob_sha": "c6d3889b98bf04e1402aa29c259fd955c58012f8"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/02",
+      "numer": "2",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Wskazanie informacji sprzecznej z deklaracjami wynalazcy.",
+      "operacje": [
+        "wyszukiwanie-niezgodnosci"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Przyjaciel Automateusza",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/02/cke/polecenie.md",
+          "blob_sha": "34aeea92a2a0388e1ab98ade44c3f89f82fa9d06"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/02/cke/rozwiazania.md",
+          "blob_sha": "febfd6e09f1b59de1c98e8c470abfd33d34ccec2"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/02/cke/wymagania.md",
+          "blob_sha": "72152289f6714b23b0e1864ee066b502c134526b"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/02/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/02/zadanie.yml",
+          "blob_sha": "004bfd88136cb6bf0fb3a5e4ff9b664c85f5d6de"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/03",
+      "numer": "3",
+      "maks_pkt": 1,
+      "obszar": "analiza-literacka",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Rozpoznanie wyjaśnienia narratora dotyczącego konwencji zwracania się do bohaterów.",
+      "operacje": [
+        "interpretacja-komentarza-narratora",
+        "konwencja-gatunkowa"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Przyjaciel Automateusza",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/03/cke/polecenie.md",
+          "blob_sha": "772fb9df31e4b2ff2999950505fce8f3976f0003"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/03/cke/rozwiazania.md",
+          "blob_sha": "6e43ea54f97b2875715080c890db040b74a878e0"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/03/cke/wymagania.md",
+          "blob_sha": "38354f51b2855e0cd9f20013a6150ff8f3bfe894"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/03/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/03/zadanie.yml",
+          "blob_sha": "fbadae4729dcc32f465b261c59d92dec233ea57f"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/04",
+      "numer": "4",
+      "maks_pkt": 1,
+      "obszar": "argumentowanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Uzasadnienie tezy o perswazji wynalazcy na podstawie definicji i fragmentu.",
+      "operacje": [
+        "argument-z-fragmentu",
+        "zastosowanie-definicji"
+      ],
+      "problemy_otwarte": [
+        "perswazja-i-wplyw-na-decyzje"
+      ],
+      "utwory": [
+        {
+          "tytul": "Przyjaciel Automateusza",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/04/cke/polecenie.md",
+          "blob_sha": "01c249db51780e57dc5b5d94b0a4c1ce9dbfac57"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/04/cke/przyklady.md",
+          "blob_sha": "3825ed29464df6480bb0e47e39dc35038966ae47"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/04/cke/wymagania.md",
+          "blob_sha": "7583550e531711a2382bdad03b840b26c57454f5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/04/cke/zasady-oceniania.md",
+          "blob_sha": "09a1dd62aaa173e258d66e36b9595daf082e6e16"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/04/zadanie.yml",
+          "blob_sha": "6a24f95e12b00a8eb358e3910a943142ac04191d"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/05",
+      "numer": "5",
+      "maks_pkt": 1,
+      "obszar": "analiza-literacka",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Rozpoznanie zakresu wiedzy narratora i jego komentarza.",
+      "operacje": [
+        "analiza-narracji"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Przyjaciel Automateusza",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/05/cke/polecenie.md",
+          "blob_sha": "a8772bbb0707e8de2ac44f58300e9b38be72c9f7"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/05/cke/rozwiazania.md",
+          "blob_sha": "87016d07847942aac6eb7f09a65ae09f3e64cec8"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/05/cke/wymagania.md",
+          "blob_sha": "212ae4927d723b07938dd1efa1554dc289c4a45a"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/05/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/05/zadanie.yml",
+          "blob_sha": "dc86999f1fd0f5ef19bf92ffdf030dafaf2cd0fc"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/06",
+      "numer": "6",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Rozpoznanie rodziny wyrazów oraz funkcji zdrobnieniowych formantów.",
+      "operacje": [
+        "slowotworstwo"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/06/cke/polecenie.md",
+          "blob_sha": "17ecebdb9de4e5b89b6417bbb6985da803386195"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/06/cke/rozwiazania.md",
+          "blob_sha": "87016d07847942aac6eb7f09a65ae09f3e64cec8"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/06/cke/wymagania.md",
+          "blob_sha": "0bfc263d4c38e890f6ab03b0bafb18e82a44cf95"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/06/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/06/zadanie.yml",
+          "blob_sha": "99f5c4e89089e1e7eab6eac36a9f757580ccad8c"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/07",
+      "numer": "7",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "opis": "Uzupełnienie trzech przecinków w reklamie przypisanej wynalazcy.",
+      "operacje": [
+        "interpunkcja"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Przyjaciel Automateusza",
+          "rola": "kontekst-jezykowy"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/07/cke/polecenie.md",
+          "blob_sha": "e66dabc03bf782cf7a118aa719f225ae7eeec43f"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/07/cke/rozwiazania.md",
+          "blob_sha": "7650fa95a8797aa0e9bca1ccb5f8b38c9e5a32b4"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/07/cke/wymagania.md",
+          "blob_sha": "a8fe8c7941466951e7f4812a3b6795017dce5d1e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/07/cke/zasady-oceniania.md",
+          "blob_sha": "0d834a9cd9f44e831e385b6a2f735e64a0def808"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/07/zadanie.yml",
+          "blob_sha": "8a887af499b33e155ff3d9cb9f5958bb1cfcf83c"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/08.1",
+      "numer": "8.1",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "opis": "Rozpoznanie wypowiedzenia pojedynczego i dopasowanie drugiego przykładu.",
+      "operacje": [
+        "skladnia",
+        "liczba-orzeczen"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Przyjaciel Automateusza",
+          "rola": "kontekst-jezykowy"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/cke/wymagania.md",
+          "blob_sha": "af3f18f48752dcba2b35564267d2e5d6dda0b4d8"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/01/cke/polecenie.md",
+          "blob_sha": "65106d043c1cf2a7adb27e5d9b34d039dac301a5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/01/cke/rozwiazania.md",
+          "blob_sha": "7bf27791a334aa6a212045211144525a8ed7d29f"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/01/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/01/zadanie.yml",
+          "blob_sha": "c1690cef9c990e92419079796837c8e6e67a753c"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/08.2",
+      "numer": "8.2",
+      "maks_pkt": 2,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "opis": "Przekształcenie trzech zdań pojedynczych w wielokrotnie złożone, z zachowaniem sensu i spójników.",
+      "operacje": [
+        "skladnia",
+        "przeksztalcanie-zdan",
+        "interpunkcja"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Przyjaciel Automateusza",
+          "rola": "kontekst-jezykowy"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/cke/wymagania.md",
+          "blob_sha": "af3f18f48752dcba2b35564267d2e5d6dda0b4d8"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/02/cke/polecenie.md",
+          "blob_sha": "4cea0eba7816fc0fa2e620e1cf7852f589c71980"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/02/cke/przyklady.md",
+          "blob_sha": "9f622cda3e2bc173e7bc6dc0f417cd8d4437011c"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/02/cke/uwagi.md",
+          "blob_sha": "cb1018519e5221364e871d7802c37c56a547dbc0"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/02/cke/zasady-oceniania.md",
+          "blob_sha": "9354220a414282b837bb32ba99b1b68d35c0c406"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/08/podpunkty/02/zadanie.yml",
+          "blob_sha": "c72a96b2492c6ad0df4702511c4865a3700178b7"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09",
+      "numer": "9",
+      "maks_pkt": 2,
+      "obszar": "analiza-literacka",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Wyjaśnienie związku dwóch wybranych fotografii z przyjaźnią w Małym Księciu.",
+      "operacje": [
+        "powiazanie-obrazu-z-lektura",
+        "uzasadnienie-literackie",
+        "rozpoznanie-symbolu"
+      ],
+      "problemy_otwarte": [
+        "przyjazn"
+      ],
+      "utwory": [
+        {
+          "tytul": "Mały Książę",
+          "rola": "wskazana"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/polecenie.md",
+          "blob_sha": "14ded1b8ae416a2fabbbf5bdd13f1e7a8cfe586f"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+          "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/wymagania.md",
+          "blob_sha": "6de6419c789bb2291ac9b778714e2861e04a54da"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/zasady-oceniania.md",
+          "blob_sha": "d07d8491e58ab017d4a0fa6c0ad9733e471ec208"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/zadanie.yml",
+          "blob_sha": "835e63b5eb485ed6ac2d4e405cc8fadcb170d639"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/10.1",
+      "numer": "10.1",
+      "maks_pkt": 1,
+      "obszar": "analiza-literacka",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Rozpoznanie tytułu utworu z fragmentu o wiecznym piórze Rudego.",
+      "operacje": [
+        "rozpoznanie-utworu"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Kamienie na szaniec",
+          "rola": "rozpoznawana"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/cke/wymagania.md",
+          "blob_sha": "a6921c2da4520cbdce668a15e7ab281b173bb4fd"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/podpunkty/01/cke/polecenie.md",
+          "blob_sha": "fcf23c24f9af97fe133b1f64e6a3fc7b814c570d"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/podpunkty/01/cke/rozwiazania.md",
+          "blob_sha": "44566d891e27332bd266515566da7895e2667cb4"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/podpunkty/01/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/podpunkty/01/zadanie.yml",
+          "blob_sha": "a554936ad242c7c64003b931f1f87c7195f44aef"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/10.2",
+      "numer": "10.2",
+      "maks_pkt": 1,
+      "obszar": "argumentowanie",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Zajęcie stanowiska w sprawie motywacji Rudego do konstruowania wynalazków; odwołanie do całego utworu.",
+      "operacje": [
+        "ocena-motywacji",
+        "argument-z-calego-utworu"
+      ],
+      "problemy_otwarte": [
+        "ambicja-i-motywacja-dzialania"
+      ],
+      "utwory": [
+        {
+          "tytul": "Kamienie na szaniec",
+          "rola": "wskazana-przez-fragment"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/cke/wymagania.md",
+          "blob_sha": "a6921c2da4520cbdce668a15e7ab281b173bb4fd"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/podpunkty/02/cke/polecenie.md",
+          "blob_sha": "72c2167d249574046065cb0d506f15262fc149e0"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/podpunkty/02/cke/przyklady.md",
+          "blob_sha": "517ed2727f044f8ab29a9997dca6d4a3967e806c"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/podpunkty/02/cke/zasady-oceniania.md",
+          "blob_sha": "980a32fe26738bee9cccf8302b7ed0dbee5c4da8"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/10/podpunkty/02/zadanie.yml",
+          "blob_sha": "d52eddc54a47181d075bceaceb804567a34dd9e1"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/11",
+      "numer": "11",
+      "maks_pkt": 2,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Dopasowanie pytań do akapitów tekstu Hawkinga.",
+      "operacje": [
+        "lokalizacja-informacji",
+        "dopasowanie-pytania-do-akapitu"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/11/cke/polecenie.md",
+          "blob_sha": "cbc57016d9ec068f09cf7a59c57eb804920f5e7a"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/11/cke/rozwiazania.md",
+          "blob_sha": "a3163ddd7caae9b82f06a3799487446d0816e135"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/11/cke/wymagania.md",
+          "blob_sha": "2057d7d79f88b3bf1a21a83c745211307bc8d702"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/11/cke/zasady-oceniania.md",
+          "blob_sha": "93310fa3834d3bd547bd234bb09020f4bc046b68"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/11/zadanie.yml",
+          "blob_sha": "9540150aebf49893d37dbebfdc64d968c77b4f07"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/12",
+      "numer": "12",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Wybór stwierdzenia zgodnego z tekstem Hawkinga.",
+      "operacje": [
+        "ocena-zgodnosci-z-tekstem"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/12/cke/polecenie.md",
+          "blob_sha": "407d781d94327d663b25cebdb3320190d521e915"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/12/cke/rozwiazania.md",
+          "blob_sha": "6e43ea54f97b2875715080c890db040b74a878e0"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/12/cke/wymagania.md",
+          "blob_sha": "0f3ec58452e3b912d622d93fa694e5821b192d71"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/12/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/12/zadanie.yml",
+          "blob_sha": "d37fa5309d1033bffead857d754c84ad15c15940"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/13",
+      "numer": "13",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Rozpoznanie cech Einsteina wskazanych przez autora.",
+      "operacje": [
+        "lokalizacja-informacji",
+        "wnioskowanie-z-tekstu"
+      ],
+      "problemy_otwarte": [
+        "cechy-uczonego"
+      ],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/13/cke/polecenie.md",
+          "blob_sha": "e6d3f2d3f7a68123c42096c77298baca14cbf7ac"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/13/cke/rozwiazania.md",
+          "blob_sha": "a02ae3ed8910035abfa271118d09f43cc1917446"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/13/cke/wymagania.md",
+          "blob_sha": "0f3ec58452e3b912d622d93fa694e5821b192d71"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/13/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/13/zadanie.yml",
+          "blob_sha": "ea2afa59cffad00e9e65eb459928c124c394983e"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/14",
+      "numer": "14",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Wyjaśnienie związku treści dwóch akapitów Hawkinga.",
+      "operacje": [
+        "relacja-miedzy-akapitami"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/14/cke/polecenie.md",
+          "blob_sha": "07120078be22237006e22dfa9f99e3fd8d735d96"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/14/cke/przyklady.md",
+          "blob_sha": "84f6519e539284633fc0745a3bd198c3dbbca17d"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/14/cke/wymagania.md",
+          "blob_sha": "f3282380c501e71660906db6c236edff11683c09"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/14/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/14/zadanie.yml",
+          "blob_sha": "65b4ec195ce353d9b055b8559e80e4002a99cbe2"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/15",
+      "numer": "15",
+      "maks_pkt": 2,
+      "obszar": "argumentowanie",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Wybór lektury i bohatera niepoddającego się; uzasadnienie konkretną sytuacją.",
+      "operacje": [
+        "dobor-lektury-i-bohatera",
+        "uzasadnienie-literackie",
+        "argument-ze-sceny"
+      ],
+      "problemy_otwarte": [
+        "niepoddawanie-sie"
+      ],
+      "utwory": [],
+      "wybor_dowolnej_lektury": true,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/polecenie.md",
+          "blob_sha": "e084199f973abf6c588de3c9ad7ced131766e9be"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/przyklady.md",
+          "blob_sha": "4755b42f274a5e355f23f7909c52a287ac2af425"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/uwagi.md",
+          "blob_sha": "11bebbb8c958b9544a95e83a3101951b0f4c4cc6"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/wymagania.md",
+          "blob_sha": "645298e069b50b75919c1a5043824bf3cc94cae9"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/zasady-oceniania.md",
+          "blob_sha": "380b2c68133980527eeea4a48b60fec2da04e290"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/zadanie.yml",
+          "blob_sha": "c9e0efa3bb835608f0754ee9c51ac7f25604f5d7"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/16",
+      "numer": "16",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Rozpoznanie podmiotu i przydawki w zdaniu Hawkinga z wyróżnionymi wyrazami.",
+      "operacje": [
+        "skladnia",
+        "czesci-zdania"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/16/cke/polecenie.md",
+          "blob_sha": "b545c8254595856ab45eb961c2ddd2254561e595"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/16/cke/rozwiazania.md",
+          "blob_sha": "e1d3e3f0281579a0f64f54751fa362b19eab1316"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/16/cke/wymagania.md",
+          "blob_sha": "2dcac849b7e904d2621e479ce82fc5984fb47a30"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/16/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/16/zadanie.yml",
+          "blob_sha": "ca61b2273a70ec94324866ca54ecf220185e5488"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/17",
+      "numer": "17",
+      "maks_pkt": 3,
+      "obszar": "wypowiedz-uzytkowa",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Ogłoszenie o wykładzie naukowym z dwoma argumentami zachęcającymi, w tym jednym związanym z tematyką.",
+      "operacje": [
+        "ogloszenie",
+        "perswazja",
+        "poprawnosc-jezykowa"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/17/cke/polecenie.md",
+          "blob_sha": "75fb7e9f4d567f51d36b7ede4d43b6622df671b3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/17/cke/przyklady.md",
+          "blob_sha": "311898fbac57b83b17a2f321dd3080c06e07f185"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/17/cke/uwagi.md",
+          "blob_sha": "463366e26395cfbd656eb9f0febeb25b5c80b459"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/17/cke/wymagania.md",
+          "blob_sha": "7b8ff5515ee8be624963d1eb41a5aefd8bde565d"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/17/cke/zasady-oceniania.md",
+          "blob_sha": "54eeec6fd1f1095be5f6109331b96b746801a5fd"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/17/zadanie.yml",
+          "blob_sha": "9b102aa9a5fcc046297046bdcee0059cb000db23"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/18",
+      "numer": "18",
+      "maks_pkt": 20,
+      "obszar": "wypracowanie",
+      "tryb_wiedzy_literackiej": "odwolanie-w-wypracowaniu",
+      "opis": "Wybór przemówienia lub opowiadania, minimum 200 wyrazów; odwołanie do literatury zgodnie z tematem.",
+      "operacje": [
+        "argumentowanie-lub-tworzenie-fabuly",
+        "funkcjonalne-wykorzystanie-lektury",
+        "kompozycja",
+        "poprawnosc-jezykowa"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": true,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/cke/interpunkcja.md",
+          "blob_sha": "52ae65d7944fd9ad7ab947a2020905f162bed517"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/cke/jezyk.md",
+          "blob_sha": "098c4572069e3fefaac6dc916a7ab721de377821"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/cke/kompetencje-literackie.md",
+          "blob_sha": "cb537fa25364658f2918a2d64d0003db60a2aca3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/cke/kompozycja.md",
+          "blob_sha": "c868eda3a8a2f298d056a2d894673d4c044244a3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/cke/ortografia.md",
+          "blob_sha": "77d1f75dda873f65d67e67e1ef8c1d5afae1b864"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/cke/polecenie.md",
+          "blob_sha": "d83e23046e61f2976bf45a40d9e8b9edd38c0fe5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/cke/styl.md",
+          "blob_sha": "826be71c4aa55b5c3307d8f6ff0c6ecb252f63e2"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/cke/zasady-oceniania.md",
+          "blob_sha": "bb807d849ff335975d11411c36f64c326f5a478e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/01/cke/elementy-retoryczne.md",
+          "blob_sha": "cdb5366489a3a48872e617844451f6f33107675b"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/01/cke/polecenie.md",
+          "blob_sha": "3c1e0fa1e889c1d649db5f7904ab6380a3675355"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/01/cke/realizacja-tematu.md",
+          "blob_sha": "c6add9780f2933770340634b925a113bb8b049a1"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/01/cke/uwagi.md",
+          "blob_sha": "be9c9bed800eaef0d6bf5644ddf57df24b5750fd"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/01/cke/wymagania.md",
+          "blob_sha": "47cf9383773d27b2a3b4bfa36df10cda59568b92"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/02/cke/elementy-tworcze.md",
+          "blob_sha": "d3e4385c82ab0c55ae45f79970145d5de373f037"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/02/cke/polecenie.md",
+          "blob_sha": "77769ce79066ae5fe0848e1a6d5b72f6d57f4cb5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/02/cke/realizacja-tematu.md",
+          "blob_sha": "ff257494cf29102e45da98157bb0da965c687562"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/02/cke/uwagi.md",
+          "blob_sha": "40710e340eab4e1434072859f081c5c368c8c36c"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/tematy/02/cke/wymagania.md",
+          "blob_sha": "9c6cbaef966ad7d6f1fbf618b7046f09fdda7fd3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/maj-glowny/zadania/18/zadanie.yml",
+          "blob_sha": "72401bb3be78f0073cd9eb4b56db94b7a3be913b"
+        }
+      ]
+    }
+  ]
+}
