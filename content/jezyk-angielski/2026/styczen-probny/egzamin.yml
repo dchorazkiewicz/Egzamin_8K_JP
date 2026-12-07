@@ -40,6 +40,7 @@ dokumenty:
         fragmenty:
         - plik: cke/arkusz/instrukcja-arkusza.md
           pozycja: 1
+        znak_wodny: 'Więcej arkuszy znajdziesz na stronie: arkusze.pl'
       2:
         status: zweryfikowano
         fragmenty:
@@ -78,6 +79,7 @@ dokumenty:
         - plik: cke/arkusz/przeniesienie-06.md
           pozycja: 2
         oznaczenie_strony: Strona 6 z 18 · OJAP-100-2602
+        znak_wodny: 'Więcej arkuszy znajdziesz na stronie: arkusze.pl'
       7:
         status: zweryfikowano
         fragmenty:
@@ -114,6 +116,7 @@ dokumenty:
         - plik: cke/arkusz/przeniesienie-11.md
           pozycja: 2
         oznaczenie_strony: Strona 11 z 18 · OJAP-100-2602
+        znak_wodny: 'Więcej arkuszy znajdziesz na stronie: arkusze.pl'
       12:
         status: zweryfikowano
         fragmenty:
@@ -150,6 +153,7 @@ dokumenty:
         - plik: zadania/14/cke/polecenie.md
           pozycja: 2
         oznaczenie_strony: Strona 16 z 18 · OJAP-100-2602
+        znak_wodny: 'Więcej arkuszy znajdziesz na stronie: arkusze.pl'
       17:
         status: zweryfikowano
         fragmenty:
@@ -232,6 +236,7 @@ dokumenty:
         - plik: zadania/10/cke/zasady-wspolne.md
           pozycja: 4
         oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 3 z 23
+        znak_wodny: 'Więcej arkuszy znajdziesz na stronie: arkusze.pl'
       4:
         status: zweryfikowano
         fragmenty:
@@ -289,6 +294,7 @@ dokumenty:
           pozycja: 4
         oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
           2026 r. · Strona 8 z 23
+        znak_wodny: 'Więcej arkuszy znajdziesz na stronie: arkusze.pl'
       9:
         status: zweryfikowano
         fragmenty:
@@ -347,6 +353,7 @@ dokumenty:
         - plik: zadania/13/cke/przyklady-dostosowanie.md
           pozycja: 3
         oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 13 z 23
+        znak_wodny: 'Więcej arkuszy znajdziesz na stronie: arkusze.pl'
       14:
         status: zweryfikowano
         fragmenty:
@@ -390,6 +397,7 @@ dokumenty:
           pozycja: 3
         oznaczenie_strony: Próbny egzamin ósmoklasisty z języka angielskiego – styczeń
           2026 r. · Strona 18 z 23
+        znak_wodny: 'Więcej arkuszy znajdziesz na stronie: arkusze.pl'
       19:
         status: zweryfikowano
         fragmenty:
@@ -432,8 +440,11 @@ dokumenty:
         - plik: zadania/14/cke/przyklady-3.md
           pozycja: 3
         oznaczenie_strony: Zasady oceniania rozwiązań zadań · Strona 23 z 23
+        znak_wodny: 'Więcej arkuszy znajdziesz na stronie: arkusze.pl'
     kontrola: Porównanie modułów z obrazami kolejnych stron PDF. Sprawdzono numerację,
       wyróżnienia, tabele, przykłady i ilustracje.
+    formy_arkusza:
+    - OJAP-100
   transkrypcja:
     pdf: pdf/jezyk-angielski/2026/jezyk-angielski-2026-styczen-egzamin-osmoklasisty-probny-transkrypcja.pdf
     sha256: 6537ed391de69de4732a77f5e13c23485165b09a71fbea681cdb565c25abb2bb
@@ -449,6 +460,7 @@ dokumenty:
         - plik: zadania/01/cke/zapis-nagrania.md
           pozycja: 2
         oznaczenie_strony: Strona 1 z 3
+        znak_wodny: 'Więcej arkuszy znajdziesz na stronie: arkusze.pl'
       2:
         status: zweryfikowano
         fragmenty:
@@ -469,6 +481,8 @@ dokumenty:
         oznaczenie_strony: Strona 3 z 3
     kontrola: Porównanie modułów z obrazami kolejnych stron PDF. Sprawdzono numerację,
       wyróżnienia, tabele, przykłady i ilustracje.
+    formy_arkusza:
+    - OJAP-100
 uklad_arkusza:
 - plik: cke/arkusz/instrukcja-arkusza.md
   id: instrukcja-arkusza

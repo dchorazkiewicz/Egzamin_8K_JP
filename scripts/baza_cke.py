@@ -332,6 +332,11 @@ def read_node(owner, name, exam, ids, url, parent=None):
     ids.add(data["id"])
     sections = data["sekcje"]
     read_sections(sections, owner, exam)
+    questions = {entry["plik"] for entry in sections
+                 if entry["typ"] == "polecenie" and entry["dokument"] == "arkusz" and "tresc" in entry}
+    recordings = {entry["plik"] for entry in sections
+                  if entry["dokument"] == "transkrypcja" and "tresc" in entry}
+    require(not questions & recordings, owner, "polecenie i zapis nagrania wskazują ten sam plik")
     data.update(url=url, plik=(owner / name).relative_to(ROOT).as_posix())
     data["materialy"] = read_materials(owner, data["id"], ids)
     data["dzieci"] = []

@@ -1,0 +1,35 @@
+id: jezyk-angielski/2020/czerwiec-glowny/09
+numer: '9'
+typ: zamkniete
+punkty: 4
+tytul: Zadanie 9
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  naglowek: Wymagania i poprawne odpowiedzi
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zadania zamknięte
+  strony_pdf:
+  - 2
+  status: zweryfikowano
+  plik: cke/zasady-wspolne.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.

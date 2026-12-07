@@ -1,0 +1,159 @@
+numer: '14'
+punkty: 10
+typ: wypracowanie
+id: jezyk-angielski/2020/kwiecien-probny/14
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 16
+  naglowek: Polecenie
+  plik: cke/14.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 17
+  naglowek: Tabela punktów
+  plik: cke/14-punkty.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 16
+  naglowek: Polecenie i kryteria z klucza
+  plik: cke/14-polecenie-klucza.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 16
+  - 17
+  naglowek: Wymagania podstawy programowej
+  plik: cke/14-wymagania.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 18
+  - 19
+  naglowek: Ocena treści
+  plik: cke/14-tresc.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 19
+  - 20
+  naglowek: Ocena spójności i logiki
+  plik: cke/14-spojnosc.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 20
+  naglowek: Ocena zakresu środków językowych
+  plik: cke/14-zakres.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 20
+  naglowek: Ocena poprawności środków językowych
+  plik: cke/14-poprawnosc.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: uwagi
+  dokument: klucz
+  strony_pdf:
+  - 21
+  naglowek: Uwagi dodatkowe
+  plik: cke/14-uwagi.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: uwagi
+  dokument: klucz
+  strony_pdf:
+  - 22
+  naglowek: Sposób oznaczania błędów
+  plik: cke/14-oznaczenia.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: uwagi
+  dokument: klucz
+  strony_pdf:
+  - 22
+  naglowek: Zasady liczenia słów
+  plik: cke/14-liczenie.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 23
+  naglowek: Uszczegółowienia do zadania 14.
+  plik: cke/14-uszczegolowienie.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 23
+  - 24
+  naglowek: Opinia o miejscu
+  plik: cke/14-uszczegolowienie-1.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 24
+  naglowek: Czynności podczas wypoczynku
+  plik: cke/14-uszczegolowienie-2.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 25
+  naglowek: Opis pogody
+  plik: cke/14-uszczegolowienie-3.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.

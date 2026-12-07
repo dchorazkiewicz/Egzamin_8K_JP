@@ -1,0 +1,54 @@
+id: jezyk-angielski/2020/czerwiec-glowny/13
+numer: '13'
+typ: otwarte
+punkty: 4
+tytul: Zadanie 13
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  naglowek: Wymagania i poprawne odpowiedzi
+  strony_pdf:
+  - 19
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi akceptowalnych
+  strony_pdf:
+  - 19
+  status: zweryfikowano
+  plik: cke/przyklady-akceptowane.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/przyklady-niepoprawne.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi dotyczące oceniania prac uczniów z dysleksją, dysgrafią i dysortografią
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykładowe akceptowane odpowiedzi w pracach uczniów ze specyficznymi trudnościami w uczeniu się
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/przyklady-dostosowanie.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.

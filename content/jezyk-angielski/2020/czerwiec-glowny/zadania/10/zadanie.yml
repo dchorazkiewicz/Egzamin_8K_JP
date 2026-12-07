@@ -1,0 +1,56 @@
+id: jezyk-angielski/2020/czerwiec-glowny/10
+numer: '10'
+typ: otwarte
+punkty: 3
+tytul: Zadanie 10
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 12
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Podstawy programowe 2012 i 2017
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uszczegółowienia
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź oczekiwana
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi akceptowalnych
+  strony_pdf:
+  - 15
+  - 16
+  status: zweryfikowano
+  plik: cke/przyklady-akceptowane.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  strony_pdf:
+  - 16
+  - 17
+  status: zweryfikowano
+  plik: cke/przyklady-niepoprawne.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.

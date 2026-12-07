@@ -1,0 +1,30 @@
+numer: '13'
+punkty: 4
+typ: otwarte
+id: jezyk-angielski/2020/kwiecien-probny/13
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 15
+  naglowek: Polecenie
+  plik: cke/13.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 15
+  naglowek: Wymagania i odpowiedzi
+  plik: cke/13-rozwiazania.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+podpunkty:
+- '01'
+- '02'
+- '03'
+- '04'

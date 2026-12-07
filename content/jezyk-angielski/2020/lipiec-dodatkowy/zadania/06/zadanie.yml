@@ -1,0 +1,78 @@
+id: jezyk-angielski/2020/lipiec-dodatkowy/06
+numer: '6'
+typ: otwarte
+punkty: 3
+tytul: Zadanie 6
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 7
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania określone w podstawach programowych
+  strony_pdf:
+  - 8
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Uszczegółowienia do zadania 6.
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/zasady.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź oczekiwana
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi akceptowalnych
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/akceptowane.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/niepoprawne.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi dotyczące oceniania prac uczniów z dysleksją, dysgrafią i dysortografią
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/specyficzne-trudnosci.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykładowe akceptowane odpowiedzi do zadania 6. w pracach uczniów z dysleksją, dysgrafią i dysortografią
+  strony_pdf:
+  - 10
+  status: zweryfikowano
+  plik: cke/specyficzne-przyklady.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Wspólne zasady oceniania CKE
+  strony_pdf:
+  - 2
+  status: zweryfikowano
+  plik: cke/zasady-wspolne.md
+  kontrola: Odnośniki do jednokrotnie przepisanych wspólnych zasad na tej samej stronie.

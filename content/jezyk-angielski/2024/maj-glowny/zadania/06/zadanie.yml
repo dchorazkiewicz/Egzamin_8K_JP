@@ -1,0 +1,70 @@
+id: jezyk-angielski/2024/maj-glowny/06
+numer: '6'
+typ: otwarte
+punkty: 2
+tytul: Zadanie 6
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 7
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne 2023 i 2024
+  strony_pdf:
+  - 8
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uszczegółowienia
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź oczekiwana
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi akceptowalnych
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/przyklady-akceptowane.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/przyklady-niepoprawne.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi dotyczące oceniania prac uczniów ze specyficznymi trudnościami w uczeniu się
+  strony_pdf:
+  - 10
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykładowe akceptowane odpowiedzi w pracach uczniów ze specyficznymi trudnościami w uczeniu się
+  strony_pdf:
+  - 10
+  status: zweryfikowano
+  plik: cke/przyklady-dostosowanie.md
+  kontrola: Porównanie tekstu, kolejności, tabel i wyróżnień z obrazami wskazanych stron PDF.

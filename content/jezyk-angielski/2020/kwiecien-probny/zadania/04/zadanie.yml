@@ -1,0 +1,35 @@
+numer: '4'
+punkty: 4
+typ: zamkniete
+id: jezyk-angielski/2020/kwiecien-probny/04
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 5
+  naglowek: Polecenie
+  plik: cke/04.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: transkrypcja
+  dokument: transkrypcja
+  strony_pdf:
+  - 2
+  naglowek: Zapis nagrania CKE
+  plik: cke/04-nagranie.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 6
+  naglowek: Wymagania i odpowiedzi
+  plik: cke/04-rozwiazania.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.

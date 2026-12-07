@@ -28,6 +28,7 @@ sekcje:
   - 11
   status: zweryfikowano
   plik: cke/zasady.md
+  wersja_arkusza: OJAP
   kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
 - typ: rozwiazania
   dokument: klucz
@@ -36,6 +37,7 @@ sekcje:
   - 11
   status: zweryfikowano
   plik: cke/rozwiazania.md
+  wersja_arkusza: OJAP
   kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
 - typ: przyklady
   dokument: klucz
@@ -44,6 +46,7 @@ sekcje:
   - 11
   status: zweryfikowano
   plik: cke/akceptowane.md
+  wersja_arkusza: OJAP
   kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
 - typ: przyklady
   dokument: klucz
@@ -52,6 +55,7 @@ sekcje:
   - 12
   status: zweryfikowano
   plik: cke/niepoprawne.md
+  wersja_arkusza: OJAP
   kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
 - typ: zasady-oceniania
   dokument: klucz
@@ -60,6 +64,7 @@ sekcje:
   - 13
   status: zweryfikowano
   plik: cke/zasady-ojau.md
+  wersja_arkusza: OJAU
   kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
 - typ: rozwiazania
   dokument: klucz
@@ -68,6 +73,7 @@ sekcje:
   - 13
   status: zweryfikowano
   plik: cke/rozwiazania-ojau.md
+  wersja_arkusza: OJAU
   kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
 - typ: przyklady
   dokument: klucz
@@ -76,6 +82,7 @@ sekcje:
   - 13
   status: zweryfikowano
   plik: cke/akceptowane-ojau.md
+  wersja_arkusza: OJAU
   kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
 - typ: przyklady
   dokument: klucz
@@ -84,6 +91,7 @@ sekcje:
   - 13
   status: zweryfikowano
   plik: cke/niepoprawne-ojau.md
+  wersja_arkusza: OJAU
   kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
 - typ: zasady-oceniania
   dokument: klucz

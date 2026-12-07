@@ -1,0 +1,3 @@
+**Zadanie 3.**
+
+Tomorrow we’re going to the cinema. The film starts at 11:30, so let's meet in front of the library at 10:15. Don’t be late. I thought we would be able to take the tram, but there are no direct lines to the cinema from our stop. So the best option is to go by bus. I know some of you would prefer to see the latest part of “The City of Robots”, but it wouldn’t be the right choice for a school trip. We’ve booked tickets for a film called “Yellow River”. Don’t take any food or drinks to the cinema because after the film we are going to have lunch at a pizza restaurant. Then we are visiting an art gallery to see a new photography exhibition. I think we’ll have a fun day out.

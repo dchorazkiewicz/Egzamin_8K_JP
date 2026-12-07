@@ -1,0 +1,15 @@
+numer: '6.1'
+punkty: 1
+id: jezyk-angielski/2019/czerwiec-dodatkowy/06/podpunkt-01
+rodzic: jezyk-angielski/2019/czerwiec-dodatkowy/06
+typ: podpunkt
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 7
+  naglowek: Polecenie
+  plik: cke/06-1.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.

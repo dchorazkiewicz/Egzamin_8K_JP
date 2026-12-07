@@ -1,0 +1,40 @@
+id: jezyk-angielski/2024/czerwiec-dodatkowy/11
+numer: '11'
+typ: zamkniete
+punkty: 3
+tytul: Zadanie 11
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  naglowek: Wymagania i poprawne odpowiedzi
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/wymagania-i-rozwiazania.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Wspólne zasady oceniania CKE
+  strony_pdf:
+  - 2
+  status: zweryfikowano
+  plik: cke/zasady-wspolne.md
+  kontrola: Odnośniki do jednokrotnie przepisanych wspólnych zasad na tej samej stronie.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi CKE
+  strony_pdf: []
+  status: nie_wystepuje

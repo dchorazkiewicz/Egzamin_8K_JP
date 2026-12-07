@@ -1,0 +1,16 @@
+numer: '6.3'
+punkty: 1
+id: jezyk-angielski/2020/kwiecien-probny/06/podpunkt-03
+rodzic: jezyk-angielski/2020/kwiecien-probny/06
+typ: podpunkt
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 7
+  naglowek: Polecenie
+  plik: cke/06-3.md
+  status: zweryfikowano
+  kontrola: Odczyt wizualny stron arkusza, klucza i osobnego zapisu nagrań. Porównano tekst, tabele, kursywę, podkreślenia
+    i kadry ze stronami źródłowymi. Niezależnie porównano arkusz s. 3 i zadania 9–12 oraz klucz s. 8–9, 12–13, 18–19
+    i 24–25.

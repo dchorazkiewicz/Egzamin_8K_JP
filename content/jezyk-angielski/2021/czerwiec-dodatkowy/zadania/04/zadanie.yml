@@ -1,0 +1,40 @@
+id: jezyk-angielski/2021/czerwiec-dodatkowy/04
+numer: '4'
+typ: zamkniete
+punkty: 4
+tytul: Zadanie 4
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.
+- typ: zapis-nagrania
+  dokument: transkrypcja
+  naglowek: Transkrypcja nagrania CKE
+  strony_pdf:
+  - 3
+  status: zweryfikowano
+  plik: cke/transkrypcja.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  naglowek: Wymagania i poprawne odpowiedzi
+  strony_pdf:
+  - 7
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+wspolne_zasady_oceniania:
+  dokument: klucz
+  strony_pdf:
+  - 2
+  plik: cke/klucz/uwagi-ogolne.md

@@ -1,0 +1,166 @@
+id: jezyk-angielski/2021/marzec-probny/14
+numer: '14'
+typ: wypracowanie
+punkty: 10
+tytul: Zadanie 14
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 16
+  - 17
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Wypowiedź pisemna
+  strony_pdf:
+  - 12
+  status: zweryfikowano
+  plik: cke/wypowiedz-pisemna.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne 2021
+  strony_pdf:
+  - 12
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Treść
+  strony_pdf:
+  - 13
+  - 14
+  status: zweryfikowano
+  plik: cke/tresc.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Spójność i logika wypowiedzi
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/spojnosc.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zakres środków językowych
+  strony_pdf:
+  - 15
+  - 16
+  status: zweryfikowano
+  plik: cke/zakres.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Poprawność środków językowych
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/poprawnosc.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi dodatkowe
+  strony_pdf:
+  - 16
+  - 17
+  status: zweryfikowano
+  plik: cke/uwagi-dodatkowe.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Sposób oznaczania błędów
+  strony_pdf:
+  - 18
+  status: zweryfikowano
+  plik: cke/oznaczanie-bledow.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Uwagi dotyczące zasad liczenia wyrazów w wypowiedziach zdających
+  strony_pdf:
+  - 18
+  status: zweryfikowano
+  plik: cke/liczenie-wyrazow.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Uszczegółowienia do zadania 14.
+  strony_pdf:
+  - 19
+  status: zweryfikowano
+  plik: cke/uszczegolowienia.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: wyjaśnij, dlaczego postanowiliście tworzyć tę gazetkę
+  strony_pdf:
+  - 19
+  - 20
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-1.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: wyjaśnij, dlaczego postanowiliście tworzyć tę gazetkę
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/przyklady-1.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: napisz, jakie są Twoje obowiązki związane z przygotowywaniem tej gazetki
+  strony_pdf:
+  - 21
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-2.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: napisz, jakie są Twoje obowiązki związane z przygotowywaniem tej gazetki
+  strony_pdf:
+  - 21
+  status: zweryfikowano
+  plik: cke/przyklady-2.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: poinformuj, jaki temat planujecie przedstawić w drugim numerze gazetki
+    i dlaczego właśnie ten.
+  strony_pdf:
+  - 22
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-3.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: poinformuj, jaki temat planujecie przedstawić w drugim numerze gazetki
+    i dlaczego właśnie ten.
+  strony_pdf:
+  - 22
+  status: zweryfikowano
+  plik: cke/przyklady-3.md
+  kontrola: Porównanie treści, wyróżnień i układu tabel z obrazami wskazanych stron
+    PDF.

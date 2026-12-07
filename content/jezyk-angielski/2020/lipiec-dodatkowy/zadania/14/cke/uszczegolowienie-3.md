@@ -1,0 +1,12 @@
+<table>
+<thead><tr><th scope="col">• zaproś koleżankę do siebie i zaproponuj jej sposób wspólnego spędzenia czasu.</th></tr></thead>
+<tbody>
+<tr><td><strong>Wymagania z <em>Podstawy programowej – wersja II.1.</em>:</strong><br>V.4. Uczeń przedstawia […] plany na przyszłość.<br>VII.7. Uczeń zaprasza […].<br>VII.8. Uczeń proponuje […].</td></tr>
+<tr><td><ul><li>Ten podpunkt polecenia jest <strong>dwuczłonowy</strong>. Aby odpowiedź zdającego mogła być uznana za rozwiniętą, wymagane jest odniesienie się do jego obydwu członów (zaproszenie koleżanki oraz zaproponowanie jej konkretnego sposobu wspólnego spędzenia czasu), np. <em>How about visiting me? We could go shopping together.</em></li><li>Jeżeli uczeń <u>w minimalnym stopniu nawiązał tylko do jednego członu</u>, tj.:
+<ol type="a"><li>zaprosił koleżankę, ale nie zaproponował jej konkretnego sposobu wspólnego spędzenia czasu, np. <em>I’d like to invite you to my house!</em> (nawiązanie do pierwszego członu, drugi człon niezrealizowany) LUB</li>
+<li>przedstawił koleżance konkretny sposób wspólnego spędzenia czasu, ale nie zaprosił jej, np. <em>What do you think about going to the disco together?</em> (nawiązanie do drugiego członu, pierwszy człon niezrealizowany),</li></ol>
+wówczas uznaje się, że odniósł się do tego podpunktu polecenia.</li><li>Jeśli uczeń <u>rozbudował swoją wypowiedź tylko w zakresie jednego członu</u>, a drugiego nie zrealizował, uznaje się, że odniósł się do tego podpunktu polecenia, np.
+<ol type="a"><li><em>Would you like to visit me in my newly redecorated house next weekend?</em> (rozbudowane zaproszenie, ale brak propozycji wspólnego spędzenia czasu)</li>
+<li><em>We can go together to the swimming pool which is just opposite my house.</em> (rozbudowana propozycja wspólnego spędzenia czasu, ale brak zaproszenia).</li></ol></li><li>Zaproszenie koleżanki nie musi być zrealizowane wprost, jednak z pracy musi wynikać, że piszący chce, aby koleżanka go odwiedziła i informuje ją o tym, np. <em>I would like you to see you in my house.</em> („odniósł się”), ALE <em>I hope to see you soon.</em> („nie odniósł się”).</li><li>Jeżeli z treści pracy jasno nie wynika propozycja wspólnego spędzenia czasu z koleżanką z Anglii, to taka realizacja tego podpunktu polecenia jest kwalifikowana na poziom niższy, np. <em>If you visit me I will make a chocolate cake for you.</em> (R→O).</li></ul></td></tr>
+</tbody>
+</table>

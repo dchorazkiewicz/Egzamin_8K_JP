@@ -17,3 +17,5 @@ Przydziel agentowi jeden katalog sesji `content/<przedmiot>/<rok>/<sesja>/`. Age
 Przy odbiorze poproś drugą osobę lub agenta o porównanie próbki z obrazami PDF. Wybierz urywek przechodzący przez granicę stron, tabelę ze złożonymi nagłówkami i polecenie zależne od ryciny albo podkreślenia. Zapisz stwierdzone różnice, popraw je w danych, a następnie ponownie zbuduj wspólną stronę.
 
 Polskie arkusze z 2026 r. używają `renderowanie: modulowe`. Ich strony i wpisy katalogowe powstają z `egzamin.yml` i modułów sesji. Każdy element `uklad_arkusza` ma własne `id` i numer zadania, przed którym lub po którym ma się pojawić. Pliki zbiorcze zachowujemy jako dane wcześniejszego opracowania i widoku porównawczego.
+
+W angielskich arkuszach zachowaj zapis każdego nagrania pod odpowiadającym mu zadaniem i uwzględnij wszystkie jego strony w manifeście dokumentu `transkrypcja`. Jeśli klucz podaje oddzielne zasady, odpowiedzi lub przykłady dla różnych arkuszy, w sekcji zapisz `wersja_arkusza`, np. `OJAP` lub `OJAU`. Kolumny X/Y albo inne oznaczenia występujące w jednej tabeli przepisz w tej tabeli.

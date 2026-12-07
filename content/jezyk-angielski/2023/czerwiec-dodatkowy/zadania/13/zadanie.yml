@@ -1,0 +1,62 @@
+id: jezyk-angielski/2023/czerwiec-dodatkowy/13
+numer: '13'
+typ: otwarte
+punkty: 3
+tytul: Zadanie 13
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 18
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  naglowek: Wymagania i poprawne odpowiedzi
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/wymagania-i-rozwiazania.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi akceptowalnych
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/akceptowalne.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/niepoprawne.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi dotyczące oceniania prac uczniów z dysleksją, dysgrafią i dysortografią
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/specyficzne-trudnosci.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykładowe akceptowane odpowiedzi do zadania 13. w pracach uczniów z dysleksją, dysgrafią i dysortografią
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/specyficzne-przyklady.md
+  kontrola: Porównano tekst, wyróżnienia, układ tabel i kadry z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Wspólne zasady oceniania CKE
+  strony_pdf:
+  - 2
+  status: zweryfikowano
+  plik: cke/zasady-wspolne.md
+  kontrola: Odnośniki do jednokrotnie przepisanych wspólnych zasad na tej samej stronie.

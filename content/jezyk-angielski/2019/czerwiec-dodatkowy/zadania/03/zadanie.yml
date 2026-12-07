@@ -1,0 +1,59 @@
+numer: '3'
+punkty: 4
+typ: otwarte
+id: jezyk-angielski/2019/czerwiec-dodatkowy/03
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 4
+  naglowek: Polecenie
+  plik: cke/03.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: transkrypcja
+  dokument: transkrypcja
+  strony_pdf:
+  - 2
+  naglowek: Zapis nagrania CKE
+  plik: cke/03-nagranie.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 4
+  naglowek: Podstawa programowa
+  plik: cke/03-wymagania.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 5
+  naglowek: Odpowiedź oczekiwana
+  plik: cke/03-odpowiedz.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 5
+  naglowek: Przykłady odpowiedzi akceptowalnych
+  plik: cke/03-akceptowalne.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 5
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  plik: cke/03-niepoprawne.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.

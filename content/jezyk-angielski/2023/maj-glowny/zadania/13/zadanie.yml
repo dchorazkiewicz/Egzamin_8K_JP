@@ -1,0 +1,45 @@
+id: jezyk-angielski/2023/maj-glowny/13
+numer: '13'
+typ: otwarte
+punkty: 3
+tytul: Zadanie 13
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 18
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  naglowek: Wymagania i poprawne odpowiedzi
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf:
+  - 13
+  - 14
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi CKE
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównano treść, tabelę lub zapis nagrania z wyrenderowanymi obrazami wskazanych stron PDF.
+wspolne_zasady_oceniania:
+  dokument: klucz
+  strony_pdf:
+  - 2
+  - 3
+  plik: cke/klucz/uwagi-ogolne.md

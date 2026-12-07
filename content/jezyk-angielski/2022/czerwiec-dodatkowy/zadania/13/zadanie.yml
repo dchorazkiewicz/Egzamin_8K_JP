@@ -1,0 +1,62 @@
+id: jezyk-angielski/2022/czerwiec-dodatkowy/13
+numer: '13'
+typ: otwarte
+punkty: 3
+tytul: Zadanie 13
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  naglowek: Wymagania i poprawne odpowiedzi
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi akceptowalnych
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/przyklady-akceptowalnych.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/przyklady-niepoprawnych.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi dotyczące oceniania
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykładowe akceptowane odpowiedzi
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/przyklady-dostosowanie.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Wspólne zasady oceniania
+  strony_pdf:
+  - 2
+  status: zweryfikowano
+  plik: cke/zasady-wspolne.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.

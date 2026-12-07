@@ -1,0 +1,33 @@
+numer: '2'
+punkty: 4
+typ: zamkniete
+id: jezyk-angielski/2019/czerwiec-dodatkowy/02
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 4
+  naglowek: Polecenie
+  plik: cke/02.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: transkrypcja
+  dokument: transkrypcja
+  strony_pdf:
+  - 1
+  - 2
+  naglowek: Zapis nagrania CKE
+  plik: cke/02-nagranie.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 4
+  naglowek: Wymagania i odpowiedzi
+  plik: cke/02-rozwiazania.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.

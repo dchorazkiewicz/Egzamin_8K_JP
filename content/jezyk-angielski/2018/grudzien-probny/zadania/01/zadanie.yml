@@ -1,0 +1,43 @@
+numer: '1'
+typ: zamkniete
+punkty: 5
+tytul: Zadanie 1
+id: jezyk-angielski/2018/grudzien-probny/01
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 3
+  naglowek: Polecenie
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 3
+  naglowek: Wymagania i poprawne odpowiedzi
+  plik: cke/rozwiazania.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 2
+  naglowek: Zasady oceniania
+  plik: cke/zasady-wspolne.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: zapis-nagrania
+  dokument: transkrypcja
+  strony_pdf:
+  - 1
+  naglowek: Zadanie 1.
+  plik: cke/zapis-nagrania.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabelę lub ilustrację i wyróżnienia z obrazami wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf: []
+  naglowek: Przykłady odpowiedzi CKE
+  status: nie_wystepuje

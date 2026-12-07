@@ -1,0 +1,147 @@
+id: jezyk-angielski/2022/czerwiec-dodatkowy/14
+numer: '14'
+typ: wypracowanie
+punkty: 10
+tytul: Zadanie 14
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 16
+  - 17
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Wypowiedź pisemna
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/wypowiedz-pisemna.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne 2022
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Treść
+  strony_pdf:
+  - 17
+  - 18
+  status: zweryfikowano
+  plik: cke/tresc.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Spójność i logika wypowiedzi
+  strony_pdf:
+  - 19
+  status: zweryfikowano
+  plik: cke/spojnosc.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zakres środków językowych
+  strony_pdf:
+  - 19
+  - 20
+  status: zweryfikowano
+  plik: cke/zakres.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Poprawność środków językowych
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/poprawnosc.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi dodatkowe
+  strony_pdf:
+  - 20
+  - 21
+  status: zweryfikowano
+  plik: cke/uwagi-dodatkowe.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Oznaczanie błędów w wypowiedzi pisemnej
+  strony_pdf:
+  - 22
+  status: zweryfikowano
+  plik: cke/oznaczanie-bledow.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Uwagi dotyczące zasad liczenia wyrazów w wypowiedziach zdających
+  strony_pdf:
+  - 22
+  status: zweryfikowano
+  plik: cke/liczenie-wyrazow.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Uszczegółowienia do zadania 14.
+  strony_pdf:
+  - 23
+  status: zweryfikowano
+  plik: cke/uszczegolowienia.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: opisz swoje dolegliwości
+  strony_pdf:
+  - 23
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-1.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  naglowek: opisz swoje dolegliwości
+  strony_pdf:
+  - 23
+  status: zweryfikowano
+  plik: cke/przyklady-1.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: poinformuj, jak rodzina opiekuje się Tobą podczas choroby
+  strony_pdf:
+  - 24
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-2.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  naglowek: poinformuj, jak rodzina opiekuje się Tobą podczas choroby
+  strony_pdf:
+  - 25
+  status: zweryfikowano
+  plik: cke/przyklady-2.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: napisz, jak koledzy z klasy pomagają Ci w nauce podczas choroby.
+  strony_pdf:
+  - 26
+  - 27
+  status: zweryfikowano
+  plik: cke/uszczegolowienie-3.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  naglowek: napisz, jak koledzy z klasy pomagają Ci w nauce podczas choroby.
+  strony_pdf:
+  - 27
+  status: zweryfikowano
+  plik: cke/przyklady-3.md
+  kontrola: Drugie porównanie wizualne z obrazem wskazanych stron źródłowych.

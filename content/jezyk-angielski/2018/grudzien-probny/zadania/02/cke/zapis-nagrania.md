@@ -1,0 +1,1 @@
+<h5>Wypowiedź 1.</h5><p lang="en"><em>Boy:</em> I remember the day well. It was raining heavily. When I was getting off the bus, I stepped into some dirty water. My trainers got completely wet. Some children laughed at me, but one girl didn’t. She lived near the school, so she ran home and came back with her brother’s shoes. Now, she’s my girlfriend.</p>

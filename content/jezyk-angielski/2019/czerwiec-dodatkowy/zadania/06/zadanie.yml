@@ -1,0 +1,54 @@
+numer: '6'
+punkty: 3
+typ: otwarte
+id: jezyk-angielski/2019/czerwiec-dodatkowy/06
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 7
+  naglowek: Polecenie
+  plik: cke/06.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 7
+  naglowek: Podstawa programowa
+  plik: cke/06-wymagania.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 8
+  naglowek: Odpowiedź oczekiwana
+  plik: cke/06-odpowiedz.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 8
+  naglowek: Przykłady odpowiedzi akceptowalnych
+  plik: cke/06-akceptowalne.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 9
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  plik: cke/06-niepoprawne.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+podpunkty:
+- '01'
+- '02'
+- '03'

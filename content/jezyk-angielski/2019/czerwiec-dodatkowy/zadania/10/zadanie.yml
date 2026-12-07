@@ -1,0 +1,50 @@
+numer: '10'
+punkty: 3
+typ: otwarte
+id: jezyk-angielski/2019/czerwiec-dodatkowy/10
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 12
+  naglowek: Polecenie
+  plik: cke/10.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 11
+  naglowek: Podstawa programowa
+  plik: cke/10-wymagania.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 12
+  naglowek: Odpowiedź oczekiwana
+  plik: cke/10-odpowiedz.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 12
+  naglowek: Przykłady odpowiedzi akceptowalnych
+  plik: cke/10-akceptowalne.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 13
+  naglowek: Przykłady odpowiedzi niepoprawnych
+  plik: cke/10-niepoprawne.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.

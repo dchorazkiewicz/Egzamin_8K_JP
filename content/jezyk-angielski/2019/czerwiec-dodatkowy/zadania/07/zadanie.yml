@@ -1,0 +1,28 @@
+numer: '7'
+punkty: 4
+typ: zamkniete
+id: jezyk-angielski/2019/czerwiec-dodatkowy/07
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 8
+  naglowek: Polecenie
+  plik: cke/07.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+- typ: wymagania-i-rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 10
+  naglowek: Wymagania i odpowiedzi
+  plik: cke/07-rozwiazania.md
+  status: zweryfikowano
+  kontrola: Porównano wizualnie wszystkie strony czerwcowych dokumentów z ręcznym zapisem wydania z kwietnia 2020.
+    Okładki, karta i metryka nagrań odpowiadają wydaniu czerwcowemu. Kadry pochodzą z czerwcowych stron źródłowych.
+podpunkty:
+- '01'
+- '02'
+- '03'
+- '04'
