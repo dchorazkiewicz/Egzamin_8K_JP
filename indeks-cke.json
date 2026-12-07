@@ -2910,49 +2910,53 @@
           "punkty": 1,
           "sekcje": [
             {
-              "typ": "polecenie",
-              "dokument": "arkusz",
-              "naglowek": "Polecenie",
-              "strony_pdf": [
-                8
-              ],
-              "status": "oczekuje"
-            },
-            {
-              "typ": "rozwiazania",
-              "dokument": "klucz",
-              "naglowek": "Odpowiedź CKE",
-              "strony_pdf": [
-                5
-              ],
-              "status": "oczekuje"
-            },
-            {
-              "typ": "zasady-oceniania",
-              "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
-              "strony_pdf": [
-                5
-              ],
-              "status": "oczekuje"
-            },
-            {
-              "typ": "wymagania",
-              "dokument": "klucz",
-              "naglowek": "Wymagania podstawy programowej",
-              "strony_pdf": [
-                5
-              ],
-              "status": "oczekuje"
-            },
-            {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
               "strony_pdf": [
                 5
               ],
-              "status": "oczekuje"
+              "status": "nie_wystepuje"
+            },
+            {
+              "typ": "polecenie",
+              "dokument": "arkusz",
+              "naglowek": "Polecenie",
+              "strony_pdf": [
+                8
+              ],
+              "status": "przepisano",
+              "plik": "cke/polecenie.md"
+            },
+            {
+              "typ": "wymagania",
+              "dokument": "klucz",
+              "naglowek": "Wymagania",
+              "strony_pdf": [
+                5
+              ],
+              "status": "przepisano",
+              "plik": "cke/wymagania.md"
+            },
+            {
+              "typ": "zasady-oceniania",
+              "dokument": "klucz",
+              "naglowek": "Zasady oceniania",
+              "strony_pdf": [
+                5
+              ],
+              "status": "przepisano",
+              "plik": "cke/zasady-oceniania.md"
+            },
+            {
+              "typ": "rozwiazania",
+              "dokument": "klucz",
+              "naglowek": "Rozwiązanie",
+              "strony_pdf": [
+                5
+              ],
+              "status": "przepisano",
+              "plik": "cke/rozwiazania.md"
             }
           ],
           "dzieci": [],
@@ -5650,7 +5654,7 @@
               "strony_pdf": [
                 9
               ],
-              "status": "oczekuje"
+              "status": "nie_wystepuje"
             },
             {
               "typ": "rozwiazania",
