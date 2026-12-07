@@ -1,0 +1,401 @@
+{
+  "wersja": "0.1",
+  "status": "pilot_2026",
+  "zrodla": [
+    {
+      "plik": "analizy/jezyk-polski/obserwacje/zadania/2026/styczen-probny.yml",
+      "blob_sha": "ef40b18fcbae7cdac2ca54a289fae6ff72d6e87d"
+    },
+    {
+      "plik": "analizy/jezyk-polski/obserwacje/zadania/2026/maj-glowny.yml",
+      "blob_sha": "3587fcfbae1c5ed1b8547145b3b8a80dcc069336"
+    },
+    {
+      "plik": "analizy/jezyk-polski/obserwacje/zadania/2026/czerwiec-dodatkowy.yml",
+      "blob_sha": "6f5dc010610cc59f4a32ae4cd25d1f34420a0643"
+    },
+    {
+      "plik": "analizy/jezyk-polski/obserwacje/przyklady-cke/2026/styczen-probny.yml",
+      "blob_sha": "992441173a29a4b13eacde20a648ffb1df9e35ac"
+    },
+    {
+      "plik": "analizy/jezyk-polski/obserwacje/przyklady-cke/2026/maj-glowny.yml",
+      "blob_sha": "181709c7386ae4589c72ba1f5ef1197e04450472"
+    },
+    {
+      "plik": "analizy/jezyk-polski/obserwacje/przyklady-cke/2026/czerwiec-dodatkowy.yml",
+      "blob_sha": "fe8aacdbc92fa3aa9943edb77b38127f6d4e0d02"
+    }
+  ],
+  "zakres": {
+    "sesje": [
+      "2026/styczen-probny",
+      "2026/maj-glowny",
+      "2026/czerwiec-dodatkowy"
+    ],
+    "liczba_sesji": 3,
+    "liczba_zadan": 57,
+    "jednostki": 63,
+    "punkty_maks": 135,
+    "pliki_przykladow": 21,
+    "przyklady_i_skladniki": 54,
+    "uwaga": "Cały rocznik 2026 w korpusie, nie wszystkie roczniki. Jednostki to zadania lub oceniane podpunkty, bez ponownego zliczania rodzica i bez sumowania tematów alternatywnych."
+  },
+  "kontrola": {
+    "unikalne_id_jednostek": 63,
+    "unikalne_id_przykladow": 54,
+    "niepowiazane_przyklady": [],
+    "rozbieznosci_hash_zrodel": [],
+    "liczba_zrodlowych_plikow_przykladow_2026": 21,
+    "uwagi": [
+      {
+        "zadanie": "7.1",
+        "uwaga": "W odczytanym wygenerowanym HTML (blob 27b4040c29dd9e547f92267de1ee52f9ef10e394) widniał dodatkowy przykład 0 pkt ograniczony do stwierdzenia przebiegłości Adasia. W bezpośrednio odczytanym module przykłady (blob f4cd0479a40adc1398f98970561cd388c2eaf265) występuje tylko przykład 1 pkt. Nie doliczono HTML-owego przykładu. Ustalić zgodność publikacji i źródłowego PDF-u przed zamknięciem audytu."
+      }
+    ]
+  },
+  "jednostki": {
+    "wedlug_obszaru": {
+      "czytanie": {
+        "jednostki": 24,
+        "punkty_maks": 27
+      },
+      "jezyk": {
+        "jednostki": 16,
+        "punkty_maks": 17
+      },
+      "argumentowanie": {
+        "jednostki": 7,
+        "punkty_maks": 10
+      },
+      "analiza-literacka": {
+        "jednostki": 10,
+        "punkty_maks": 12
+      },
+      "wypowiedz-uzytkowa": {
+        "jednostki": 3,
+        "punkty_maks": 9
+      },
+      "wypracowanie": {
+        "jednostki": 3,
+        "punkty_maks": 60
+      }
+    },
+    "wedlug_trybu_wiedzy_literackiej": {
+      "tekst-podany": {
+        "jednostki": 15,
+        "punkty_maks": 15
+      },
+      "kontekst-jezykowy": {
+        "jednostki": 10,
+        "punkty_maks": 11
+      },
+      "znajomosc-poza-fragmentem": {
+        "jednostki": 13,
+        "punkty_maks": 18
+      },
+      "nie-dotyczy": {
+        "jednostki": 22,
+        "punkty_maks": 31
+      },
+      "odwolanie-w-wypracowaniu": {
+        "jednostki": 3,
+        "punkty_maks": 60
+      }
+    },
+    "poza_fragmentem": {
+      "jednostki": 13,
+      "punkty_maks": 18,
+      "z_listy_punktow_bez_wypracowania": 75,
+      "id": [
+        "jezyk-polski/2026/styczen-probny/07.2",
+        "jezyk-polski/2026/styczen-probny/11.1",
+        "jezyk-polski/2026/styczen-probny/11.2",
+        "jezyk-polski/2026/styczen-probny/16",
+        "jezyk-polski/2026/maj-glowny/09",
+        "jezyk-polski/2026/maj-glowny/10.1",
+        "jezyk-polski/2026/maj-glowny/10.2",
+        "jezyk-polski/2026/maj-glowny/15",
+        "jezyk-polski/2026/czerwiec-dodatkowy/06.1",
+        "jezyk-polski/2026/czerwiec-dodatkowy/06.2",
+        "jezyk-polski/2026/czerwiec-dodatkowy/06.3",
+        "jezyk-polski/2026/czerwiec-dodatkowy/09",
+        "jezyk-polski/2026/czerwiec-dodatkowy/15"
+      ]
+    },
+    "wedlug_sesji": [
+      {
+        "sesja": "2026/styczen-probny",
+        "zadania": 20,
+        "wedlug_trybu": {
+          "tekst-podany": {
+            "jednostki": 5,
+            "punkty_maks": 5
+          },
+          "kontekst-jezykowy": {
+            "jednostki": 5,
+            "punkty_maks": 5
+          },
+          "znajomosc-poza-fragmentem": {
+            "jednostki": 4,
+            "punkty_maks": 5
+          },
+          "nie-dotyczy": {
+            "jednostki": 7,
+            "punkty_maks": 10
+          },
+          "odwolanie-w-wypracowaniu": {
+            "jednostki": 1,
+            "punkty_maks": 20
+          }
+        }
+      },
+      {
+        "sesja": "2026/maj-glowny",
+        "zadania": 18,
+        "wedlug_trybu": {
+          "tekst-podany": {
+            "jednostki": 5,
+            "punkty_maks": 5
+          },
+          "nie-dotyczy": {
+            "jednostki": 7,
+            "punkty_maks": 10
+          },
+          "kontekst-jezykowy": {
+            "jednostki": 3,
+            "punkty_maks": 4
+          },
+          "znajomosc-poza-fragmentem": {
+            "jednostki": 4,
+            "punkty_maks": 6
+          },
+          "odwolanie-w-wypracowaniu": {
+            "jednostki": 1,
+            "punkty_maks": 20
+          }
+        }
+      },
+      {
+        "sesja": "2026/czerwiec-dodatkowy",
+        "zadania": 19,
+        "wedlug_trybu": {
+          "tekst-podany": {
+            "jednostki": 5,
+            "punkty_maks": 5
+          },
+          "znajomosc-poza-fragmentem": {
+            "jednostki": 5,
+            "punkty_maks": 7
+          },
+          "kontekst-jezykowy": {
+            "jednostki": 2,
+            "punkty_maks": 2
+          },
+          "nie-dotyczy": {
+            "jednostki": 8,
+            "punkty_maks": 11
+          },
+          "odwolanie-w-wypracowaniu": {
+            "jednostki": 1,
+            "punkty_maks": 20
+          }
+        }
+      }
+    ],
+    "operacje": {
+      "ocena-zgodnosci-z-tekstem": 10,
+      "poprawnosc-jezykowa": 6,
+      "uzasadnienie-literackie": 6,
+      "interpunkcja": 5,
+      "lokalizacja-informacji": 5,
+      "wnioskowanie-z-tekstu": 4,
+      "argument-ze-sceny": 3,
+      "argumentowanie-lub-tworzenie-fabuly": 3,
+      "dobor-lektury-i-bohatera": 3,
+      "dopasowanie-pytania-do-akapitu": 3,
+      "funkcjonalne-wykorzystanie-lektury": 3,
+      "kompozycja": 3,
+      "perswazja": 3,
+      "rozpoznanie-utworu": 3,
+      "skladnia": 3,
+      "argument-z-calego-utworu": 2,
+      "argument-z-fragmentu": 2,
+      "czesci-mowy": 2,
+      "hierarchizacja-informacji": 2,
+      "ogloszenie": 2,
+      "powiazanie-obrazu-z-lektura": 2,
+      "spojniki": 2,
+      "streszczanie": 2,
+      "wyjasnienie-przyczyny": 2,
+      "wyszukiwanie-niezgodnosci": 2,
+      "zastosowanie-definicji": 2,
+      "znaczenie-w-kontekscie": 2,
+      "analiza-narracji": 1,
+      "charakterystyka-bohatera": 1,
+      "czesci-zdania": 1,
+      "dobor-frazeologizmu": 1,
+      "dobor-sceny": 1,
+      "funkcja-wypowiedzi": 1,
+      "funkcja-znakow-interpunkcyjnych": 1,
+      "homonimia": 1,
+      "interpretacja-frazeologizmu": 1,
+      "interpretacja-komentarza-narratora": 1,
+      "interpretacja-komizmu": 1,
+      "interpretacja-motta": 1,
+      "interpretacja-symbolu": 1,
+      "konwencja-gatunkowa": 1,
+      "liczba-orzeczen": 1,
+      "ocena-motywacji": 1,
+      "odniesienie-zaimka": 1,
+      "odtworzenie-kontekstu-fabuly": 1,
+      "parafraza": 1,
+      "porownanie-postaw": 1,
+      "przeksztalcanie-zdan": 1,
+      "relacja-miedzy-akapitami": 1,
+      "relacja-miedzy-fragmentami-tekstu": 1,
+      "rozpoznanie-bohatera": 1,
+      "rozpoznanie-symbolu": 1,
+      "slowotworstwo": 1,
+      "tryby-czasownika": 1,
+      "tworzenie-zdan": 1,
+      "wieloznacznosc": 1,
+      "wyjasnienie-motywacji": 1,
+      "zachowanie-sensu": 1,
+      "zaproszenie": 1,
+      "znaczenie-przenosne": 1
+    }
+  },
+  "przyklady": {
+    "wedlug_trybu": {
+      "znajomosc-poza-fragmentem": 25,
+      "nie-dotyczy": 12,
+      "tekst-podany": 12,
+      "kontekst-jezykowy": 5
+    },
+    "wedlug_statusu": {
+      "pelny": 27,
+      "zero": 12,
+      "akceptowalny-skladnik-bez-osobnej-oceny": 9,
+      "czesciowy": 4,
+      "wzor-bez-jawnej-punktacji": 2
+    },
+    "poza_fragmentem": {
+      "n": 25,
+      "wedlug_statusu": {
+        "pelny": 10,
+        "akceptowalny-skladnik-bez-osobnej-oceny": 6,
+        "zero": 5,
+        "czesciowy": 2,
+        "wzor-bez-jawnej-punktacji": 2
+      },
+      "liczba_zadan_z_przykladami": 9,
+      "utwory": [
+        {
+          "tytul": "Artysta",
+          "liczba_jednostek": 1,
+          "liczba_sesji": 1,
+          "rekordy": 1,
+          "wedlug_statusu": {
+            "pelny": 1
+          },
+          "id_zadan": [
+            "jezyk-polski/2026/styczen-probny/16"
+          ]
+        },
+        {
+          "tytul": "Balladyna",
+          "liczba_jednostek": 1,
+          "liczba_sesji": 1,
+          "rekordy": 2,
+          "wedlug_statusu": {
+            "wzor-bez-jawnej-punktacji": 2
+          },
+          "id_zadan": [
+            "jezyk-polski/2026/czerwiec-dodatkowy/09"
+          ]
+        },
+        {
+          "tytul": "Kamienie na szaniec",
+          "liczba_jednostek": 3,
+          "liczba_sesji": 2,
+          "rekordy": 5,
+          "wedlug_statusu": {
+            "pelny": 3,
+            "czesciowy": 1,
+            "zero": 1
+          },
+          "id_zadan": [
+            "jezyk-polski/2026/maj-glowny/10.2",
+            "jezyk-polski/2026/maj-glowny/15",
+            "jezyk-polski/2026/czerwiec-dodatkowy/15"
+          ]
+        },
+        {
+          "tytul": "Mały Książę",
+          "liczba_jednostek": 3,
+          "liczba_sesji": 2,
+          "rekordy": 8,
+          "wedlug_statusu": {
+            "akceptowalny-skladnik-bez-osobnej-oceny": 6,
+            "zero": 2
+          },
+          "id_zadan": [
+            "jezyk-polski/2026/styczen-probny/07.2",
+            "jezyk-polski/2026/maj-glowny/09",
+            "jezyk-polski/2026/maj-glowny/15"
+          ]
+        },
+        {
+          "tytul": "Opowieść wigilijna",
+          "liczba_jednostek": 1,
+          "liczba_sesji": 1,
+          "rekordy": 2,
+          "wedlug_statusu": {
+            "pelny": 1,
+            "zero": 1
+          },
+          "id_zadan": [
+            "jezyk-polski/2026/styczen-probny/11.2"
+          ]
+        },
+        {
+          "tytul": "Pan Tadeusz",
+          "liczba_jednostek": 2,
+          "liczba_sesji": 2,
+          "rekordy": 2,
+          "wedlug_statusu": {
+            "czesciowy": 1,
+            "pelny": 1
+          },
+          "id_zadan": [
+            "jezyk-polski/2026/styczen-probny/07.2",
+            "jezyk-polski/2026/maj-glowny/15"
+          ]
+        },
+        {
+          "tytul": "Zemsta",
+          "liczba_jednostek": 3,
+          "liczba_sesji": 2,
+          "rekordy": 5,
+          "wedlug_statusu": {
+            "pelny": 4,
+            "zero": 1
+          },
+          "id_zadan": [
+            "jezyk-polski/2026/styczen-probny/07.2",
+            "jezyk-polski/2026/styczen-probny/16",
+            "jezyk-polski/2026/czerwiec-dodatkowy/06.3"
+          ]
+        }
+      ]
+    }
+  },
+  "zasady": [
+    "Punktacja to maksima jednostek, a nie oszacowany udział wiedzy o lekturze w całym wypracowaniu.",
+    "Pojedynczy składnik odpowiedzi i wzór bez jawnej punktacji są osobno; nie nadajemy im fikcyjnych ocen.",
+    "Liczba przykładów zależy od sposobu redagowania klucza. Sześć fotografii w jednym zadaniu nie oznacza sześciu niezależnych zadań.",
+    "W tabeli utworów są wyłącznie przykłady w jednostkach wymagających znajomości poza podanym fragmentem. Zera nie są dowodem poprawnego zastosowania; tytuły nie tworzą rankingu.",
+    "Źródło: moduły CKE i odczyt wygenerowanego HTML. Nie wykonano w tej analizie nowego audytu PDF-ów."
+  ]
+}
