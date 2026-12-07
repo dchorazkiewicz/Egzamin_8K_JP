@@ -4,12 +4,15 @@ site_description: Repozytorium materiałów i opracowań egzaminacyjnych.
 hooks:
   - scripts/opracowania.py
   - scripts/baza_cke.py
+  - scripts/analizy_polski.py
 
 watch:
   - content
   - templates
   - scripts/opracowania.py
   - scripts/baza_cke.py
+  - scripts/analizy_polski.py
+  - analizy/jezyk-polski
 
 extra_css:
   - stylesheets/e8-modern.css
@@ -34,6 +37,7 @@ nav:
   - Język polski: "pdfs/?subject=jezyk-polski"
   - Matematyka: "pdfs/?subject=matematyka"
   - Angielski: "pdfs/?subject=jezyk-angielski"
+  - Analizy – język polski: analizy-jezyk-polski/index.md
 
 theme:
   name: material
