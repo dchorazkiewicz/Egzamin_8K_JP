@@ -1,0 +1,188 @@
+{
+  "wersja": "0.1",
+  "status": "roboczy",
+  "zakres": "Grupy etykiet wyprowadzone po odczytaniu 44 tematów; nie słownik całej literatury ani teza o egzaminie",
+  "reguly": [
+    "Kodowanie wieloetykietowe. Grupa obejmuje tylko temat z co najmniej jedną przypisaną jej etykietą.",
+    "Nie utożsamiać znaczeń pojedynczych etykiet w obrębie grupy. Szczegółowy problem zachowujemy w rekordzie.",
+    "Grupy tematyczne i mechanizmy fabularne to oddzielne osie. Mechanizm spotkania nie jest dowodem, że temat dotyczy przyjaźni.",
+    "W razie nowej obserwacji dopuścić nową etykietę lub grupę; nie kodować na siłę.",
+    "Przy zmianie definicji ponownie policzyć całą próbkę. Nie traktować liczności grup o różnej szerokości jako rankingu ważności."
+  ],
+  "grupy": [
+    {
+      "id": "relacje-i-wspoldzialanie",
+      "os": "tematyczna",
+      "nazwa": "Relacje, pomoc, współdziałanie i porozumienie",
+      "definicja": "Polecenie dotyczy relacji między osobami, wartości pomocy, przyjaźni, współpracy lub porozumienia; nie wystarcza sam fakt, że w opowiadaniu są dwie postacie.",
+      "etykiety": [
+        "pomaganie-innym",
+        "relacje-miedzyludzkie",
+        "serce-czy-rozum",
+        "przyjazn-i-pokonywanie-trudnosci",
+        "wspolpraca-i-osiaganie-celu",
+        "wspolne-dzialanie-w-slusznej-sprawie",
+        "dazenie-do-porozumienia",
+        "pomoc-w-rozwiazaniu-problemu",
+        "przyjazn-mimo-roznic"
+      ]
+    },
+    {
+      "id": "ocena-i-normy-postepowania",
+      "os": "tematyczna",
+      "nazwa": "Ocena postaw, czyny i wartości",
+      "definicja": "Polecenie wymaga oceny cech, czynów, norm lub wartości, a nie tylko odtworzenia zdarzenia.",
+      "etykiety": [
+        "podziw-dla-cech-czlowieka",
+        "honor",
+        "wartosci-w-literaturze",
+        "postepowanie-zgodne-z-wartosciami",
+        "czyny-jako-swiadectwo-postawy",
+        "czyn-godny-podziwu",
+        "czynienie-swiata-lepszym",
+        "odkrywanie-wlasnych-wartosci",
+        "wspolne-dzialanie-w-slusznej-sprawie"
+      ]
+    },
+    {
+      "id": "zmiana-i-sprawczosc",
+      "os": "tematyczna",
+      "nazwa": "Wpływ na siebie i przyszłość, naprawianie błędów",
+      "definicja": "Polecenie wprost dotyczy możliwości kształtowania siebie, przyszłości lub naprawienia błędów. Nie obejmuje automatycznie każdego zwrotu akcji.",
+      "etykiety": [
+        "naprawianie-bledow",
+        "druga-szansa",
+        "wplyw-na-wlasna-postawe",
+        "wplyw-na-wlasna-przyszlosc"
+      ]
+    },
+    {
+      "id": "cel-i-przeszkody",
+      "os": "tematyczna",
+      "nazwa": "Cel, przeszkody, wytrwałość, ryzyko i optymizm",
+      "definicja": "Polecenie pyta o dążenie do celu, radzenie sobie z trudnością lub postawę sprzyjającą działaniu. Optymizm i wytrwałość pozostają odrębnymi etykietami.",
+      "etykiety": [
+        "cel-i-pokonywanie-trudnosci",
+        "przyjazn-i-pokonywanie-trudnosci",
+        "samopoznanie-w-trudnosci",
+        "wspolpraca-i-osiaganie-celu",
+        "wytrwalosc-i-osiaganie-celu",
+        "podejmowanie-ryzyka",
+        "optymizm",
+        "pomoc-w-rozwiazaniu-problemu"
+      ]
+    },
+    {
+      "id": "poznanie-i-doswiadczenie",
+      "os": "tematyczna",
+      "nazwa": "Uczenie się, poznanie i odkrywanie",
+      "definicja": "Wprost wymagane zdobywanie lub wykorzystanie wiedzy, refleksja nad doświadczeniem, odkrywanie siebie, wartości albo nowości.",
+      "etykiety": [
+        "wykorzystanie-zdobytej-wiedzy",
+        "ksiazki-zrodlem-madrosci",
+        "nauka-od-bohatera",
+        "samopoznanie-w-trudnosci",
+        "wyroznienie-za-madrosc",
+        "wartosc-doswiadczenia",
+        "odkrywanie-czegos-nowego",
+        "odkrywanie-wlasnych-wartosci",
+        "poznawanie-nowych-miejsc"
+      ]
+    },
+    {
+      "id": "literatura-jako-inspiracja",
+      "os": "tematyczna",
+      "nazwa": "Literatura i bohaterowie jako źródło nauki lub wzorców",
+      "definicja": "Literatura lub bohater ma funkcję źródła wiedzy, ważnej nauki albo wartości; samo wymagane odwołanie do lektury nie wystarcza.",
+      "etykiety": [
+        "ksiazki-zrodlem-madrosci",
+        "nauka-od-bohatera",
+        "wartosci-w-literaturze"
+      ]
+    },
+    {
+      "id": "miejsce-i-przynaleznosc",
+      "os": "tematyczna",
+      "nazwa": "Miejsca, przywiązanie i poznawanie przestrzeni",
+      "definicja": "Polecenie dotyczy powrotu do bliskich miejsc albo wartości poznawania nowych. Nie obejmuje samej zmiany świata fikcyjnego.",
+      "etykiety": [
+        "powrot-do-bliskich-miejsc",
+        "poznawanie-nowych-miejsc"
+      ]
+    },
+    {
+      "id": "mlodosc-i-marzenia",
+      "os": "tematyczna",
+      "nazwa": "Młodość, marzenia i beztroska",
+      "definicja": "Bezpośredni problem dotyczący okresu młodości i jego charakteru.",
+      "etykiety": [
+        "mlodosc",
+        "marzenia-i-beztroska"
+      ]
+    },
+    {
+      "id": "humor",
+      "os": "tematyczna",
+      "nazwa": "Poczucie humoru",
+      "definicja": "Humor odgrywa rolę wymaganego elementu problemu lub skutecznego działania; nie utożsamiać go jeszcze z komizmem literackim.",
+      "etykiety": [
+        "poczucie-humoru"
+      ]
+    },
+    {
+      "id": "spotkanie",
+      "os": "fabularna",
+      "nazwa": "Spotkanie postaci",
+      "definicja": "Wymagany kontakt bohaterów lub bohatera z narratorem.",
+      "etykiety": [
+        "spotkanie-bohaterow"
+      ]
+    },
+    {
+      "id": "przekroczenie-swiatow",
+      "os": "fabularna",
+      "nazwa": "Przeniesienie między światem lektury i narratora",
+      "definicja": "Jawny warunek przeniesienia osoby lub bohatera.",
+      "etykiety": [
+        "przeniesienie-do-swiata-lektury",
+        "przeniesienie-bohatera-do-naszego-swiata"
+      ]
+    },
+    {
+      "id": "zmiana-fabuly",
+      "os": "fabularna",
+      "nazwa": "Alternatywna historia lub zmiana losu",
+      "definicja": "Polecenie wymaga innego dalszego przebiegu życia bohatera lub zmiany losu w przygodzie.",
+      "etykiety": [
+        "alternatywne-losy-bohatera",
+        "zmiana-losu"
+      ]
+    },
+    {
+      "id": "element-fabuly",
+      "os": "fabularna",
+      "nazwa": "Konkretny element fabuły",
+      "definicja": "Wyraźnie zadany rekwizyt lub ilustracja, odrębne od motywu literackiego.",
+      "etykiety": [
+        "niezwykly-przedmiot",
+        "wykorzystanie-ilustracji"
+      ]
+    },
+    {
+      "id": "mechanizm-zakonczenia",
+      "os": "fabularna",
+      "nazwa": "Zadany mechanizm szczęśliwego zakończenia",
+      "definicja": "Polecenie nakazuje określoną przyczynę pomyślnego zakończenia, np. pomoc, humor albo przedmiot.",
+      "etykiety": [
+        "szczesliwe-zakonczenie-dzieki-pomocy",
+        "szczesliwe-zakonczenie-dzieki-humorowi",
+        "szczesliwe-zakonczenie-dzieki-przedmiotowi"
+      ]
+    }
+  ],
+  "ograniczenia": [
+    "Kategorie odnoszą się na razie do 44 tematów, nie do wszystkich 435 zadań.",
+    "Grupy tematyczne są próbą uporządkowania obserwacji. Można je dzielić lub łączyć po niezależnej kontroli.",
+    "Spotkanie postaci nie jest kategorią tematyczną, nawet jeśli często występuje. Temat bez grupy tematycznej może być pełnoprawnym tematem opowiadania."
+  ]
+}
