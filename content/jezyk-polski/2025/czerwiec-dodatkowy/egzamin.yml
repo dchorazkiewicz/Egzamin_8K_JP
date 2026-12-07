@@ -1,0 +1,584 @@
+id: jezyk-polski/2025/czerwiec-dodatkowy
+wersja_schematu: 1
+przedmiot: jezyk-polski
+rok: 2025
+sesja: czerwiec-dodatkowy
+data: '2025-06-10'
+kod_cke: OPOP-100-2506
+wersje_arkusza: []
+czas_minut: 150
+suma_punktow: 45
+strona: opracowania/polski-2025-czerwiec.md
+status: zweryfikowano
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+- '15'
+- '16'
+- '17'
+- '18'
+dokumenty:
+  arkusz:
+    pdf: pdf/jezyk-polski/2025/jezyk-polski-2025-czerwiec-egzamin-osmoklasisty-dodatkowy.pdf
+    sha256: fb1ba74968f662f4d4dd06ea5b34de1a6103ae90793e9db2e7c1856be67f5ceb
+    liczba_stron: 24
+    data_publikacji: null
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/lista-lektur.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/lista-lektur.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/tajemniczy-ogrod.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/tajemniczy-ogrod.md
+          pozycja: 1
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 2
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/02/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/03/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/05/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/06/cke/polecenie.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/istota-czytania.md
+          pozycja: 2
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/istota-czytania.md
+          pozycja: 1
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 2
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/11/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/12/cke/polecenie.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/15/cke/polecenie.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/polecenie.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/polecenie.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/18/tematy/01/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/18/tematy/02/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 4
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1
+        - plik: cke/arkusz/tabela-dla-egzaminatora.md
+          pozycja: 2
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      21:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      23:
+        status: nie_wystepuje
+        fragmenty: []
+        uwaga: Pusta strona PDF.
+      24:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/oznaczenie-arkusza.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+  klucz:
+    pdf: pdf/jezyk-polski/2025/jezyk-polski-2025-czerwiec-egzamin-osmoklasisty-dodatkowy-odpowiedzi.pdf
+    sha256: c118045044c22e0fa3ea7287a2acae8715eadeca3ad6359bd0e14e9026e87c27
+    liczba_stron: 24
+    data_publikacji: '2025-06-20'
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/metryka.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/uwagi-ogolne.md
+          pozycja: 1
+        - plik: zadania/01/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/01/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/01/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/02/cke/wymagania.md
+          pozycja: 5
+        - plik: zadania/02/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: zadania/02/cke/rozwiazania.md
+          pozycja: 7
+        - plik: cke/klucz/przypis-01.md
+          pozycja: 8
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/03/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/03/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/04/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/04/cke/zasady-oceniania.md
+          pozycja: 5
+        - plik: zadania/04/cke/rozwiazania.md
+          pozycja: 6
+        - plik: zadania/04/cke/przyklady.md
+          pozycja: 7
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/05/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/05/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/06/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/06/cke/zasady-oceniania.md
+          pozycja: 5
+        - plik: zadania/06/cke/rozwiazania.md
+          pozycja: 6
+        - plik: zadania/07/cke/wymagania.md
+          pozycja: 7
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/07/cke/uwagi.md
+          pozycja: 2
+        - plik: zadania/07/cke/przyklady.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/08/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/08/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/09/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/09/cke/zasady-oceniania.md
+          pozycja: 5
+        - plik: zadania/09/cke/uwagi.md
+          pozycja: 6
+        - plik: zadania/09/cke/przyklady.md
+          pozycja: 7
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/10/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/10/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/11/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/11/cke/zasady-oceniania.md
+          pozycja: 5
+        - plik: zadania/11/cke/rozwiazania.md
+          pozycja: 6
+        - plik: zadania/12/cke/wymagania.md
+          pozycja: 7
+        - plik: zadania/12/cke/zasady-oceniania.md
+          pozycja: 8
+        - plik: zadania/12/cke/rozwiazania.md
+          pozycja: 9
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/13/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/13/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/14/cke/zasady-oceniania.md
+          pozycja: 5
+        - plik: zadania/14/cke/rozwiazania.md
+          pozycja: 6
+        - plik: zadania/15/cke/wymagania.md
+          pozycja: 7
+        - plik: zadania/15/cke/zasady-oceniania.md
+          pozycja: 8
+        - plik: zadania/15/cke/rozwiazania.md
+          pozycja: 9
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/16/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/16/cke/przyklady.md
+          pozycja: 3
+        - plik: zadania/17/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/17/cke/zasady-oceniania.md
+          pozycja: 5
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/17/cke/uwagi.md
+          pozycja: 2
+        - plik: zadania/17/cke/przyklady.md
+          pozycja: 3
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 4
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 2
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/01/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/18/tematy/01/cke/uwagi.md
+          pozycja: 2
+        - plik: zadania/18/tematy/01/cke/wymagania.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/01/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/18/cke/realizacja-tematu.md
+          pozycja: 2
+        - plik: zadania/18/tematy/01/cke/uwaga-realizacja.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/01/cke/uwaga-realizacja.md
+          pozycja: 1
+        - plik: zadania/18/cke/uwaga-realizacja.md
+          pozycja: 2
+        - plik: zadania/18/tematy/01/cke/elementy-retoryczne.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/01/cke/elementy-retoryczne.md
+          pozycja: 1
+        - plik: zadania/18/cke/kompetencje-literackie.md
+          pozycja: 2
+        - plik: zadania/18/cke/kompozycja.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/kompozycja.md
+          pozycja: 1
+        - plik: zadania/18/cke/styl.md
+          pozycja: 2
+        - plik: zadania/18/cke/jezyk.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/jezyk.md
+          pozycja: 1
+        - plik: zadania/18/cke/ortografia.md
+          pozycja: 2
+        - plik: zadania/18/cke/interpunkcja.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/interpunkcja.md
+          pozycja: 1
+        - plik: zadania/18/tematy/02/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/18/tematy/02/cke/uwagi.md
+          pozycja: 3
+        - plik: zadania/18/tematy/02/cke/wymagania.md
+          pozycja: 4
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/02/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/18/cke/realizacja-tematu.md
+          pozycja: 2
+        - plik: zadania/18/cke/uwaga-realizacja.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/tematy/02/cke/elementy-tworcze.md
+          pozycja: 1
+        - plik: zadania/18/cke/kompetencje-literackie.md
+          pozycja: 2
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      21:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/kompetencje-literackie.md
+          pozycja: 1
+        - plik: zadania/18/cke/kompozycja.md
+          pozycja: 2
+        - plik: zadania/18/cke/styl.md
+          pozycja: 3
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/jezyk.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      23:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/ortografia.md
+          pozycja: 1
+        - plik: zadania/18/cke/interpunkcja.md
+          pozycja: 2
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+      24:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/specyficzne-trudnosci.md
+          pozycja: 1
+        kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez
+          OCR.
+    formy_arkusza:
+    - OPOP-100-2506
+    - OPOP-400-2506
+    - OPOP-500-2506
+renderowanie: modulowe
+uklad_arkusza:
+- plik: cke/arkusz/instrukcja.md
+  id: instrukcja-arkusza
+  przed_zadaniem: '1'
+- plik: cke/arkusz/lista-lektur.md
+  id: lista-lektur
+  przed_zadaniem: '1'
+- plik: cke/arkusz/tajemniczy-ogrod.md
+  id: tajemniczy-ogrod
+  przed_zadaniem: '1'
+- plik: cke/arkusz/istota-czytania.md
+  id: istota-czytania
+  przed_zadaniem: '9'
+- plik: cke/arkusz/miejsce-na-wypracowanie.md
+  id: miejsce-na-wypracowanie
+  po_zadaniu: '18'
+- plik: cke/arkusz/tabela-dla-egzaminatora.md
+  id: tabela-dla-egzaminatora
+  po_zadaniu: '18'
+- plik: cke/arkusz/brudnopis.md
+  id: brudnopis
+  po_zadaniu: '18'
+- plik: cke/arkusz/oznaczenie-arkusza.md
+  id: oznaczenie-arkusza
+  po_zadaniu: '18'
+kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.

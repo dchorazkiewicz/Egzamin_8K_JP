@@ -1,0 +1,1 @@
+**Napisz rozprawkę, w której rozważysz, czy w relacjach międzyludzkich lepiej kierować się sercem czy rozumem. W argumentacji odwołaj się do lektury obowiązkowej (wybranej spośród lektur wymienionych na stronie 3 tego arkusza egzaminacyjnego) oraz do innego utworu literackiego. Twoja praca powinna liczyć co najmniej 200 wyrazów.**

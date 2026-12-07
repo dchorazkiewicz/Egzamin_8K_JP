@@ -1,0 +1,1 @@
+Narodowe Czytanie to akcja społeczna upowszechniająca znajomość literatury polskiej. Polega ona na tym, że obszerne fragmenty dzieł odczytywane są publicznie. W roku 2016 dziełem wybranym do publicznego odczytania była powieść *Quo vadis*.

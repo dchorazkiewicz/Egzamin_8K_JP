@@ -1,0 +1,3 @@
+**Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.**
+
+<table><tbody><tr><td>Wypowiedzenie <em>Bilbo także już zdążył poznać dobrze Thorina i od razu zgadł, o co mu chodzi</em> jest zdaniem wielokrotnie złożonym.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>W wypowiedzeniu <em><u>Kiedy hobbit wsuwał się przez zaczarowane drzwi do wnętrza Góry</u>, za jego plecami gwiazdy ukazały się na bladym, pociętym czarnymi pasmami niebie</em> podkreślono zdanie nadrzędne.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table>

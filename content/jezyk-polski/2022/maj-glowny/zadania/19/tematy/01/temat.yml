@@ -1,0 +1,55 @@
+id: jezyk-polski/2022/maj-glowny/19/temat-1
+rodzic: jezyk-polski/2022/maj-glowny/19
+numer: '1'
+typ: temat
+tytul: Rozprawka
+powiazania:
+- dokument: klucz
+  strona: 15
+  tytul: 1. Realizacja tematu wypowiedzi
+- dokument: klucz
+  strona: 15
+  tytul: 2. Elementy retoryczne (temat 1)
+- dokument: klucz
+  strona: 16
+  tytul: Wspólne kryteria 3–8
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 18
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi CKE
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne
+  strony_pdf:
+  - 14
+  - 15
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf:
+  - 19
+  - 20
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje

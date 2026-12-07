@@ -1,0 +1,27 @@
+id: jezyk-polski/2020/marzec-probny/04
+numer: '4'
+typ: otwarte
+punkty: 2
+tytul: Zadanie 4
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: wymagania
+  naglowek: Wymagania
+  dokument: klucz
+  strony_pdf:
+  - 4
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+podpunkty:
+- '01'
+- '02'
+powiazania:
+- dokument: arkusz
+  strona: 4
+  tytul: Pan Tadeusz
+  plik: cke/arkusz/pan-tadeusz.md

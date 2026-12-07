@@ -1,0 +1,3 @@
+**Oceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.**
+
+<table><tbody><tr><td>Pytania, które zadał Gerwazy Hrabiemu: <em>I Pan mu zamek oddasz? niecne jego nogi / Mają krew Pana mego zetrzeć z tej podłogi?,</em> podkreślają duże zaangażowanie emocjonalne Gerwazego w spór o zamek z Soplicami.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>Zdrobnienia użyte przez Gerwazego w sformułowaniu <em>Rodzoniutki braciszek owego wąsala</em> nadały wypowiedzi bohatera ironiczny charakter.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table>

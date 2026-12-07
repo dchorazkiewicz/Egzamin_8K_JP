@@ -1,0 +1,54 @@
+id: jezyk-polski/2025/czerwiec-dodatkowy/18/temat-2
+rodzic: jezyk-polski/2025/czerwiec-dodatkowy/18
+numer: '2'
+typ: temat
+tytul: Opowiadanie
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi
+  strony_pdf:
+  - 18
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf:
+  - 18
+  - 19
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: elementy-tworcze
+  dokument: klucz
+  naglowek: 2. Elementy twórcze
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/elementy-tworcze.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+powiazania:
+- dokument: klucz
+  strona: 19
+  plik: zadania/18/cke/realizacja-tematu.md
+  tytul: Wspólne kryteria

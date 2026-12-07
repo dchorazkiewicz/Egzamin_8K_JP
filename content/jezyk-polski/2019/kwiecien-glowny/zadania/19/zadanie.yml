@@ -1,0 +1,47 @@
+id: jezyk-polski/2019/kwiecien-glowny/19
+numer: '19'
+typ: otwarte
+punkty: 1
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+powiazania:
+- dokument: arkusz
+  strona: 10
+  tytul: Początki kina
+  plik: cke/arkusz/poczatki-kina.md

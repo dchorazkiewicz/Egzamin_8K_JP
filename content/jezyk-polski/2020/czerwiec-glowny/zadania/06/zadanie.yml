@@ -1,0 +1,42 @@
+id: jezyk-polski/2020/czerwiec-glowny/06
+numer: '6'
+punkty: 3
+typ: otwarte
+tytul: Zadanie 6.
+podpunkty:
+- '01'
+- '02'
+powiazania:
+- dokument: arkusz
+  strona: 4
+  tytul: Quo vadis
+- dokument: arkusz
+  strona: 3
+  tytul: Lista lektur obowiązkowych
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 6
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje

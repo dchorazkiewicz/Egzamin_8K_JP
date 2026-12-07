@@ -1,0 +1,43 @@
+id: jezyk-polski/2023/czerwiec-dodatkowy/07
+numer: '7'
+typ: zamkniete
+punkty: 1
+tytul: Zadanie 7
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 8
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne 2023 i 2024
+  strony_pdf:
+  - 4
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 4
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf:
+  - 4
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje

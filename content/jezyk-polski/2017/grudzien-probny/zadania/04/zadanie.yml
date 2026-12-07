@@ -1,0 +1,41 @@
+typ: otwarte
+numer: '4'
+punkty: 2
+id: jezyk-polski/2017/grudzien-probny/04
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 4
+  status: zweryfikowano
+  plik: cke/01-polecenie.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: wymagania
+  naglowek: Wymagania podstawy programowej
+  dokument: klucz
+  strony_pdf:
+  - 3
+  status: zweryfikowano
+  plik: cke/02-wymagania.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 3
+  status: zweryfikowano
+  plik: cke/03-zasady-oceniania.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: przyklady
+  naglowek: Przykładowe rozwiązanie
+  dokument: klucz
+  strony_pdf:
+  - 4
+  status: zweryfikowano
+  plik: cke/04-przyklady.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+powiazania:
+- dokument: arkusz
+  strona: 2
+  tytul: Półpancerze praktyczne

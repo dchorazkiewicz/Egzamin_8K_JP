@@ -1,0 +1,1 @@
+**8.2. Wypowiedzenie *Alek już z daleka wlepił wzrok we fronton Zachęty* przeredaguj tak, aby użyte w nim sformułowanie charakterystyczne dla polszczyzny potocznej zastąpić wyrazem lub sformułowaniem charakterystycznym dla polszczyzny wzorcowej.**

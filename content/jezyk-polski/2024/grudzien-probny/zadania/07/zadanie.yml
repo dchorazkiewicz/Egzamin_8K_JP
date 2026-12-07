@@ -1,0 +1,25 @@
+id: jezyk-polski/2024/grudzien-probny/07
+numer: '7'
+typ: otwarte
+punkty: 2
+tytul: Zadanie 7
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 8
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: wymagania
+  naglowek: Wymagania określone w podstawie programowej
+  dokument: klucz
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+podpunkty:
+- '01'
+- '02'

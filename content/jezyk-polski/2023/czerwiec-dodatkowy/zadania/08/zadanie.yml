@@ -1,0 +1,40 @@
+id: jezyk-polski/2023/czerwiec-dodatkowy/08
+numer: '8'
+typ: zamkniete
+punkty: 2
+tytul: Zadanie 8
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne 2023 i 2024
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+powiazania:
+- dokument: arkusz
+  strona: 4
+  plik: cke/arkusz/zemsta.md
+  tytul: Zemsta
+podpunkty:
+- '01'
+- '02'

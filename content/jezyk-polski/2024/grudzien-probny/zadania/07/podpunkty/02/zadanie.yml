@@ -1,0 +1,36 @@
+id: jezyk-polski/2024/grudzien-probny/07/podpunkt-2
+rodzic: jezyk-polski/2024/grudzien-probny/07
+numer: '7.2'
+typ: podpunkt
+tytul: Zadanie 7.2
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 8
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 6
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: przyklady
+  naglowek: Przykłady odpowiedzi
+  dokument: klucz
+  strony_pdf:
+  - 6
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+punkty: 1

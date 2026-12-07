@@ -1,0 +1,37 @@
+typ: zamkniete
+numer: '19'
+punkty: 1
+id: jezyk-polski/2017/grudzien-probny/19
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/01-polecenie.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: wymagania
+  naglowek: Wymagania podstawy programowej
+  dokument: klucz
+  strony_pdf:
+  - 10
+  status: zweryfikowano
+  plik: cke/02-wymagania.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 10
+  status: zweryfikowano
+  plik: cke/03-zasady-oceniania.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: rozwiazania
+  naglowek: Rozwiązanie
+  dokument: klucz
+  strony_pdf:
+  - 10
+  status: zweryfikowano
+  plik: cke/04-rozwiazania.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.

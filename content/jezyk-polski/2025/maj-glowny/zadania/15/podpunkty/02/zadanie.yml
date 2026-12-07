@@ -1,0 +1,40 @@
+id: jezyk-polski/2025/maj-glowny/15.2
+numer: '15.2'
+typ: podpunkt
+punkty: 1
+rodzic: jezyk-polski/2025/maj-glowny/15
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf: []
+  status: nie_wystepuje

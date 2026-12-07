@@ -1,0 +1,1 @@
+**Na podstawie przytoczonego fragmentu utworu *Chłopcy z Placu Broni* wyjaśnij, dlaczego podczas spotkania z Nemeczkiem Gereb najpierw *szczerzył zęby w uśmiechu*, a potem *śmiech uwiązł mu w gardle*.**

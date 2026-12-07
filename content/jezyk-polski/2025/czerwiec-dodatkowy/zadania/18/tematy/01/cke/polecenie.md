@@ -1,0 +1,1 @@
+***O człowieku świadczą jego czyny.*** **Napisz <u>przemówienie</u>, w którym przekonasz swoich rówieśników o trafności tego stwierdzenia. W wypracowaniu odwołaj się do wybranej lektury obowiązkowej i innego utworu literackiego.**

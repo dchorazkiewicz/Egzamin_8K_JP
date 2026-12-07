@@ -1,0 +1,1 @@
+<span id="przypis-cke-2021"><sup>1</sup></span> Załącznik nr 1 do Rozporządzenia Ministra Edukacji Narodowej z dnia 20 marca 2020 r. w sprawie szczególnych rozwiązań w okresie czasowego ograniczenia funkcjonowania jednostek systemu oświaty w związku z zapobieganiem, przeciwdziałaniem i zwalczaniem COVID-19 (Dz.U. poz.493, z późn. zm.).

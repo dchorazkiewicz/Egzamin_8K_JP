@@ -1,0 +1,57 @@
+id: jezyk-polski/2021/maj-glowny/19/temat-1
+rodzic: jezyk-polski/2021/maj-glowny/19
+numer: '1'
+typ: temat
+tytul: Rozprawka
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: uwagi
+  naglowek: Uwagi
+  dokument: klucz
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: wymagania
+  naglowek: Wymagania egzaminacyjne 2021
+  dokument: klucz
+  strony_pdf:
+  - 13
+  - 14
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: elementy-retoryczne
+  naglowek: 2. Elementy retoryczne
+  dokument: klucz
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/elementy-retoryczne.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: przyklady
+  naglowek: Przykładowe wypracowanie
+  dokument: klucz
+  strony_pdf:
+  - 19
+  - 20
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+wspolne_kryteria:
+- zadania/19/cke/zasady-oceniania.md
+- zadania/19/cke/realizacja-tematu.md
+- zadania/19/cke/kompetencje.md
+- zadania/19/cke/kompozycja.md
+- zadania/19/cke/styl.md
+- zadania/19/cke/jezyk.md
+- zadania/19/cke/ortografia.md
+- zadania/19/cke/interpunkcja.md

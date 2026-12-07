@@ -1,0 +1,1 @@
+**Napisz <u>przemówienie</u>, w którym przekonasz rówieśników, że *przyjaźń między dwiema osobami to rodzaj harmonii, która potrafi połączyć zupełnie różne charaktery*. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.**

@@ -1,0 +1,40 @@
+id: jezyk-polski/2019/kwiecien-glowny/05
+numer: '5'
+typ: otwarte
+punkty: 3
+podpunkty:
+- '01'
+- '02'
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+powiazania:
+- dokument: arkusz
+  strona: 4
+  tytul: Mały Książę
+  plik: cke/arkusz/maly-ksiaze.md
+- dokument: arkusz
+  strona: 3
+  tytul: Lista lektur obowiązkowych
+  plik: cke/arkusz/lista-lektur.md

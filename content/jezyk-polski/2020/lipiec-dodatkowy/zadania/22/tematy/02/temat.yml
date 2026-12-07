@@ -1,0 +1,54 @@
+id: jezyk-polski/2020/lipiec-dodatkowy/22/temat-2
+rodzic: jezyk-polski/2020/lipiec-dodatkowy/22
+numer: '2'
+typ: temat
+tytul: Opowiadanie
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi
+  strony_pdf:
+  - 23
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania
+  strony_pdf:
+  - 23
+  - 24
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: elementy-tworcze
+  dokument: klucz
+  naglowek: 2. Elementy twórcze
+  strony_pdf:
+  - 25
+  status: zweryfikowano
+  plik: cke/elementy-tworcze.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+powiazania:
+- dokument: klucz
+  strona: 25
+  plik: zadania/22/cke/realizacja-tematu.md
+  tytul: Wspólne kryteria

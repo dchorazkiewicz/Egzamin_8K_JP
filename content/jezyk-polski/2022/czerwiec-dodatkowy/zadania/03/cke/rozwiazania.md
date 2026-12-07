@@ -1,0 +1,3 @@
+**Przykładowe rozwiązanie**
+
+FP

@@ -1,0 +1,1 @@
+**Wyobraź sobie, że jeden z bohaterów literackich z lektury obowiązkowej przeniósł się do Twojego świata. Napisz <u>opowiadanie</u> o Waszej wspólnej przygodzie, podczas której bohater literacki pomógł Ci rozwiązać jakiś problem. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.**

@@ -1,0 +1,49 @@
+numer: '1'
+punkty: 20
+id: jezyk-polski/2017/grudzien-probny/21/temat-01
+rodzic: jezyk-polski/2017/grudzien-probny/21
+typ: temat
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/01-polecenie.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: polecenie-klucza
+  naglowek: Polecenie przytoczone w kluczu
+  dokument: klucz
+  strony_pdf:
+  - 12
+  status: zweryfikowano
+  plik: cke/02-polecenie-klucza.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: wymagania
+  naglowek: Wymagania podstawy programowej
+  dokument: klucz
+  strony_pdf:
+  - 12
+  - 13
+  status: zweryfikowano
+  plik: cke/03-wymagania.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: elementy-retoryczne
+  naglowek: 2. Elementy retoryczne
+  dokument: klucz
+  strony_pdf:
+  - 14
+  plik: cke/elementy-retoryczne.md
+  status: zweryfikowano
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: przyklady
+  naglowek: Przykładowe rozwiązanie
+  dokument: klucz
+  strony_pdf:
+  - 18
+  - 19
+  - 20
+  status: zweryfikowano
+  plik: cke/05-przyklady.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.

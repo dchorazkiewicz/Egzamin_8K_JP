@@ -1,0 +1,66 @@
+id: jezyk-polski/2021/marzec-probny/20t2
+numer: '2'
+typ: temat
+rodzic: jezyk-polski/2021/marzec-probny/20
+tytul: Opowiadanie
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi CKE
+  strony_pdf:
+  - 18
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf:
+  - 18
+  - 19
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 19
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: elementy-tworcze
+  dokument: klucz
+  naglowek: 2. Elementy twórcze
+  strony_pdf:
+  - 19
+  - 20
+  status: zweryfikowano
+  plik: cke/elementy-tworcze.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: charakter
+  dokument: klucz
+  naglowek: Forma wypowiedzi
+  strony_pdf:
+  - 18
+  status: zweryfikowano
+  plik: cke/charakter.md
+  kontrola: Porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje

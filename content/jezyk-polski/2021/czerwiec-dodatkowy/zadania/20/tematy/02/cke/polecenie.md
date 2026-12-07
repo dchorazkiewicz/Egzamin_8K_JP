@@ -1,0 +1,1 @@
+**Napisz <u>opowiadanie</u> o wspólnej przygodzie z wybranym bohaterem lektury obowiązkowej, podczas której przekonasz się, że warto poznawać nowe miejsca. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.**

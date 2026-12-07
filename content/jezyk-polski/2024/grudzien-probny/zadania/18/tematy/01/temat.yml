@@ -1,0 +1,49 @@
+id: jezyk-polski/2024/grudzien-probny/18/temat-1
+rodzic: jezyk-polski/2024/grudzien-probny/18
+numer: '1'
+typ: temat
+tytul: Przemówienie
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: wymagania
+  naglowek: Wymagania określone w podstawie programowej
+  dokument: klucz
+  strony_pdf:
+  - 14
+  - 15
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: uwagi
+  naglowek: Uwagi
+  dokument: klucz
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
+  naglowek: 2. Elementy retoryczne
+  dokument: klucz
+  strony_pdf:
+  - 16
+  - 17
+  status: zweryfikowano
+  plik: cke/elementy-retoryczne.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+wspolne_kryteria:
+- zadania/18/cke/zasady-oceniania.md
+- zadania/18/cke/realizacja-tematu.md
+- zadania/18/cke/kompetencje.md
+- zadania/18/cke/kompozycja.md
+- zadania/18/cke/styl.md
+- zadania/18/cke/jezyk.md
+- zadania/18/cke/ortografia.md
+- zadania/18/cke/interpunkcja.md

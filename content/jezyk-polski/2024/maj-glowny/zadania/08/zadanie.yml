@@ -1,0 +1,34 @@
+id: jezyk-polski/2024/maj-glowny/08
+numer: '8'
+punkty: 2
+typ: otwarte
+tytul: Zadanie 8.
+podpunkty:
+- '01'
+- '02'
+powiazania:
+- dokument: arkusz
+  strona: 4
+  tytul: Kamienie na szaniec
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne
+  strony_pdf:
+  - 6
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje

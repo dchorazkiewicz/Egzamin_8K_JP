@@ -1,0 +1,29 @@
+id: jezyk-polski/2022/czerwiec-dodatkowy/08
+numer: '8'
+typ: zamkniete
+punkty: 2
+tytul: Zadanie 8
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+podpunkty:
+- '01'
+- '02'
+powiazania:
+- dokument: arkusz
+  strona: 4
+  plik: cke/arkusz/balladyna.md
+  tytul: Balladyna

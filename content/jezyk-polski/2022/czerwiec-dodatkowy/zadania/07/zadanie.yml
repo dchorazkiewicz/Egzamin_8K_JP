@@ -1,0 +1,52 @@
+id: jezyk-polski/2022/czerwiec-dodatkowy/07
+numer: '7'
+typ: otwarte
+punkty: 2
+tytul: Zadanie 7
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 10
+  - 11
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+    Drobny podpis w stopce zweryfikowano wizualnie na tej samej wersji plakatu udostępnionej
+    przez Miejski Ośrodek Kultury w Żorach. Zachowano oryginalny kadr z PDF.
+  zrodlo_weryfikacji: https://mok.zory.pl/uploads/temp/news/news_1282/Balladyna_narodowe.czytanie.jpg
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne 2022
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+powiazania:
+- dokument: arkusz
+  strona: 4
+  plik: cke/arkusz/balladyna.md
+  tytul: Balladyna

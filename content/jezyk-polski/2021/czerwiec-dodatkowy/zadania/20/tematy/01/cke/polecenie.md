@@ -1,0 +1,1 @@
+**Napisz <u>rozprawkę</u>, w której rozważysz trafność stwierdzenia, że wszyscy chętnie wracają do miejsc, które są im bliskie. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.**

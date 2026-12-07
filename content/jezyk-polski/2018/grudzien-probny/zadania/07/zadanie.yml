@@ -1,0 +1,36 @@
+id: jezyk-polski/2018/grudzien-probny/07
+numer: '7'
+typ: otwarte
+punkty: 3
+tytul: Zadanie 7
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 7
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+powiazania:
+- dokument: arkusz
+  strona: 4
+  plik: cke/arkusz/quo-vadis.md
+  tytul: Quo vadis
+- dokument: arkusz
+  strona: 3
+  plik: cke/arkusz/lista-lektur.md
+  tytul: Lista lektur obowiązkowych
+podpunkty:
+- '01'
+- '02'

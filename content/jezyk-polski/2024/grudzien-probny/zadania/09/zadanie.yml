@@ -1,0 +1,48 @@
+id: jezyk-polski/2024/grudzien-probny/09
+numer: '9'
+typ: zamkniete
+punkty: 1
+tytul: Zadanie 9
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: wymagania
+  naglowek: Wymagania określone w podstawie programowej
+  dokument: klucz
+  strony_pdf:
+  - 6
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 6
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: rozwiazania
+  naglowek: Rozwiązanie
+  dokument: klucz
+  strony_pdf:
+  - 7
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi
+  strony_pdf: []
+  status: nie_wystepuje
+powiazania:
+- dokument: arkusz
+  strona: 5
+  tytul: Hobbit, czyli tam i z powrotem
+  plik: cke/arkusz/hobbit.md

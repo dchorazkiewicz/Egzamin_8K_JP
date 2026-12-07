@@ -1,0 +1,1 @@
+**Napisz opowiadanie o przygodzie, którą przeżył ktoś, kto przeniósł się do świata przedstawionego jednej z lektur obowiązkowych. Wypracowanie powinno dowodzić, że bardzo dobrze znasz wybrany utwór. Twoja praca powinna liczyć co najmniej 200 wyrazów. Lista lektur obowiązkowych znajduje się na stronie 3 tego arkusza egzaminacyjnego.**

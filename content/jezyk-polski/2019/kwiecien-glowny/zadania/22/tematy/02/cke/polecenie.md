@@ -1,0 +1,1 @@
+**Napisz opowiadanie o odwiedzinach lisa na planecie Małego Księcia, podczas których lis przekonuje się, czy chłopiec wykorzystał wiedzę zdobytą podczas podróży. Wypracowanie powinno dowodzić, że znasz lekturę *Mały Książę*. Twoja praca powinna liczyć co najmniej 200 wyrazów.**

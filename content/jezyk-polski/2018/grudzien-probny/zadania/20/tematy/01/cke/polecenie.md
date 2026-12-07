@@ -1,0 +1,1 @@
+**Napisz opowiadanie o spotkaniu jednego z bohaterów lektury obowiązkowej z bohaterem innego utworu literackiego. Spotkanie to będzie początkiem wspólnej przygody, która zmieni losy jednego z nich. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową. Twoja praca powinna liczyć co najmniej 200 wyrazów.**

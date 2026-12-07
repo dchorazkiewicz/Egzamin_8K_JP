@@ -1,0 +1,641 @@
+id: jezyk-polski/2019/kwiecien-glowny
+wersja_schematu: 1
+przedmiot: jezyk-polski
+rok: 2019
+sesja: kwiecien-glowny
+data: '2019-04-15'
+kod_cke: OPOP-100-1904
+wersje_arkusza: []
+czas_minut: 120
+suma_punktow: 50
+strona: opracowania/polski-2019.md
+status: zweryfikowano
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+- '15'
+- '16'
+- '17'
+- '18'
+- '19'
+- '20'
+- '21'
+- '22'
+dokumenty:
+  arkusz:
+    pdf: pdf/jezyk-polski/2019/jezyk-polski-2019-egzamin-osmoklasisty.pdf
+    sha256: 52720daca3c5003aa6ba33dea35bf3710fbe8d69e62211dd19d9eaf393c8cd72
+    liczba_stron: 23
+    data_publikacji: null
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja.md
+          pozycja: 1
+        - plik: cke/arkusz/informacje-techniczne.md
+          pozycja: 2
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/karta.md
+          pozycja: 1
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/lista-lektur.md
+          pozycja: 1
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/maly-ksiaze.md
+          pozycja: 1
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/02/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/03/cke/polecenie.md
+          pozycja: 3
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 4
+        - plik: cke/arkusz/karta-odpowiedzi-1-4.md
+          pozycja: 5
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/podpunkty/01/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/05/podpunkty/02/cke/polecenie.md
+          pozycja: 2
+        - plik: cke/arkusz/informacje-techniczne.md
+          pozycja: 3
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 2
+        - plik: cke/arkusz/karta-odpowiedzi-7.md
+          pozycja: 3
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/podpunkty/01/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/08/podpunkty/02/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 3
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 4
+        - plik: cke/arkusz/karta-odpowiedzi-8-1-9-10.md
+          pozycja: 5
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/polecenie.md
+          pozycja: 1
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/poczatki-kina.md
+          pozycja: 1
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/12/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/13/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/karta-odpowiedzi-13-14.md
+          pozycja: 4
+        - plik: cke/arkusz/informacje-techniczne.md
+          pozycja: 5
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/16/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/16/podpunkty/01/cke/polecenie.md
+          pozycja: 3
+        - plik: zadania/16/podpunkty/02/cke/polecenie.md
+          pozycja: 4
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/karta-odpowiedzi-17-18.md
+          pozycja: 4
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/karta-odpowiedzi-20.md
+          pozycja: 2
+        - plik: zadania/21/cke/polecenie.md
+          pozycja: 3
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/21/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/22/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/22/tematy/01/cke/polecenie.md
+          pozycja: 3
+        - plik: zadania/22/tematy/02/cke/polecenie.md
+          pozycja: 4
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 5
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1
+        - plik: cke/arkusz/informacje-techniczne.md
+          pozycja: 2
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 1
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+      21:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/informacje-techniczne.md
+          pozycja: 2
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/informacje-techniczne.md
+          pozycja: 1
+        - plik: cke/arkusz/karta-odpowiedzi.md
+          pozycja: 2
+      23:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/karta-odpowiedzi.md
+          pozycja: 1
+  klucz:
+    pdf: pdf/jezyk-polski/2019/jezyk-polski-2019-egzamin-osmoklasisty-odpowiedzi.pdf
+    sha256: b4cdb66fefc54473f8d7e5b0d982bfe8d64fb402184ee9b7d7f1421af6e80474
+    liczba_stron: 37
+    data_publikacji: null
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/metryka.md
+          pozycja: 1
+        - plik: cke/klucz/informacje-techniczne.md
+          pozycja: 2
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/uwagi-ogolne.md
+          pozycja: 1
+        - plik: zadania/01/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/01/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/01/cke/rozwiazania.md
+          pozycja: 4
+        - plik: cke/klucz/przypisy.md
+          pozycja: 5
+        - plik: cke/klucz/informacje-techniczne.md
+          pozycja: 6
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/02/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/02/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/02/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/03/cke/wymagania.md
+          pozycja: 4
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/03/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/04/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/04/cke/zasady-oceniania.md
+          pozycja: 4
+        - plik: zadania/04/cke/rozwiazania.md
+          pozycja: 5
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/05/podpunkty/01/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/05/podpunkty/01/cke/uwagi.md
+          pozycja: 3
+        - plik: zadania/05/podpunkty/01/cke/przyklady.md
+          pozycja: 4
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/podpunkty/02/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/05/podpunkty/02/cke/uwagi.md
+          pozycja: 2
+        - plik: zadania/05/podpunkty/02/cke/przyklady.md
+          pozycja: 3
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/06/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/06/cke/uwagi.md
+          pozycja: 3
+        - plik: zadania/06/cke/przyklady.md
+          pozycja: 4
+        - plik: cke/klucz/informacje-techniczne.md
+          pozycja: 5
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/07/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/07/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/08/cke/wymagania.md
+          pozycja: 4
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/podpunkty/01/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/08/podpunkty/01/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/08/podpunkty/02/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/08/podpunkty/02/cke/przyklady.md
+          pozycja: 4
+        - plik: zadania/09/cke/wymagania.md
+          pozycja: 5
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/09/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/10/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/10/cke/zasady-oceniania.md
+          pozycja: 4
+        - plik: zadania/10/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/11/cke/wymagania.md
+          pozycja: 6
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/11/cke/przyklady.md
+          pozycja: 2
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/12/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/12/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/12/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/13/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/13/cke/zasady-oceniania.md
+          pozycja: 5
+        - plik: cke/klucz/informacje-techniczne.md
+          pozycja: 6
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/rozwiazania.md
+          pozycja: 1
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/14/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/14/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/15/cke/wymagania.md
+          pozycja: 5
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/15/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/15/cke/uwagi.md
+          pozycja: 3
+        - plik: zadania/15/cke/przyklady.md
+          pozycja: 4
+        - plik: zadania/16/cke/wymagania.md
+          pozycja: 5
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/podpunkty/01/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/16/podpunkty/01/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/16/podpunkty/02/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/16/podpunkty/02/cke/uwagi.md
+          pozycja: 4
+        - plik: zadania/16/podpunkty/02/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/17/cke/wymagania.md
+          pozycja: 6
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/17/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/18/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 4
+        - plik: zadania/18/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/19/cke/wymagania.md
+          pozycja: 6
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/19/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/20/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/20/cke/zasady-oceniania.md
+          pozycja: 4
+        - plik: zadania/20/cke/rozwiazania.md
+          pozycja: 5
+        - plik: cke/klucz/informacje-techniczne.md
+          pozycja: 6
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/21/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/21/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/21/cke/przyklady.md
+          pozycja: 3
+        - plik: zadania/22/cke/zasady-oceniania.md
+          pozycja: 4
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/22/tematy/01/cke/charakter.md
+          pozycja: 2
+        - plik: zadania/22/tematy/01/cke/polecenie.md
+          pozycja: 3
+        - plik: zadania/22/tematy/01/cke/uwagi.md
+          pozycja: 4
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/tematy/01/cke/wymagania.md
+          pozycja: 1
+      21:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/tematy/01/cke/wymagania.md
+          pozycja: 1
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/tematy/01/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/22/cke/realizacja-tematu.md
+          pozycja: 2
+        - plik: zadania/22/tematy/01/cke/elementy-retoryczne.md
+          pozycja: 3
+        - plik: cke/klucz/informacje-techniczne.md
+          pozycja: 4
+      23:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/tematy/01/cke/elementy-retoryczne.md
+          pozycja: 1
+        - plik: zadania/22/cke/kompetencje-literackie.md
+          pozycja: 2
+      24:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/cke/kompozycja.md
+          pozycja: 1
+        - plik: zadania/22/cke/styl.md
+          pozycja: 2
+      25:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/cke/jezyk.md
+          pozycja: 1
+      26:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/cke/ortografia.md
+          pozycja: 1
+        - plik: zadania/22/cke/interpunkcja.md
+          pozycja: 2
+        - plik: cke/klucz/specyficzne-trudnosci.md
+          pozycja: 3
+      27:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/specyficzne-trudnosci.md
+          pozycja: 1
+        - plik: zadania/22/tematy/01/cke/przyklady.md
+          pozycja: 2
+        - plik: cke/klucz/informacje-techniczne.md
+          pozycja: 3
+      28:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/tematy/01/cke/przyklady.md
+          pozycja: 1
+      29:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/tematy/02/cke/charakter.md
+          pozycja: 1
+        - plik: zadania/22/tematy/02/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/22/tematy/02/cke/uwagi.md
+          pozycja: 3
+        - plik: zadania/22/tematy/02/cke/wymagania.md
+          pozycja: 4
+      30:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/cke/realizacja-tematu.md
+          pozycja: 1
+        - plik: zadania/22/tematy/02/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/22/tematy/02/cke/zasady-oceniania.md
+          pozycja: 3
+      31:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/cke/realizacja-tematu.md
+          pozycja: 1
+        - plik: zadania/22/tematy/02/cke/elementy-tworcze.md
+          pozycja: 2
+      32:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/cke/kompetencje-literackie.md
+          pozycja: 1
+        - plik: cke/klucz/informacje-techniczne.md
+          pozycja: 2
+      33:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/cke/kompozycja.md
+          pozycja: 1
+        - plik: zadania/22/cke/styl.md
+          pozycja: 2
+      34:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/cke/jezyk.md
+          pozycja: 1
+      35:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/cke/ortografia.md
+          pozycja: 1
+        - plik: zadania/22/cke/interpunkcja.md
+          pozycja: 2
+        - plik: cke/klucz/specyficzne-trudnosci.md
+          pozycja: 3
+      36:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/specyficzne-trudnosci.md
+          pozycja: 1
+        - plik: zadania/22/tematy/02/cke/przyklady.md
+          pozycja: 2
+      37:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/22/tematy/02/cke/przyklady.md
+          pozycja: 1
+        - plik: cke/klucz/informacje-techniczne.md
+          pozycja: 2
+renderowanie: modulowe
+uklad_arkusza:
+- plik: cke/arkusz/instrukcja.md
+  id: instrukcja-arkusza
+  przed_zadaniem: '1'
+- plik: cke/arkusz/karta.md
+  id: karta
+  przed_zadaniem: '1'
+- plik: cke/arkusz/lista-lektur.md
+  id: lista-lektur
+  przed_zadaniem: '1'
+- plik: cke/arkusz/maly-ksiaze.md
+  id: maly-ksiaze
+  przed_zadaniem: '1'
+- plik: cke/arkusz/karta-odpowiedzi-1-4.md
+  id: karta-odpowiedzi-1-4
+  po_zadaniu: '4'
+- plik: cke/arkusz/karta-odpowiedzi-7.md
+  id: karta-odpowiedzi-7
+  po_zadaniu: '7'
+- plik: cke/arkusz/karta-odpowiedzi-8-1-9-10.md
+  id: karta-odpowiedzi-8-1-9-10
+  po_zadaniu: '10'
+- plik: cke/arkusz/poczatki-kina.md
+  id: poczatki-kina
+  przed_zadaniem: '12'
+- plik: cke/arkusz/karta-odpowiedzi-13-14.md
+  id: karta-odpowiedzi-13-14
+  po_zadaniu: '14'
+- plik: cke/arkusz/karta-odpowiedzi-17-18.md
+  id: karta-odpowiedzi-17-18
+  po_zadaniu: '19'
+- plik: cke/arkusz/karta-odpowiedzi-20.md
+  id: karta-odpowiedzi-20
+  po_zadaniu: '20'
+- plik: cke/arkusz/miejsce-na-wypracowanie.md
+  id: miejsce-na-wypracowanie
+  po_zadaniu: '22'
+- plik: cke/arkusz/brudnopis.md
+  id: brudnopis
+  po_zadaniu: '22'
+- plik: cke/arkusz/informacje-techniczne.md
+  id: informacje-techniczne
+  po_zadaniu: '22'
+- plik: cke/arkusz/karta-odpowiedzi.md
+  id: karta-odpowiedzi
+  po_zadaniu: '22'

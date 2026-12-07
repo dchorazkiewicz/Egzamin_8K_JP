@@ -1,0 +1,1 @@
+**Napisz <u>rozprawkę</u>, w której rozważysz trafność stwierdzenia, że dzięki współpracy z innymi można wiele osiągnąć. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.**

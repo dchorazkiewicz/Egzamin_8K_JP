@@ -1,0 +1,105 @@
+typ: wypracowanie
+numer: '21'
+punkty: 20
+id: jezyk-polski/2017/grudzien-probny/21
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/01-polecenie.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: realizacja-tematu
+  naglowek: 1. Realizacja tematu wypowiedzi
+  dokument: klucz
+  strony_pdf:
+  - 13
+  - 21
+  plik: cke/realizacja-tematu.md
+  status: zweryfikowano
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: kompetencje-literackie
+  naglowek: 3. Kompetencje literackie i kulturowe
+  dokument: klucz
+  strony_pdf:
+  - 14
+  - 22
+  plik: cke/kompetencje-literackie.md
+  status: zweryfikowano
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: kompozycja
+  naglowek: 4. Kompozycja tekstu
+  dokument: klucz
+  strony_pdf:
+  - 15
+  - 23
+  plik: cke/kompozycja.md
+  status: zweryfikowano
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: styl
+  naglowek: 5. Styl
+  dokument: klucz
+  strony_pdf:
+  - 15
+  - 23
+  plik: cke/styl.md
+  status: zweryfikowano
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: jezyk
+  naglowek: 6. Język
+  dokument: klucz
+  strony_pdf:
+  - 15
+  - 16
+  - 23
+  - 24
+  plik: cke/jezyk.md
+  status: zweryfikowano
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: ortografia
+  naglowek: 7. Ortografia
+  dokument: klucz
+  strony_pdf:
+  - 16
+  - 24
+  plik: cke/ortografia.md
+  status: zweryfikowano
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: interpunkcja
+  naglowek: 8. Interpunkcja
+  dokument: klucz
+  strony_pdf:
+  - 16
+  - 24
+  plik: cke/interpunkcja.md
+  status: zweryfikowano
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: uwagi
+  naglowek: Uwagi dodatkowe
+  dokument: klucz
+  strony_pdf:
+  - 16
+  - 17
+  - 24
+  - 25
+  plik: cke/uwagi-dodatkowe.md
+  status: zweryfikowano
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: oznaczenia-bledow
+  naglowek: Oznaczanie błędów w wypowiedzi pisemnej
+  dokument: klucz
+  strony_pdf:
+  - 17
+  - 25
+  plik: cke/oznaczenia-bledow.md
+  status: zweryfikowano
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+tematy:
+- '01'
+- '02'
+powiazania:
+- dokument: arkusz
+  strona: 19
+  tytul: Lista lektur obowiązkowych

@@ -1,6 +1,12 @@
 <div class="e8-cke-polecenie">
 {% for node in nodes %}
-  {% if node != task and (inline_sources | default(true) or node.typ == "temat") %}<h4>{{ "Temat" if node.typ == "temat" else "Podpunkt" }} {{ node.numer }}{% if node.typ == "temat" and not (inline_sources | default(true)) %}.{% endif %}</h4>{% endif %}
+  {% if node != task and (inline_sources | default(true) or node.typ == "temat") %}
+    {% if node.typ == "temat" %}
+    <h4>{{ node.etykieta_arkusza | default("Temat " ~ node.numer ~ ("." if not (inline_sources | default(true)) else "")) }}</h4>
+    {% else %}
+    <h4>Podpunkt {{ node.numer }}</h4>
+    {% endif %}
+  {% endif %}
   {% for entry in node.sekcje if entry.typ == "polecenie" and entry.tresc is defined %}
     <div class="e8-cke-tresc">{{ source_md(entry.tresc) }}</div>
     {% if inline_sources | default(true) %}

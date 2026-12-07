@@ -1,0 +1,56 @@
+id: jezyk-polski/2022/maj-glowny/19/temat-2
+rodzic: jezyk-polski/2022/maj-glowny/19
+numer: '2'
+typ: temat
+tytul: Opowiadanie
+powiazania:
+- dokument: klucz
+  strona: 21
+  tytul: 1. Realizacja tematu wypowiedzi
+- dokument: klucz
+  strona: 22
+  tytul: 2. Elementy twórcze (temat 2)
+- dokument: klucz
+  strona: 22
+  tytul: Wspólne kryteria 3–8
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 18
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi CKE
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne
+  strony_pdf:
+  - 20
+  - 21
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf:
+  - 25
+  - 26
+  - 27
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje

@@ -1,0 +1,34 @@
+id: jezyk-polski/2022/maj-glowny/17
+numer: '17'
+punkty: 2
+typ: otwarte
+tytul: Zadanie 17.
+podpunkty:
+- '01'
+- '02'
+powiazania:
+- dokument: arkusz
+  strona: 12
+  tytul: Pochwała przyjaźni
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje

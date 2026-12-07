@@ -1,0 +1,1 @@
+**Na początku spotkania z geografem Mały Książę użył sformułowania *Nareszcie odkryłem pożyteczne zajęcie!*. Czy dalsza rozmowa z geografem potwierdziła opinię Małego Księcia zawartą w tym sformułowaniu? Uzasadnij swoje stanowisko.**

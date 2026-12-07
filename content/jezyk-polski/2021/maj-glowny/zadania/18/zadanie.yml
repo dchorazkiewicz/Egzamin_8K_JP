@@ -1,0 +1,44 @@
+id: jezyk-polski/2021/maj-glowny/18
+numer: '18'
+typ: otwarte
+punkty: 3
+tytul: Zadanie 18
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: wymagania
+  naglowek: Wymagania egzaminacyjne 2021
+  dokument: klucz
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 11
+  - 12
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: przyklady
+  naglowek: Przykłady odpowiedzi
+  dokument: klucz
+  strony_pdf:
+  - 12
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje

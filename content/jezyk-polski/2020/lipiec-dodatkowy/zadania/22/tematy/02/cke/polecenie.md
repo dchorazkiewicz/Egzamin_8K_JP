@@ -1,0 +1,1 @@
+**Napisz <u>opowiadanie</u> o wspólnej przygodzie z bohaterem wybranej lektury obowiązkowej, podczas której jedno z was postąpiło honorowo. Wypracowanie powinno dowodzić, że bardzo dobrze znasz wybrany utwór.**

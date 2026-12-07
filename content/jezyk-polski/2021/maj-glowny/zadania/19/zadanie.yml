@@ -1,0 +1,99 @@
+id: jezyk-polski/2021/maj-glowny/19
+numer: '19'
+typ: wypracowanie
+punkty: 20
+tytul: Zadanie 19
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 12
+  - 13
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: realizacja-tematu
+  naglowek: 1. Realizacja tematu wypowiedzi
+  dokument: klucz
+  strony_pdf:
+  - 15
+  - 21
+  - 22
+  status: zweryfikowano
+  plik: cke/realizacja-tematu.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: kompetencje
+  naglowek: 3. Kompetencje literackie i kulturowe
+  dokument: klucz
+  strony_pdf:
+  - 16
+  - 22
+  - 23
+  status: zweryfikowano
+  plik: cke/kompetencje.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: kompozycja
+  naglowek: 4. Kompozycja tekstu
+  dokument: klucz
+  strony_pdf:
+  - 16
+  - 17
+  - 23
+  status: zweryfikowano
+  plik: cke/kompozycja.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: styl
+  naglowek: 5. Styl
+  dokument: klucz
+  strony_pdf:
+  - 17
+  - 24
+  status: zweryfikowano
+  plik: cke/styl.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: jezyk
+  naglowek: 6. Język
+  dokument: klucz
+  strony_pdf:
+  - 17
+  - 18
+  - 24
+  - 25
+  status: zweryfikowano
+  plik: cke/jezyk.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: ortografia
+  naglowek: 7. Ortografia
+  dokument: klucz
+  strony_pdf:
+  - 18
+  - 25
+  status: zweryfikowano
+  plik: cke/ortografia.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: interpunkcja
+  naglowek: 8. Interpunkcja
+  dokument: klucz
+  strony_pdf:
+  - 19
+  - 25
+  status: zweryfikowano
+  plik: cke/interpunkcja.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+tematy:
+- '01'
+- '02'

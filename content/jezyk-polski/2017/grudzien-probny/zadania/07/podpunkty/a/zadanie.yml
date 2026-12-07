@@ -1,0 +1,30 @@
+numer: 7.a
+punkty: 1
+id: jezyk-polski/2017/grudzien-probny/07/podpunkt-a
+rodzic: jezyk-polski/2017/grudzien-probny/07
+typ: podpunkt
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/01-polecenie.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/02-zasady-oceniania.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: rozwiazania
+  naglowek: Rozwiązanie
+  dokument: klucz
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/03-rozwiazania.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.

@@ -1,0 +1,51 @@
+id: jezyk-polski/2024/maj-glowny/18/temat-1
+rodzic: jezyk-polski/2024/maj-glowny/18
+numer: '1'
+typ: temat
+tytul: Rozprawka
+powiazania:
+- dokument: klucz
+  strona: 15
+  tytul: 1. Realizacja tematu wypowiedzi
+- dokument: klucz
+  strona: 16
+  tytul: 2. Elementy retoryczne (temat 1)
+- dokument: klucz
+  strona: 16
+  tytul: Wspólne kryteria 3–8
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi CKE
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne
+  strony_pdf:
+  - 14
+  - 15
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje

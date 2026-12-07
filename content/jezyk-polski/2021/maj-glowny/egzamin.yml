@@ -1,0 +1,615 @@
+id: jezyk-polski/2021/maj-glowny
+wersja_schematu: 1
+przedmiot: jezyk-polski
+rok: 2021
+sesja: maj-glowny
+data: '2021-05-25'
+kod_cke: OPOP-100-2105
+wersje_arkusza:
+- X
+czas_minut: 120
+suma_punktow: 45
+strona: opracowania/polski-2021.md
+renderowanie: modulowe
+status: zweryfikowano
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+- '15'
+- '16'
+- '17'
+- '18'
+- '19'
+dokumenty:
+  arkusz:
+    pdf: pdf/jezyk-polski/2021/jezyk-polski-2021-egzamin-osmoklasisty.pdf
+    sha256: a3fbc6dd382e5ddafdbd1f0572cc51c47b6ae1a779e3ac27cb50ee96634dad9d
+    liczba_stron: 23
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja-arkusza.md
+          pozycja: 1
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja-karty.md
+          pozycja: 1
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/lista-lektur.md
+          pozycja: 1
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/pan-tadeusz.md
+          pozycja: 1
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/pan-tadeusz.md
+          pozycja: 1
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/02/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/03/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przeniesienie-06.md
+          pozycja: 4
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/05/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/06/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przeniesienie-07.md
+          pozycja: 4
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/podpunkty/01/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/07/podpunkty/02/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/08/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przeniesienie-08.md
+          pozycja: 4
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/kolejne-zadania.md
+          pozycja: 1
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 1
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 1
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/przyjaciel-madrosci.md
+          pozycja: 1
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/przyjaciel-madrosci.md
+          pozycja: 1
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/11/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przeniesienie-13.md
+          pozycja: 4
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/12/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/13/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przeniesienie-14.md
+          pozycja: 4
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/16/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/17/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przeniesienie-15.md
+          pozycja: 4
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 1
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 2
+        - plik: zadania/19/tematy/01/cke/polecenie.md
+          pozycja: 3
+        - plik: zadania/19/tematy/02/cke/polecenie.md
+          pozycja: 4
+      18:
+        status: nie_wystepuje
+        fragmenty: []
+        uwaga: Puste linie wypracowania.
+      19:
+        status: nie_wystepuje
+        fragmenty: []
+        uwaga: Puste linie wypracowania.
+      20:
+        status: nie_wystepuje
+        fragmenty: []
+        uwaga: Puste linie wypracowania.
+      21:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/tabela-dla-egzaminatora.md
+          pozycja: 1
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+      23:
+        status: nie_wystepuje
+        fragmenty: []
+        uwaga: Puste linie brudnopisu.
+    kontrola: Porównano każdą stronę z obrazem PDF, sprawdzając kolejność, kompletność i wyróżnienia.
+  klucz:
+    pdf: pdf/jezyk-polski/2021/jezyk-polski-2021-egzamin-osmoklasisty-odpowiedzi.pdf
+    sha256: f95efe16c42bba7ee0ff63f13b66e5f96847f3b16df8a62e1e17bdc0f3bf5387
+    liczba_stron: 28
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/identyfikacja.md
+          pozycja: 1
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/uwagi.md
+          pozycja: 1
+        - plik: zadania/01/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/01/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/01/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/02/cke/wymagania.md
+          pozycja: 5
+        - plik: zadania/02/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: zadania/02/cke/rozwiazania.md
+          pozycja: 7
+        - plik: cke/klucz/przypisy.md
+          pozycja: 8
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/03/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/03/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/04/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/04/cke/zasady-oceniania.md
+          pozycja: 5
+        - plik: zadania/04/cke/przyklady.md
+          pozycja: 6
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/05/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/05/cke/przyklady.md
+          pozycja: 3
+        - plik: zadania/06/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/06/cke/zasady-oceniania.md
+          pozycja: 5
+        - plik: zadania/06/cke/rozwiazania.md
+          pozycja: 6
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/07/podpunkty/01/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/07/podpunkty/01/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/07/podpunkty/02/cke/zasady-oceniania.md
+          pozycja: 4
+        - plik: zadania/07/podpunkty/02/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/08/cke/wymagania.md
+          pozycja: 6
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/08/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/09/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/09/cke/zasady-oceniania.md
+          pozycja: 4
+        - plik: zadania/09/cke/przyklady.md
+          pozycja: 5
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/przyklady.md
+          pozycja: 1
+        - plik: zadania/10/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/10/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/10/cke/rozwiazania.md
+          pozycja: 4
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/11/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/11/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/12/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/12/cke/zasady-oceniania.md
+          pozycja: 5
+        - plik: zadania/12/cke/przyklady.md
+          pozycja: 6
+        - plik: zadania/13/cke/wymagania.md
+          pozycja: 7
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/13/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/14/cke/zasady-oceniania.md
+          pozycja: 4
+        - plik: zadania/14/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/15/cke/wymagania.md
+          pozycja: 6
+        - plik: zadania/15/cke/zasady-oceniania.md
+          pozycja: 7
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/15/cke/przyklady.md
+          pozycja: 2
+        - plik: zadania/16/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/16/cke/zasady-oceniania.md
+          pozycja: 4
+        - plik: zadania/16/cke/rozwiazania.md
+          pozycja: 5
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/17/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/17/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/18/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 5
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/18/cke/przyklady.md
+          pozycja: 2
+        - plik: zadania/19/cke/zasady-oceniania.md
+          pozycja: 3
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/19/tematy/01/cke/polecenie.md
+          pozycja: 3
+        - plik: zadania/19/tematy/01/cke/uwagi.md
+          pozycja: 4
+        - plik: zadania/19/tematy/01/cke/wymagania.md
+          pozycja: 5
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/tematy/01/cke/wymagania.md
+          pozycja: 1
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/realizacja-tematu.md
+          pozycja: 1
+        - plik: zadania/19/tematy/01/cke/elementy-retoryczne.md
+          pozycja: 2
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/kompetencje.md
+          pozycja: 1
+        - plik: zadania/19/cke/kompozycja.md
+          pozycja: 2
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/kompozycja.md
+          pozycja: 1
+        - plik: zadania/19/cke/styl.md
+          pozycja: 2
+        - plik: zadania/19/cke/jezyk.md
+          pozycja: 3
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/jezyk.md
+          pozycja: 1
+        - plik: zadania/19/cke/ortografia.md
+          pozycja: 2
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/interpunkcja.md
+          pozycja: 1
+        - plik: zadania/19/tematy/01/cke/przyklady.md
+          pozycja: 2
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/tematy/01/cke/przyklady.md
+          pozycja: 1
+        - plik: zadania/19/tematy/02/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/19/tematy/02/cke/uwagi.md
+          pozycja: 3
+        - plik: zadania/19/tematy/02/cke/wymagania.md
+          pozycja: 4
+      21:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/tematy/02/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/19/cke/realizacja-tematu.md
+          pozycja: 2
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/realizacja-tematu.md
+          pozycja: 1
+        - plik: zadania/19/tematy/02/cke/elementy-tworcze.md
+          pozycja: 2
+        - plik: zadania/19/cke/kompetencje.md
+          pozycja: 3
+      23:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/kompetencje.md
+          pozycja: 1
+        - plik: zadania/19/cke/kompozycja.md
+          pozycja: 2
+      24:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/styl.md
+          pozycja: 1
+        - plik: zadania/19/cke/jezyk.md
+          pozycja: 2
+      25:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/jezyk.md
+          pozycja: 1
+        - plik: zadania/19/cke/ortografia.md
+          pozycja: 2
+        - plik: zadania/19/cke/interpunkcja.md
+          pozycja: 3
+        - plik: zadania/19/tematy/02/cke/przyklady.md
+          pozycja: 4
+      26:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/tematy/02/cke/przyklady.md
+          pozycja: 1
+      27:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/tematy/02/cke/przyklady.md
+          pozycja: 1
+      28:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/specyficzne-trudnosci.md
+          pozycja: 1
+    data_publikacji: '2021-06-18'
+    wersje_arkusza:
+    - X
+    - Y
+    kontrola: Porównano każdą stronę z obrazem PDF, sprawdzając kolejność, kompletność i wyróżnienia.
+uklad_arkusza:
+- dokument: arkusz
+  strony_pdf:
+  - 1
+  status: zweryfikowano
+  plik: cke/arkusz/instrukcja-arkusza.md
+  id: instrukcja-arkusza
+  przed_zadaniem: '1'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 2
+  status: zweryfikowano
+  plik: cke/arkusz/instrukcja-karty.md
+  id: instrukcja-karty
+  przed_zadaniem: '1'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 3
+  status: zweryfikowano
+  plik: cke/arkusz/lista-lektur.md
+  id: lista-lektur
+  przed_zadaniem: '1'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 4
+  - 5
+  status: zweryfikowano
+  plik: cke/arkusz/pan-tadeusz.md
+  id: pan-tadeusz
+  przed_zadaniem: '1'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 6
+  status: zweryfikowano
+  plik: cke/arkusz/przeniesienie-06.md
+  id: przeniesienie-06
+  po_zadaniu: '3'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 7
+  status: zweryfikowano
+  plik: cke/arkusz/przeniesienie-07.md
+  id: przeniesienie-07
+  po_zadaniu: '6'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 8
+  status: zweryfikowano
+  plik: cke/arkusz/przeniesienie-08.md
+  id: przeniesienie-08
+  po_zadaniu: '8'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/arkusz/kolejne-zadania.md
+  id: kolejne-zadania
+  po_zadaniu: '8'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 12
+  - 13
+  status: zweryfikowano
+  plik: cke/arkusz/przyjaciel-madrosci.md
+  id: przyjaciel-madrosci
+  przed_zadaniem: '10'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/arkusz/przeniesienie-13.md
+  id: przeniesienie-13
+  po_zadaniu: '11'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/arkusz/przeniesienie-14.md
+  id: przeniesienie-14
+  po_zadaniu: '14'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/arkusz/przeniesienie-15.md
+  id: przeniesienie-15
+  po_zadaniu: '17'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/arkusz/miejsce-na-wypracowanie.md
+  id: miejsce-na-wypracowanie
+  po_zadaniu: '19'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 21
+  status: zweryfikowano
+  plik: cke/arkusz/tabela-dla-egzaminatora.md
+  id: tabela-dla-egzaminatora
+  po_zadaniu: '19'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- dokument: arkusz
+  strony_pdf:
+  - 22
+  status: zweryfikowano
+  plik: cke/arkusz/brudnopis.md
+  id: brudnopis
+  po_zadaniu: '19'
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+kontrola: Dwukrotnie sprawdzono 23 strony arkusza oraz 28 stron klucza. Dodatkowo porównano grafiki i przykłady odpowiedzi
+  z zadania 9.

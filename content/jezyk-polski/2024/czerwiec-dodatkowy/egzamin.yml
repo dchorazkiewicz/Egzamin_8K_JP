@@ -1,0 +1,548 @@
+id: jezyk-polski/2024/czerwiec-dodatkowy
+wersja_schematu: 1
+przedmiot: jezyk-polski
+rok: 2024
+sesja: czerwiec-dodatkowy
+data: '2024-06-10'
+kod_cke: OPOP-100-2406
+wersje_arkusza: []
+czas_minut: 120
+suma_punktow: 45
+strona: opracowania/polski-2024-czerwiec.md
+status: zweryfikowano
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+- '15'
+- '16'
+- '17'
+- '18'
+- '19'
+- '20'
+dokumenty:
+  arkusz:
+    pdf: pdf/jezyk-polski/2024/jezyk-polski-2024-czerwiec-egzamin-osmoklasisty-dodatkowy.pdf
+    sha256: 01b3982362410b4bd6d6772f7eb3a3b56658d725f4f33c1e9ff1230422ed108b
+    liczba_stron: 24
+    data_publikacji: null
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/oznaczanie.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/lista-lektur.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/quo-vadis.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/quo-vadis.md
+          pozycja: 10
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 20
+        - plik: zadania/02/cke/polecenie.md
+          pozycja: 30
+        - plik: zadania/03/cke/polecenie.md
+          pozycja: 40
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 10
+        - plik: zadania/05/cke/polecenie.md
+          pozycja: 20
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/polecenie.md
+          pozycja: 10
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 20
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/cke/polecenie.md
+          pozycja: 10
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 20
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 10
+        - plik: cke/arkusz/czy-filozofia.md
+          pozycja: 20
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/czy-filozofia.md
+          pozycja: 10
+        - plik: zadania/11/cke/polecenie.md
+          pozycja: 20
+        - plik: zadania/12/cke/polecenie.md
+          pozycja: 30
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/polecenie.md
+          pozycja: 10
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 20
+        - plik: zadania/15/cke/polecenie.md
+          pozycja: 30
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/polecenie.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/polecenie.md
+          pozycja: 10
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 20
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/polecenie.md
+          pozycja: 10
+        - plik: zadania/20/tematy/01/cke/polecenie.md
+          pozycja: 20
+        - plik: zadania/20/tematy/02/cke/polecenie.md
+          pozycja: 30
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 40
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 10
+        - plik: cke/arkusz/tabela-dla-egzaminatora.md
+          pozycja: 20
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      21:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      23:
+        status: nie_wystepuje
+        fragmenty: []
+        uwaga: Pusta strona PDF.
+      24:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/tylna-okladka.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+    kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+  klucz:
+    pdf: pdf/jezyk-polski/2024/jezyk-polski-2024-czerwiec-egzamin-osmoklasisty-dodatkowy-odpowiedzi.pdf
+    sha256: 4f0037dfc8cc26d93e99b5fd3a538320d510212a3f8608ca569e235ccae3bcf0
+    liczba_stron: 24
+    data_publikacji: '2024-06-21'
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/metryka.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/uwagi-ogolne.md
+          pozycja: 10
+        - plik: zadania/01/cke/wymagania.md
+          pozycja: 20
+        - plik: zadania/01/cke/zasady-oceniania.md
+          pozycja: 30
+        - plik: zadania/01/cke/rozwiazania.md
+          pozycja: 40
+        - plik: zadania/02/cke/wymagania.md
+          pozycja: 50
+        - plik: zadania/02/cke/zasady-oceniania.md
+          pozycja: 60
+        - plik: zadania/02/cke/rozwiazania.md
+          pozycja: 70
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/wymagania.md
+          pozycja: 10
+        - plik: zadania/03/cke/zasady-oceniania.md
+          pozycja: 20
+        - plik: zadania/03/cke/rozwiazania.md
+          pozycja: 30
+        - plik: zadania/04/cke/wymagania.md
+          pozycja: 40
+        - plik: zadania/04/cke/zasady-oceniania.md
+          pozycja: 50
+        - plik: zadania/04/cke/rozwiazania.md
+          pozycja: 60
+        - plik: zadania/05/cke/wymagania.md
+          pozycja: 70
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/cke/zasady-oceniania.md
+          pozycja: 10
+        - plik: zadania/05/cke/przyklady.md
+          pozycja: 20
+        - plik: zadania/06/cke/wymagania.md
+          pozycja: 30
+        - plik: zadania/06/cke/zasady-oceniania.md
+          pozycja: 40
+        - plik: zadania/06/cke/rozwiazania.md
+          pozycja: 50
+        - plik: zadania/07/cke/wymagania.md
+          pozycja: 60
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/wymagania.md
+          pozycja: 10
+        - plik: zadania/07/cke/zasady-oceniania.md
+          pozycja: 20
+        - plik: zadania/07/cke/przyklady.md
+          pozycja: 30
+        - plik: zadania/08/cke/wymagania.md
+          pozycja: 40
+        - plik: zadania/08/cke/zasady-oceniania.md
+          pozycja: 50
+        - plik: zadania/08/cke/rozwiazania.md
+          pozycja: 60
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/wymagania.md
+          pozycja: 10
+        - plik: zadania/09/cke/zasady-oceniania.md
+          pozycja: 20
+        - plik: zadania/09/cke/rozwiazania.md
+          pozycja: 30
+        - plik: zadania/10/cke/wymagania.md
+          pozycja: 40
+        - plik: zadania/10/cke/zasady-oceniania.md
+          pozycja: 50
+        - plik: zadania/10/cke/przyklady.md
+          pozycja: 60
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/wymagania.md
+          pozycja: 10
+        - plik: zadania/11/cke/zasady-oceniania.md
+          pozycja: 20
+        - plik: zadania/11/cke/przyklady.md
+          pozycja: 30
+        - plik: zadania/12/cke/wymagania.md
+          pozycja: 40
+        - plik: zadania/12/cke/zasady-oceniania.md
+          pozycja: 50
+        - plik: zadania/12/cke/rozwiazania.md
+          pozycja: 60
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/wymagania.md
+          pozycja: 10
+        - plik: zadania/13/cke/zasady-oceniania.md
+          pozycja: 20
+        - plik: zadania/13/cke/rozwiazania.md
+          pozycja: 30
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 40
+        - plik: zadania/14/cke/zasady-oceniania.md
+          pozycja: 50
+        - plik: zadania/14/cke/rozwiazania.md
+          pozycja: 60
+        - plik: zadania/15/cke/wymagania.md
+          pozycja: 70
+        - plik: zadania/15/cke/zasady-oceniania.md
+          pozycja: 80
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/przyklady.md
+          pozycja: 10
+        - plik: zadania/16/cke/wymagania.md
+          pozycja: 20
+        - plik: zadania/16/cke/zasady-oceniania.md
+          pozycja: 30
+        - plik: zadania/16/cke/przyklady.md
+          pozycja: 40
+        - plik: zadania/17/cke/wymagania.md
+          pozycja: 50
+        - plik: zadania/17/cke/zasady-oceniania.md
+          pozycja: 60
+        - plik: zadania/17/cke/rozwiazania.md
+          pozycja: 70
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/wymagania.md
+          pozycja: 10
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 20
+        - plik: zadania/18/cke/rozwiazania.md
+          pozycja: 30
+        - plik: zadania/19/cke/wymagania.md
+          pozycja: 40
+        - plik: zadania/19/cke/zasady-oceniania.md
+          pozycja: 50
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/zasady-oceniania.md
+          pozycja: 10
+        - plik: zadania/19/cke/przyklady.md
+          pozycja: 20
+        - plik: zadania/20/cke/zasady-oceniania.md
+          pozycja: 30
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/zasady-oceniania.md
+          pozycja: 10
+        - plik: zadania/20/cke/polecenie.md
+          pozycja: 20
+        - plik: zadania/20/tematy/01/cke/polecenie.md
+          pozycja: 30
+        - plik: zadania/20/tematy/01/cke/uwagi.md
+          pozycja: 40
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/tematy/01/cke/wymagania.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/tematy/01/cke/wymagania.md
+          pozycja: 10
+        - plik: zadania/20/cke/realizacja-tematu.md
+          pozycja: 20
+        - plik: zadania/20/tematy/01/cke/elementy-retoryczne.md
+          pozycja: 30
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/tematy/01/cke/elementy-retoryczne.md
+          pozycja: 10
+        - plik: zadania/20/cke/kompetencje-literackie.md
+          pozycja: 20
+        - plik: zadania/20/cke/kompozycja.md
+          pozycja: 30
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/kompozycja.md
+          pozycja: 10
+        - plik: zadania/20/cke/styl.md
+          pozycja: 20
+        - plik: zadania/20/cke/jezyk.md
+          pozycja: 30
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/jezyk.md
+          pozycja: 10
+        - plik: zadania/20/cke/ortografia.md
+          pozycja: 20
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/interpunkcja.md
+          pozycja: 10
+        - plik: zadania/20/tematy/02/cke/polecenie.md
+          pozycja: 20
+        - plik: zadania/20/tematy/02/cke/uwagi.md
+          pozycja: 30
+        - plik: zadania/20/tematy/02/cke/wymagania.md
+          pozycja: 40
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/tematy/02/cke/wymagania.md
+          pozycja: 10
+        - plik: zadania/20/cke/realizacja-tematu.md
+          pozycja: 20
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/realizacja-tematu.md
+          pozycja: 10
+        - plik: zadania/20/tematy/02/cke/elementy-tworcze.md
+          pozycja: 20
+        - plik: zadania/20/cke/kompetencje-literackie.md
+          pozycja: 30
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      21:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/kompetencje-literackie.md
+          pozycja: 10
+        - plik: zadania/20/cke/kompozycja.md
+          pozycja: 20
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/styl.md
+          pozycja: 10
+        - plik: zadania/20/cke/jezyk.md
+          pozycja: 20
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      23:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/jezyk.md
+          pozycja: 10
+        - plik: zadania/20/cke/ortografia.md
+          pozycja: 20
+        - plik: zadania/20/cke/interpunkcja.md
+          pozycja: 30
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+      24:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/specyficzne-trudnosci.md
+          pozycja: 10
+        kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+    kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+    formy_arkusza:
+    - OPOP-100-2406
+    - OPOP-400-2406
+    - OPOP-500-2406
+    - OPOP-600-2406
+    - OPOP-K00-2406
+renderowanie: modulowe
+uklad_arkusza:
+- plik: cke/arkusz/instrukcja.md
+  id: instrukcja-arkusza
+  przed_zadaniem: '1'
+- plik: cke/arkusz/oznaczanie.md
+  id: oznaczanie
+  przed_zadaniem: '1'
+- plik: cke/arkusz/lista-lektur.md
+  id: lista-lektur
+  przed_zadaniem: '1'
+- plik: cke/arkusz/quo-vadis.md
+  id: quo-vadis
+  przed_zadaniem: '1'
+- plik: cke/arkusz/czy-filozofia.md
+  id: czy-filozofia
+  przed_zadaniem: '11'
+- plik: cke/arkusz/miejsce-na-wypracowanie.md
+  id: miejsce-na-wypracowanie
+  po_zadaniu: '20'
+- plik: cke/arkusz/tabela-dla-egzaminatora.md
+  id: tabela-dla-egzaminatora
+  po_zadaniu: '20'
+- plik: cke/arkusz/brudnopis.md
+  id: brudnopis
+  po_zadaniu: '20'
+- plik: cke/arkusz/tylna-okladka.md
+  id: tylna-okladka
+  po_zadaniu: '20'
+kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF. Niezależna kontrola próbki
+  objęła zadanie 7, s. 4–5 klucza, kryterium Język zadania 20, s. 22–23 klucza, i podkreślenie w zadaniu
+  14, s. 12 arkusza.

@@ -1,0 +1,48 @@
+id: jezyk-polski/2024/czerwiec-dodatkowy/16
+numer: '16'
+typ: otwarte
+punkty: 1
+tytul: Zadanie 16
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne 2023 i 2024
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+powiazania:
+- dokument: arkusz
+  strona: 10
+  plik: cke/arkusz/czy-filozofia.md
+  tytul: Czy filozofia może być sposobem na życie?

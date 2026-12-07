@@ -1,0 +1,1 @@
+**Łatwiej pokonać każdą trudność, gdy dąży się do swojego wymarzonego celu. Czy zgadzasz się z tym poglądem? W uzasadnieniu odwołaj się do lektury obowiązkowej oraz do innego utworu literackiego. Twoja praca powinna liczyć co najmniej 200 wyrazów. Lista lektur obowiązkowych znajduje się na stronie 3 tego arkusza egzaminacyjnego.**

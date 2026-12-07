@@ -1,0 +1,1 @@
+**Napisz <u>opowiadanie</u> o Twoim spotkaniu z bohaterem wybranej lektury obowiązkowej. Wasza wspólna przygoda przekonała Cię, że dobrze jest działać razem w imię słusznej sprawy. Wypracowanie powinno dowodzić, że znasz wybraną lekturę obowiązkową.**

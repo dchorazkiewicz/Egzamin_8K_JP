@@ -19,7 +19,14 @@ CONTENT = ROOT / "content"
 STATUSES = ("oczekuje", "przepisano", "zweryfikowano", "nie_wystepuje", "ograniczenie_prawne")
 LABELS = {
     "jezyk-polski": "Język polski", "matematyka": "Matematyka", "jezyk-angielski": "Język angielski",
-    "styczen-probny": "Egzamin próbny", "maj-glowny": "Termin główny", "czerwiec-dodatkowy": "Termin dodatkowy",
+    "styczen-probny": "Egzamin próbny",
+    "marzec-probny": "Egzamin próbny",
+    "grudzien-probny": "Egzamin próbny",
+    "maj-glowny": "Termin główny",
+    "kwiecien-glowny": "Termin główny",
+    "czerwiec-glowny": "Termin główny",
+    "czerwiec-dodatkowy": "Termin dodatkowy",
+    "lipiec-dodatkowy": "Termin dodatkowy",
     "arkusz": "Arkusz CKE", "klucz": "Zasady oceniania CKE", "transkrypcja": "Transkrypcja nagrań CKE",
 }
 

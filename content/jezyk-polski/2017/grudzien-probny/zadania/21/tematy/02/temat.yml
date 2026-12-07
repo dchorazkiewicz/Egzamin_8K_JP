@@ -1,0 +1,49 @@
+numer: '2'
+punkty: 20
+id: jezyk-polski/2017/grudzien-probny/21/temat-02
+rodzic: jezyk-polski/2017/grudzien-probny/21
+typ: temat
+etykieta_arkusza: 'Temat 2:'
+sekcje:
+- typ: polecenie
+  naglowek: 'Temat 2:'
+  dokument: arkusz
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/01-polecenie.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: polecenie-klucza
+  naglowek: Polecenie przytoczone w kluczu
+  dokument: klucz
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/02-polecenie-klucza.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: wymagania
+  naglowek: Wymagania podstawy programowej
+  dokument: klucz
+  strony_pdf:
+  - 20
+  - 21
+  status: zweryfikowano
+  plik: cke/03-wymagania.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: elementy-tworcze
+  naglowek: 2. Elementy twórcze
+  dokument: klucz
+  strony_pdf:
+  - 21
+  - 22
+  plik: cke/elementy-tworcze.md
+  status: zweryfikowano
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+- typ: przyklady
+  naglowek: Przykładowe rozwiązanie
+  dokument: klucz
+  strony_pdf:
+  - 26
+  status: zweryfikowano
+  plik: cke/05-przyklady.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.

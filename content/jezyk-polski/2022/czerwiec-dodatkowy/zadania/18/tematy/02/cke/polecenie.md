@@ -1,0 +1,1 @@
+**Wyobraź sobie, że odwiedził Cię bohater lektury obowiązkowej. Napisz <u>opowiadanie</u> o Waszej wspólnej przygodzie, która nauczyła Cię czegoś nowego. Wypracowanie powinno dowodzić, że znasz wybraną lekturę obowiązkową.**

@@ -1,0 +1,1 @@
+**Napisz <u>opowiadanie</u> o Twoim spotkaniu z bohaterem lektury obowiązkowej, który przekonał Cię, że warto czynić świat lepszym. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.**

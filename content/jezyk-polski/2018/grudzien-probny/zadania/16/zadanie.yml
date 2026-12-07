@@ -1,0 +1,32 @@
+id: jezyk-polski/2018/grudzien-probny/16
+numer: '16'
+typ: otwarte
+punkty: 2
+tytul: Zadanie 16
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+podpunkty:
+- '01'
+- '02'

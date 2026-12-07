@@ -1,0 +1,32 @@
+id: jezyk-polski/2021/maj-glowny/07
+numer: '7'
+typ: otwarte
+punkty: 2
+tytul: Zadanie 7
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: wymagania
+  naglowek: Wymagania egzaminacyjne 2021
+  dokument: klucz
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi
+  strony_pdf: []
+  status: nie_wystepuje
+podpunkty:
+- '01'
+- '02'
+powiazania:
+- dokument: arkusz
+  strona: 4
+  tytul: Pan Tadeusz
+  plik: cke/arkusz/pan-tadeusz.md

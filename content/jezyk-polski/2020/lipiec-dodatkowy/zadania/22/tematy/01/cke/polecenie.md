@@ -1,0 +1,1 @@
+**Napisz <u>rozprawkę</u>, w której rozważysz słuszność stwierdzenia, że w życiu warto naprawiać swoje błędy. W uzasadnieniu odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.**

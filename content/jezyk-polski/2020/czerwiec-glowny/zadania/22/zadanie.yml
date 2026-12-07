@@ -1,0 +1,132 @@
+id: jezyk-polski/2020/czerwiec-glowny/22
+numer: '22'
+punkty: 20
+typ: wypracowanie
+tytul: Zadanie 22.
+tematy:
+- '01'
+- '02'
+powiazania:
+- dokument: arkusz
+  strona: 3
+  tytul: Lista lektur obowiązkowych
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: realizacja-tematu
+  dokument: klucz
+  naglowek: 1. Realizacja tematu wypowiedzi
+  strony_pdf:
+  - 19
+  - 20
+  - 27
+  status: zweryfikowano
+  plik: cke/realizacja-tematu.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: forma-przemowienia
+  dokument: klucz
+  naglowek: Uwaga dotycząca formy wypowiedzi (temat 1)
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/forma-przemowienia.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: elementy-retoryczne
+  dokument: klucz
+  naglowek: 2. Elementy retoryczne (temat 1)
+  strony_pdf:
+  - 20
+  - 21
+  status: zweryfikowano
+  plik: cke/elementy-retoryczne.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: elementy-tworcze
+  dokument: klucz
+  naglowek: 2. Elementy twórcze (temat 2)
+  strony_pdf:
+  - 27
+  - 28
+  status: zweryfikowano
+  plik: cke/elementy-tworcze.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: kompetencje-literackie
+  dokument: klucz
+  naglowek: 3. Kompetencje literackie i kulturowe
+  strony_pdf:
+  - 21
+  - 28
+  status: zweryfikowano
+  plik: cke/kompetencje-literackie.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: kompozycja
+  dokument: klucz
+  naglowek: 4. Kompozycja tekstu
+  strony_pdf:
+  - 22
+  - 29
+  status: zweryfikowano
+  plik: cke/kompozycja.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: styl
+  dokument: klucz
+  naglowek: 5. Styl
+  strony_pdf:
+  - 22
+  - 29
+  status: zweryfikowano
+  plik: cke/styl.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: jezyk
+  dokument: klucz
+  naglowek: 6. Język
+  strony_pdf:
+  - 22
+  - 23
+  - 29
+  - 30
+  status: zweryfikowano
+  plik: cke/jezyk.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: ortografia
+  dokument: klucz
+  naglowek: 7. Ortografia
+  strony_pdf:
+  - 23
+  - 30
+  status: zweryfikowano
+  plik: cke/ortografia.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: interpunkcja
+  dokument: klucz
+  naglowek: 8. Interpunkcja
+  strony_pdf:
+  - 23
+  - 30
+  - 31
+  status: zweryfikowano
+  plik: cke/interpunkcja.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje

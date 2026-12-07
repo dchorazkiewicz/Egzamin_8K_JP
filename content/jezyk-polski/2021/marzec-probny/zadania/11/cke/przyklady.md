@@ -1,0 +1,2 @@
+**Przykładowa odpowiedź oceniona na 2 punkty**  
+*Tematem tekstu Józefa Tischnera jest zagadnienie dotyczące istoty człowieczeństwa. Autor zauważa, że ten w pełni jest człowiekiem, kto przy podejmowaniu wyzwań nie jest pozbawiony nadziei. Na końcu dochodzi do wniosku, że nadzieja jest motorem ludzkiego działania i dlatego Diogenes nie znalazł prawdziwego człowieka, bo spotykał tylko ludzi pozbawionych nadziei.*

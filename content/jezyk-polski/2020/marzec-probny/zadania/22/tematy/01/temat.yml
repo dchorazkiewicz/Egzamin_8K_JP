@@ -1,0 +1,51 @@
+id: jezyk-polski/2020/marzec-probny/22/temat-1
+rodzic: jezyk-polski/2020/marzec-probny/22
+numer: '1'
+typ: temat
+tytul: Wypracowanie o charakterze argumentacyjnym
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: uwagi
+  naglowek: Uwagi
+  dokument: klucz
+  strony_pdf:
+  - 17
+  - 18
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: wymagania
+  naglowek: Wymagania
+  dokument: klucz
+  strony_pdf:
+  - 18
+  - 19
+  - 20
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: elementy-retoryczne
+  naglowek: 2. Elementy retoryczne
+  dokument: klucz
+  strony_pdf:
+  - 20
+  - 21
+  status: zweryfikowano
+  plik: cke/elementy-retoryczne.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+wspolne_kryteria:
+- zadania/22/cke/zasady-oceniania.md
+- zadania/22/cke/realizacja-tematu.md
+- zadania/22/cke/kompetencje.md
+- zadania/22/cke/kompozycja.md
+- zadania/22/cke/styl.md
+- zadania/22/cke/jezyk.md
+- zadania/22/cke/ortografia.md
+- zadania/22/cke/interpunkcja.md

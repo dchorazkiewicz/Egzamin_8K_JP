@@ -1,0 +1,36 @@
+id: jezyk-polski/2024/maj-glowny/08/1
+rodzic: jezyk-polski/2024/maj-glowny/08
+numer: '8.1'
+typ: podpunkt
+tytul: '8.1'
+punkty: 1
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 6
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf:
+  - 6
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Porównanie zapisu z obrazami wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje

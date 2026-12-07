@@ -1,0 +1,48 @@
+id: jezyk-polski/2018/grudzien-probny/20/temat-1
+rodzic: jezyk-polski/2018/grudzien-probny/20
+numer: '1'
+typ: temat
+tytul: Opowiadanie
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 13
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf:
+  - 21
+  - 22
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf:
+  - 28
+  - 29
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: elementy-tworcze
+  dokument: klucz
+  naglowek: 2. Elementy twórcze
+  strony_pdf:
+  - 23
+  status: zweryfikowano
+  plik: cke/elementy-tworcze.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.

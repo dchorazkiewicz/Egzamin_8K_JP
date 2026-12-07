@@ -1,0 +1,1 @@
+**15.2. Na podstawie znajomości całego utworu, z którego pochodzi powyższy fragment, napisz, co jest niezbędne, aby zyskać przyjaciela. Swoją odpowiedź zilustruj odpowiednim przykładem z tego utworu.**

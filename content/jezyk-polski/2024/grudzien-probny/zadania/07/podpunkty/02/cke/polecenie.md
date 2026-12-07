@@ -1,0 +1,1 @@
+**7.2. Odwołując się do znajomości całego utworu, z którego pochodzi powyższy fragment, podaj imię albo pseudonim bohatera tej lektury, który mimo lęku i obaw podjął się wykonać jakieś trudne zadanie. Wyjaśnij, na czym polegała trudność tego zadania.**

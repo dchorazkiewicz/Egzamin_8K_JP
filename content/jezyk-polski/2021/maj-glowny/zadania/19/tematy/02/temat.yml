@@ -1,0 +1,58 @@
+id: jezyk-polski/2021/maj-glowny/19/temat-2
+rodzic: jezyk-polski/2021/maj-glowny/19
+numer: '2'
+typ: temat
+tytul: Opowiadanie
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: uwagi
+  naglowek: Uwagi
+  dokument: klucz
+  strony_pdf:
+  - 20
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: wymagania
+  naglowek: Wymagania egzaminacyjne 2021
+  dokument: klucz
+  strony_pdf:
+  - 20
+  - 21
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: elementy-tworcze
+  naglowek: 2. Elementy twórcze
+  dokument: klucz
+  strony_pdf:
+  - 22
+  status: zweryfikowano
+  plik: cke/elementy-tworcze.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+- typ: przyklady
+  naglowek: Przykładowe wypracowanie
+  dokument: klucz
+  strony_pdf:
+  - 25
+  - 26
+  - 27
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Dwukrotne porównanie treści, punktacji i wyróżnień z obrazem wskazanych stron PDF.
+wspolne_kryteria:
+- zadania/19/cke/zasady-oceniania.md
+- zadania/19/cke/realizacja-tematu.md
+- zadania/19/cke/kompetencje.md
+- zadania/19/cke/kompozycja.md
+- zadania/19/cke/styl.md
+- zadania/19/cke/jezyk.md
+- zadania/19/cke/ortografia.md
+- zadania/19/cke/interpunkcja.md

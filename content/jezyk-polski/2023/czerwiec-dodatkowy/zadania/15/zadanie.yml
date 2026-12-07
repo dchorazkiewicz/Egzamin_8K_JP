@@ -1,0 +1,37 @@
+id: jezyk-polski/2023/czerwiec-dodatkowy/15
+numer: '15'
+typ: otwarte
+punkty: 2
+tytul: Zadanie 15
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne 2023 i 2024
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+powiazania:
+- dokument: arkusz
+  strona: 12
+  plik: cke/arkusz/mocne-argumenty.md
+  tytul: Dlaczego mocne argumenty nie zawsze są przekonujące?
+podpunkty:
+- '01'
+- '02'

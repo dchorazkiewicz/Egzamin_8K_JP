@@ -1,0 +1,1 @@
+**15.2. Czy opinia filozofa Alaina: *nie może być szczęśliwy ten, kto tego nie pragnie; dlatego trzeba chcieć swojego szczęścia i je tworzyć*, może stanowić komentarz do wiersza *Dar*? Uzasadnij odpowiedź, odwołując się do treści utworu Czesława Miłosza.**

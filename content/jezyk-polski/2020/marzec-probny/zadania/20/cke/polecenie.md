@@ -1,0 +1,3 @@
+**Oceń prawdziwość poniższych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.**
+
+<table><tbody><tr><td>W zdaniu <em>Kiedyś naturalnymi granicami były rzeki, morza i góry</em> postawiono przecinek, ponieważ oddziela on człony podmiotu.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>W zdaniu <em>Ludzie, spotykając się z innymi, zawsze mieli do wyboru – dialog, wojnę lub budowę muru</em> po wyrazie „ludzie” postawiono przecinek, ponieważ oddziela on wyraz poza zdaniem od wyrazu należącego do zdania.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table>

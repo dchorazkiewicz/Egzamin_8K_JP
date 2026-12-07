@@ -1,0 +1,1 @@
+**Napisz <u>rozprawkę</u>, w której rozważysz trafność stwierdzenia, że w trudnej sytuacji człowiek poznaje samego siebie. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.**

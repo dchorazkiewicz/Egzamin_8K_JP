@@ -1,0 +1,2 @@
+**Przykładowe rozwiązanie ocenione na 2 punkty**  
+*Moim zdaniem ludzie bardzo lubią słuchać pochwał i wtedy wydaje im się, że są najlepsi. Przestają pracować nad sobą i nie kształtują swojego charakteru, bo mają wrażenie, że nie muszą. Ludzie nie lubią słuchać krytycznych wypowiedzi pod swoim adresem, bo musieliby wtedy zacząć pracować nad swoim charakterem, a nie każdy chciałby coś w sobie stale poprawiać.*

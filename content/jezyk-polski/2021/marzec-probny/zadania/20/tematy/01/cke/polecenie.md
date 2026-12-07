@@ -1,0 +1,1 @@
+**W każdym jest coś, co zasługuje na podziw innych. Napisz <u>rozprawkę</u>, w której rozważysz trafność tego stwierdzenia. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz innego utworu literackiego.**

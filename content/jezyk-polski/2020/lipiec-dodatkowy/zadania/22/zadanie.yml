@@ -1,0 +1,110 @@
+id: jezyk-polski/2020/lipiec-dodatkowy/22
+numer: '22'
+typ: wypracowanie
+punkty: 20
+tytul: Zadanie 22
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 15
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 15
+  - 16
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: realizacja-tematu
+  dokument: klucz
+  naglowek: 1. Realizacja tematu wypowiedzi
+  strony_pdf:
+  - 19
+  - 25
+  status: zweryfikowano
+  plik: cke/realizacja-tematu.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: uwaga-realizacja
+  dokument: klucz
+  naglowek: 1. Realizacja tematu wypowiedzi — uwaga
+  strony_pdf:
+  - 19
+  - 25
+  status: zweryfikowano
+  plik: cke/uwaga-realizacja.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: kompetencje-literackie
+  dokument: klucz
+  naglowek: 3. Kompetencje literackie i kulturowe
+  strony_pdf:
+  - 20
+  - 26
+  status: zweryfikowano
+  plik: cke/kompetencje-literackie.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: kompozycja
+  dokument: klucz
+  naglowek: 4. Kompozycja tekstu
+  strony_pdf:
+  - 20
+  - 26
+  status: zweryfikowano
+  plik: cke/kompozycja.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: styl
+  dokument: klucz
+  naglowek: 5. Styl
+  strony_pdf:
+  - 21
+  - 27
+  status: zweryfikowano
+  plik: cke/styl.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: jezyk
+  dokument: klucz
+  naglowek: 6. Język
+  strony_pdf:
+  - 21
+  - 22
+  - 27
+  - 28
+  status: zweryfikowano
+  plik: cke/jezyk.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: ortografia
+  dokument: klucz
+  naglowek: 7. Ortografia
+  strony_pdf:
+  - 22
+  - 28
+  status: zweryfikowano
+  plik: cke/ortografia.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: interpunkcja
+  dokument: klucz
+  naglowek: 8. Interpunkcja
+  strony_pdf:
+  - 22
+  - 28
+  status: zweryfikowano
+  plik: cke/interpunkcja.md
+  kontrola: Ponowne porównanie treści z wyrenderowanymi obrazami stron PDF bez OCR.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+tematy:
+- '01'
+- '02'

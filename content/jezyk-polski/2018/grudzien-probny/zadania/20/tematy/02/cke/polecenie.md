@@ -1,0 +1,1 @@
+**Chodzenie z głową w chmurach to nieodłączna cecha młodości. Napisz rozprawkę, w której rozważysz, czy okres młodości wybranego bohatera lektury obowiązkowej oraz bohatera innego utworu literackiego to był tylko czas marzeń i beztroski. Twoja praca powinna liczyć co najmniej 200 wyrazów.**

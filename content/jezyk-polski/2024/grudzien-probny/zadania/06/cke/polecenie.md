@@ -1,0 +1,3 @@
+**Oceń prawdziwość podanych stwierdzeń na podstawie przytoczonego fragmentu utworu. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.**
+
+<table><tbody><tr><td>W sformułowaniu <em>bezszelestnie zaczął schodzić w dół, w dół, w ciemność</em> zastosowano powtórzenie, aby podkreślić łatwość drogi, którą miał pokonać hobbit.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>Użycie zdrobnień w sformułowaniach <em>wysunął mieczyk, drobna twarzyczka</em> wskazuje na lekceważący stosunek narratora wobec hobbita.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table>

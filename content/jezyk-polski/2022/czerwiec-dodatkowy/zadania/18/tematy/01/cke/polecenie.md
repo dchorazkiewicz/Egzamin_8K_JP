@@ -1,0 +1,1 @@
+**Napisz <u>rozprawkę</u>, w której rozważysz, czego współcześni młodzi ludzie mogą się nauczyć od bohaterów literackich. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.**

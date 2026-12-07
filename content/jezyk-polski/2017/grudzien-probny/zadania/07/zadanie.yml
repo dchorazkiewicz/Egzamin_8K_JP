@@ -1,0 +1,26 @@
+typ: otwarte
+numer: '7'
+punkty: 2
+id: jezyk-polski/2017/grudzien-probny/07
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: wymagania
+  naglowek: Wymagania podstawy programowej
+  dokument: klucz
+  strony_pdf:
+  - 4
+  - 5
+  status: zweryfikowano
+  plik: cke/02-wymagania.md
+  kontrola: Niezależne porównanie z wyrenderowanymi obrazami stron źródłowych.
+podpunkty:
+- a
+- b
+powiazania:
+- dokument: arkusz
+  strona: 19
+  tytul: Lista lektur obowiązkowych

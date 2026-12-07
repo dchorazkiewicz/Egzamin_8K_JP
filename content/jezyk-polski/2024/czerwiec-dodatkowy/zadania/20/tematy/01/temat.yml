@@ -1,0 +1,45 @@
+id: jezyk-polski/2024/czerwiec-dodatkowy/20/temat-1
+rodzic: jezyk-polski/2024/czerwiec-dodatkowy/20
+numer: '1'
+typ: temat
+tytul: Rozprawka
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 16
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi
+  strony_pdf:
+  - 12
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne 2023 i 2024
+  strony_pdf:
+  - 13
+  - 14
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: elementy-retoryczne
+  dokument: klucz
+  naglowek: 2. Elementy retoryczne
+  strony_pdf:
+  - 14
+  - 15
+  status: zweryfikowano
+  plik: cke/elementy-retoryczne.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje

@@ -1,0 +1,1 @@
+**Wyjaśnij, do jakiej tajemnicy nawiązuje Balladyna w słowach: *Już przeszłość zamknięta / W grobach… Ja sama panią tajemnicy*. W odpowiedzi odwołaj się do znajomości całego utworu Juliusza Słowackiego.**

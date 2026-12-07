@@ -1,0 +1,106 @@
+id: jezyk-polski/2023/czerwiec-dodatkowy/19
+numer: '19'
+typ: wypracowanie
+punkty: 20
+tytul: Zadanie 19
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: realizacja-tematu
+  dokument: klucz
+  naglowek: 1. Realizacja tematu wypowiedzi
+  strony_pdf:
+  - 13
+  - 18
+  status: zweryfikowano
+  plik: cke/realizacja-tematu.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: kompetencje-literackie
+  dokument: klucz
+  naglowek: 3. Kompetencje literackie i kulturowe
+  strony_pdf:
+  - 14
+  - 19
+  - 20
+  status: zweryfikowano
+  plik: cke/kompetencje-literackie.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: kompozycja
+  dokument: klucz
+  naglowek: 4. Kompozycja tekstu
+  strony_pdf:
+  - 15
+  - 20
+  status: zweryfikowano
+  plik: cke/kompozycja.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: styl
+  dokument: klucz
+  naglowek: 5. Styl
+  strony_pdf:
+  - 15
+  - 20
+  - 21
+  status: zweryfikowano
+  plik: cke/styl.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: jezyk
+  dokument: klucz
+  naglowek: 6. Język
+  strony_pdf:
+  - 15
+  - 16
+  - 21
+  status: zweryfikowano
+  plik: cke/jezyk.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: ortografia
+  dokument: klucz
+  naglowek: 7. Ortografia
+  strony_pdf:
+  - 16
+  - 22
+  status: zweryfikowano
+  plik: cke/ortografia.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: interpunkcja
+  dokument: klucz
+  naglowek: 8. Interpunkcja
+  strony_pdf:
+  - 17
+  - 22
+  status: zweryfikowano
+  plik: cke/interpunkcja.md
+  kontrola: Dwukrotne porównanie wzrokowe transkrypcji z obrazami stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
+powiazania:
+- dokument: arkusz
+  strona: 3
+  plik: cke/arkusz/lista-lektur.md
+  tytul: Lista lektur obowiązkowych
+tematy:
+- '01'
+- '02'
