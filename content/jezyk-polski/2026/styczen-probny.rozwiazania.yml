@@ -1,0 +1,272 @@
+zadania:
+  1:
+    strona_klucza: 2
+    odpowiedz_cke: FP
+    klucz_html: |-
+      <p>FP</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Matematyk początkowo machnął lekceważąco ręką. Na końcu profesor odczytuje ukryte ostrzeżenie „Strzeżcie DOMU”.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 6
+      etykieta: Oryginalne polecenie, s. 6 ↗
+    - plik: klucz
+      strona: 2
+      etykieta: Zasady oceniania CKE, s. 2 ↗
+  2:
+    strona_klucza: 2
+    odpowiedz_cke: D
+    klucz_html: |-
+      <p>D</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Profesor najpierw czyta głośno, potem ponownie szeptem. Dom należy do jego brata, matematyka.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 7
+      etykieta: Oryginalne polecenie, s. 7 ↗
+    - plik: klucz
+      strona: 2
+      etykieta: Zasady oceniania CKE, s. 2 ↗
+  3:
+    strona_klucza: 3
+    klucz_html: |-
+      <p>1 pkt za poprawne wyjaśnienie.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Profesor znał Adasia jako serdecznego chłopca. Oschły ton i nienaturalny sposób napisania listu nie pasowały do jego zwykłego zachowania.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 7
+      etykieta: Oryginalne polecenie, s. 7 ↗
+    - plik: klucz
+      strona: 3
+      etykieta: Zasady oceniania CKE, s. 3 ↗
+  4:
+    strona_klucza: 3
+    odpowiedz_cke: PF
+    klucz_html: |-
+      <p>PF</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Matematyk przechodzi od lekceważenia do gniewu i zainteresowania. Zmianę Bejgoły na Ejgołę zauważa profesor.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 7
+      etykieta: Oryginalne polecenie, s. 7 ↗
+    - plik: klucz
+      strona: 3
+      etykieta: Zasady oceniania CKE, s. 3 ↗
+  5:
+    strona_klucza: 4
+    odpowiedz_cke: BC
+    klucz_html: |-
+      <p>BC</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Mowa o roztargnieniu, a wiatr jest przenośnią, nie zjawiskiem pogodowym.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 8
+      etykieta: Oryginalne polecenie, s. 8 ↗
+    - plik: klucz
+      strona: 4
+      etykieta: Zasady oceniania CKE, s. 4 ↗
+  6:
+    strona_klucza: 4
+    odpowiedz_cke: B
+    klucz_html: |-
+      <p>B</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>„Mieć głowę nie od parady” znaczy umieć pomysłowo poradzić sobie w trudnej sytuacji.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 8
+      etykieta: Oryginalne polecenie, s. 8 ↗
+    - plik: klucz
+      strona: 4
+      etykieta: Zasady oceniania CKE, s. 4 ↗
+  7:
+    strona_klucza: 4
+    klucz_html: |-
+      <p>7.1: 1 pkt za uzasadnienie na podstawie fragmentu. 7.2: 2 pkt za tytuł, bohatera i uzasadnienie z konkretną sytuacją. 1 pkt za trafne uzasadnienie bez sytuacji albo przy braku jednego wymaganego wskazania zgodnie z kluczem (s. 5).</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Adaś sprytnie ukrył ostrzeżenie w pierwszych literach wierszy listu. Przykład do 7.2: Rejent z „Zemsty” planuje małżeństwo Wacława z Podstoliną, żeby pokrzyżować plany Cześnika i oderwać Wacława od Klary.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 9
+      etykieta: Oryginalne polecenie, s. 9 ↗
+    - plik: klucz
+      strona: 4
+      etykieta: Zasady oceniania CKE, s. 4 ↗
+  8:
+    strona_klucza: 6
+    odpowiedz_cke: BD
+    klucz_html: |-
+      <p>BD</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>„A” jest spójnikiem przeciwstawnym. „Natomiast” zachowuje przeciwstawienie tonu listu i zwykłego zachowania Adasia.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 10
+      etykieta: Oryginalne polecenie, s. 10 ↗
+    - plik: klucz
+      strona: 6
+      etykieta: Zasady oceniania CKE, s. 6 ↗
+  9:
+    strona_klucza: 6
+    odpowiedz_cke: D
+    klucz_html: |-
+      <p>D</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>„Przeto” wprowadza wniosek, podobnie jak „więc”, „toteż” i „zatem”. „Chociaż” wprowadza przyzwolenie.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 10
+      etykieta: Oryginalne polecenie, s. 10 ↗
+    - plik: klucz
+      strona: 6
+      etykieta: Zasady oceniania CKE, s. 6 ↗
+  10:
+    strona_klucza: 6
+    klucz_html: |-
+      <p>1 pkt za wszystkie trzy znaki.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Kropka po „wędrówki”, znak zapytania po „zamierzała” i przecinek między „zapytać” a „czy”.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 11
+      etykieta: Oryginalne polecenie, s. 11 ↗
+    - plik: klucz
+      strona: 6
+      etykieta: Zasady oceniania CKE, s. 6 ↗
+  11:
+    strona_klucza: 7
+    klucz_html: |-
+      <p>11.1: „Opowieść wigilijna” (1 pkt). 11.2: poprawna odpowiedź oparta na utworze (1 pkt).</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Marley ostrzega Scrooge’a przed konsekwencjami życia podporządkowanego pieniądzom i obojętności na innych. Jego własna pośmiertna kara pokazuje, co grozi Scrooge’owi, jeśli się nie zmieni.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 11
+      etykieta: Oryginalne polecenie, s. 11 ↗
+    - plik: klucz
+      strona: 7
+      etykieta: Zasady oceniania CKE, s. 7 ↗
+  12:
+    strona_klucza: 8
+    klucz_html: |-
+      <p>2 pkt za temat, główne treści i odpowiedni poziom ogólności. 1 pkt, jeśli temat i treści są trafne, ale ogólność jest zaburzona. Odpowiedź w całości złożona z cytatów: 0 pkt.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Tematem jest znaczenie śmiechu w życiu człowieka. Autorka zauważa, że jego korzyści bywają niedoceniane, potem omawia wpływ śmiechu na zdrowie, umysł i relacje, a na końcu zachęca do świadomego szukania okazji do śmiechu.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 13
+      etykieta: Oryginalne polecenie, s. 13 ↗
+    - plik: klucz
+      strona: 8
+      etykieta: Zasady oceniania CKE, s. 8 ↗
+  13:
+    strona_klucza: 8
+    odpowiedz_cke: PP
+    klucz_html: |-
+      <p>PP</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Pierwszy akapit mówi o niedocenianiu śmiechu, a ostatni o rozpoznaniu tego, co indywidualnie nas bawi.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 13
+      etykieta: Oryginalne polecenie, s. 13 ↗
+    - plik: klucz
+      strona: 8
+      etykieta: Zasady oceniania CKE, s. 8 ↗
+  14:
+    strona_klucza: 9
+    odpowiedz_cke: C
+    klucz_html: |-
+      <p>C</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Drugi akapit opisuje przypadek Normana Cousinsa.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 13
+      etykieta: Oryginalne polecenie, s. 13 ↗
+    - plik: klucz
+      strona: 9
+      etykieta: Zasady oceniania CKE, s. 9 ↗
+  15:
+    strona_klucza: 9
+    odpowiedz_cke: C
+    klucz_html: |-
+      <p>C</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Czwarty akapit mówi o ułatwianiu komunikacji. Dotlenienie i odporność opisano wcześniej.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 14
+      etykieta: Oryginalne polecenie, s. 14 ↗
+    - plik: klucz
+      strona: 9
+      etykieta: Zasady oceniania CKE, s. 9 ↗
+  16:
+    strona_klucza: 10
+    klucz_html: |-
+      <p>1 pkt za wybór lektury, wskazanie konkretnej sytuacji i wyjaśnienie komizmu.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>W „Artyście” Kogut zgłasza się do cyrku jako lew. Komizm wynika z rozbieżności między jego wielkimi ambicjami a pianiem i rzeczywistym wyglądem koguta. Można wybrać także scenę z „Zemsty”, np. dyktowanie listu Dyndalskiemu.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 14
+      etykieta: Oryginalne polecenie, s. 14 ↗
+    - plik: klucz
+      strona: 10
+      etykieta: Zasady oceniania CKE, s. 10 ↗
+  17:
+    strona_klucza: 10
+    odpowiedz_cke: AC
+    klucz_html: |-
+      <p>AC</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Forma „sprawdźcie” zachęca do wykonania czynności i należy do trybu rozkazującego.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 15
+      etykieta: Oryginalne polecenie, s. 15 ↗
+    - plik: klucz
+      strona: 10
+      etykieta: Zasady oceniania CKE, s. 10 ↗
+  18:
+    strona_klucza: 11
+    klucz_html: |-
+      <p>1 pkt za dwa poprawne zdania z różnymi znaczeniami.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Przykład: „W parku jest staw”. „Po upadku boli mnie staw kolanowy”. Zapis jest ten sam, ale raz chodzi o zbiornik wodny, a raz o ruchome połączenie kości.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 15
+      etykieta: Oryginalne polecenie, s. 15 ↗
+    - plik: klucz
+      strona: 11
+      etykieta: Zasady oceniania CKE, s. 11 ↗
+  19:
+    strona_klucza: 11
+    klucz_html: |-
+      <p>Do 2 pkt za treść i formę oraz do 1 pkt za poprawność. Pełna treść wymaga wskazania, kto i kogo zaprasza, na co, kiedy i gdzie, oraz dwóch argumentów, w tym przynajmniej jednego związanego z tematyką wykładu.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Przykład autorski: Samorząd szkolny zaprasza uczniów klas ósmych na wykład „Śmiech to zdrowie!”, który odbędzie się 20 stycznia o godz. 10.00 w bibliotece szkolnej. Dowiecie się, jak śmiech pomaga obniżyć napięcie, a po wykładzie weźmiecie udział w krótkich ćwiczeniach relaksacyjnych. Jeden punkt za poprawność przysługuje standardowo przy najwyżej dwóch błędach łącznie.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 16
+      etykieta: Oryginalne polecenie, s. 16 ↗
+    - plik: klucz
+      strona: 11
+      etykieta: Zasady oceniania CKE, s. 11 ↗
+  20:
+    strona_klucza: 13
+    klucz_html: |-
+      <p>CKE ocenia realizację tematu (2 pkt), elementy retoryczne albo twórcze (5), kompetencje literackie i kulturowe (2), kompozycję (2), styl (2), język (4), ortografię (2) i interpunkcję (1). Przy 180 wyrazach lub mniej ocenia wyłącznie trzy pierwsze kryteria. Praca całkowicie nie na temat lub bez odwołania do wymaganej lektury obowiązkowej otrzymuje 0 pkt.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Plan rozprawki: postaw tezę, że optymizm pomaga znaleźć wyjście z trudności. Pokaż, jak wiara w przemianę Scrooge’a pozwala mu naprawić relacje, oraz jak nadzieja podtrzymuje bohaterów „Hobbita” w drodze na Samotną Górę. Wyjaśnij związek obu przykładów z tezą. Plan opowiadania: spotkaj Bilba, postaw przed wami konkretną przeszkodę i pokaż, jak żart narratora rozładowuje napięcie oraz umożliwia szczęśliwy finał.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 17
+      etykieta: Oryginalne polecenie, s. 17 ↗
+    - plik: klucz
+      strona: 13
+      etykieta: Zasady oceniania CKE, s. 13 ↗

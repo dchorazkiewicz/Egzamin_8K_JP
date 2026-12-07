@@ -11,7 +11,7 @@ Dla angielskiego szczególnie istotny jest **odsłuch dowolnego angielskiego aka
 - `docs/pdf/<przedmiot>/<rok>/*.pdf` — pobrane arkusze, odpowiedzi i transkrypcje; PDF-y pozostają oryginalnym źródłem.
 - `docs/pdf/manifest.json` — pochodzenie pobranych plików.
 - `docs/pdfs.md` — indeks arkuszy; generowany przez `docs/build_pdf_index.py`.
-- `docs/opracowania/polski-2026.md` — pełna strona HTML z polskiego 2026; traktować ją jako wzorzec układu, **nie jako automatycznie zatwierdzony merytorycznie**.
+- `content/jezyk-polski/2026/` — źródła trzech opracowań z polskiego. Każda sesja ma plik `*.arkusz.yml`, `*.rozwiazania.yml` i opcjonalnie `*.materialy.md`. MkDocs składa z nich strony pod dotychczasowymi adresami.
 - `docs/opracowania/angielski-2026.md` — angielski 2026: opracowanie pokazowe, wyraźnie oznaczone etapem weryfikacji.
 - `docs/stylesheets/e8-longread.css` — styl długiej, przewijanej strony.
 - `docs/stylesheets/e8-type-scale.css` — wspólna, umiarkowana skala fontów.

@@ -1,0 +1,339 @@
+przedmiot: jezyk-polski
+rok: 2026
+sesja: maj-glowny
+data: '2026-05-11'
+kod_cke: OPOP-100-2605
+wersja: X
+strona: opracowania/polski-2026.md
+pdf_arkusza: pdf/jezyk-polski/2026/jezyk-polski-2026-egzamin-osmoklasisty.pdf
+pdf_klucza: pdf/jezyk-polski/2026/jezyk-polski-2026-egzamin-osmoklasisty-odpowiedzi.pdf
+uklad:
+  poczatek_html: |-
+    <script>document.body.classList.add("e8-longread-page")</script>
+    <div class="e8-longread">
+     <section class="e8-longread-hero">
+       <div class="e8-longread-top"><span class="e8-longread-pill">EGZAMIN ÓSMOKLASISTY · MAJ 2026</span><a href="../../pdfs/?subject=jezyk-polski">← Wróć do arkuszy</a></div>
+       <div class="e8-longread-hero-grid"><div><p class="e8-longread-overline">JĘZYK POLSKI · WERSJA X</p><h1>Arkusz wyjaśniony.<br><em>Zadanie po zadaniu.</em></h1><p class="e8-longread-lead">Wszystkie 18 zadań na jednej stronie. Czytaj polecenia z arkusza i sprawdzaj odpowiedzi z wyjaśnieniami.</p><a class="e8-longread-start" href="#zadanie-1">Przejdź do zadań <span>↓</span></a></div><div class="e8-longread-hero-mark" aria-hidden="true"><span>18</span><small>ZADAŃ</small><i>45 punktów do zdobycia</i></div></div>
+     </section>
+     <div class="e8-longread-metrics"><div><strong>18</strong><span>opracowanych zadań</span></div><div><strong>45</strong><span>punktów w arkuszu</span></div><div><strong>3</strong><span>bloki tematyczne</span></div><div><strong>2026</strong><span>wersja X · 11 maja</span></div></div>
+     <div class="e8-longread-body"><aside class="e8-longread-rail" id="spis-zadan"><div class="e8-longread-rail-inner"><h2>Spis zadań</h2><p>Przewijaj stronę lub wybierz numer.</p><nav aria-label="Spis zadań"><a class="e8-rail-group" href="#instrukcja-arkusza">Instrukcja CKE</a><a class="e8-rail-group" href="#lista-lektur">Lista lektur</a><a class="e8-rail-group" href="#blok-1">01 · Czytanie i język</a>{{spis:1-10}}<a class="e8-rail-group" href="#blok-11">02 · Nauka i argumentacja</a>{{spis:11-16}}<a class="e8-rail-group" href="#blok-17">03 · Wypowiedź pisemna</a>{{spis:17-}}</nav><a class="e8-rail-pdf" href="../../pdf/jezyk-polski/2026/jezyk-polski-2026-egzamin-osmoklasisty.pdf" target="_blank" rel="noopener noreferrer">Zobacz arkusz PDF ↗</a></div></aside>
+     <main class="e8-longread-main"><div class="e8-article-intro"><span class="e8-article-intro-icon">i</span><p><strong>Jak korzystać z opracowania?</strong> Po treści każdego zadania z arkusza znajdziesz odpowiedź i wyjaśnienie. Pod zadaniem jest odnośnik do odpowiedniej strony PDF-u i zasad oceniania CKE.</p></div>
+     {{instrukcja-arkusza}}
+     {{lista-lektur}}
+     <section class="e8-article-group" id="blok-1"><div class="e8-article-grouphead"><span>CZĘŚĆ 01 / 03</span><h2>Tekst, język i lektury</h2><p>Stanisław Lem, rozumienie czytanego tekstu, gramatyka, interpunkcja oraz lektury obowiązkowe.</p></div>{{przyjaciel-automateusza}}
+  koniec_html: |-
+    </section>
+     <footer class="e8-longread-footer"><strong>To koniec opracowania.</strong><p>Wróć do zadania, które sprawiło Ci trudność, albo otwórz pełen arkusz w oryginalnym układzie.</p><div><a href="#zadanie-1">↑ Od początku</a><a href="../../pdfs/?subject=jezyk-polski">Wszystkie arkusze →</a></div></footer></main></div>
+     </div>
+  wariant: maj
+instrukcja: |-
+  <section class="e8-source-text" id="instrukcja-arkusza">
+    <p>DATA: <strong>11 maja 2026 r.</strong><br>GODZINA ROZPOCZĘCIA: 9:00<br>CZAS PRACY: <strong>150 minut</strong></p>
+    <p>Arkusz zawiera teksty liczące więcej niż 250 wyrazów.</p>
+    <h3>Instrukcja dla ucznia</h3>
+    <ol>
+     <li>Sprawdź, czy na kolejno ponumerowanych <strong>22 stronach</strong> jest wydrukowanych <strong>18 zadań</strong>.</li>
+     <li>Sprawdź, czy do arkusza jest dołączona karta odpowiedzi.</li>
+     <li>Ewentualny brak stron lub inne usterki zgłoś nauczycielowi.</li>
+     <li>Na tej stronie i na karcie odpowiedzi wpisz swój kod, numer PESEL i przyklej naklejkę z kodem.</li>
+     <li>Czytaj uważnie wszystkie teksty i zadania. Wykonuj zadania zgodnie z poleceniami.</li>
+     <li>Rozwiązania zadań zapisuj długopisem lub piórem z czarnym tuszem/atramentem.</li>
+     <li>Nie używaj korektora.</li>
+     <li>Rozwiązania zadań: <strong>1–3, 5, 6, 8.1, 12, 13 oraz 16</strong>, zaznacz na karcie odpowiedzi zgodnie z informacjami zamieszczonymi na następnej stronie. Pamiętaj, że tylko rozwiązania przeniesione na kartę odpowiedzi będą oceniane. W każdym zadaniu poprawna jest zawsze <strong>tylko jedna</strong> odpowiedź.</li>
+     <li>Rozwiązania zadań: <strong>4, 7, 8.2, 9–11, 14, 15, 17 oraz 18</strong>, zapisz czytelnie i starannie w wyznaczonych miejscach w arkuszu egzaminacyjnym. Odpowiadaj tylko własnymi słowami, chyba że w zadaniu polecono inaczej.</li>
+     <li>Ewentualne poprawki w odpowiedziach zapisz zgodnie z informacjami zamieszczonymi na następnej stronie.</li>
+     <li>Zapisy w brudnopisie nie będą sprawdzane i oceniane.</li>
+     <li>Lista lektur obowiązkowych znajduje się na <a href="#lista-lektur">stronach 3 i 4</a> tego arkusza.</li>
+    </ol>
+    <p><strong><em>Powodzenia!</em></strong></p>
+    <h4>Zapoznaj się z poniższymi informacjami</h4>
+    <ol>
+     <li>
+      <p><strong>Jak na karcie odpowiedzi zaznaczyć poprawną odpowiedź oraz pomyłkę w zadaniach zamkniętych?</strong></p>
+      <p>Staraj się nie popełniać błędów przy zaznaczaniu odpowiedzi, ale jeśli się pomylisz, <u>błędne zaznaczenie otocz kółkiem</u> i <u>zaznacz inną odpowiedź</u>, np.</p>
+      <figure class="e8-exam-figure"><img src="../../assets/exam-images/polski-2026-instrukcja-karta.png" alt="Przykład i tabela CKE. Poprawną odpowiedź C, AD lub FP zaznacza się przez zamalowanie kratki. Błędne zamalowanie otacza się kółkiem i zamalowuje kratkę poprawnej odpowiedzi."></figure>
+     </li>
+     <li>
+      <p><strong>Jak zaznaczyć pomyłkę i zapisać poprawną odpowiedź w zadaniach otwartych?</strong></p>
+      <p>Jeśli się pomylisz, zapisując odpowiedź w zadaniu otwartym, <u>pomyłkę przekreśl</u> i <u>napisz poprawną odpowiedź</u></p>
+      <figure class="e8-exam-figure"><img src="../../assets/exam-images/polski-2026-instrukcja-poprawka.png" alt="Oryginalne przykłady pisma: przekreślono słowo „dobrze”, a słowo „słusznie” dopisano nad nim lub obok niego."></figure>
+     </li>
+    </ol>
+   </section>
+lista_lektur: |-
+  <section class="e8-source-text" id="lista-lektur">
+    <h3>Lista lektur obowiązkowych w roku szkolnym 2025/2026</h3>
+    <h4>Klasy IV–VI<sup>1</sup></h4>
+    <ol>
+     <li>Jan Brzechwa, <em>Akademia Pana Kleksa</em></li>
+     <li>Janusz Christa, <em>Kajko i Kokosz. Szkoła latania</em> (komiks)</li>
+     <li>Clive Staples Lewis, <em>Opowieści z Narnii. Lew, czarownica i stara szafa</em></li>
+     <li>Ferenc Molnár, <em>Chłopcy z Placu Broni</em></li>
+     <li>John Ronald Reuel Tolkien, <em>Hobbit, czyli tam i z powrotem</em></li>
+    </ol>
+    <h4>Klasy VII i VIII</h4>
+    <ol>
+     <li>Charles Dickens, <em>Opowieść wigilijna</em></li>
+     <li>Aleksander Fredro, <em>Zemsta</em></li>
+     <li>Aleksander Kamiński, <em>Kamienie na szaniec</em></li>
+     <li>Jan Kochanowski, wybór fraszek, wybrana pieśń, treny VII i VIII</li>
+     <li>Adam Mickiewicz, <em>Reduta Ordona</em>, <em>Świtezianka</em>, <em>Dziady</em> część II, <em>Pan Tadeusz</em> (księgi: I, II, IV, X, XI, XII)</li>
+     <li>Sławomir Mrożek, <em>Artysta</em></li>
+     <li>Antoine de Saint-Exupéry, <em>Mały Książę</em></li>
+     <li>Henryk Sienkiewicz, <em>Latarnik</em>, <em>Quo vadis</em> (fragmenty)</li>
+     <li>Juliusz Słowacki, <em>Balladyna</em></li>
+     <li>Stefan Żeromski, <em>Syzyfowe prace</em> (fragmenty)</li>
+    </ol>
+    <h4>Inne lektury obowiązkowe, do których można odwołać się w zadaniach otwartych krótkiej odpowiedzi oraz w wypracowaniu</h4>
+    <h5>Klasy IV–VI</h5>
+    <ol>
+     <li>René Goscinny, Jean-Jacques Sempé, <em>Mikołajek</em> (wybór opowiadań)</li>
+     <li>Ignacy Krasicki, wybrane bajki</li>
+     <li>Adam Mickiewicz, <em>Pan Tadeusz</em> (wybrane fragmenty)</li>
+     <li>Józef Wybicki, <em>Mazurek Dąbrowskiego</em></li>
+     <li>wybrane mity greckie, w tym mit o powstaniu świata oraz mity o Prometeuszu, o Syzyfie, o Demeter i Korze, o Dedalu i Ikarze, o Heraklesie, o Tezeuszu i Ariadnie</li>
+     <li><em>Biblia</em>: stworzenie świata i człowieka oraz wybrane przypowieści ewangeliczne, w tym o talentach, o miłosiernym Samarytaninie</li>
+     <li>wybrane podania i legendy polskie</li>
+     <li>wybrane baśnie polskie i europejskie</li>
+     <li>Maria Konopnicka, <em>Rota</em></li>
+    </ol>
+    <p class="e8-source-credit"><sup>1</sup> W roku szkolnym 2025/2026 zadania w części I arkusza, które będą dotyczyły lektur obowiązkowych dla klas IV–VI, będą odnosić się wyłącznie do fragmentu lektury zamieszczonego w arkuszu egzaminacyjnym, nie będą sprawdzały znajomości treści lub problematyki całej lektury obowiązkowej.</p>
+    <h4>Lektury obowiązkowe wykreślone w podstawie programowej z 2024 r., do których także można odwołać się w zadaniach otwartych krótkiej odpowiedzi oraz w wypracowaniu</h4>
+    <h5>Klasy IV–VI</h5>
+    <ol>
+     <li>Charles Perrault, <em>Kopciuszek</em></li>
+     <li>Adam Mickiewicz, <em>Powrót taty</em>, <em>Pani Twardowska</em></li>
+     <li>Bolesław Prus, <em>Katarynka</em></li>
+     <li>Aleksander Puszkin, <em>Bajka o rybaku i rybce</em></li>
+     <li>Henryk Sienkiewicz, <em>W pustyni i w puszczy</em></li>
+     <li>Juliusz Słowacki, <em>W pamiętniku Zofii Bobrówny</em></li>
+     <li>legendy polskie: o Lechu, o Piaście, o Kraku i Wandzie</li>
+     <li>mit o Orfeuszu i Eurydyce</li>
+     <li>przypowieści: o siewcy, o pannach roztropnych</li>
+    </ol>
+    <h5>Klasy VII i VIII</h5>
+    <ol>
+     <li>Jan Kochanowski, treny I i V</li>
+     <li>Ignacy Krasicki, <em>Żona modna</em></li>
+     <li>Adam Mickiewicz, <em>Śmierć pułkownika</em>, wybrany utwór z cyklu <em>Sonety krymskie</em>, <em>Pan Tadeusz</em> (księgi: III, V, VI, VII, VIII, IX)</li>
+     <li>Melchior Wańkowicz, <em>Tędy i owędy</em> (wybrany reportaż)</li>
+    </ol>
+   </section>
+teksty:
+  przyjaciel-automateusza:
+    autor: Stanisław Lem
+    tytul: Przyjaciel Automateusza
+    html: |-
+      <section class="e8-source-text" id="tekst-lema"><div class="e8-article-smalltitle">Tekst źródłowy · do zadań 1–5 i 8</div>
+      <p><strong>Przeczytaj tekst i wykonaj zadania.</strong></p><h3>Stanisław Lem<br><strong>PRZYJACIEL AUTOMATEUSZA</strong></h3><div class="e8-source-prose">
+      <p>Pewien robot, mając wyruszyć w daleką a niebezpieczną drogę, posłyszał o wielce pożytecznym urządzeniu, które wynalazca jego nazwał elektrycznym przyjacielem. Pomyślał, że raźniej mu będzie na duszy, jeśli otrzyma towarzysza, choćby miała nim być tylko maszyna, udał się więc do wynalazcy i poprosił, aby opowiedział o sztucznym przyjacielu.</p>
+      <p>– Służę ci – odparł wynalazca. (Jak wiadomo, w bajkach wszyscy się „tykają”<sup>1</sup>, nawet smoków nie tytułuje się panami i jedynie do królów trzeba się odzywać w liczbie mnogiej). To mówiąc, wyjął z kieszeni garść metalowych ziarenek, podobnych do drobnego śrutu.</p>
+      <p>– Co to jest? – zdziwił się robot.</p>
+      <p>– A jak się nazywasz, bo zapomniałem cię o to zapytać we właściwym miejscu tej bajki? – spytał wynalazca.</p>
+      <p>– Nazywam się Automateusz.</p>
+      <p>– To dla mnie za długie, będę cię nazywał Automkiem.</p>
+      <p>– Kiedy to od Automasza, ale niech ci będzie – odparł tamten.</p>
+      <p>– A zatem, mój zacny Automku, masz przed sobą garść elektroprzyjaciół. Musisz wiedzieć, że z powołania i specjalizacji jestem miniaturyzatorem. To znaczy urządzenia wielkie i ciężkie zmieniam na małe i przenośne. Każde takie ziarenko jest koncentratem elektrycznego myślenia, niezmiernie wszechstronnym i rozumnym. Nie powiem ci, że to geniusz, gdyż byłaby to przesada, podobna do fałszywej reklamy. Co prawda, zamiarem moim jest właśnie stworzyć elektrycznych geniuszów i nie spocznę, póki nie zrobię tak malutkich, aby ich można było nosić w kieszeni tysiące; dopiero kiedy wsypię ich do worków i będę sprzedawał na wagę, jak piasek, dopnę wymarzonego celu. Ale mniejsza o te moje plany na przyszłość, na razie sprzedaję elektroprzyjaciół na sztuki, i to niedrogo: za jednego biorę tyle, ile zaważy, w brylantach. Przyznasz chyba, jaka to umiarkowana cena, wziąwszy pod uwagę, że możesz takiego elektroprzyjaciela włożyć do ucha, gdzie będzie ci szeptał dobre rady i służył wszelką informacją. […] Czy bierzesz go? Gdybyś reflektował na tuzin, mógłbym odstąpić taniej…</p>
+      <p>– Nie, na razie wystarczy mi jeden – odparł Automateusz. – Ale chciałbym jeszcze wiedzieć, czego właściwie mogę się po nim spodziewać? Czy potrafi dopomóc w ciężkiej sytuacji życiowej?</p>
+      <p>– Jasne, przecież po to właśnie jest! – odparł pogodnie wynalazca. Podrzucił na dłoni garść ziaren, lśniących metalicznie, gdyż były sporządzone z rzadkich metali, i ciągnął:</p>
+      <p>– Oczywiście, nie możesz liczyć na pomoc w sensie fizycznym, ale nie o nią przecież chodzi. Pokrzepiające uwagi, dobre i bystre rady, rozsądne refleksje, korzystne dla ciebie wskazania, napomnienia, przestrogi, jak również słowa otuchy, sentencje, dodające wiary we własne siły, oraz głębokie myśli, pozwalające sprostać każdej, jakiejkolwiek trudnej, a nawet groźnej sytuacji – oto tylko drobna część repertuaru moich elektroprzyjaciół. Są absolutnie oddani, wierni, stale przytomni, bo nigdy nie śpią, są też nad wyraz trwali, estetyczni, a sam widzisz, jacy poręczni! Więc jak, bierzesz tylko jednego?</p>
+      <p>– Tak – odparł Automateusz. – Powiedz mi jeszcze, proszę, co będzie, jeżeli mi go ktoś ukradnie? Czy wróci do mnie? Czy doprowadzi złodzieja do zguby?</p>
+      <p>– Co to, to nie – odrzekł wynalazca. – Będzie mu służył tak samo pilnie i wiernie jak poprzednio tobie. Nie możesz wymagać zbyt wiele, mój Automku, nie opuści cię w biedzie, jeśli ty jego nie opuścisz. Ale to ci nie grozi, jeżeli tylko włożysz go do ucha i będziesz miał je zawsze zatkane watą…</p>
+      <p>– Dobrze – zgodził się Automateusz. – A jak mam do niego mówić?</p>
+      <p>– Wcale nie musisz mówić, wystarczy, abyś bezdźwięcznie wyszeptał cokolwiek, a usłyszy cię doskonale. Co do jego imienia, to zwie się Wuch. Możesz mówić doń „mój Wuchu”, to wystarczy.</p>
+      <p>– Doskonale – odparł Automateusz.</p>
+      <p>Zważyli Wucha, wynalazca otrzymał zań ładny brylancik, a robot, uspokojony, że ma już towarzysza, bliską duszę na daleką drogę, ruszył przed siebie.</p>
+      </div><p class="e8-source-credit">Stanisław Lem, <em>Przyjaciel Automateusza</em>, w: <em>Bajki robotów</em>, Kraków 2017.</p><p class="e8-source-credit"><sup>1</sup> <em>Tykać się</em> – zwracając się do kogoś, mówić mu <em>ty</em>; mówić komuś po imieniu.</p><p><strong>[579 wyrazów]</strong></p></section>
+  czy-mozemy-ksztaltowac-nasza-przyszlosc:
+    autor: Stephen Hawking
+    tytul: Czy możemy kształtować naszą przyszłość?
+    html: |-
+      <section class="e8-source-text" id="tekst-hawkinga"><div class="e8-article-smalltitle">Tekst źródłowy · do zadań 11–16</div>
+      <p><strong>Przeczytaj tekst i wykonaj zadania.</strong></p><h3>Stephen Hawking<sup>1</sup><br><strong>CZY MOŻEMY KSZTAŁTOWAĆ NASZĄ PRZYSZŁOŚĆ?</strong></h3>
+      <div class="e8-source-prose">
+      <p>Gdy pomyślę o geniuszu, od razu przychodzi mi do głowy Einstein<sup>2</sup>. Skąd się wzięły jego genialne idee? Być może z połączenia takich cech jak wnikliwa intuicja, nieschematyczne myślenie i wybitny intelekt. Einstein potrafił zajrzeć pod powierzchnię rzeczywistości, aby dotrzeć do jej głębokiej struktury. Nie ulegał dyktatowi zdrowego rozsądku. Miał odwagę zgłębiać idee, które innym zdawały się niedorzeczne. I to wyzwoliło kreatywne moce jego umysłu, co zapewniło mu rangę największego geniusza nie tylko jego czasów, lecz także wszystkich czasów.</p>
+      <p>Sto lat później fizycy wiedzą znacznie więcej o wszechświecie aniżeli Einstein. Dysponujemy obecnie potężnymi narzędziami badawczymi, jak akceleratory cząstek<sup>3</sup>, superkomputery czy teleskopy kosmiczne. A jednak wyobraźnia nadal ma ogromne znaczenie. Dzięki niej możemy m.in. przemieszczać się bez ograniczeń w czasie i przestrzeni czy rozpatrywać najbardziej egzotyczne zjawiska przyrody.</p>
+      <p>Jako małego chłopca niezwykle interesowało mnie, jak rozmaite rzeczy działają. W owych czasach można było po prostu coś rozebrać i podpatrzeć mechanizm. Nie zawsze udawało się ponownie złożyć zabawki, które rozłożyłem na części, jednak niewątpliwie w ten sposób nauczyłem się więcej niż współcześnie chłopiec lub dziewczynka, którzy próbowali zrobić to samo ze smartfonem.</p>
+      <p>Moja obecna praca również polega na dociekaniu, jak coś działa, tyle że w znacznie większej skali. Już nie demontuję miniaturowych kolejek, lecz usiłuję dojść do tego, jak działa wszechświat. Jest to skomplikowane zajęcie, które fascynowało mnie i przyprawiało o dreszcz emocji przez całe moje dorosłe życie. Poszczęściło mi się, że żyłem w okresie wspaniałego rozkwitu obranej przeze mnie dyscypliny, kosmologii, która zajmuje się badaniem początków wszechświata.</p>
+      <p>Obecnie, dzięki pracom teoretycznym i sukcesom badań eksperymentalnych, kosmologia doprowadziła do tego, że wszechświat ma przed nami coraz mniej tajemnic. Jednak nadal są wielkie pytania, na które nie znamy odpowiedzi, i przed nami jest jeszcze wiele pracy.</p>
+      <p>Co więc czeka tych, którzy są młodzi w chwili obecnej? Mogę powiedzieć z pełnym przekonaniem, że ich przyszłość będzie uzależniona od nauki i techniki w większym stopniu niż wcześniejszych pokoleń. Będą oni musieli poznać naukę lepiej niż ktokolwiek przed nimi, gdyż będzie ona stanowić o ich codziennym życiu.</p>
+      <p>Tak naprawdę nie wiemy, na czym będzie polegać następne wielkie odkrycie naukowe ani kto tego dokona. Jeżeli ukażemy satysfakcję, jaką dają odkrycia, zastosujemy innowacyjne i przystępne sposoby upowszechniania wiedzy, to istotnie zwiększymy szansę na odnalezienie nowego Einsteina i zainspirowanie go do podjęcia pracy naukowej. Kimkolwiek on się okaże.</p>
+      <p>Pamiętajcie zatem, aby kierować wzrok ku gwiazdom, a nie – patrzeć na własne stopy. Próbujcie rozeznać się w tym, co widzicie, i zadawajcie sobie pytanie, dlaczego wszechświat w ogóle istnieje. Bądźcie dociekliwi. Najważniejsze, aby się nie poddawać. Puśćcie wodze swojej wyobraźni. Kształt przyszłości zależy od was.</p>
+      </div><p class="e8-source-credit">Na podstawie: Stephen Hawking, <em>Czy możemy kształtować naszą przyszłość?</em>,<br>[w:] tenże, <em>Krótkie odpowiedzi na wielkie pytania</em>, przeł. Marek Krośniak, Poznań 2018.</p><p class="e8-source-credit"><sup>1</sup> Stephen Hawking (1942–2018) – wybitny brytyjski fizyk i astronom.<br><sup>2</sup> Albert Einstein (1879–1955) – wybitny fizyk i matematyk, laureat Nagrody Nobla.<br><sup>3</sup> <em>Akcelerator cząstek</em> – urządzenie służące do nadawania cząstkom elementarnym wielkich prędkości, stosowane m.in. w fizyce jądrowej.</p><p><strong>[455 wyrazów]</strong></p></section>
+zadania:
+  1:
+    punkty: 1
+    typ: zamkniete
+    tytul: Rozumienie fabuły – Automateusz
+    teksty:
+    - przyjaciel-automateusza
+    strona_arkusza: 6
+    polecenie_html: |-
+      <p><strong>Na podstawie przytoczonego fragmentu utworu <em>Przyjaciel Automateusza</em> oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.</strong></p><table aria-label="Stwierdzenia z odpowiedziami P i F" class="e8-exam-table e8-exam-table--pf"><tbody><tr><td>Automateusz spotkał się z wynalazcą, aby nakłonić go do stworzenia elektrycznego przyjaciela.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>Automateusz oczekiwał, że elektryczny przyjaciel będzie dla niego wsparciem podczas podróży.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table>
+  2:
+    punkty: 1
+    typ: zamkniete
+    tytul: Wyszukiwanie informacji sprzecznej z tekstem
+    teksty:
+    - przyjaciel-automateusza
+    strona_arkusza: 6
+    polecenie_html: |-
+      <p><strong>Która z podanych informacji jest <u>niezgodna</u> z treścią przytoczonego fragmentu utworu <em>Przyjaciel Automateusza</em>? Wybierz właściwą odpowiedź spośród podanych.</strong></p><div class="e8-full-options"><div><b>A.</b><span>Wynalazca zamierzał kontynuować pracę nad miniaturyzowaniem elektrycznych przyjaciół.</span></div><div><b>B.</b><span>Wynalazca obiecał Automateuszowi, że elektryczny przyjaciel będzie mu zawsze wierny, niezależnie od okoliczności.</span></div><div><b>C.</b><span>Wynalazca wyposażył elektrycznego przyjaciela w umiejętność wspierania swojego towarzysza podróży.</span></div><div><b>D.</b><span>Wynalazca wyjaśnił Automateuszowi, że na cenę elektrycznego przyjaciela wpływa jego waga.</span></div></div><p><strong><em>PRZENIEŚ ROZWIĄZANIA ZADAŃ 1. I 2. NA KARTĘ ODPOWIEDZI!</em></strong></p>
+  3:
+    punkty: 1
+    typ: zamkniete
+    tytul: Kontekst wypowiedzi narratora
+    teksty:
+    - przyjaciel-automateusza
+    strona_arkusza: 7
+    polecenie_html: |-
+      <p><strong>Dokończ zdanie tak, aby było zgodne z treścią przytoczonego fragmentu utworu <em>Przyjaciel Automateusza</em>. Wybierz właściwą odpowiedź spośród podanych.</strong></p><p>Wynalazca, używając sformułowania <em>Służę ci</em>, zwrócił się do Automateusza na „ty”, co według narratora jest zgodne z zasadami</p><div class="e8-full-options"><div><b>A.</b><span>przyjętymi w świecie bajek.</span></div><div><b>B.</b><span>komunikowania się z robotami.</span></div><div><b>C.</b><span>zwracania się do ludzi młodych.</span></div><div><b>D.</b><span>obowiązującymi wśród znajomych.</span></div></div>
+  4:
+    punkty: 1
+    typ: otwarte
+    tytul: Argumentacja i perswazja
+    teksty:
+    - przyjaciel-automateusza
+    strona_arkusza: 7
+    polecenie_html: |-
+      <p>Przeczytaj definicję wyrazu <em>perswazja</em> ze słownika języka polskiego.</p><blockquote class="e8-source-quote">«przekonywanie kogoś, aby zrobił coś lub zachował się w sposób, jakiego chce inna osoba»<small>Na podstawie: www.wsjp.pl</small></blockquote><p><strong>Do podanej niżej tezy sformułuj argument. Odwołaj się do powyższej definicji oraz do przytoczonego fragmentu utworu <em>Przyjaciel Automateusza</em>.</strong></p><p>Teza: Wynalazca, z którym spotkał się Automateusz, dobrze opanował sztukę perswazji.</p><p>Argument: …</p>
+  5:
+    punkty: 1
+    typ: zamkniete
+    tytul: Narrator i jego komentarz
+    teksty:
+    - przyjaciel-automateusza
+    strona_arkusza: 7
+    polecenie_html: |-
+      <p><strong>Na podstawie przytoczonego fragmentu utworu <em>Przyjaciel Automateusza</em> oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.</strong></p><table aria-label="Stwierdzenia z odpowiedziami P i F" class="e8-exam-table e8-exam-table--pf"><tbody><tr><td>Z pierwszego akapitu przytoczonego fragmentu utworu wynika, że narrator wie, o czym myśli Automateusz.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>Zdanie umieszczone w nawiasie jest komentarzem narratora do pierwszej wypowiedzi wynalazcy.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table><p><strong><em>PRZENIEŚ ROZWIĄZANIA ZADAŃ 3. I 5. NA KARTĘ ODPOWIEDZI!</em></strong></p>
+  6:
+    punkty: 1
+    typ: zamkniete
+    tytul: Rodzina wyrazów i funkcja formantu
+    strona_arkusza: 8
+    polecenie_html: |-
+      <p><strong>Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.</strong></p><table aria-label="Stwierdzenia z odpowiedziami P i F" class="e8-exam-table e8-exam-table--pf"><tbody><tr><td>Wyrazy <em>brylant</em> i <em>brylancik</em> należą do tej samej rodziny wyrazów.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>W wyrazie <em>brylancik</em> formant pełni tę samą funkcję co formant w wyrazie <em>ziarenko</em>.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table><p><strong><em>PRZENIEŚ ROZWIĄZANIE ZADANIA 6. NA KARTĘ ODPOWIEDZI!</em></strong></p>
+  7:
+    punkty: 1
+    typ: otwarte
+    tytul: 'Interpunkcja: trzy brakujące przecinki'
+    strona_arkusza: 8
+    polecenie_html: |-
+      <p><strong>Aby zwiększyć sprzedaż urządzeń produkowanych przez siebie, wynalazca, bohater utworu <em>Przyjaciel Automateusza</em>, przygotował krótki tekst reklamowy.<br/>Niestety, zabrakło w nim <u>trzech przecinków</u>. Uzupełnij poniższy zapis tak, aby był zgodny z zasadami interpunkcji.</strong></p><div class="e8-source-quote"><p>Jeśli potrzebujesz towarzysza przyjdź do mnie. Możesz zyskać przyjaciela, który wesprze Cię w każdej sytuacji. Będzie wierny i stale przytomny, a przy tym estetyczny poręczny i trwały. Zapłacisz w brylantach – tyle, ile waży. Kupując kilku elektroprzyjaciół masz gwarancję korzystnego rabatu.</p><figure class="e8-exam-figure e8-exam-figure--compact"><img alt="Metalowe kulki przedstawiające elektroprzyjaciół" src="../../assets/exam-images/polski-2026-zadanie-7.png"/></figure><small>Wynalazca</small></div>
+  8:
+    punkty: 3
+    typ: mieszane
+    tytul: Zdanie pojedyncze, zdanie złożone i spójniki
+    teksty:
+    - przyjaciel-automateusza
+    strona_arkusza: 9
+    polecenie_html: |-
+      <p><strong>8.1. Uzupełnij poniższe zdanie. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.</strong></p><p>Wypowiedzenie <em>Każde takie ziarenko jest koncentratem elektrycznego myślenia, niezmiernie wszechstronnym i rozumnym</em> jest zdaniem <span class="e8-exam-options"><span>A</span><span>B</span></span>, podobnie jak wypowiedzenie <span class="e8-exam-options"><span>C</span><span>D</span></span>.</p><div class="e8-full-options"><div><b>A.</b><span>pojedynczym</span></div><div><b>B.</b><span>złożonym</span></div><div><b>C.</b><span><em>Gdybyś reflektował na tuzin, mógłbym odstąpić taniej</em></span></div><div><b>D.</b><span><em>A zatem, mój zacny Automku, masz przed sobą garść elektroprzyjaciół</em></span></div></div><p><strong>8.2. Przekształć trzy poniższe zdania pojedyncze w <u>zdanie wielokrotnie złożone</u>, zachowując sens wypowiedzi. Wykorzystaj <u>dwa</u> spójniki wybrane spośród podanych w ramce.<br/>Uwaga. W zadaniu będzie oceniana poprawność interpunkcyjna.</strong></p><div class="e8-exam-keywords"><em>czy　 i　 którzy　 lub　 ponieważ　 więc</em></div><ol><li><em>Wynalazcy udało się stworzyć elektroprzyjaciół.</em></li><li><em>Elektroprzyjaciele byli niewielkich rozmiarów.</em></li><li><em>Elektroprzyjaciele mieścili się nawet w kieszeni.</em></li></ol><p><strong><em>PRZENIEŚ ROZWIĄZANIE ZADANIA 8.1. NA KARTĘ ODPOWIEDZI!</em></strong></p>
+  9:
+    punkty: 2
+    typ: otwarte
+    tytul: Mały Książę – interpretacja fotografii
+    lektury:
+    - tytul: Mały Książę
+      rola: wskazana
+    strona_arkusza: 10
+    polecenie_html: |-
+      <p>Przygotowujesz prezentację na temat przyjaźni i chcesz ją zilustrować zdjęciami nawiązującymi do treści <em>Małego Księcia</em> Antoine’a de Saint-Exupéry’ego.</p><p><strong>Spośród poniższych zdjęć wybierz dwa i wyjaśnij związek każdego z nich z <u>tematem przyjaźni</u> przedstawionej w <em>Małym Księciu</em>.</strong></p><figure class="e8-exam-figure"><img alt="Zdjęcia z arkusza, w kolejności: 1. zboże, 2. pustynia, 3. lecące ptaki, 4. wąż, 5. czerwona róża, 6. lis. Źródło zdjęć: www.pixabay.com." src="../../assets/exam-images/polski-2026-zadanie-9.png"/></figure><p>Zdjęcie numer: ………<br/>Wyjaśnienie: …</p><p>Zdjęcie numer: ………<br/>Wyjaśnienie: …</p>
+  10:
+    punkty: 2
+    typ: otwarte
+    tytul: Kamienie na szaniec – Rudy i jego motywy
+    lektury:
+    - tytul: Kamienie na szaniec
+      rola: rozpoznanie fragmentu
+    strona_arkusza: 11
+    polecenie_html: |-
+      <p>Przeczytaj poniższy fragment utworu.</p><blockquote class="e8-source-quote"><em>Drugi wynalazek był jeszcze bardziej pomysłowy. Wynalazca nazwał go „wiecznym piórem”. […] Wystarczy powiedzieć, że za jego pomocą można było pisać farbą wielkie i grube litery na wysokości trzech do czterech metrów. Ku pochwale Rudego stwierdzić należy, że „wieczne pióro” było niewielkie i łatwo dawało się ukryć nawet pod marynarką. Dodać trzeba, że w czasie pisania „wiecznym piórem” zbyteczne było maczanie go co chwila w farbie. Całe słowo pisało się jednym zamachem.</em></blockquote><p><strong>10.1. Podaj tytuł lektury obowiązkowej, z której pochodzi powyższy fragment.</strong></p><p>Tytuł lektury: …</p><p><strong>10.2. Czy prawdziwe jest – Twoim zdaniem – twierdzenie, że bohater, o którym mowa w powyższym fragmencie utworu, podejmował się pracy nad wynalazkami, aby zaspokoić swoje ambicje?</strong></p><p><strong>Przedstaw swoje stanowisko i je uzasadnij. W argumentacji odwołaj się do znajomości całego utworu, z którego pochodzi zacytowany fragment.</strong></p><p>Stanowisko: …<br/>Uzasadnienie: …</p>
+  11:
+    punkty: 2
+    typ: otwarte
+    tytul: Hawking – dobór pytań do akapitów
+    teksty:
+    - czy-mozemy-ksztaltowac-nasza-przyszlosc
+    strona_arkusza: 13
+    polecenie_html: |-
+      <p><strong>Z podanych pytań wybierz te, na które odpowiedzi zawarto we wskazanych akapitach tekstu Stephena Hawkinga, i wpisz do tabeli oznaczenia literowe tych pytań. Każdemu akapitowi przyporządkuj jedno pytanie.</strong></p><div class="e8-full-options"><div><b>A.</b><span>Czym pasjonował się Hawking w dzieciństwie?</span></div><div><b>B.</b><span>Jakie cechy charakteryzowały Einsteina jako naukowca?</span></div><div><b>C.</b><span>Do czego naukowcom może być potrzebna wyobraźnia?</span></div><div><b>D.</b><span>Co może zachęcić uczonych do podjęcia pracy naukowej?</span></div><div><b>E.</b><span>Czy kosmologia wyjaśniła już wszystkie zagadki wszechświata?</span></div></div><table class="e8-exam-table"><thead><tr><th scope="col">Akapit</th><th scope="col">Pytanie</th></tr></thead><tbody><tr><td>3.</td><td></td></tr><tr><td>5.</td><td></td></tr><tr><td>7.</td><td></td></tr></tbody></table>
+    uklad_przed_html: |-
+      </section>
+       <section class="e8-article-group" id="blok-11"><div class="e8-article-grouphead"><span>CZĘŚĆ 02 / 03</span><h2>Nauka i rozumowanie</h2><p>Stephen Hawking, czytanie ze zrozumieniem, argumentacja i analiza języka.</p></div>{{czy-mozemy-ksztaltowac-nasza-przyszlosc}}
+  12:
+    punkty: 1
+    typ: zamkniete
+    tytul: Wnioskowanie z tekstu popularnonaukowego
+    teksty:
+    - czy-mozemy-ksztaltowac-nasza-przyszlosc
+    strona_arkusza: 13
+    polecenie_html: |-
+      <p><strong>Które z poniższych stwierdzeń jest zgodne z treścią tekstu Stephena Hawkinga?<br/>Wybierz właściwą odpowiedź spośród podanych.</strong></p><div class="e8-full-options"><div><b>A.</b><span>Połączenie wyobraźni i nauki prowadzi do lepszego poznania świata.</span></div><div><b>B.</b><span>Obecny stan wiedzy zniechęca ludzi do podejmowania badań naukowych.</span></div><div><b>C.</b><span>W kolejnych latach wpływ nauki i techniki na nasze życie będzie stopniowo malał.</span></div><div><b>D.</b><span>Dzięki pracy kosmologów uda się wkrótce odkryć wszystkie tajemnice wszechświata.</span></div></div>
+  13:
+    punkty: 1
+    typ: zamkniete
+    tytul: Charakterystyka Einsteina
+    teksty:
+    - czy-mozemy-ksztaltowac-nasza-przyszlosc
+    strona_arkusza: 13
+    polecenie_html: |-
+      <p><strong>Dokończ zdanie tak, aby było zgodne z treścią tekstu Stephena Hawkinga. Wybierz właściwą odpowiedź spośród podanych.</strong></p><p>Z pierwszego akapitu tekstu wynika, że autor uważa Einsteina za geniusza wszech czasów ze względu między innymi na</p><div class="e8-full-options"><div><b>A.</b><span>powszechnie uznane podejście do nauki.</span></div><div><b>B.</b><span>odwagę i kreatywność w sposobie rozumowania.</span></div><div><b>C.</b><span>opieranie się na zweryfikowanych wynikach badań.</span></div><div><b>D.</b><span>dystans wobec postaw badawczych opartych na intuicji.</span></div></div><p><strong><em>PRZENIEŚ ROZWIĄZANIA ZADAŃ 12. I 13. NA KARTĘ ODPOWIEDZI!</em></strong></p>
+  14:
+    punkty: 1
+    typ: otwarte
+    tytul: Relacje między akapitami
+    teksty:
+    - czy-mozemy-ksztaltowac-nasza-przyszlosc
+    strona_arkusza: 14
+    polecenie_html: |-
+      <p><strong>Wyjaśnij, jaki związek zachodzi między treścią akapitów 3. i 4.</strong></p>
+  15:
+    punkty: 2
+    typ: otwarte
+    tytul: Lektura obowiązkowa i argument literacki
+    teksty:
+    - czy-mozemy-ksztaltowac-nasza-przyszlosc
+    lektury:
+    - tytul: lektura obowiązkowa
+      rola: dowolny wybór
+    strona_arkusza: 14
+    polecenie_html: |-
+      <p><strong>Spośród lektur obowiązkowych wybierz tę, której bohater w swoim postępowaniu kierował się zasadą <em>Najważniejsze, aby się nie poddawać</em>. Podaj tytuł tej lektury i jej bohatera.</strong></p><p><strong>Uzasadnij swój wybór. W uzasadnieniu przywołaj sytuację z tej lektury, ilustrującą Twoją argumentację.</strong></p><p><em>Uwaga! Lista lektur obowiązkowych znajduje się na <a href="#lista-lektur">stronach 3 i 4</a> tego arkusza egzaminacyjnego.</em></p><p>Tytuł lektury: …<br/>Bohater lektury: …<br/>Uzasadnienie: …</p>
+  16:
+    punkty: 1
+    typ: zamkniete
+    tytul: Podmiot i przydawka – ważne podkreślenie
+    teksty:
+    - czy-mozemy-ksztaltowac-nasza-przyszlosc
+    strona_arkusza: 14
+    polecenie_html: |-
+      <p><strong>Oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.</strong></p><table aria-label="Stwierdzenia z odpowiedziami P i F" class="e8-exam-table e8-exam-table--pf"><tbody><tr><td>W wypowiedzeniu <em>Kształt przyszłości zależy od <u>was</u></em> podkreślony wyraz pełni funkcję podmiotu.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>W wypowiedzeniu <em>Kształt <u>przyszłości</u> zależy od was</em> podkreślony wyraz pełni funkcję przydawki.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table><p><strong><em>PRZENIEŚ ROZWIĄZANIE ZADANIA 16. NA KARTĘ ODPOWIEDZI!</em></strong></p>
+  17:
+    punkty: 3
+    typ: otwarte
+    tytul: Ogłoszenie – forma i perswazja
+    strona_arkusza: 15
+    polecenie_html: |-
+      <p><strong>Zredaguj ogłoszenie o wykładzie na temat <em>Wybitni naukowcy</em>. Zachęć do udziału w tym wydarzeniu, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do tematyki wykładu.<br/>Uwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.</strong></p><div class="e8-exam-announcement"><strong>OGŁOSZENIE</strong><figure class="e8-exam-figure e8-exam-figure--compact"><img alt="Ilustracja z arkusza przedstawiająca symbole i wykresy naukowe" src="../../assets/exam-images/polski-2026-zadanie-17.png"/></figure></div>
+    uklad_przed_html: |-
+      </section>
+       <section class="e8-article-group" id="blok-17"><div class="e8-article-grouphead"><span>CZĘŚĆ 03 / 03</span><h2>Pisanie z sensem</h2><p>Praktyczne wzory ogłoszenia, przemówienia i opowiadania wraz z zasadami oceniania.</p></div>
+  18:
+    punkty: 20
+    typ: wypracowanie
+    tytul: 'Wypracowanie: przemówienie albo opowiadanie'
+    lektury:
+    - tytul: lektura obowiązkowa
+      rola: dowolny wybór
+    strona_arkusza: 16
+    polecenie_html: |-
+      <p>Wybierz <strong>jeden</strong> z podanych tematów i napisz wypracowanie.</p><ul>
+      <li>Pamiętaj o zachowaniu formy wypowiedzi wskazanej w temacie: napisz <strong>przemówienie</strong> albo <strong>opowiadanie</strong>.</li>
+      <li>W wypracowaniu odwołaj się do <strong>wybranej lektury obowiązkowej</strong>. Lista lektur obowiązkowych znajduje się na <a href="#lista-lektur">stronach 3 i 4</a> tego arkusza egzaminacyjnego.</li>
+      <li>Innym utworem literackim w przemówieniu może być także lektura obowiązkowa.</li>
+      <li>Twoja praca powinna liczyć co najmniej <strong>200 wyrazów</strong>.</li>
+      <li>Zapisz wypracowanie w wyznaczonym miejscu. Nie pisz na marginesie.</li>
+      <li>Pisz czytelnie.</li>
+      <li>Pamiętaj, że zabronione jest pisanie wypowiedzi obraźliwych, wulgarnych lub propagujących postępowanie niezgodne z prawem albo wypowiedzi aprobujących nieetyczne postępowanie bohatera.</li>
+      </ul><p>Temat 1.<br/><strong>Napisz <u>przemówienie</u> skierowane do swoich rówieśników, w którym przekonasz ich, że każdy może kształtować swoją przyszłość. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.</strong></p><p>Temat 2.<br/><strong>Napisz <u>opowiadanie</u> o spotkaniu z bohaterem wybranej lektury obowiązkowej. Podczas wspólnej przygody znaleźliście przedmiot o niezwykłych właściwościach, dzięki któremu Wasza przygoda zakończyła się pomyślnie. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.</strong></p><p><strong>WYPRACOWANIE<br/>na temat nr …</strong></p>

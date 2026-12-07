@@ -1,0 +1,23 @@
+{{ uklad(arkusz.uklad.poczatek_html) }}
+{% set maj = arkusz.uklad.wariant == "maj" %}
+{% for numer, zadanie in arkusz.zadania.items() %}
+{{ uklad(zadanie.uklad_przed_html | default("")) }}
+{% set rozwiazanie = rozwiazania[numer] %}
+<section class="e8-article-card" id="zadanie-{{ numer }}">
+  <div class="e8-article-cardtop"><div class="e8-article-number"><span>{{ "%02d" | format(numer) }}</span><div>{% if maj %}<small>ZADANIE {{ numer }}</small>{% endif %}<h3>{{ zadanie.tytul | default("Zadanie " ~ numer ~ ".") }}</h3></div></div><span class="e8-article-points">0–{{ zadanie.punkty }} pkt</span></div>
+  <div class="e8-article-question"><div class="e8-article-smalltitle">Treść arkusza CKE</div>{{ zadanie.polecenie_html | safe }}</div>
+  <div class="e8-article-answer"><span class="e8-answer-mark"{% if not maj %} aria-hidden="true"{% endif %}>✓</span><div><div class="e8-article-smalltitle">{{ "Poprawna odpowiedź / wymagany rezultat" if maj else "Odpowiedź lub zasady oceniania" }}</div>{{ rozwiazanie.klucz_html | safe }}</div></div>
+  <div class="e8-article-why">{{ rozwiazanie.wyjasnienie_html | safe }}{% for wyjasnienie in rozwiazanie.dodatkowe | default([]) %}{% if wyjasnienie.status == "opublikowany" %}<details class="e8-read-example"><summary>{{ wyjasnienie.tytul }}</summary>{{ wyjasnienie.tresc | markdown }}</details>{% endif %}{% endfor %}</div>
+  {{ rozwiazanie.kryteria_html | default("") | safe }}
+  {{ rozwiazanie.przyklad_html | default("") | safe }}
+  {% set przyklady = materialy.get(numer, []) %}
+  {% if przyklady and maj %}<div class="e8-writing-samples">{% endif %}
+  {% for przyklad in przyklady %}
+    {% if maj %}<div class="e8-writing-paper"><div class="e8-article-smalltitle">{{ przyklad.tytul }}</div>{{ przyklad.tresc | markdown }}</div>{% else %}<details class="e8-read-example"><summary>{{ przyklad.tytul }}</summary>{{ przyklad.tresc | markdown }}</details>{% endif %}
+  {% endfor %}
+  {% if przyklady and maj %}</div>{% endif %}
+  {{ rozwiazanie.uwaga_html | default("") | safe }}
+  <div class="e8-article-source">{% for link in rozwiazanie.odsylacze %}<a href="{{ pdf(link.plik) }}#page={{ link.strona }}"{% if maj %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ link.etykieta }}</a>{% endfor %}<a href="#spis-zadan">↑ Spis zadań</a></div>
+</section>
+{% endfor %}
+{{ uklad(arkusz.uklad.koniec_html) }}

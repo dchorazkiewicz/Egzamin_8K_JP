@@ -1,6 +1,14 @@
 site_name: Egzamin Ósmoklasisty
 site_description: Repozytorium materiałów i opracowań egzaminacyjnych.
 
+hooks:
+  - scripts/opracowania.py
+
+watch:
+  - content
+  - templates
+  - scripts/opracowania.py
+
 extra_css:
   - stylesheets/e8-modern.css
   - stylesheets/e8-dropdown-fix.css
@@ -11,6 +19,7 @@ extra_css:
   - stylesheets/e8-math.css
 
 extra_javascript:
+  - javascripts/e8-opracowania.js
   - javascripts/e8-catalog.js
   - javascripts/e8-study-data.js
   - javascripts/e8-study-polish-2026.js

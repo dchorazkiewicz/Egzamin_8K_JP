@@ -103,27 +103,10 @@
     makeLink(record.links.exam, "Arkusz PDF ↗", true);
     makeLink(record.links.answers, "Odpowiedzi ↗", false);
     makeLink(record.links.transcript, "Transkrypcja ↗", false);
-    // Show links only to pages that exist; Polish is an edition,
-    // English 2026 is a clearly labelled educational pilot with TTS.
-    if (record.year === 2026 && record.links.exam && record.links.answers) {
+    if (record.links.exam && record.links.answers) {
       const fileName = decodeURIComponent(new URL(record.links.exam).pathname.split("/").pop() || "");
       const stem = fileName.replace(/\.pdf$/i, "");
-      const published = {
-        "jezyk-polski-2026-egzamin-osmoklasisty": {
-          url:"../opracowania/polski-2026/",
-          title:"Czytaj opracowanie →",
-          aria:"Pełne opracowanie HTML — język polski, egzamin główny 2026"
-        },
-        "jezyk-polski-2026-styczen-egzamin-osmoklasisty-probny": {
-          url:"../opracowania/polski-2026-styczen/",
-          title:"Czytaj opracowanie →",
-          aria:"Opracowanie HTML — język polski, egzamin próbny ze stycznia 2026"
-        },
-        "jezyk-polski-2026-czerwiec-egzamin-osmoklasisty-dodatkowy": {
-          url:"../opracowania/polski-2026-czerwiec/",
-          title:"Czytaj opracowanie →",
-          aria:"Opracowanie HTML — język polski, termin dodatkowy z czerwca 2026"
-        },
+      const published = window.e8Opracowania?.[stem] || {
         "matematyka-2026-egzamin-osmoklasisty": {
           url:"../opracowania/matematyka-2026/",
           title:"Czytaj rozwiązania →",

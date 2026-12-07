@@ -1,0 +1,259 @@
+zadania:
+  1:
+    strona_klucza: 2
+    odpowiedz_cke: C
+    klucz_html: |-
+      <p>C</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Staś mówi, że chce zostać inżynierem albo marynarzem, a w razie wojny w Polsce zamierza walczyć.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 6
+      etykieta: Oryginalne polecenie, s. 6 ↗
+    - plik: klucz
+      strona: 2
+      etykieta: Zasady oceniania CKE, s. 2 ↗
+  2:
+    strona_klucza: 2
+    odpowiedz_cke: PF
+    klucz_html: |-
+      <p>PF</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Dla Stasia opieka nad Nel jest oczywista. Jednocześnie uważa, że Nel jest za mała, by nazwać ją damą.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 6
+      etykieta: Oryginalne polecenie, s. 6 ↗
+    - plik: klucz
+      strona: 2
+      etykieta: Zasady oceniania CKE, s. 2 ↗
+  3:
+    strona_klucza: 3
+    odpowiedz_cke: B
+    klucz_html: |-
+      <p>B</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Nel przypomina, że Staś wcześniej porównał jej zachowanie do zachowania trzynastolatki, i dodaje, że za dziesięć lat będzie miała osiemnaście lat.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 6
+      etykieta: Oryginalne polecenie, s. 6 ↗
+    - plik: klucz
+      strona: 3
+      etykieta: Zasady oceniania CKE, s. 3 ↗
+  4:
+    strona_klucza: 3
+    klucz_html: |-
+      <p>1 pkt za dwie poprawne przyczyny podane własnymi słowami.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Przykład: po deszczu warunki podróży się poprawiły, a dzieci miały wystarczająco dużo wody i jedzenia.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 6
+      etykieta: Oryginalne polecenie, s. 6 ↗
+    - plik: klucz
+      strona: 3
+      etykieta: Zasady oceniania CKE, s. 3 ↗
+  5:
+    strona_klucza: 4
+    odpowiedz_cke: A
+    klucz_html: |-
+      <p>A</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Staś wspomina trzy pozostałe zachowania. O obronie honoru nie mówi.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 7
+      etykieta: Oryginalne polecenie, s. 7 ↗
+    - plik: klucz
+      strona: 4
+      etykieta: Zasady oceniania CKE, s. 4 ↗
+  6:
+    strona_klucza: 4
+    klucz_html: |-
+      <p>6.1: „Zemsta”. 6.2: do Papkina. 6.3: stanowisko z poprawnym uzasadnieniem na podstawie całego utworu. Każdy podpunkt jest wart 1 pkt.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Papkina można uznać za przeciwieństwo rycerza Stasia, bo chwali się odwagą, ale jest tchórzliwy. Można też bronić odpowiedzi twierdzącej, wskazując, że wybrał Klarę na damę serca i się jej oświadczył.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 7
+      etykieta: Oryginalne polecenie, s. 7 ↗
+    - plik: klucz
+      strona: 4
+      etykieta: Zasady oceniania CKE, s. 4 ↗
+  7:
+    strona_klucza: 5
+    odpowiedz_cke: AD
+    klucz_html: |-
+      <p>AD</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>„Ich” jest zaimkiem. Dzieci obserwują lot papug, a nie samych skrzydeł.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 8
+      etykieta: Oryginalne polecenie, s. 8 ↗
+    - plik: klucz
+      strona: 5
+      etykieta: Zasady oceniania CKE, s. 5 ↗
+  8:
+    strona_klucza: 5
+    klucz_html: |-
+      <p>1 pkt za wszystkie trzy przecinki.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Wstaw przecinki po „w 1911 roku”, „przez Afrykę” i „odzyskują wolność”. Oddzielają odpowiednio zdania połączone przez „a”, imiesłowowy równoważnik i zdanie celu.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 8
+      etykieta: Oryginalne polecenie, s. 8 ↗
+    - plik: klucz
+      strona: 5
+      etykieta: Zasady oceniania CKE, s. 5 ↗
+  9:
+    strona_klucza: 6
+    klucz_html: |-
+      <p>2 pkt za numer i trafne powiązanie dwóch elementów wybranego plakatu z utworem. 1 pkt za numer i poprawne powiązanie jednego elementu. Można wybrać dowolny plakat.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Przykład do plakatu 1: korona symbolizuje dążenie Balladyny do władzy, a maliny przypominają rywalizację sióstr zakończoną zamordowaniem Aliny. Na plakacie 2 plama krwi obok maliny łączy tę samą rywalizację z pierwszą zbrodnią bohaterki.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 9
+      etykieta: Oryginalne polecenie, s. 9 ↗
+    - plik: klucz
+      strona: 6
+      etykieta: Zasady oceniania CKE, s. 6 ↗
+  10:
+    strona_klucza: 6
+    klucz_html: |-
+      <p>2 pkt za trafne określenie tematu i głównych treści przy odpowiednim poziomie ogólności. 1 pkt, jeśli ogólność jest zaburzona. Odpowiedź w całości złożona z cytatów: 0 pkt.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Autorka pisze o roli piękna w rozwoju człowieka. Zaczyna od tezy o jego niezbędności, omawia tradycyjne i współczesne rozumienie piękna, a na końcu podkreśla potrzebę doświadczania go od dzieciństwa.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 11
+      etykieta: Oryginalne polecenie, s. 11 ↗
+    - plik: klucz
+      strona: 6
+      etykieta: Zasady oceniania CKE, s. 6 ↗
+  11:
+    strona_klucza: 7
+    odpowiedz_cke: C
+    klucz_html: |-
+      <p>C</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Akapit 2 wyjaśnia, że sposób myślenia o pięknie wywodzi się z tradycji greckiej.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 11
+      etykieta: Oryginalne polecenie, s. 11 ↗
+    - plik: klucz
+      strona: 7
+      etykieta: Zasady oceniania CKE, s. 7 ↗
+  12:
+    strona_klucza: 7
+    odpowiedz_cke: FF
+    klucz_html: |-
+      <p>FF</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Autorka znajduje przykłady piękna w codziennym życiu i opisuje jego coraz bardziej świadome poszukiwanie w młodości.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 11
+      etykieta: Oryginalne polecenie, s. 11 ↗
+    - plik: klucz
+      strona: 7
+      etykieta: Zasady oceniania CKE, s. 7 ↗
+  13:
+    strona_klucza: 8
+    odpowiedz_cke: FP
+    klucz_html: |-
+      <p>FP</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Teza pojawia się już w pierwszym akapicie. Motto mówi wprost o trosce o piękno.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 12
+      etykieta: Oryginalne polecenie, s. 12 ↗
+    - plik: klucz
+      strona: 8
+      etykieta: Zasady oceniania CKE, s. 8 ↗
+  14:
+    strona_klucza: 8
+    odpowiedz_cke: C
+    klucz_html: |-
+      <p>C</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>W szóstym akapicie piękno, prawda i dobro są celami samymi w sobie. Autorka odróżnia ich wartość od praktycznej użyteczności.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 12
+      etykieta: Oryginalne polecenie, s. 12 ↗
+    - plik: klucz
+      strona: 8
+      etykieta: Zasady oceniania CKE, s. 8 ↗
+  15:
+    strona_klucza: 8
+    klucz_html: |-
+      <p>2 pkt za tytuł, bohatera i trafne uzasadnienie ilustrowane sceną. 1 pkt za poprawne uzasadnienie bez sceny lub przy braku jednego wymaganego wskazania zgodnie z kluczem (s. 8).</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Przykład: Rudy z „Kamieni na szaniec” nie wydał przyjaciół mimo tortur. Jego wierność innym i gotowość do poświęcenia pokazują piękno postawy.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 12
+      etykieta: Oryginalne polecenie, s. 12 ↗
+    - plik: klucz
+      strona: 8
+      etykieta: Zasady oceniania CKE, s. 8 ↗
+  16:
+    strona_klucza: 9
+    odpowiedz_cke: PP
+    klucz_html: |-
+      <p>PP</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Nawiasy objaśniają dwa rodzaje piękna, a cudzysłowy wyznaczają przytoczone wypowiedzi astronautów.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 13
+      etykieta: Oryginalne polecenie, s. 13 ↗
+    - plik: klucz
+      strona: 9
+      etykieta: Zasady oceniania CKE, s. 9 ↗
+  17:
+    strona_klucza: 9
+    odpowiedz_cke: BD
+    klucz_html: |-
+      <p>BD</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Piękno i wartość dzieła oznaczają walor lub znaczenie. W zdaniu o wartości domu chodzi o cenę.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 13
+      etykieta: Oryginalne polecenie, s. 13 ↗
+    - plik: klucz
+      strona: 9
+      etykieta: Zasady oceniania CKE, s. 9 ↗
+  18:
+    strona_klucza: 10
+    klucz_html: |-
+      <p>Do 2 pkt za treść i formę oraz do 1 pkt za poprawność. Wymagane są informacje, kto ogłasza, komu, co, kiedy i gdzie, a także dwa argumenty, w tym przynajmniej jeden związany z tematem spotkania.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Przykład autorski: Samorząd szkolny informuje uczniów klas VII i VIII, że 22 czerwca o godz. 12.00 w bibliotece odbędzie się spotkanie z autorem książki „Piękno jest w nas”. Pisarz opowie, jak dostrzegać piękno w codzienności. Po spotkaniu będzie można zadać mu pytania. Jeden punkt za poprawność przysługuje standardowo przy najwyżej dwóch błędach łącznie.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 14
+      etykieta: Oryginalne polecenie, s. 14 ↗
+    - plik: klucz
+      strona: 10
+      etykieta: Zasady oceniania CKE, s. 10 ↗
+  19:
+    strona_klucza: 11
+    klucz_html: |-
+      <p>CKE ocenia realizację tematu (2 pkt), elementy retoryczne albo twórcze (5), kompetencje literackie i kulturowe (2), kompozycję (2), styl (2), język (4), ortografię (2) i interpunkcję (1). Przy 180 wyrazach lub mniej ocenia wyłącznie trzy pierwsze kryteria. Praca całkowicie nie na temat lub bez odwołania do wymaganej lektury obowiązkowej otrzymuje 0 pkt.</p>
+    wyjasnienie_html: |-
+      <h4>Wyjaśnienie</h4><p>Plan przemówienia: zwróć się do rówieśników. Przywołaj Małego Księcia, który dzięki spotkaniu z Lisem inaczej rozumie przyjaźń, oraz Bilba, który w podróży odkrywa własną odwagę. Wyjaśnij, czego uczy każdy przykład. Plan opowiadania: spotkaj Małego Księcia, przeżyj z nim przygodę i pokaż w konkretnej decyzji, że zrozumiałeś wartość przyjaźni.</p>
+    odsylacze:
+    - plik: arkusz
+      strona: 15
+      etykieta: Oryginalne polecenie, s. 15 ↗
+    - plik: klucz
+      strona: 11
+      etykieta: Zasady oceniania CKE, s. 11 ↗

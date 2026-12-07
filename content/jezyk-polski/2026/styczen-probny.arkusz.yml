@@ -1,0 +1,307 @@
+przedmiot: jezyk-polski
+rok: 2026
+sesja: styczen-probny
+data: '2026-01-12'
+kod_cke: OPOP-100-2602
+wersja: null
+strona: opracowania/polski-2026-styczen.md
+pdf_arkusza: pdf/jezyk-polski/2026/jezyk-polski-2026-styczen-egzamin-osmoklasisty-probny.pdf
+pdf_klucza: pdf/jezyk-polski/2026/jezyk-polski-2026-styczen-egzamin-osmoklasisty-probny-odpowiedzi.pdf
+uklad:
+  poczatek_html: |-
+    <script>document.body.classList.add("e8-longread-page")</script>
+    <div class="e8-longread">
+     <section class="e8-longread-hero">
+      <div class="e8-longread-top"><span class="e8-longread-pill">JĘZYK POLSKI · 12 stycznia 2026 r.</span><a href="../../pdfs/?subject=jezyk-polski">← Wróć do arkuszy</a></div>
+      <div class="e8-longread-hero-grid"><div><p class="e8-longread-overline">OPOP-100-2602</p><h1>Egzamin próbny z języka polskiego</h1><p class="e8-longread-lead">Treść arkusza i rozwiązania wszystkich 20 zadań. Maksymalnie 45 punktów.</p><a class="e8-longread-start" href="#zadanie-1">Przejdź do zadań ↓</a></div></div>
+     </section>
+     <div class="e8-longread-body">
+      <aside class="e8-longread-rail" id="spis-zadan"><div class="e8-longread-rail-inner"><h2>Spis zadań</h2><nav aria-label="Spis zadań"><a class="e8-rail-group" href="#instrukcja-arkusza">Instrukcja CKE</a><a class="e8-rail-group" href="#lista-lektur">Lista lektur</a>{{spis}}</nav><a class="e8-rail-pdf" href="../../pdf/jezyk-polski/2026/jezyk-polski-2026-styczen-egzamin-osmoklasisty-probny.pdf">Arkusz PDF ↗</a><a class="e8-rail-pdf" href="../../pdf/jezyk-polski/2026/jezyk-polski-2026-styczen-egzamin-osmoklasisty-probny-odpowiedzi.pdf">Zasady oceniania CKE ↗</a></div></aside>
+      <div class="e8-longread-main">
+     {{instrukcja-arkusza}}
+     {{lista-lektur}}
+    {{szatan-z-siodmej-klasy}}
+  koniec_html: |-
+    </div>
+     </div>
+    </div>
+  wariant: standard
+instrukcja: |-
+  <section class="e8-source-text" id="instrukcja-arkusza">
+    <p>DATA: <strong>12 stycznia 2026 r.</strong><br>GODZINA ROZPOCZĘCIA: 9:00<br>CZAS PRACY: <strong>150 minut</strong></p>
+    <p>Arkusz zawiera teksty liczące więcej niż 250 wyrazów.</p>
+    <h3>Instrukcja dla ucznia</h3>
+    <ol>
+     <li>Sprawdź, czy na kolejno ponumerowanych <strong>23 stronach</strong> jest wydrukowanych <strong>20 zadań</strong>.</li>
+     <li>Sprawdź, czy do arkusza jest dołączona karta odpowiedzi.</li>
+     <li>Ewentualny brak stron lub inne usterki zgłoś nauczycielowi.</li>
+     <li>Na tej stronie i na karcie odpowiedzi wpisz swój kod, numer PESEL i przyklej naklejkę z kodem.</li>
+     <li>Czytaj uważnie wszystkie teksty i zadania. Wykonuj zadania zgodnie z poleceniami.</li>
+     <li>Rozwiązania zadań zapisuj długopisem lub piórem z czarnym tuszem/atramentem.</li>
+     <li>Nie używaj korektora.</li>
+     <li>Rozwiązania zadań: <strong>1, 2, 4–6, 8, 9, 13–15 oraz 17</strong>, zaznacz na karcie odpowiedzi zgodnie z informacjami zamieszczonymi na następnej stronie. Pamiętaj, że tylko rozwiązania przeniesione na kartę odpowiedzi będą oceniane. W każdym zadaniu poprawna jest zawsze <strong>tylko jedna</strong> odpowiedź.</li>
+     <li>Rozwiązania zadań: <strong>3, 7, 10, 11, 12, 16, 18–20</strong>, zapisz czytelnie i starannie w wyznaczonych miejscach w arkuszu egzaminacyjnym. Odpowiadaj tylko własnymi słowami, chyba że w zadaniu polecono inaczej.</li>
+     <li>Ewentualne poprawki w odpowiedziach zapisz zgodnie z informacjami zamieszczonymi na następnej stronie.</li>
+     <li>Zapisy w brudnopisie nie będą sprawdzane i oceniane.</li>
+     <li>Lista lektur obowiązkowych znajduje się na <a href="#lista-lektur">stronach 3 i 4</a> tego arkusza.</li>
+    </ol>
+    <p><strong><em>Powodzenia!</em></strong></p>
+    <h4>Zapoznaj się z poniższymi informacjami</h4>
+    <ol>
+     <li>
+      <p><strong>Jak na karcie odpowiedzi zaznaczyć poprawną odpowiedź oraz pomyłkę w zadaniach zamkniętych?</strong></p>
+      <p>Staraj się nie popełniać błędów przy zaznaczaniu odpowiedzi, ale jeśli się pomylisz, <u>błędne zaznaczenie otocz kółkiem</u> i <u>zaznacz inną odpowiedź</u>, np.</p>
+      <figure class="e8-exam-figure"><img src="../../assets/exam-images/polski-2026-styczen-instrukcja-karta.png" alt="Przykład i tabela CKE. Poprawną odpowiedź C, AD lub FP zaznacza się przez zamalowanie kratki. Błędne zamalowanie otacza się kółkiem i zamalowuje kratkę poprawnej odpowiedzi."></figure>
+     </li>
+     <li>
+      <p><strong>Jak zaznaczyć pomyłkę i zapisać poprawną odpowiedź w zadaniach otwartych?</strong></p>
+      <p>Jeśli się pomylisz, zapisując odpowiedź w zadaniu otwartym, <u>pomyłkę przekreśl</u> i <u>napisz poprawną odpowiedź</u></p>
+      <figure class="e8-exam-figure"><img src="../../assets/exam-images/polski-2026-styczen-instrukcja-poprawka.png" alt="Oryginalne przykłady pisma: przekreślono słowo „dobrze”, a słowo „słusznie” dopisano nad nim lub obok niego."></figure>
+     </li>
+    </ol>
+   </section>
+lista_lektur: |-
+  <section class="e8-source-text" id="lista-lektur">
+    <h3>Lista lektur obowiązkowych w roku szkolnym 2025/2026</h3>
+    <h4>Klasy IV–VI<sup>1</sup></h4>
+    <ol>
+     <li>Jan Brzechwa, <em>Akademia Pana Kleksa</em></li>
+     <li>Janusz Christa, <em>Kajko i Kokosz. Szkoła latania</em> (komiks)</li>
+     <li>Clive Staples Lewis, <em>Opowieści z Narnii. Lew, czarownica i stara szafa</em></li>
+     <li>Ferenc Molnár, <em>Chłopcy z Placu Broni</em></li>
+     <li>John Ronald Reuel Tolkien, <em>Hobbit, czyli tam i z powrotem</em></li>
+    </ol>
+    <h4>Klasy VII i VIII</h4>
+    <ol>
+     <li>Charles Dickens, <em>Opowieść wigilijna</em></li>
+     <li>Aleksander Fredro, <em>Zemsta</em></li>
+     <li>Aleksander Kamiński, <em>Kamienie na szaniec</em></li>
+     <li>Jan Kochanowski, wybór fraszek, wybrana pieśń, treny VII i VIII</li>
+     <li>Adam Mickiewicz, <em>Reduta Ordona</em>, <em>Świtezianka</em>, <em>Dziady</em> część II, <em>Pan Tadeusz</em> (księgi: I, II, IV, X, XI, XII)</li>
+     <li>Sławomir Mrożek, <em>Artysta</em></li>
+     <li>Antoine de Saint-Exupéry, <em>Mały Książę</em></li>
+     <li>Henryk Sienkiewicz, <em>Latarnik</em>, <em>Quo vadis</em> (fragmenty)</li>
+     <li>Juliusz Słowacki, <em>Balladyna</em></li>
+     <li>Stefan Żeromski, <em>Syzyfowe prace</em> (fragmenty)</li>
+    </ol>
+    <h4>Inne lektury obowiązkowe, do których można odwołać się w zadaniach otwartych krótkiej odpowiedzi oraz w wypracowaniu</h4>
+    <h5>Klasy IV–VI</h5>
+    <ol>
+     <li>René Goscinny, Jean-Jacques Sempé, <em>Mikołajek</em> (wybór opowiadań)</li>
+     <li>Ignacy Krasicki, wybrane bajki</li>
+     <li>Adam Mickiewicz, <em>Pan Tadeusz</em> (wybrane fragmenty)</li>
+     <li>Józef Wybicki, <em>Mazurek Dąbrowskiego</em></li>
+     <li>wybrane mity greckie, w tym mit o powstaniu świata oraz mity o Prometeuszu, o Syzyfie, o Demeter i Korze, o Dedalu i Ikarze, o Heraklesie, o Tezeuszu i Ariadnie</li>
+     <li><em>Biblia</em>: stworzenie świata i człowieka oraz wybrane przypowieści ewangeliczne, w tym o talentach, o miłosiernym Samarytaninie</li>
+     <li>wybrane podania i legendy polskie</li>
+     <li>wybrane baśnie polskie i europejskie</li>
+     <li>Maria Konopnicka, <em>Rota</em></li>
+    </ol>
+    <p class="e8-source-credit"><sup>1</sup> W roku szkolnym 2025/2026 zadania w części I arkusza, które będą dotyczyły lektur obowiązkowych dla klas IV–VI, będą odnosić się wyłącznie do fragmentu lektury zamieszczonego w arkuszu egzaminacyjnym, nie będą sprawdzały znajomości treści lub problematyki całej lektury obowiązkowej.</p>
+    <h4>Lektury obowiązkowe wykreślone w podstawie programowej z 2024 r., do których także można odwołać się w zadaniach otwartych krótkiej odpowiedzi oraz w wypracowaniu</h4>
+    <h5>Klasy IV–VI</h5>
+    <ol>
+     <li>Charles Perrault, <em>Kopciuszek</em></li>
+     <li>Adam Mickiewicz, <em>Powrót taty</em>, <em>Pani Twardowska</em></li>
+     <li>Bolesław Prus, <em>Katarynka</em></li>
+     <li>Aleksander Puszkin, <em>Bajka o rybaku i rybce</em></li>
+     <li>Henryk Sienkiewicz, <em>W pustyni i w puszczy</em></li>
+     <li>Juliusz Słowacki, <em>W pamiętniku Zofii Bobrówny</em></li>
+     <li>legendy polskie: o Lechu, o Piaście, o Kraku i Wandzie</li>
+     <li>mit o Orfeuszu i Eurydyce</li>
+     <li>przypowieści: o siewcy, o pannach roztropnych</li>
+    </ol>
+    <h5>Klasy VII i VIII</h5>
+    <ol>
+     <li>Jan Kochanowski, treny I i V</li>
+     <li>Ignacy Krasicki, <em>Żona modna</em></li>
+     <li>Adam Mickiewicz, <em>Śmierć pułkownika</em>, wybrany utwór z cyklu <em>Sonety krymskie</em>, <em>Pan Tadeusz</em> (księgi: III, V, VI, VII, VIII, IX)</li>
+     <li>Melchior Wańkowicz, <em>Tędy i owędy</em> (wybrany reportaż)</li>
+    </ol>
+   </section>
+teksty:
+  szatan-z-siodmej-klasy:
+    autor: Kornel Makuszyński
+    tytul: Szatan z siódmej klasy
+    html: |-
+      <section class="e8-source-text"><p><strong>Przeczytaj tekst i wykonaj zadania.</strong></p><h3>Kornel Makuszyński<br><strong>SZATAN Z SIÓDMEJ KLASY</strong></h3><div class="e8-source-prose"><p><em>Główny bohater – Adam Cisowski – to chłopiec, który z powodzeniem rozwiązuje różne zagadki. Profesor Gąsowski, jego nauczyciel historii, zaprasza Adasia do wsi Bejgoła do domu swojego brata (matematyka), jego żony Ewy i ich córki Wandy, aby siódmoklasista rozwiązał zagadkę zaginionych drzwi. Adaś rozpoczyna śledztwo, podczas którego zostaje uwięziony przez złodziei. Na ich polecenie pisze list do państwa Gąsowskich.</em></p><p>Panna Wanda wpadła do pokoju […], wołając z daleka:</p><p>– List! Jest list od Adasia.</p><p>– Chwała Ci, Panie Boże! – zawołał profesor.</p><p>– Jakiś nieznany człowiek go przyniósł i oddał ludziom na polu.</p><p>– A na odpowiedź nie czeka?</p><p>– Nie! Powiedział, że burza się zbliża, więc mu spieszno… Niechże stryjaszek prędko czyta.</p><p>Matematyk machnął lekceważąco ręką na znak, że mało go zajmują listy młodych urwipołciów<sup>1</sup>, pani Gąsowska natomiast okazała żywe zainteresowanie.</p><p>Profesor zaczął czytać głośno, najpierw bardzo szybko, potem coraz powolniej. Skończył i spojrzał na wszystkich zdumionym wzrokiem.</p><p>– Dziwny list – rzekł po namyśle. – Jakiś sztuczny i wymyślny.</p><p>– O mnie nie raczył pamiętać! – zagrzmiał matematyk.</p><p>– Mniejsza o to! – rzekł profesor zniecierpliwiony. – Prawdę mówiąc, mógł napisać więcej. To serdeczne chłopczysko, a list jest niemalże oschły.</p><p>Odczytał go szeptem po raz drugi i nagle zakrzyknął:</p><p>– Ejże! Co to wszystko ma znaczyć?</p><p>– Co takiego, stryjaszku? – spytała panna Wanda z niepokojem.</p><p>– Adaś wie przecie, że nasza wieś zowie się Bejgoła? Wie czy nie wie? Czemu ją tedy nazywa „Ejgołą”? Ha!</p><p>Nikt mu tego nie umiał wytłumaczyć, dlaczego Adaś dopuścił się takiego zaniedbania czy roztargnienia.</p><p>– Bawi się, więc mu wyleciało z głowy! – huknął brodaty.</p><p>– On nie jest taki! Ejgoła… Ejgoła… Ale w tym liście dziwniejsze jeszcze znajdują się rzeczy. Powiedzcie mi, kim jest ta „pani Maria”, za którą mu tak tęskno?</p><p>– Może o mnie myślał? – zaszemrała dobra pani Gąsowska.</p><p>– Przecie tobie na imię Ewa?</p><p>– Mógł zapomnieć…</p><p>– On?! Nie, on by nie zapomniał. A mówił do mnie dziesiątki razy: „pani Ewa prosi na obiad…”, „pani Ewa jest zmęczona…” Nie, nie! W tym coś tkwi, ale co? Jak myślisz? – zapytał, zwracając się do matematyka.</p><p>– Pokaż mi ten list! – zagrzmiał brat.</p><p>Przyjrzał się bacznie pismu i mówił:</p><p>– Nie to mnie dziwi, że pomieszał imiona… Mógł naprawdę zapomnieć. Wiatr hula po młodej głowie… Zastanawia mnie jednak szyk tych kilku zdań, porwany, krótki, istotnie jakiś sztuczny. I zastanawiają mnie te nierównej długości wiersze<sup>2</sup>. Żaden prawie nie dociera do samego brzegu kartki i czym prędzej przenosi się na lewą stronę. Zazwyczaj piszący dociera ze swym słowem do brzegu, a skoro mu miejsca nie starczy, dzieli słowo i drugą jego część przenosi. Tak podobno czyniono za moich czasów. Ten młodzieniec jednak nie podzielił żadnego słowa. Zaraz!… Czuj duch!<sup>3</sup> Dlaczego on tak uczynił?</p><p>– Musiał mieć w tym jakiś cel! – rzekł profesor z pośpiechem. – On zawsze ma jakiś cel!</p><p>Matematyk, nie zwracając uwagi na okrzyk profesora, zagłębił się w dociekaniu.</p><p>– Twierdzicie uparcie, że to mądra głowa. Przyjmijmy to jako pewnik. Przeto mądra głowa, pisząc zamiast Bejgoła – Ejgoła, pragnie, aby na to zwrócono uwagę. Tak czy nie?</p><p>– Możliwe! Możliwe! A skądże znowu ta Maria?</p><p>– Przypuszczam, że Maria zjawiła się z tego samego powodu. Albo też nie! Maria musiała mu być potrzebna! Potrzebna, mówię! Jeśli nie cała, to przynajmniej… Tak, tak! – zakrzyknął z triumfem, powiewając listem. – Tak samo jak mu była potrzebna Ejgoła. E było mu potrzebne i M było mu potrzebne… Ależ to lis, to lis! Patrzcie i czytajcie pierwsze litery z góry ku dołowi.</p><p>Profesor czytał powoli i dobitnie:</p><p>Strzeżcie DOMU</p></div><div class="e8-source-credit">Kornel Makuszyński, <em>Szatan z siódmej klasy</em>, Warszawa 1996.<br><sup>1</sup> Urwipołeć – psotnik, urwis.<br><sup>2</sup> Wiersz – tu: linijka tekstu.<br><sup>3</sup> Czuj duch! – dawniej wezwanie do zachowania czujności.<p><strong>[563 wyrazy]</strong></p></div></section>
+  smiej-sie-na-zdrowie:
+    autor: Jolanta Maria Berent
+    tytul: Śmiej się na zdrowie!
+    html: |-
+      <section class="e8-source-text"><p><strong>Przeczytaj tekst i wykonaj zadania.</strong></p><h3>Jolanta Maria Berent<br><strong>ŚMIEJ SIĘ NA ZDROWIE!</strong></h3><div class="e8-source-prose"><p>Śmiech. Sprawia, że rozpromieniamy się, rozluźniamy. Zbliża nas do innych. Pozwala zdystansować się od problemów. Wiemy, że za jego sprawą czujemy się dobrze, a mimo to często go nie doceniamy. Tymczasem głęboki, intensywny śmiech pomaga uwolnić się od napięć, a w odpowiedniej dawce może nawet uzdrawiać!</p><p>Najlepszym dowodem na to jest historia pewnego amerykańskiego dziennikarza Normana Cousinsa. Stwierdzono u niego poważną chorobę stawów. Diagnozy lekarskie nie pozostawiały złudzeń: w krótkim czasie stawy Cousinsa ulegną zwapnieniu. Do tego skazany będzie przez resztę życia na silny ból. Dziennikarz uznał, że nie może na to pozwolić. Że musi być jakieś rozwiązanie… Opuścił szpital z postanowieniem, że je znajdzie. Zaczął się leczyć na własną rękę. Jak? Otóż oglądał komedie i filmy kręcone z ukrytej kamery. Śmiał się do rozpuku, cieszył się każdym gagiem<sup>1</sup> – aż przestał myśleć o chorobie. A potem jego ból ustępował… Ponieważ badania potwierdziły, że stan zdrowia Cousinsa się poprawił, dziennikarz dalej kurował się po swojemu. Zaczął ćwiczyć, zmienił dietę. I oglądał komedię za komedią, serwując sobie kolejne dawki śmiechu. Wreszcie wyzdrowiał. Nie dość, że wrócił do codziennych czynności, to jeszcze opublikował książkę, w której opisał mechanizmy swojego zdrowienia i regeneracji.</p><p>Chyba każdy miał okazję się przekonać, że po wybuchach śmiechu świat wydaje się piękniejszy, a wyzwania – prostsze. Nic dziwnego: dzięki śmiechowi poprawia się krążenie krwi i dotlenienie organizmu, spada poziom stresu, wzrasta poziom energii i odporność. Te właściwości śmiechu wykorzystuje klaunoterapia – metoda, którą wprowadziło wiele szpitali na całym świecie i która polega na rozśmieszaniu pacjentów, najczęściej małych. Rolę klaunów odgrywają wolontariusze: by dać chorym dzieciom uśmiech i nadzieję, zakładają ogromne czerwone nosy i się wygłupiają. Oglądając ich występy, mali widzowie mogą poczuć lekkość, radość, beztroskę. Mogą zapomnieć o chorobie, bólu, strachu… Mogą po prostu poczuć się lepiej.</p><p>Kiedy się śmiejemy, korzysta na tym nie tylko ciało – rośnie również koncentracja i poprawia się pamięć. Śmiech sprzyja przyswajaniu wiedzy, ale też wzrostowi pewności siebie. Ułatwia komunikację z innymi – bo kiedy jest wesoło, łatwiej się porozumieć… Tym bardziej że śmiech jest przecież zaraźliwy! Widać to szczególnie na zajęciach z coraz popularniejszej jogi śmiechu. Podczas takich spotkań prowadzący śmieje się, porusza ciałem, robi zabawne miny, pokrzykuje, a inni go naśladują. To wystarczy, by po paru chwilach wszyscy byli rozbawieni i rozluźnieni. Co ciekawe, nasz mózg nie widzi różnicy między naturalnym śmiechem a takim wywołanym mechanicznie. Potwierdza to eksperyment polegający na trzymaniu ołówka w zębach. Dzięki temu, że kąciki ust wędrują wtedy do góry (jak przy uśmiechu), już po kwadransie trzymania ich w tym ułożeniu poprawia się nasze samopoczucie. Nie wierzycie? Sprawdźcie! Może taką sesję śmiechu – jak podczas jogi lub eksperymentu z ołówkiem – warto zorganizować w gronie przyjaciół?</p><p>Dobrze wiedzieć, co nas rozśmiesza. Film? Książka? Piosenka? A może komiks, kabaret… To już zależy od nas! W trudnym momencie warto po to sięgnąć.</p></div><div class="e8-source-credit">Źródło: materiał własny CKE.<br><sup>1</sup> Gag – zaskakujący chwyt komediowy stosowany w filmie, w teatrze.<p><strong>[465 wyrazów]</strong></p></div></section>
+zadania:
+  1:
+    punkty: 1
+    typ: zamkniete
+    teksty:
+    - szatan-z-siodmej-klasy
+    strona_arkusza: 6
+    polecenie_html: |-
+      <p><strong>Na podstawie przytoczonego fragmentu utworu Kornela Makuszyńskiego oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.</strong></p><table aria-label="Stwierdzenia z odpowiedziami P i F" class="e8-exam-table e8-exam-table--pf"><tbody><tr><td>Wszyscy uczestnicy rozmowy od początku wykazali zainteresowanie listem od Adasia.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>Rodzinie Gąsowskich udało się odczytać zaszyfrowaną w liście wiadomość.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table>
+  2:
+    punkty: 1
+    typ: zamkniete
+    teksty:
+    - szatan-z-siodmej-klasy
+    strona_arkusza: 7
+    polecenie_html: |-
+      <p><strong>Która z poniższych informacji <u>jest zgodna</u> z treścią fragmentu utworu Kornela Makuszyńskiego? Wybierz właściwą odpowiedź spośród podanych.</strong></p><div class="e8-full-options"><div><b>A.</b><span>List znalazła przed domem panna Wanda.</span></div><div><b>B.</b><span>Znajomy panny Wandy dostarczył list od Adasia.</span></div><div><b>C.</b><span>Bohaterowie rozmawiają o liście w domu historyka.</span></div><div><b>D.</b><span>List napisany przez Adasia został odczytany kilkakrotnie.</span></div></div>
+  3:
+    punkty: 1
+    typ: otwarte
+    teksty:
+    - szatan-z-siodmej-klasy
+    strona_arkusza: 7
+    polecenie_html: |-
+      <p><strong>Wyjaśnij, dlaczego profesor Gąsowski po przeczytaniu listu <em>spojrzał na wszystkich zdumionym wzrokiem</em>.</strong></p>
+  4:
+    punkty: 1
+    typ: zamkniete
+    teksty:
+    - szatan-z-siodmej-klasy
+    strona_arkusza: 7
+    polecenie_html: |-
+      <p><strong>Na podstawie przytoczonego fragmentu utworu Kornela Makuszyńskiego oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.</strong></p><table aria-label="Stwierdzenia z odpowiedziami P i F" class="e8-exam-table e8-exam-table--pf"><tbody><tr><td>List Adasia wywołał u brata profesora Gąsowskiego różnorodne reakcje.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>Brat profesora Gąsowskiego zauważył w liście błąd w nazwie miejscowości.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table>
+  5:
+    punkty: 1
+    typ: zamkniete
+    teksty:
+    - szatan-z-siodmej-klasy
+    strona_arkusza: 8
+    polecenie_html: |-
+      <p>Przeczytaj poniższy fragment wypowiedzi matematyka.</p><blockquote class="e8-source-quote"><em>– Nie to mnie dziwi, że pomieszał imiona… Mógł naprawdę zapomnieć. Wiatr hula po młodej głowie…</em></blockquote><p><strong>Na podstawie przytoczonego fragmentu utworu Kornela Makuszyńskiego dokończ poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.</strong></p><p>Użyte przez matematyka sformułowanie <em>Wiatr hula po młodej głowie</em> ma znaczenie <span class="e8-exam-options"><span>A</span><span>B</span></span>. Brat profesora Gąsowskiego użył go, aby zwrócić uwagę na <span class="e8-exam-options"><span>C</span><span>D</span></span> młodych ludzi.</p><div class="e8-full-options"><div><b>A.</b><span>dosłowne</span></div><div><b>B.</b><span>przenośne</span></div><div><b>C.</b><span>roztargnienie</span></div><div><b>D.</b><span>pomysłowość</span></div></div>
+  6:
+    punkty: 1
+    typ: zamkniete
+    teksty:
+    - szatan-z-siodmej-klasy
+    strona_arkusza: 8
+    polecenie_html: |-
+      <p><strong>Na podstawie przytoczonego fragmentu utworu Kornela Makuszyńskiego dokończ poniższe zdanie. Wybierz właściwą odpowiedź spośród podanych.</strong></p><p>Adaś znalazł sposób, aby ostrzec rodzinę Gąsowskich o niebezpieczeństwie. Można zatem o nim powiedzieć, że</p><div class="e8-full-options"><div><b>A.</b><span><em>chowa głowę w piasek.</em></span></div><div><b>B.</b><span><em>ma głowę nie od parady.</em></span></div><div><b>C.</b><span><em>ma przewrócone w głowie.</em></span></div><div><b>D.</b><span><em>chodzi z głową w chmurach.</em></span></div></div>
+  7:
+    punkty: 3
+    typ: otwarte
+    teksty:
+    - szatan-z-siodmej-klasy
+    lektury:
+    - tytul: lektura obowiązkowa
+      rola: dowolny wybór
+    strona_arkusza: 9
+    polecenie_html: |-
+      <p><strong>7.1. Matematyk, mówiąc o Adasiu, użył sformułowania <em>Ależ to lis, to lis!</em> Na podstawie przytoczonego fragmentu utworu Kornela Makuszyńskiego uzasadnij, że słowa te dobrze charakteryzują Adasia.</strong></p><p>Uzasadnienie: …</p><p><strong>7.2. Wybierz bohatera lektury obowiązkowej, którego można określić słowami <em>Ależ to lis, to lis!</em> Podaj tytuł tej lektury oraz jej bohatera.</strong></p><p><strong>Uzasadnij swój wybór. W uzasadnieniu przywołaj sytuację z tej lektury, ilustrującą Twoją argumentację.</strong></p><p><em>Uwaga! Lista lektur obowiązkowych znajduje się na <a href="#lista-lektur">stronach 3 i 4</a> tego arkusza egzaminacyjnego.</em></p><p>Tytuł lektury obowiązkowej: …</p><p>Bohater lektury obowiązkowej: …</p><p>Uzasadnienie wyboru: …</p>
+  8:
+    punkty: 1
+    typ: zamkniete
+    teksty:
+    - szatan-z-siodmej-klasy
+    strona_arkusza: 10
+    polecenie_html: |-
+      <p>Przeczytaj poniższą wypowiedź profesora Gąsowskiego.</p><blockquote class="e8-source-quote"><em>To serdeczne chłopczysko, <u>a</u> list jest niemalże oschły.</em></blockquote><p><strong>Dokończ poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.</strong></p><p>Podkreślony w zdaniu wyraz jest <span class="e8-exam-options"><span>A</span><span>B</span></span>. Aby zachować sens wypowiedzi profesora, podkreślony wyraz można zastąpić słowem <span class="e8-exam-options"><span>C</span><span>D</span></span>.</p><div class="e8-full-options"><div><b>A.</b><span>zaimkiem</span></div><div><b>B.</b><span>spójnikiem</span></div><div><b>C.</b><span><em>dlatego</em></span></div><div><b>D.</b><span><em>natomiast</em></span></div></div>
+  9:
+    punkty: 1
+    typ: zamkniete
+    teksty:
+    - szatan-z-siodmej-klasy
+    strona_arkusza: 10
+    polecenie_html: |-
+      <p>Przeczytaj poniższy fragment tekstu.</p><blockquote class="e8-source-quote"><em>Twierdzicie uparcie, że to mądra głowa. Przyjmijmy to jako pewnik.<br/><u>Przeto</u> mądra głowa, pisząc zamiast Bejgoła – Ejgoła, pragnie, aby na to zwrócono uwagę.</em></blockquote><p><strong>Który wyraz użyty zamiast wyrazu „przeto” <u>zmieni</u> sens przytoczonego wypowiedzenia? Wybierz właściwą odpowiedź spośród podanych.</strong></p><div class="e8-full-options"><div><b>A.</b><span><em>więc</em></span></div><div><b>B.</b><span><em>toteż</em></span></div><div><b>C.</b><span><em>zatem</em></span></div><div><b>D.</b><span><em>chociaż</em></span></div></div>
+  10:
+    punkty: 1
+    typ: otwarte
+    strona_arkusza: 11
+    polecenie_html: |-
+      <p><strong>Na lekcji języka polskiego uczniowie próbowali stworzyć swoją wersję listu Adasia. W liście napisanym przez jedną z grup zabrakło <u>trzech znaków interpunkcyjnych</u>. Wstaw je we właściwe miejsca.</strong></p><figure class="e8-exam-figure"><img alt="List Adasia na zwoju. Treść listu jest dostępna pod ilustracją." src="../../assets/exam-images/polski-2026-styczen-zadanie-10.png"/></figure><details><summary>Tekst listu</summary><p><em>Szanowny Panie Profesorze,<br/>teraz jestem w trakcie długiej wędrówki<br/>Raczej pozwiedzam jeszcze trochę,<br/>zanim wrócę do<br/>Ejgoły. Proszę,<br/>żeby Pan pozdrowił pannę Wandę.<br/>Czy przeczytała już tyle książek,<br/>ile zamierzała<br/>Eh, chciałem jeszcze zapytać czy<br/>dobrze czuje się<br/>ostatnio pani<br/>Maria.<br/>Ufam, że tak.</em></p><p><em>Adaś</em></p></details>
+  11:
+    punkty: 2
+    typ: otwarte
+    lektury:
+    - tytul: Opowieść wigilijna
+      rola: rozpoznanie fragmentu
+    strona_arkusza: 11
+    polecenie_html: |-
+      <p>Przeczytaj poniższy fragment tekstu.</p><blockquote class="e8-source-quote"><em>Taż sama twarz – ta sama. Marley z długim harcapem, w zwykłej kamizelce, w codziennych krótkich spodniach, w butach węgierskich, w zaplamionym surducie. Długi łańcuch, przytwierdzony u bioder, okręcał go kilkakrotnie i tworzył rodzaj ogona, składającego się z dziwacznej mieszaniny skutych razem ryglów, kłódek, kluczy, ksiąg buchalteryjnych, opatrzonych mosiężnymi klamrami, i z ciężkich brudnych worków. […]<br/>– Dziś przyszedłem cię ostrzec.</em></blockquote><p><strong>11.1. Podaj tytuł lektury obowiązkowej, z której pochodzi powyższy fragment.</strong></p><p>Tytuł lektury: …</p><p><strong>11.2. Odwołując się do znajomości całego utworu, z którego pochodzi powyższy fragment, napisz, przed czym Marley chce ostrzec głównego bohatera.</strong></p>
+  12:
+    punkty: 2
+    typ: otwarte
+    teksty:
+    - smiej-sie-na-zdrowie
+    strona_arkusza: 13
+    polecenie_html: |-
+      <p><strong>Uzupełnij poniższe zdania w taki sposób, aby powstało streszczenie tekstu <em>Śmiej się na zdrowie!</em></strong></p><p>Tematem tekstu Jolanty Marii Berent jest …</p><p>Na początku autorka wyraża przekonanie …</p><p>W kolejnych akapitach …</p><p>W zakończeniu …</p>
+    uklad_przed_html: |-
+      {{smiej-sie-na-zdrowie}}
+  13:
+    punkty: 1
+    typ: zamkniete
+    teksty:
+    - smiej-sie-na-zdrowie
+    strona_arkusza: 13
+    polecenie_html: |-
+      <p><strong>Na podstawie tekstu Jolanty Marii Berent oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.</strong></p><table aria-label="Stwierdzenia z odpowiedziami P i F" class="e8-exam-table e8-exam-table--pf"><tbody><tr><td>Autorka stwierdza, że ludzie często nie dostrzegają wartości śmiechu.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>Z tekstu wynika, że warto wiedzieć, co może nas rozśmieszyć.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table>
+  14:
+    punkty: 1
+    typ: zamkniete
+    teksty:
+    - smiej-sie-na-zdrowie
+    strona_arkusza: 13
+    polecenie_html: |-
+      <p><strong>Na które z pytań znajdziesz odpowiedź w 2. akapicie tekstu Jolanty Marii Berent? Wybierz właściwą odpowiedź spośród podanych.</strong></p><div class="e8-full-options"><div><b>A.</b><span>W czym pomaga klaunoterapia?</span></div><div><b>B.</b><span>Jakie zalety mają zajęcia z jogi śmiechu?</span></div><div><b>C.</b><span>Dla kogo terapia śmiechem okazała się skuteczna?</span></div><div><b>D.</b><span>Jakie korzyści przynosi śmiech w relacjach międzyludzkich?</span></div></div>
+  15:
+    punkty: 1
+    typ: zamkniete
+    teksty:
+    - smiej-sie-na-zdrowie
+    strona_arkusza: 14
+    polecenie_html: |-
+      <p><strong>Które stwierdzenie dotyczące zalet śmiechu jest zgodne z akapitem 4. tekstu Jolanty Marii Berent? Wybierz właściwą odpowiedź spośród podanych.</strong></p><div class="e8-full-options"><div><b>A.</b><span>Śmiech pozwala lepiej dotlenić organizm.</span></div><div><b>B.</b><span>Śmiech może pomóc złagodzić skutki choroby.</span></div><div><b>C.</b><span>Śmiech pomaga w budowaniu relacji z innymi ludźmi.</span></div><div><b>D.</b><span>Śmiech przyczynia się do zwiększenia odporności organizmu.</span></div></div>
+  16:
+    punkty: 1
+    typ: otwarte
+    teksty:
+    - smiej-sie-na-zdrowie
+    lektury:
+    - tytul: Zemsta
+      rola: do wyboru
+    - tytul: Artysta
+      rola: do wyboru
+    strona_arkusza: 14
+    polecenie_html: |-
+      <p><strong>Spośród lektur zaprezentowanych poniżej wybierz tę, w której znajdziesz przykłady komizmu. Przywołaj z wybranej przez siebie lektury sytuację, która mogłaby rozśmieszyć czytelników i napisz, na czym polega komizm tej sytuacji.</strong></p><figure class="e8-exam-figure"><img alt="Okładki: Aleksander Fredro, Zemsta, oraz Sławomir Mrożek, Artysta." src="../../assets/exam-images/polski-2026-styczen-zadanie-16.png"/></figure><p>Tytuł lektury: …</p><p>Sytuacja: …</p>
+  17:
+    punkty: 1
+    typ: zamkniete
+    teksty:
+    - smiej-sie-na-zdrowie
+    strona_arkusza: 15
+    polecenie_html: |-
+      <p><strong>Uzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.</strong></p><p>Czasownik <em>Sprawdźcie!</em> w zakończeniu 4. akapitu został użyty w trybie <span class="e8-exam-options"><span>A</span><span>B</span></span>.<br/>W ten sposób autorka <span class="e8-exam-options"><span>C</span><span>D</span></span> zaleceń dotyczących śmiechu.</p><div class="e8-full-options"><div><b>A.</b><span>rozkazującym</span></div><div><b>B.</b><span>oznajmującym</span></div><div><b>C.</b><span>zachęca czytelników do skorzystania z</span></div><div><b>D.</b><span>przestrzega czytelników przed skutkami przyjęcia</span></div></div>
+  18:
+    punkty: 1
+    typ: otwarte
+    strona_arkusza: 15
+    polecenie_html: |-
+      <p><strong>Ułóż dwa zdania z wyrazem <em>staw</em>, za pomocą których udowodnisz, że wyraz ten jest homonimem.</strong></p><p>Zdanie 1. …</p><p>Zdanie 2. …</p>
+  19:
+    punkty: 3
+    typ: otwarte
+    strona_arkusza: 16
+    polecenie_html: |-
+      <p><strong>Zredaguj zaproszenie na wykład pod hasłem <em>Śmiech to zdrowie!</em>. Zachęć do uczestnictwa w tym wykładzie, używając dwóch argumentów, z których co najmniej jeden będzie dotyczył tematyki wykładu.<br/>Uwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.</strong></p><figure class="e8-exam-figure"><img alt="Oryginalny nagłówek pola Zaproszenie z ilustracją klauna trzymającego balony." src="../../assets/exam-images/polski-2026-styczen-zadanie-19.png"/></figure>
+  20:
+    punkty: 20
+    typ: wypracowanie
+    lektury:
+    - tytul: lektura obowiązkowa
+      rola: dowolny wybór
+    strona_arkusza: 17
+    polecenie_html: |-
+      <p>Wybierz <strong>jeden</strong> z podanych tematów i napisz wypracowanie.</p><ul>
+      <li>Pamiętaj o zachowaniu formy wypowiedzi wskazanej w temacie: napisz <strong>rozprawkę</strong> albo <strong>opowiadanie</strong>.</li>
+      <li>W wypracowaniu odwołaj się do <strong>wybranej lektury obowiązkowej</strong>. Lista lektur obowiązkowych znajduje się na <a href="#lista-lektur">stronach 3 i 4</a> tego arkusza egzaminacyjnego.</li>
+      <li>Innym utworem literackim w przemówieniu może być także lektura obowiązkowa.</li>
+      <li>Twoja praca powinna liczyć co najmniej <strong>200 wyrazów</strong>.</li>
+      <li>Zapisz wypracowanie w wyznaczonym miejscu. Nie pisz na marginesie.</li>
+      <li>Pisz czytelnie.</li>
+      <li>Pamiętaj, że zabronione jest pisanie wypowiedzi obraźliwych, wulgarnych lub propagujących postępowanie niezgodne z prawem albo wypowiedzi aprobujących nieetyczne postępowanie bohatera.</li>
+      </ul><p>Temat 1.<br/><strong>Czy zgadzasz się ze stwierdzeniem, że optymizm pomaga w życiu? Napisz <u>rozprawkę</u>, w której przedstawisz swoje stanowisko. W uzasadnieniu odwołaj się do lektury obowiązkowej oraz do innego utworu literackiego.</strong></p><p>Temat 2.<br/><strong>Napisz <u>opowiadanie</u> o spotkaniu z bohaterem wybranej lektury obowiązkowej. Dzięki Twojemu poczuciu humoru Wasza wspólna przygoda zakończyła się szczęśliwie. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.</strong></p><p><strong>WYPRACOWANIE<br/>na temat nr …</strong></p>

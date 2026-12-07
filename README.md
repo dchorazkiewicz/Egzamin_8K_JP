@@ -26,8 +26,16 @@ Szczegółowa procedura i reguły dla kolejnych agentów znajdują się w **[AGE
 
 ## Architektura
 
+Trzy opracowania języka polskiego z 2026 r. mają źródła w `content/jezyk-polski/2026/`. Każda sesja ma pliki o wspólnej nazwie:
+
+- `*.arkusz.yml` zawiera przedmiot, rok, sesję, PDF-y, adres strony, teksty źródłowe i zadania. W `zadania` kluczem jest numer zadania, a pola `teksty` i `lektury` opisują związki z materiałami źródłowymi.
+- `*.rozwiazania.yml` przypisuje do tych samych numerów klucz CKE i wyjaśnienia. Do wpisu można dodać listę `dodatkowe` z polami `tytul`, `tresc` (Markdown) i `status`.
+- Opcjonalny `*.materialy.md` ma listę metadanych YAML i treści pod nagłówkami `## identyfikator`. Metadane przypisują materiał do zadania. Na stronie pojawiają się materiały i dodatkowe rozwiązania ze statusem `opublikowany`.
+
+MkDocs składa strony i mapowanie przycisków katalogu przez `scripts/opracowania.py` i `templates/arkusz.html`. Analizy treści można prowadzić bezpośrednio na plikach YAML, wybierając przedmiot i rok po ścieżce.
+
 - `docs/pdf/` – pobrane arkusze, odpowiedzi, transkrypcje.
-- `docs/opracowania/` – opracowania HTML w źródłach MkDocs.
+- `docs/opracowania/` – źródła dotychczasowych stron z matematyki i angielskiego.
 - `docs/stylesheets/` – główne style, wspólna skala typografii oraz style dla angielskiego.
 - `docs/javascripts/e8-tts.js` – przyciski odsłuchu w przeglądarce.
 - `docs/javascripts/e8-catalog.js` – katalog arkuszy, filtry i przyciski do istniejących opracowań.
