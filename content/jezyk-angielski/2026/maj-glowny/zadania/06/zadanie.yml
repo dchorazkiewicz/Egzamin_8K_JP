@@ -1,0 +1,36 @@
+id: jezyk-angielski/2026/maj-glowny/06
+numer: '6'
+typ: otwarte
+punkty: 2
+tytul: 'Zadanie 6: Dialogi · pytanie o odległość i opinię'
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 7
+  status: oczekuje
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf: &id001
+  - 9
+  status: oczekuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uwagi
+  strony_pdf: *id001
+  status: oczekuje
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf: *id001
+  status: oczekuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady CKE
+  strony_pdf: *id001
+  status: oczekuje
+podpunkty:
+- '01'
+- '02'

@@ -1,0 +1,40 @@
+id: jezyk-polski/2026/czerwiec-dodatkowy/15
+numer: '15'
+typ: otwarte
+punkty: 2
+tytul: Zadanie 15
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 12
+  status: oczekuje
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf: &id001
+  - 8
+  status: oczekuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uwagi
+  strony_pdf: *id001
+  status: oczekuje
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf: *id001
+  status: oczekuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady CKE
+  strony_pdf: *id001
+  status: oczekuje
+lektury_z_dotychczasowego_opracowania:
+- tytul: W pustyni i w puszczy
+  rola: wykluczona
+- tytul: lektura obowiązkowa
+  rola: dowolny wybór
+teksty_z_dotychczasowego_opracowania:
+- do-czego-w-rozwoju-czlowieka-potrzebne-jest-piekno

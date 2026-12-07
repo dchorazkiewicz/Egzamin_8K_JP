@@ -1,0 +1,32 @@
+id: matematyka/2026/maj-glowny/20
+numer: '20'
+typ: otwarte
+punkty: 3
+tytul: Obwód nowego równoległoboku
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 23
+  status: oczekuje
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf: &id001 []
+  status: oczekuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uwagi
+  strony_pdf: *id001
+  status: oczekuje
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf: *id001
+  status: oczekuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady CKE
+  strony_pdf: *id001
+  status: oczekuje

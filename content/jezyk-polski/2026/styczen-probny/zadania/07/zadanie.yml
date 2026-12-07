@@ -1,0 +1,47 @@
+id: jezyk-polski/2026/styczen-probny/07
+numer: '7'
+typ: otwarte
+punkty: 3
+tytul: Zadanie 7
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 9
+  status: oczekuje
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf: &id001
+  - 4
+  status: oczekuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uwagi
+  strony_pdf: *id001
+  status: oczekuje
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania
+  strony_pdf:
+  - 4
+  status: przepisano
+  plik: cke/wymagania.md
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady CKE
+  strony_pdf: *id001
+  status: oczekuje
+lektury_z_dotychczasowego_opracowania:
+- tytul: lektura obowiązkowa
+  rola: dowolny wybór
+teksty_z_dotychczasowego_opracowania:
+- szatan-z-siodmej-klasy
+podpunkty:
+- '01'
+- '02'
+powiazania:
+- dokument: arkusz
+  strona: 5
+  tytul: Szatan z siódmej klasy

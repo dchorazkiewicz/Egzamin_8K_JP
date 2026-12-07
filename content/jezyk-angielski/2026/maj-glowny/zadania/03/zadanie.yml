@@ -1,0 +1,38 @@
+id: jezyk-angielski/2026/maj-glowny/03
+numer: '3'
+typ: zamkniete
+punkty: 4
+tytul: 'Zadanie 3: Reakcje językowe w rozmowie'
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 5
+  status: oczekuje
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf: &id001
+  - 8
+  status: oczekuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uwagi
+  strony_pdf: *id001
+  status: oczekuje
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf: *id001
+  status: oczekuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady CKE
+  strony_pdf: *id001
+  status: oczekuje
+podpunkty:
+- '01'
+- '02'
+- '03'
+- '04'

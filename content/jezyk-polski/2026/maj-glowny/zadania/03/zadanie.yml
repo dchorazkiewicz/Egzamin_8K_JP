@@ -1,0 +1,35 @@
+id: jezyk-polski/2026/maj-glowny/03
+numer: '3'
+typ: zamkniete
+punkty: 1
+tytul: Kontekst wypowiedzi narratora
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 7
+  status: oczekuje
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf: &id001
+  - 3
+  status: oczekuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uwagi
+  strony_pdf: *id001
+  status: oczekuje
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf: *id001
+  status: oczekuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady CKE
+  strony_pdf: *id001
+  status: oczekuje
+teksty_z_dotychczasowego_opracowania:
+- przyjaciel-automateusza

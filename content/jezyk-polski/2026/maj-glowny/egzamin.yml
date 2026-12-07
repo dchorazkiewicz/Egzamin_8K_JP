@@ -1,0 +1,233 @@
+id: jezyk-polski/2026/maj-glowny
+wersja_schematu: 1
+przedmiot: jezyk-polski
+rok: 2026
+sesja: maj-glowny
+data: '2026-05-11'
+kod_cke: OPOP-100-2605
+wersje_arkusza:
+- X
+czas_minut: 150
+suma_punktow: 45
+strona: opracowania/polski-2026.md
+status: oczekuje
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+- '15'
+- '16'
+- '17'
+- '18'
+dokumenty:
+  arkusz:
+    pdf: pdf/jezyk-polski/2026/jezyk-polski-2026-egzamin-osmoklasisty.pdf
+    sha256: bbe5554ddbf605d4bf024fa12e0b0cef7e10af100594a2de3602ecab6460ede3
+    liczba_stron: 24
+    data_publikacji: null
+    status: oczekuje
+    pokrycie:
+      1:
+        status: oczekuje
+        fragmenty: []
+      2:
+        status: oczekuje
+        fragmenty: []
+      3:
+        status: oczekuje
+        fragmenty: []
+      4:
+        status: oczekuje
+        fragmenty: []
+      5:
+        status: oczekuje
+        fragmenty: []
+      6:
+        status: oczekuje
+        fragmenty:
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 10
+        - plik: zadania/02/cke/polecenie.md
+          pozycja: 20
+      7:
+        status: oczekuje
+        fragmenty: []
+      8:
+        status: oczekuje
+        fragmenty: []
+      9:
+        status: oczekuje
+        fragmenty: []
+      10:
+        status: oczekuje
+        fragmenty: []
+      11:
+        status: oczekuje
+        fragmenty: []
+      12:
+        status: oczekuje
+        fragmenty: []
+      13:
+        status: oczekuje
+        fragmenty: []
+      14:
+        status: oczekuje
+        fragmenty: []
+      15:
+        status: oczekuje
+        fragmenty: []
+      16:
+        status: oczekuje
+        fragmenty: []
+      17:
+        status: oczekuje
+        fragmenty: []
+      18:
+        status: oczekuje
+        fragmenty: []
+      19:
+        status: oczekuje
+        fragmenty: []
+      20:
+        status: oczekuje
+        fragmenty: []
+      21:
+        status: oczekuje
+        fragmenty: []
+      22:
+        status: oczekuje
+        fragmenty: []
+      23:
+        status: oczekuje
+        fragmenty: []
+      24:
+        status: oczekuje
+        fragmenty: []
+  klucz:
+    pdf: pdf/jezyk-polski/2026/jezyk-polski-2026-egzamin-osmoklasisty-odpowiedzi.pdf
+    sha256: 2f58831add03a8f25741004b864209801d7321bdd83cc41a8dbff15c69f989a9
+    liczba_stron: 29
+    data_publikacji: '2026-06-19'
+    status: oczekuje
+    pokrycie:
+      1:
+        status: oczekuje
+        fragmenty:
+        - plik: cke/klucz/metryka.md
+          pozycja: 1
+      2:
+        status: oczekuje
+        fragmenty:
+        - plik: cke/klucz/uwagi-ogolne.md
+          pozycja: 1
+        - plik: zadania/01/cke/wymagania.md
+          pozycja: 10
+        - plik: zadania/01/cke/zasady-oceniania.md
+          pozycja: 11
+        - plik: zadania/01/cke/rozwiazania.md
+          pozycja: 12
+        - plik: zadania/02/cke/wymagania.md
+          pozycja: 20
+        - plik: zadania/02/cke/zasady-oceniania.md
+          pozycja: 21
+        - plik: zadania/02/cke/rozwiazania.md
+          pozycja: 22
+        - plik: cke/klucz/przypis-01.md
+          pozycja: 98
+        - plik: cke/klucz/przypis-02.md
+          pozycja: 99
+      3:
+        status: oczekuje
+        fragmenty: []
+      4:
+        status: oczekuje
+        fragmenty: []
+      5:
+        status: oczekuje
+        fragmenty: []
+      6:
+        status: oczekuje
+        fragmenty: []
+      7:
+        status: oczekuje
+        fragmenty: []
+      8:
+        status: oczekuje
+        fragmenty: []
+      9:
+        status: oczekuje
+        fragmenty: []
+      10:
+        status: oczekuje
+        fragmenty: []
+      11:
+        status: oczekuje
+        fragmenty: []
+      12:
+        status: oczekuje
+        fragmenty: []
+      13:
+        status: oczekuje
+        fragmenty: []
+      14:
+        status: oczekuje
+        fragmenty: []
+      15:
+        status: oczekuje
+        fragmenty: []
+      16:
+        status: oczekuje
+        fragmenty: []
+      17:
+        status: oczekuje
+        fragmenty: []
+      18:
+        status: oczekuje
+        fragmenty: []
+      19:
+        status: oczekuje
+        fragmenty: []
+      20:
+        status: oczekuje
+        fragmenty: []
+      21:
+        status: oczekuje
+        fragmenty: []
+      22:
+        status: oczekuje
+        fragmenty: []
+      23:
+        status: oczekuje
+        fragmenty: []
+      24:
+        status: oczekuje
+        fragmenty: []
+      25:
+        status: oczekuje
+        fragmenty: []
+      26:
+        status: oczekuje
+        fragmenty: []
+      27:
+        status: oczekuje
+        fragmenty: []
+      28:
+        status: oczekuje
+        fragmenty: []
+      29:
+        status: oczekuje
+        fragmenty: []
+    warianty:
+    - X
+    - Y

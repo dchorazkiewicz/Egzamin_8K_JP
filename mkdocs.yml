@@ -3,11 +3,13 @@ site_description: Repozytorium materiałów i opracowań egzaminacyjnych.
 
 hooks:
   - scripts/opracowania.py
+  - scripts/baza_cke.py
 
 watch:
   - content
   - templates
   - scripts/opracowania.py
+  - scripts/baza_cke.py
 
 extra_css:
   - stylesheets/e8-modern.css
@@ -17,6 +19,7 @@ extra_css:
   - stylesheets/e8-home-education.css
   - stylesheets/e8-english.css
   - stylesheets/e8-math.css
+  - stylesheets/e8-cke.css
 
 extra_javascript:
   - javascripts/e8-opracowania.js
@@ -24,6 +27,7 @@ extra_javascript:
   - javascripts/e8-study.js
   - javascripts/e8-tts.js
   - javascripts/e8-mathjax.js
+  - javascripts/e8-kotwice.js
 
 nav:
   - Start: index.md
@@ -60,6 +64,7 @@ markdown_extensions:
   - pymdownx.details
   - pymdownx.magiclink
   - footnotes
+  - tables
 
 plugins:
   - search

@@ -1,0 +1,18 @@
+id: jezyk-polski/2026/czerwiec-dodatkowy/06.3
+rodzic: jezyk-polski/2026/czerwiec-dodatkowy/06
+numer: '6.3'
+typ: podpunkt
+punkty: 1
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 7
+  status: oczekuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uwagi
+  strony_pdf:
+  - 4
+  status: oczekuje

@@ -1,0 +1,199 @@
+id: matematyka/2026/maj-glowny
+wersja_schematu: 1
+przedmiot: matematyka
+rok: 2026
+sesja: maj-glowny
+data: '2026-05-12'
+kod_cke: OMAP-100-2605
+wersje_arkusza:
+- X
+czas_minut: null
+suma_punktow: 30
+strona: opracowania/matematyka-2026.md
+status: oczekuje
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+- '15'
+- '16'
+- '17'
+- '18'
+- '19'
+- '20'
+dokumenty:
+  arkusz:
+    pdf: pdf/matematyka/2026/matematyka-2026-egzamin-osmoklasisty.pdf
+    sha256: d014ed18ec7b4a1d61ce2f9f983916dce6b9f002b04b604152fcab1e3f318ff6
+    liczba_stron: 24
+    data_publikacji: null
+    status: oczekuje
+    pokrycie:
+      1:
+        status: oczekuje
+        fragmenty: []
+      2:
+        status: oczekuje
+        fragmenty: []
+      3:
+        status: oczekuje
+        fragmenty: []
+      4:
+        status: oczekuje
+        fragmenty: []
+      5:
+        status: oczekuje
+        fragmenty: []
+      6:
+        status: oczekuje
+        fragmenty: []
+      7:
+        status: oczekuje
+        fragmenty: []
+      8:
+        status: oczekuje
+        fragmenty: []
+      9:
+        status: oczekuje
+        fragmenty: []
+      10:
+        status: oczekuje
+        fragmenty: []
+      11:
+        status: oczekuje
+        fragmenty: []
+      12:
+        status: oczekuje
+        fragmenty: []
+      13:
+        status: oczekuje
+        fragmenty: []
+      14:
+        status: oczekuje
+        fragmenty: []
+      15:
+        status: oczekuje
+        fragmenty: []
+      16:
+        status: oczekuje
+        fragmenty: []
+      17:
+        status: oczekuje
+        fragmenty: []
+      18:
+        status: oczekuje
+        fragmenty: []
+      19:
+        status: oczekuje
+        fragmenty: []
+      20:
+        status: oczekuje
+        fragmenty: []
+      21:
+        status: oczekuje
+        fragmenty: []
+      22:
+        status: oczekuje
+        fragmenty: []
+      23:
+        status: oczekuje
+        fragmenty: []
+      24:
+        status: oczekuje
+        fragmenty: []
+  klucz:
+    pdf: pdf/matematyka/2026/matematyka-2026-egzamin-osmoklasisty-odpowiedzi.pdf
+    sha256: 5d1b8113f159e06c5b84e7845c986e89bcf82a8619f44f189a5c88a831006c8b
+    liczba_stron: 26
+    data_publikacji: null
+    status: oczekuje
+    pokrycie:
+      1:
+        status: oczekuje
+        fragmenty: []
+      2:
+        status: oczekuje
+        fragmenty: []
+      3:
+        status: oczekuje
+        fragmenty: []
+      4:
+        status: oczekuje
+        fragmenty: []
+      5:
+        status: oczekuje
+        fragmenty: []
+      6:
+        status: oczekuje
+        fragmenty: []
+      7:
+        status: oczekuje
+        fragmenty: []
+      8:
+        status: oczekuje
+        fragmenty: []
+      9:
+        status: oczekuje
+        fragmenty: []
+      10:
+        status: oczekuje
+        fragmenty: []
+      11:
+        status: oczekuje
+        fragmenty: []
+      12:
+        status: oczekuje
+        fragmenty: []
+      13:
+        status: oczekuje
+        fragmenty: []
+      14:
+        status: oczekuje
+        fragmenty: []
+      15:
+        status: oczekuje
+        fragmenty: []
+      16:
+        status: oczekuje
+        fragmenty: []
+      17:
+        status: oczekuje
+        fragmenty: []
+      18:
+        status: oczekuje
+        fragmenty: []
+      19:
+        status: oczekuje
+        fragmenty: []
+      20:
+        status: oczekuje
+        fragmenty: []
+      21:
+        status: oczekuje
+        fragmenty: []
+      22:
+        status: oczekuje
+        fragmenty: []
+      23:
+        status: oczekuje
+        fragmenty: []
+      24:
+        status: oczekuje
+        fragmenty: []
+      25:
+        status: oczekuje
+        fragmenty: []
+      26:
+        status: oczekuje
+        fragmenty: []

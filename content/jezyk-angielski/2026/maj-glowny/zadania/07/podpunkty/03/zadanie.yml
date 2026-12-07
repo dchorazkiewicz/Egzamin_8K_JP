@@ -1,0 +1,18 @@
+id: jezyk-angielski/2026/maj-glowny/07.3
+rodzic: jezyk-angielski/2026/maj-glowny/07
+numer: '7.3'
+typ: podpunkt
+punkty: null
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 8
+  status: oczekuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uwagi
+  strony_pdf:
+  - 11
+  status: oczekuje

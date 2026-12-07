@@ -1,0 +1,34 @@
+id: jezyk-polski/2026/styczen-probny/07.1
+rodzic: jezyk-polski/2026/styczen-probny/07
+numer: '7.1'
+typ: podpunkt
+punkty: 1
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 9
+  status: przepisano
+  plik: cke/polecenie.md
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 4
+  status: przepisano
+  plik: cke/zasady-oceniania.md
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi
+  strony_pdf:
+  - 4
+  status: przepisano
+  plik: cke/przyklady.md
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykładowa odpowiedź oceniona na 0 punktów
+  strony_pdf:
+  - 5
+  status: przepisano
+  plik: cke/przyklad-02.md

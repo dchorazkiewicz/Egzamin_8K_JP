@@ -1,0 +1,18 @@
+id: jezyk-polski/2026/maj-glowny/18/temat-1
+rodzic: jezyk-polski/2026/maj-glowny/18
+numer: '1'
+typ: temat
+tytul: Przemówienie
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 16
+  status: oczekuje
+- typ: kryteria
+  dokument: klucz
+  naglowek: Kryteria oceniania
+  strony_pdf:
+  - 13
+  status: oczekuje

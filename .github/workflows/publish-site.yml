@@ -10,6 +10,7 @@ on:
       - "content/**"
       - "templates/**"
       - "scripts/opracowania.py"
+      - "scripts/baza_cke.py"
       - "docs/index.md"
       - "docs/pdfs.md"
       - "docs/opracowanie.md"

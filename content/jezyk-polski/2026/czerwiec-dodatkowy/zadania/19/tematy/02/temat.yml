@@ -1,0 +1,18 @@
+id: jezyk-polski/2026/czerwiec-dodatkowy/19/temat-2
+rodzic: jezyk-polski/2026/czerwiec-dodatkowy/19
+numer: '2'
+typ: temat
+tytul: Opowiadanie
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 15
+  status: oczekuje
+- typ: kryteria
+  dokument: klucz
+  naglowek: Kryteria oceniania
+  strony_pdf:
+  - 11
+  status: oczekuje

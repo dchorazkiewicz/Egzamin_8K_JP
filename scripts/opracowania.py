@@ -121,7 +121,15 @@ def on_files(files, *, config):
             raise PluginError(f"{path}: powtórzona strona lub przypisanie arkusza")
         materials = read_materials(path.with_name(f"{stem}.materialy.md"), tasks)
         content = render_exam(arkusz, answers, materials, PurePosixPath(page).with_suffix("").as_posix())
-        files.append(File.generated(config, page, content=content))
+        archive = f"archiwum/{PurePosixPath(page).name}"
+        notice = (
+            '<p class="e8-cke-notice"><strong>Archiwum opracowania.</strong> '
+            'Treść redakcyjna wymaga kontroli według nowego standardu CKE. '
+            f'<a href="../../{PurePosixPath(page).with_suffix("").as_posix()}/">Przejdź do nowego spisu zadań</a>.</p>'
+        )
+        files.append(File.generated(
+            config, archive, content="---\nsearch:\n  exclude: true\n---\n\n" + notice + "\n\n" + content,
+        ))
         compared_tasks = [
             solution["widok_porownawczy"] for solution in answers.values()
             if "widok_porownawczy" in solution

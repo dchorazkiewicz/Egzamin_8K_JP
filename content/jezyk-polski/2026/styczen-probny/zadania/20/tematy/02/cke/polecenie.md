@@ -1,0 +1,1 @@
+**Napisz <u>opowiadanie</u> o spotkaniu z bohaterem wybranej lektury obowiązkowej. Dzięki Twojemu poczuciu humoru Wasza wspólna przygoda zakończyła się szczęśliwie. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.**

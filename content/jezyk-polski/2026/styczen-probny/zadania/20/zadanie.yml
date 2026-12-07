@@ -1,0 +1,46 @@
+id: jezyk-polski/2026/styczen-probny/20
+numer: '20'
+typ: wypracowanie
+punkty: 20
+tytul: Zadanie 20
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Instrukcje wspólne
+  strony_pdf:
+  - 17
+  status: przepisano
+  plik: cke/polecenie.md
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Odpowiedź CKE
+  strony_pdf: &id001
+  - 13
+  status: oczekuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: ZASADY OCENIANIA WYPRACOWAŃ
+  strony_pdf:
+  - 13
+  status: przepisano
+  plik: cke/zasady-oceniania.md
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf: *id001
+  status: oczekuje
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady CKE
+  strony_pdf: *id001
+  status: oczekuje
+lektury_z_dotychczasowego_opracowania:
+- tytul: lektura obowiązkowa
+  rola: dowolny wybór
+tematy:
+- '01'
+- '02'
+powiazania:
+- dokument: arkusz
+  strona: 3
+  tytul: Lista lektur obowiązkowych

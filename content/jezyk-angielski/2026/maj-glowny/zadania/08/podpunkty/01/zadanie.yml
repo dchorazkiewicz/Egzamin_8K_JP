@@ -1,0 +1,18 @@
+id: jezyk-angielski/2026/maj-glowny/08.1
+rodzic: jezyk-angielski/2026/maj-glowny/08
+numer: '8.1'
+typ: podpunkt
+punkty: null
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 10
+  status: oczekuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uwagi
+  strony_pdf:
+  - 11
+  status: oczekuje

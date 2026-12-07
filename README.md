@@ -26,21 +26,16 @@ Szczegółowa procedura i reguły dla kolejnych agentów znajdują się w **[AGE
 
 ## Architektura
 
-Wszystkie opublikowane opracowania mają źródła w `content/<przedmiot>/<rok>/`. Polski 2026 obejmuje trzy sesje. Matematyka i angielski 2026 mają po jednym opracowaniu terminu głównego. Każda sesja ma pliki o wspólnej nazwie:
+Każda sesja ma osobny katalog `content/<przedmiot>/<rok>/<sesja>/`.
 
-- `*.arkusz.yml` zawiera przedmiot, rok, sesję, PDF-y, adres strony, teksty źródłowe i zadania. W `zadania` kluczem jest numer zadania, a pola `teksty` i `lektury` opisują związki z materiałami źródłowymi.
-- `*.rozwiazania.yml` przypisuje do tych samych numerów klucz CKE i wyjaśnienia. Do wpisu można dodać listę `dodatkowe` z polami `tytul`, `tresc` (Markdown) i `status`.
-- Opcjonalny `*.materialy.md` ma listę metadanych YAML i treści pod nagłówkami `## identyfikator`. Metadane przypisują materiał do zadania. Na stronie pojawiają się materiały i dodatkowe rozwiązania ze statusem `opublikowany`. Autorskie ćwiczenia angielskie do odsłuchu mają typ `odsluch`.
+- `egzamin.yml` przechowuje metrykę sesji, kolejność zadań, odnośniki do PDF-ów, SHA256 i manifest pokrycia stron.
+- `zadania/<numer>/zadanie.yml` i pliki YAML w `podpunkty/` oraz `tematy/` opisują strukturę, punktację, strony dokumentów i status każdej sekcji.
+- Pliki Markdown w `cke/` przechowują transkrypcję źródła. Treść oficjalna, materiały autorskie i status ich kontroli są rozdzielone.
+- Każde wyjaśnienie, ćwiczenie albo wypracowanie w `autorskie/` ma własny plik z metadanymi. Generator wykrywa te pliki samodzielnie i wyświetla materiały o statusie `opublikowany`.
 
-MkDocs składa strony i mapowanie przycisków katalogu przez `scripts/opracowania.py` i `templates/arkusz.html`. Szablony zadań zachowują układ przedmiotu, w tym zapis LaTeX z matematyki i odsłuch angielskich ćwiczeń. Widok porównywania PDF-ów korzysta z pola `widok_porownawczy` w pliku rozwiązań. Analizy treści można prowadzić bezpośrednio na YAML-u. Pole `rodzaj_polecenia: streszczenie_redakcyjne` oznacza dotychczasowe streszczenia z matematyki i angielskiego.
+`scripts/baza_cke.py` generuje spis sesji, osobne strony zadań, podpunktów i tematów, widoki dokumentów w kolejności stron PDF oraz `indeks-cke.json`. Adresy sesji z wcześniejszej wersji pozostają aktywne, a stare kotwice zadań prowadzą do nowych stron.
 
-- `docs/pdf/` – pobrane arkusze, odpowiedzi, transkrypcje.
-- `docs/stylesheets/` – główne style, wspólna skala typografii oraz style dla angielskiego.
-- `docs/javascripts/e8-tts.js` – przyciski odsłuchu w przeglądarce.
-- `docs/javascripts/e8-catalog.js` – katalog arkuszy, filtry i przyciski do istniejących opracowań.
-- `docs/sync_exams.py` – synchronizacja dostępnych PDF-ów.
-- `docs/build_pdf_index.py` – przebudowa listy arkuszy.
-- `mkdocs.yml` – konfiguracja MkDocs Material i nawigacja.
+W trakcie migracji strony źródłowe i sekcje z brakami oznaczamy jako `oczekuje`. Powiązane PDF-y są w `docs/pdf/`. Dotychczasowe opracowania są dostępne pod adresem archiwum danej sesji i oznaczone jako wymagające kontroli. Zbiorcze pliki sesji służą wyłącznie temu widokowi archiwalnemu. Rozszerzenia do nowej bazy trafiają do modułów wskazanych wyżej.
 
 ## Uruchomienie lokalne
 

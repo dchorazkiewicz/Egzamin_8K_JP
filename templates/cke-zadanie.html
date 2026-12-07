@@ -1,0 +1,55 @@
+{% macro zrodlo(section) %}
+  {% set doc = exam.dokumenty[section.dokument] %}
+  <p class="e8-cke-ref"><a href="{{ rel(doc.pdf) }}{% if section.strony_pdf %}#page={{ section.strony_pdf[0] }}{% endif %}">{{ labels[section.dokument] }} · PDF{% if section.strony_pdf %}, s. {{ section.strony_pdf | join(", ") }}{% endif %}</a></p>
+{% endmacro %}
+{% macro sekcja(entry) %}
+  {% if entry.tresc is defined %}<div class="e8-cke-tresc">{{ source_md(entry.tresc) }}</div>
+  {% elif entry.opis is defined %}<p>{{ entry.opis }}</p>
+  {% else %}<p>Transkrypcja tej sekcji oczekuje na uzupełnienie.</p>{% endif %}
+  {{ zrodlo(entry) }}
+{% endmacro %}
+{% set available = zadanie.materialy | selectattr("status", "equalto", "opublikowany") | list %}
+{% set odsluch = available | selectattr("typ", "equalto", "odsluch") | list %}
+<section class="e8-cke{% if exam.przedmiot == 'matematyka' %} e8-cke-math{% endif %}{% if odsluch %} e8-en-study{% endif %}">
+  <nav class="e8-cke-nav" aria-label="Nawigacja po zadaniach">
+    <a href="{{ rel(exam.url) }}">← Spis zadań</a>
+    {% if parent %}<a href="{{ rel(parent.url) }}">Zadanie {{ parent.numer }}</a>{% endif %}
+    {% if previous %}<a href="{{ rel(previous.url) }}">← Zadanie {{ previous.numer }}</a>{% endif %}
+    {% if following %}<a href="{{ rel(following.url) }}">Zadanie {{ following.numer }} →</a>{% endif %}
+  </nav>
+  <h1>{{ "Temat" if zadanie.typ == "temat" else "Zadanie" }} {{ zadanie.numer }}</h1>
+  {% if zadanie.punkty is defined and zadanie.punkty is not none %}<p>Maksymalnie {{ zadanie.punkty }} pkt</p>{% endif %}
+  {% for entry in zadanie.sekcje if entry.typ == "polecenie" and entry.status != "nie_wystepuje" %}{{ sekcja(entry) }}{% endfor %}
+  {% if zadanie.dzieci %}
+  <nav aria-label="Podpunkty i tematy"><ul>{% for child in zadanie.dzieci %}
+    <li><a id="{{ 'temat-' if child.typ == 'temat' else 'podpunkt-' }}{{ child.numer }}" href="{{ rel(child.url) }}">{{ "Temat" if child.typ == "temat" else "Podpunkt" }} {{ child.numer }}{% if child.tytul is defined %} · {{ child.tytul }}{% endif %}</a></li>
+  {% endfor %}</ul></nav>
+  {% endif %}
+  {% if zadanie.powiazania is defined %}
+    <ul>{% for link in zadanie.powiazania %}<li><a href="{{ rel(exam.url ~ 'dokumenty/' ~ link.dokument ~ '/') }}#strona-{{ link.strona }}">{{ link.tytul }}</a></li>{% endfor %}</ul>
+  {% endif %}
+  {% if zadanie.typ != "temat" or not zadanie.dzieci %}
+  <label for="e8-odpowiedz">Twoja odpowiedź</label><textarea id="e8-odpowiedz" rows="4"></textarea>
+  {% endif %}
+  {% for entry in zadanie.sekcje if entry.typ != "polecenie" and entry.status != "nie_wystepuje" %}
+  <details><summary>{{ entry.naglowek }}</summary>{{ sekcja(entry) }}</details>
+  {% endfor %}
+  {% if odsluch %}
+  <div class="e8-en-listenbar">
+    <label for="e8-tts-voice">Głos</label><select id="e8-tts-voice"></select>
+    <button type="button" id="e8-tts-preview">Sprawdź głos</button>
+    <label for="e8-tts-rate">Tempo</label><select id="e8-tts-rate"><option value="0.8">0,8×</option><option value="1" selected>1×</option><option value="1.1">1,1×</option></select>
+    <button type="button" id="e8-tts-stop">Zatrzymaj</button>
+    <span id="e8-tts-voice-help"></span><span id="e8-tts-status" role="status" aria-live="polite"></span>
+  </div>
+  {% endif %}
+  {% for typ, label in [("wyjasnienie", "Wyjaśnienia autorskie"), ("materialy", "Materiały dodatkowe")] %}
+  {% set entries = available | selectattr("typ", "equalto", "wyjasnienie") | list if typ == "wyjasnienie" else available | rejectattr("typ", "equalto", "wyjasnienie") | list %}
+  {% if entries %}<details><summary>{{ label }}</summary>{% for item in entries %}
+    <article><h2>{{ item.tytul }}</h2><p>Autorskie · {{ item.autor }} · {{ item.get("ocena", "Bez oceny według kryteriów CKE") }}</p>
+    {% if item.typ == "odsluch" %}<div class="e8-speakable" lang="en" id="odsluch-{{ loop.index }}">{{ item.tresc | md }}</div><button type="button" data-e8-speak="#odsluch-{{ loop.index }}">Odsłuchaj po angielsku</button>{% else %}{{ item.tresc | md }}{% endif %}
+    </article>
+  {% endfor %}</details>{% endif %}
+  {% endfor %}
+  <p><a href="{{ rel(exam.archiwum) }}#zadanie-{{ (parent.numer if parent else zadanie.numer).split('.')[0] }}">Dotychczasowe opracowanie zadania · archiwum</a></p>
+</section>

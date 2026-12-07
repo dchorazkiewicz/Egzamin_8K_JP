@@ -1,0 +1,1 @@
+**Czy zgadzasz się ze stwierdzeniem, że optymizm pomaga w życiu? Napisz <u>rozprawkę</u>, w której przedstawisz swoje stanowisko. W uzasadnieniu odwołaj się do lektury obowiązkowej oraz do innego utworu literackiego.**

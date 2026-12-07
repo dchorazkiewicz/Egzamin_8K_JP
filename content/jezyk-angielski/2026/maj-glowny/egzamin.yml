@@ -1,0 +1,194 @@
+id: jezyk-angielski/2026/maj-glowny
+wersja_schematu: 1
+przedmiot: jezyk-angielski
+rok: 2026
+sesja: maj-glowny
+data: '2026-05-13'
+kod_cke: OJAP-100-2605
+wersje_arkusza:
+- X
+czas_minut: null
+suma_punktow: 55
+strona: opracowania/angielski-2026.md
+status: oczekuje
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+dokumenty:
+  arkusz:
+    pdf: pdf/jezyk-angielski/2026/jezyk-angielski-2026-egzamin-osmoklasisty.pdf
+    sha256: 545e35cce8eca99ff4f2f7d79e5402fe013d42e99b2f75c1fa28cb9ce65e4a3e
+    liczba_stron: 20
+    data_publikacji: null
+    status: oczekuje
+    pokrycie:
+      1:
+        status: oczekuje
+        fragmenty: []
+      2:
+        status: oczekuje
+        fragmenty: []
+      3:
+        status: oczekuje
+        fragmenty: []
+      4:
+        status: oczekuje
+        fragmenty: []
+      5:
+        status: oczekuje
+        fragmenty: []
+      6:
+        status: oczekuje
+        fragmenty: []
+      7:
+        status: oczekuje
+        fragmenty: []
+      8:
+        status: oczekuje
+        fragmenty: []
+      9:
+        status: oczekuje
+        fragmenty: []
+      10:
+        status: oczekuje
+        fragmenty: []
+      11:
+        status: oczekuje
+        fragmenty: []
+      12:
+        status: oczekuje
+        fragmenty: []
+      13:
+        status: oczekuje
+        fragmenty: []
+      14:
+        status: oczekuje
+        fragmenty: []
+      15:
+        status: oczekuje
+        fragmenty: []
+      16:
+        status: oczekuje
+        fragmenty: []
+      17:
+        status: oczekuje
+        fragmenty: []
+      18:
+        status: oczekuje
+        fragmenty: []
+      19:
+        status: oczekuje
+        fragmenty: []
+      20:
+        status: oczekuje
+        fragmenty: []
+  klucz:
+    pdf: pdf/jezyk-angielski/2026/jezyk-angielski-2026-egzamin-osmoklasisty-odpowiedzi.pdf
+    sha256: b5f3f0f3f7539f49f6c53761a129284f32cd795e1bb69004405f0d385d5f2d35
+    liczba_stron: 25
+    data_publikacji: null
+    status: oczekuje
+    pokrycie:
+      1:
+        status: oczekuje
+        fragmenty: []
+      2:
+        status: oczekuje
+        fragmenty: []
+      3:
+        status: oczekuje
+        fragmenty: []
+      4:
+        status: oczekuje
+        fragmenty: []
+      5:
+        status: oczekuje
+        fragmenty: []
+      6:
+        status: oczekuje
+        fragmenty: []
+      7:
+        status: oczekuje
+        fragmenty: []
+      8:
+        status: oczekuje
+        fragmenty: []
+      9:
+        status: oczekuje
+        fragmenty: []
+      10:
+        status: oczekuje
+        fragmenty: []
+      11:
+        status: oczekuje
+        fragmenty: []
+      12:
+        status: oczekuje
+        fragmenty: []
+      13:
+        status: oczekuje
+        fragmenty: []
+      14:
+        status: oczekuje
+        fragmenty: []
+      15:
+        status: oczekuje
+        fragmenty: []
+      16:
+        status: oczekuje
+        fragmenty: []
+      17:
+        status: oczekuje
+        fragmenty: []
+      18:
+        status: oczekuje
+        fragmenty: []
+      19:
+        status: oczekuje
+        fragmenty: []
+      20:
+        status: oczekuje
+        fragmenty: []
+      21:
+        status: oczekuje
+        fragmenty: []
+      22:
+        status: oczekuje
+        fragmenty: []
+      23:
+        status: oczekuje
+        fragmenty: []
+      24:
+        status: oczekuje
+        fragmenty: []
+      25:
+        status: oczekuje
+        fragmenty: []
+  transkrypcja:
+    pdf: pdf/jezyk-angielski/2026/jezyk-angielski-2026-egzamin-osmoklasisty-transkrypcja.pdf
+    sha256: 433a00192c526893492fd351950d0bc86a5443a07fe9ffe0e5e554b5f446e722
+    liczba_stron: 3
+    data_publikacji: null
+    status: oczekuje
+    pokrycie:
+      1:
+        status: oczekuje
+        fragmenty: []
+      2:
+        status: oczekuje
+        fragmenty: []
+      3:
+        status: oczekuje
+        fragmenty: []

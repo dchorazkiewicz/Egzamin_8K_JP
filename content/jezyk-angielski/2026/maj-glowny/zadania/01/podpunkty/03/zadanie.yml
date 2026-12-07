@@ -1,0 +1,18 @@
+id: jezyk-angielski/2026/maj-glowny/01.3
+rodzic: jezyk-angielski/2026/maj-glowny/01
+numer: '1.3'
+typ: podpunkt
+punkty: null
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 3
+  status: oczekuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania i uwagi
+  strony_pdf:
+  - 4
+  status: oczekuje
