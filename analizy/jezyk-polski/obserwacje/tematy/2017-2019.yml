@@ -1,0 +1,168 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "zakres": "Wszystkie tematy sesji 2017–2019 z inwentarza",
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2017/grudzien-probny/21/temat-1",
+      "sesja": "2017/grudzien-probny",
+      "zadanie": 21,
+      "temat": 1,
+      "forma": "list otwarty",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Wartość pomagania innym ludziom.",
+      "etykiety_otwarte": [
+        "pomaganie-innym"
+      ],
+      "wymogi_lekturowe": [
+        "interpretacja wskazanego wiersza",
+        "dowolna lektura obowiązkowa"
+      ],
+      "utwory_wskazane": [
+        "List do ludożerców"
+      ],
+      "zrodlo": "content/jezyk-polski/2017/grudzien-probny/zadania/21/tematy/01/cke/01-polecenie.md",
+      "blob_sha": "e64ad66bbc7224c5c7a71df05950b00ec15d2eb0"
+    },
+    {
+      "id": "jezyk-polski/2017/grudzien-probny/21/temat-2",
+      "sesja": "2017/grudzien-probny",
+      "zadanie": 21,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Alternatywny dalszy los Aliny i Balladyny po powrocie z malinami.",
+      "etykiety_otwarte": [
+        "alternatywne-losy-bohatera"
+      ],
+      "wymogi_lekturowe": [
+        "znajomość wskazanej lektury",
+        "dokończenie podanego początku"
+      ],
+      "utwory_wskazane": [
+        "Balladyna"
+      ],
+      "zrodlo": "content/jezyk-polski/2017/grudzien-probny/zadania/21/tematy/02/cke/01-polecenie.md",
+      "blob_sha": "7765a1d3dd67627623a57aabcfb8e09502aaedc5"
+    },
+    {
+      "id": "jezyk-polski/2018/grudzien-probny/20/temat-1",
+      "sesja": "2018/grudzien-probny",
+      "zadanie": 20,
+      "temat": 1,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Spotkanie bohaterów dwóch utworów; wspólna przygoda zmienia los jednego z nich.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "zmiana-losu"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej",
+        "bohater innego utworu"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2018/grudzien-probny/zadania/20/tematy/01/cke/polecenie.md",
+      "blob_sha": "bf2344085258d564da03d44a0a1398c7212bf207"
+    },
+    {
+      "id": "jezyk-polski/2018/grudzien-probny/20/temat-2",
+      "sesja": "2018/grudzien-probny",
+      "zadanie": 20,
+      "temat": 2,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy młodość bohaterów ogranicza się do marzeń i beztroski?",
+      "etykiety_otwarte": [
+        "mlodosc",
+        "marzenia-i-beztroska"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej",
+        "bohater innego utworu"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2018/grudzien-probny/zadania/20/tematy/02/cke/polecenie.md",
+      "blob_sha": "fab60d0131cfffcfd20155ab1de00ac0353601de"
+    },
+    {
+      "id": "jezyk-polski/2019/czerwiec-dodatkowy/22/temat-1",
+      "sesja": "2019/czerwiec-dodatkowy",
+      "zadanie": 22,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy w każdym człowieku można znaleźć coś godnego podziwu?",
+      "etykiety_otwarte": [
+        "podziw-dla-cech-czlowieka"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2019/czerwiec-dodatkowy/zadania/22/tematy/01/cke/polecenie.md",
+      "blob_sha": "1ef51cebce6e58f6c320061d54e0eba88a67c51e"
+    },
+    {
+      "id": "jezyk-polski/2019/czerwiec-dodatkowy/22/temat-2",
+      "sesja": "2019/czerwiec-dodatkowy",
+      "zadanie": 22,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Bohater dostaje szansę naprawienia własnych błędów i ją wykorzystuje.",
+      "etykiety_otwarte": [
+        "naprawianie-bledow",
+        "druga-szansa"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2019/czerwiec-dodatkowy/zadania/22/tematy/02/cke/polecenie.md",
+      "blob_sha": "415e81a54debf3136438b3ab466d3ebc3d20696d"
+    },
+    {
+      "id": "jezyk-polski/2019/kwiecien-glowny/22/temat-1",
+      "sesja": "2019/kwiecien-glowny",
+      "zadanie": 22,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Serce czy rozum jako podstawa postępowania w relacjach międzyludzkich.",
+      "etykiety_otwarte": [
+        "serce-czy-rozum",
+        "relacje-miedzyludzkie"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2019/kwiecien-glowny/zadania/22/tematy/01/cke/polecenie.md",
+      "blob_sha": "4c77aaf2473672143543c8f49e3649772047a0f3"
+    },
+    {
+      "id": "jezyk-polski/2019/kwiecien-glowny/22/temat-2",
+      "sesja": "2019/kwiecien-glowny",
+      "zadanie": 22,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Wizyta lisa na planecie Małego Księcia sprawdza wykorzystanie wiedzy zdobytej w podróży.",
+      "etykiety_otwarte": [
+        "wykorzystanie-zdobytej-wiedzy",
+        "spotkanie-bohaterow"
+      ],
+      "wymogi_lekturowe": [
+        "znajomość wskazanej lektury"
+      ],
+      "utwory_wskazane": [
+        "Mały Książę"
+      ],
+      "zrodlo": "content/jezyk-polski/2019/kwiecien-glowny/zadania/22/tematy/02/cke/polecenie.md",
+      "blob_sha": "12538b2c23a8fd8a3c2df1781d6ce9ce40edc832"
+    }
+  ]
+}
