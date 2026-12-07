@@ -6,7 +6,7 @@ Zapiszemy wzór na objętość sześcianu <span class="e8-tex">&#92;(ABCDEFGH&#9
 
 <span class="e8-tex">&#92;(V&#95;{ABCDEFGH}=a^3&#92;)</span>
 
-Zauważmy, że pole trójkąta <span class="e8-tex">&#92;(ACD&#92;)</span>, który jest podstawą ostrosłupa <span class="e8-tex">&#92;(ACDS&#92;)</span>, stanowi połowę pola kwadratu <span class="e8-tex">&#92;(ABCD&#92;)</span>:
+Zauważymy, że pole trójkąta <span class="e8-tex">&#92;(ACD&#92;)</span>, który jest podstawą ostrosłupa <span class="e8-tex">&#92;(ACDS&#92;)</span>, stanowi połowę pola kwadratu <span class="e8-tex">&#92;(ABCD&#92;)</span>:
 
 <span class="e8-tex">&#92;(&#92;displaystyle P&#95;{ACD}=&#92;frac12&#92;cdot a&#92;cdot a&#92;)</span>
 
@@ -53,7 +53,7 @@ Odpowiedź: Objętość ostrosłupa <span class="e8-tex">&#92;(ACDS&#92;)</span>
 
 <h5 class="e8-cke-m-highlight">III sposób</h5>
 
-Zauważmy, że pole trójkąta <span class="e8-tex">&#92;(ACD&#92;)</span>, który jest podstawą ostrosłupa <span class="e8-tex">&#92;(ACDS&#92;)</span>, stanowi połowę pola kwadratu <span class="e8-tex">&#92;(ABCD&#92;)</span>, który jest podstawą sześcianu <span class="e8-tex">&#92;(ABCDEFGH&#92;)</span>.<br>
+Zauważymy, że pole trójkąta <span class="e8-tex">&#92;(ACD&#92;)</span>, który jest podstawą ostrosłupa <span class="e8-tex">&#92;(ACDS&#92;)</span>, stanowi połowę pola kwadratu <span class="e8-tex">&#92;(ABCD&#92;)</span>, który jest podstawą sześcianu <span class="e8-tex">&#92;(ABCDEFGH&#92;)</span>.<br>
 Ponadto, wysokość <span class="e8-tex">&#92;(DS&#92;)</span> ostrosłupa <span class="e8-tex">&#92;(ACDS&#92;)</span> stanowi połowę długości krawędzi <span class="e8-tex">&#92;(DH&#92;)</span> sześcianu <span class="e8-tex">&#92;(ABCDEFGH&#92;)</span>.<br>
 Skorzystamy ze wzoru na objętość ostrosłupa i zapiszemy:
 

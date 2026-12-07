@@ -1,0 +1,75 @@
+numer: '17'
+typ: otwarte
+punkty: 2
+tytul: Wybór miejsc w przedziale
+id: matematyka/2020/czerwiec-glowny/17
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 16
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 19 obrazów stron arkusza, 8 obrazów stron karty rozwiązań zadań i 28 obrazów stron
+    klucza z transkrypcją, w tym dwie podstawy programowe, wersje X i Y, tabele, wzory, ryciny oraz kontynuacje
+    kryteriów i przykładów.
+- typ: wymagania
+  naglowek: Wymagania podstawy programowej
+  dokument: klucz
+  strony_pdf:
+  - 13
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 19 obrazów stron arkusza, 8 obrazów stron karty rozwiązań zadań i 28 obrazów stron
+    klucza z transkrypcją, w tym dwie podstawy programowe, wersje X i Y, tabele, wzory, ryciny oraz kontynuacje
+    kryteriów i przykładów.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 13
+  - 14
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 19 obrazów stron arkusza, 8 obrazów stron karty rozwiązań zadań i 28 obrazów stron
+    klucza z transkrypcją, w tym dwie podstawy programowe, wersje X i Y, tabele, wzory, ryciny oraz kontynuacje
+    kryteriów i przykładów.
+- typ: uwagi
+  naglowek: Uwagi
+  dokument: klucz
+  strony_pdf:
+  - 14
+  - 15
+  plik: cke/uwagi.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 19 obrazów stron arkusza, 8 obrazów stron karty rozwiązań zadań i 28 obrazów stron
+    klucza z transkrypcją, w tym dwie podstawy programowe, wersje X i Y, tabele, wzory, ryciny oraz kontynuacje
+    kryteriów i przykładów.
+- typ: przyklady
+  naglowek: Przykładowe rozwiązania ocenione na 2 punkty
+  dokument: klucz
+  strony_pdf:
+  - 15
+  - 16
+  - 17
+  plik: cke/przyklady.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 19 obrazów stron arkusza, 8 obrazów stron karty rozwiązań zadań i 28 obrazów stron
+    klucza z transkrypcją, w tym dwie podstawy programowe, wersje X i Y, tabele, wzory, ryciny oraz kontynuacje
+    kryteriów i przykładów.
+- typ: rozwiazania
+  naglowek: Rozwiązanie
+  dokument: klucz
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: karta-rozwiazan
+  naglowek: Polecenie powtórzone na karcie rozwiązań zadań
+  dokument: karta-rozwiazan
+  strony_pdf:
+  - 2
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 19 obrazów stron arkusza, 8 obrazów stron karty rozwiązań zadań i 28 obrazów stron
+    klucza z transkrypcją, w tym dwie podstawy programowe, wersje X i Y, tabele, wzory, ryciny oraz kontynuacje
+    kryteriów i przykładów.

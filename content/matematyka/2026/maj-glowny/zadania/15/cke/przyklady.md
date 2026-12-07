@@ -78,7 +78,7 @@ Kartek białych było 37.
 
 Zilustrujemy graficznie zależności między liczbami kartek w trzech kolorach:
 
-<img src="assets/exam-images/matematyka-2026-klucz-15-sposob-iv.png" alt="Diagram: czerwone – jeden odcinek; niebieskie – półtora odcinka; zielone – jeden odcinek minus 10.">
+<figure><img src="assets/exam-images/matematyka-2026-klucz-15-sposob-iv.png" alt="Diagram: czerwone – jeden odcinek; niebieskie – półtora odcinka; zielone – jeden odcinek minus 10."><figcaption>czerwone:<br>niebieskie:<br>zielone: − 10</figcaption></figure>
 
 Obliczymy liczbę kartek czerwonych:
 

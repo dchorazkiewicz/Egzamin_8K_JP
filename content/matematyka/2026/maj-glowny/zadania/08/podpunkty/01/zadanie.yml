@@ -10,7 +10,7 @@ sekcje:
   strony_pdf:
   - 8
   status: zweryfikowano
-  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+  kontrola: Ręczne porównanie treści z obrazem wskazanych stron PDF.
   plik: cke/polecenie.md
 - typ: zasady-oceniania
   dokument: klucz

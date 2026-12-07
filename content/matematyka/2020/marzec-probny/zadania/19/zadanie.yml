@@ -1,0 +1,57 @@
+numer: '19'
+punkty: 3
+typ: otwarte
+powiazania:
+- dokument: karta-rozwiazan
+  strona: 4
+  tytul: Karta rozwiązań zadań
+  plik: zadania/19/cke/polecenie.md
+id: matematyka/2020/marzec-probny/19
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 15
+  naglowek: Polecenie
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron arkusza, klucza i obu kart.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 16
+  naglowek: Podstawa programowa
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron arkusza, klucza i obu kart.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 16
+  - 17
+  naglowek: Przykładowe rozwiązanie
+  plik: cke/przyklady.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron arkusza, klucza i obu kart.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 17
+  naglowek: Zasady oceniania
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron arkusza, klucza i obu kart.
+- typ: uwagi
+  dokument: klucz
+  strony_pdf:
+  - 17
+  naglowek: Uwaga
+  podkreslony_naglowek: true
+  plik: cke/uwagi.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron arkusza, klucza i obu kart.
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf: []
+  naglowek: Odpowiedź CKE
+  status: nie_wystepuje

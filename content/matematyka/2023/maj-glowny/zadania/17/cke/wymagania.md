@@ -1,0 +1,4 @@
+<table>
+<thead><tr><th colspan="2">Wymagania egzaminacyjne 2023 i 2024</th></tr><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymagania szczegółowe</th></tr></thead>
+<tbody><tr><td>III. Wykorzystanie i interpretowanie reprezentacji.<br>2. Dobieranie modelu matematycznego do prostej sytuacji oraz budowanie go w różnych kontekstach, także w kontekście praktycznym.</td><td>VI. Obliczenia praktyczne. Uczeń:<br>4) […] prawidłowo stosuje jednostki długości […];<br>7) w sytuacji praktycznej oblicza: drogę przy danej prędkości i danym czasie, prędkość przy danej drodze i danym czasie […] oraz stosuje jednostki prędkości […] m/s.<br>XIII. Proporcjonalność prosta. Uczeń:<br>2) wyznacza wartość przyjmowaną przez wielkość wprost proporcjonalną w przypadku konkretnej zależności proporcjonalnej […].</td></tr></tbody>
+</table>

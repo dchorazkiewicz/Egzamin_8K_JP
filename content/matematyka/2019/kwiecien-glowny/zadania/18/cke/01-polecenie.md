@@ -1,0 +1,1 @@
+**Adam zamówił bukiet złożony tylko z goździków i róż, w którym goździków było 2 razy więcej niż róż. Jedna róża kosztowała 4 zł, a cena jednego goździka wynosiła 3 zł. Czy wszystkie kwiaty w tym bukiecie mogły kosztować 35 zł? Uzasadnij odpowiedź.**

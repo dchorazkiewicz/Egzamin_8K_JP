@@ -1,0 +1,1 @@
+**W wypożyczalni *Gierka* za wypożyczenie gry planszowej trzeba zapłacić 8 zł za 3 dni i dodatkowo po 2,50 zł za każdy kolejny dzień wypożyczenia. Natomiast w wypożyczalni *Planszówka* płaci się 12 zł za 3 dni i po 2 zł za każdy kolejny dzień. Przy jakiej liczbie dni koszty wypożyczenia tej gry w jednej i drugiej wypożyczalni są jednakowe? Zapisz obliczenia.**

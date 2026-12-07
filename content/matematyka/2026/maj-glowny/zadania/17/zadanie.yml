@@ -8,11 +8,10 @@ sekcje:
   dokument: arkusz
   naglowek: Polecenie
   strony_pdf:
-  - 14
   - 20
   status: zweryfikowano
   plik: cke/polecenie.md
-  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+  kontrola: Ręczne porównanie treści z obrazem wskazanych stron PDF.
 - typ: rozwiazania
   dokument: klucz
   naglowek: Odpowiedź CKE
@@ -25,7 +24,7 @@ sekcje:
   - 18
   status: zweryfikowano
   plik: cke/zasady-oceniania.md
-  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+  kontrola: Ręczne porównanie treści z obrazem wskazanych stron PDF.
 - typ: wymagania
   dokument: klucz
   naglowek: Wymagania podstawy programowej
@@ -33,7 +32,7 @@ sekcje:
   - 18
   status: zweryfikowano
   plik: cke/wymagania.md
-  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+  kontrola: Ręczne porównanie treści z obrazem wskazanych stron PDF.
 - typ: przyklady
   dokument: klucz
   naglowek: Przykładowe rozwiązania
@@ -42,4 +41,4 @@ sekcje:
   - 19
   status: zweryfikowano
   plik: cke/przyklady.md
-  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+  kontrola: Ręczne porównanie treści z obrazem wskazanych stron PDF.

@@ -1,4 +1,4 @@
-<img src="assets/exam-images/matematyka-2026-logo-cke.png" alt="Centralna Komisja Egzaminacyjna">
+<img src="assets/exam-images/matematyka-2026-maj-logo-klucz-p01.png" alt="Centralna Komisja Egzaminacyjna">
 
 <table><tbody>
 <tr><td><em>Rodzaj dokumentu:</em></td><td><strong>Zasady oceniania rozwiązań zadań</strong></td></tr>

@@ -1,0 +1,1 @@
+Jeżeli uczeń sprawdza wszystkie warunki zadania tylko dla jednego zestawu liczb rzutów piłką do kosza, celnych 36 i nietrafionych 12 <span class="e8-cke-m-highlight"><strong><em>oraz</em></strong></span> nie popełnia błędów rachunkowych, to otrzymuje 1 punkt.

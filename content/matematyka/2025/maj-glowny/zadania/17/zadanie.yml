@@ -1,0 +1,54 @@
+numer: '17'
+punkty: 3
+typ: otwarte
+id: matematyka/2025/maj-glowny/17
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 20
+  naglowek: Polecenie
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 12
+  naglowek: Podstawa programowa
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 12
+  - 13
+  naglowek: Zasady oceniania
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: uwagi
+  dokument: klucz
+  strony_pdf:
+  - 13
+  naglowek: Uwagi
+  podkreslony_naglowek: true
+  plik: cke/uwagi.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 13
+  - 14
+  - 15
+  naglowek: Przykładowe rozwiązania ocenione na 3 punkty
+  plik: cke/przyklady.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf: []
+  naglowek: Odpowiedź CKE
+  status: nie_wystepuje

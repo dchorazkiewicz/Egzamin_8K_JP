@@ -1,0 +1,1 @@
+**Bilet normalny na koncert kosztuje 45 zł, a cena biletu ulgowego stanowi <span class="e8-tex">&#92;(&#92;displaystyle&#92;frac59&#92;)</span> ceny biletu normalnego. Janek zakupił pięć razy więcej biletów normalnych niż biletów ulgowych. Za wszystkie bilety zapłacił 500 zł. Ile biletów każdego rodzaju Janek zakupił? Zapisz obliczenia.**

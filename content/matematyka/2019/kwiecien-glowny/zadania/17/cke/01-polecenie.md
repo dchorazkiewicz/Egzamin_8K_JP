@@ -1,0 +1,1 @@
+**Samochód osobowy przebył drogę 120 km w czasie 75 minut. Prędkość średnia busa na tej samej trasie wyniosła <span class="e8-tex">&#92;(80&#92; &#92;displaystyle&#92;frac{&#92;mathrm{km}}{&#92;mathrm{h}}&#92;)</span>. O ile krótszy był czas przejazdu tej drogi samochodem osobowym od czasu przejazdu busem? Zapisz obliczenia.**

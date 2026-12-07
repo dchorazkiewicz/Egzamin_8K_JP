@@ -1,0 +1,47 @@
+numer: '2'
+typ: zamkniete
+punkty: 1
+tytul: Hasło do pliku
+id: matematyka/2023/maj-glowny/02
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 4
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 24 obrazy stron arkusza i 22 obrazy stron klucza z transkrypcją. Sprawdzono oznaczenia
+    wersji X i Y, tabele, wzory, kadry oraz ciągłość oceniania i przykładowych rozwiązań.
+- typ: wymagania
+  naglowek: Wymagania egzaminacyjne
+  dokument: klucz
+  strony_pdf:
+  - 2
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 24 obrazy stron arkusza i 22 obrazy stron klucza z transkrypcją. Sprawdzono oznaczenia
+    wersji X i Y, tabele, wzory, kadry oraz ciągłość oceniania i przykładowych rozwiązań.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 2
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 24 obrazy stron arkusza i 22 obrazy stron klucza z transkrypcją. Sprawdzono oznaczenia
+    wersji X i Y, tabele, wzory, kadry oraz ciągłość oceniania i przykładowych rozwiązań.
+- typ: rozwiazania
+  naglowek: Rozwiązanie
+  dokument: klucz
+  strony_pdf:
+  - 2
+  plik: cke/rozwiazania.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 24 obrazy stron arkusza i 22 obrazy stron klucza z transkrypcją. Sprawdzono oznaczenia
+    wersji X i Y, tabele, wzory, kadry oraz ciągłość oceniania i przykładowych rozwiązań.
+- typ: przyklady
+  naglowek: Przykłady CKE
+  dokument: klucz
+  strony_pdf: []
+  status: nie_wystepuje

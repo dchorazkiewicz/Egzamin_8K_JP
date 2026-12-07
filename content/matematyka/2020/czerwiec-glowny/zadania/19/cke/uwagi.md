@@ -1,0 +1,3 @@
+- Jeżeli uczeń przyjmuje, że marzec ma 30 dni i rozwiązuje zadanie do końca, stosując poprawne pozostałe sposoby oraz nie popełnia błędów rachunkowych, to otrzymuje 2 punkty.
+- Jeżeli uczeń podaje, że marzec ma 31 dni, ale błędnie ustala liczbę dni wolnych od pracy na 8 lub 10 i rozwiązuje zadanie do końca, stosując poprawne pozostałe sposoby oraz nie popełnia błędów rachunkowych, to otrzymuje 2 punkty.
+- Błędy w zliczaniu liczby dni roboczych traktuje się jako błędy rachunkowe.

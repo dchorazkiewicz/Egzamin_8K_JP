@@ -1,0 +1,533 @@
+rok: 2023
+sesja: czerwiec-dodatkowy
+data: '2023-06-13'
+kod_cke: OMAP-100-2306
+wersje_arkusza:
+- X
+czas_minut: 100
+suma_punktow: 25
+tytul: Egzamin ósmoklasisty z matematyki – czerwiec 2023
+strona: opracowania/matematyka-2023-czerwiec.md
+dokumenty:
+  arkusz:
+    pdf: pdf/matematyka/2023/matematyka-2023-czerwiec-egzamin-osmoklasisty-dodatkowy.pdf
+    liczba_stron: 24
+    sha256: a9a15dd53a1e8f0f363b8b8b7287e8457c6ec1379102fb550c528f5b786f6eb6
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja-arkusza.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenie-kopii.md
+          pozycja: 2
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/zaznaczanie-odpowiedzi.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/zapowiedz-zadan.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/02/cke/polecenie.md
+          pozycja: 2
+        - plik: cke/arkusz/przenies-rozwiazania.md
+          pozycja: 3
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 4
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/05/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przenies-rozwiazania.md
+          pozycja: 4
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 5
+        - plik: cke/arkusz/oznaczenie-kopii.md
+          pozycja: 6
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/08/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przenies-rozwiazania.md
+          pozycja: 4
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 5
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/11/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przenies-rozwiazania.md
+          pozycja: 4
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 5
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+        - plik: cke/arkusz/oznaczenie-kopii.md
+          pozycja: 3
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/12/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/13/cke/polecenie.md
+          pozycja: 2
+        - plik: cke/arkusz/przenies-rozwiazania.md
+          pozycja: 3
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 4
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/15/cke/polecenie.md
+          pozycja: 2
+        - plik: cke/arkusz/przenies-rozwiazania.md
+          pozycja: 3
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 4
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+        - plik: cke/arkusz/oznaczenie-kopii.md
+          pozycja: 3
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      21:
+        status: nie_wystepuje
+        uwaga: Pusta strona PDF, poza numerowanym zeszytem zadań.
+        fragmenty: []
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/oznaczenie-kopii.md
+          pozycja: 1
+      23:
+        status: nie_wystepuje
+        uwaga: Pusta strona PDF, poza numerowanym zeszytem zadań.
+        fragmenty: []
+      24:
+        status: nie_wystepuje
+        uwaga: Pusta strona PDF, poza numerowanym zeszytem zadań.
+        fragmenty: []
+    kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+  klucz:
+    pdf: pdf/matematyka/2023/matematyka-2023-czerwiec-egzamin-osmoklasisty-dodatkowy-odpowiedzi.pdf
+    liczba_stron: 20
+    sha256: 288fe5a3f3c95ad6e38260edf71e6bba574e215c73a3d067a091e5efd96c2369
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/metryka.md
+          pozycja: 1
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/01/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/01/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/01/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/02/cke/wymagania.md
+          pozycja: 5
+        - plik: zadania/02/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: zadania/02/cke/rozwiazania.md
+          pozycja: 7
+        - plik: cke/klucz/przypis.md
+          pozycja: 8
+        - plik: cke/klucz/numeracja.md
+          pozycja: 9
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/03/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/03/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/03/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/04/cke/wymagania.md
+          pozycja: 5
+        - plik: zadania/04/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: zadania/04/cke/rozwiazania.md
+          pozycja: 7
+        - plik: zadania/05/cke/wymagania.md
+          pozycja: 8
+        - plik: cke/klucz/numeracja.md
+          pozycja: 9
+        - plik: cke/klucz/oznaczenie-kopii.md
+          pozycja: 10
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/05/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/05/cke/rozwiazania.md
+          pozycja: 3
+        - plik: zadania/06/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/06/cke/zasady-oceniania.md
+          pozycja: 5
+        - plik: zadania/06/cke/rozwiazania.md
+          pozycja: 6
+        - plik: zadania/07/cke/wymagania.md
+          pozycja: 7
+        - plik: zadania/07/cke/zasady-oceniania.md
+          pozycja: 8
+        - plik: zadania/07/cke/rozwiazania.md
+          pozycja: 9
+        - plik: cke/klucz/numeracja.md
+          pozycja: 10
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/08/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/08/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/08/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/09/cke/wymagania.md
+          pozycja: 5
+        - plik: zadania/09/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: zadania/09/cke/rozwiazania.md
+          pozycja: 7
+        - plik: cke/klucz/numeracja.md
+          pozycja: 8
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/10/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/10/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/10/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/11/cke/wymagania.md
+          pozycja: 5
+        - plik: zadania/11/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: zadania/11/cke/rozwiazania.md
+          pozycja: 7
+        - plik: cke/klucz/numeracja.md
+          pozycja: 8
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/12/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/12/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/12/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/13/cke/wymagania.md
+          pozycja: 5
+        - plik: zadania/13/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: zadania/13/cke/rozwiazania.md
+          pozycja: 7
+        - plik: cke/klucz/numeracja.md
+          pozycja: 8
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/14/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/14/cke/rozwiazania.md
+          pozycja: 4
+        - plik: zadania/15/cke/wymagania.md
+          pozycja: 5
+        - plik: zadania/15/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: zadania/15/cke/rozwiazania.md
+          pozycja: 7
+        - plik: cke/klucz/numeracja.md
+          pozycja: 8
+        - plik: cke/klucz/oznaczenie-kopii.md
+          pozycja: 9
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/uwagi-ogolne.md
+          pozycja: 1
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 2
+        - plik: cke/klucz/numeracja.md
+          pozycja: 3
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/16/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/16/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/16/cke/przyklady.md
+          pozycja: 4
+        - plik: cke/klucz/numeracja.md
+          pozycja: 5
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/16/cke/przyklady.md
+          pozycja: 2
+        - plik: cke/klucz/numeracja.md
+          pozycja: 3
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/17/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/17/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: cke/klucz/numeracja.md
+          pozycja: 4
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/17/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/17/cke/przyklady.md
+          pozycja: 3
+        - plik: cke/klucz/numeracja.md
+          pozycja: 4
+        - plik: cke/klucz/oznaczenie-kopii.md
+          pozycja: 5
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/17/cke/przyklady.md
+          pozycja: 2
+        - plik: cke/klucz/numeracja.md
+          pozycja: 3
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/18/cke/wymagania.md
+          pozycja: 2
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/18/cke/uwagi.md
+          pozycja: 4
+        - plik: zadania/18/cke/przyklady.md
+          pozycja: 5
+        - plik: cke/klucz/numeracja.md
+          pozycja: 6
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/18/cke/przyklady.md
+          pozycja: 2
+        - plik: zadania/19/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/19/cke/zasady-oceniania.md
+          pozycja: 4
+        - plik: cke/klucz/numeracja.md
+          pozycja: 5
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/19/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/19/cke/uwagi.md
+          pozycja: 3
+        - plik: zadania/19/cke/przyklady.md
+          pozycja: 4
+        - plik: cke/klucz/numeracja.md
+          pozycja: 5
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/19/cke/przyklady.md
+          pozycja: 2
+        - plik: cke/klucz/numeracja.md
+          pozycja: 3
+        - plik: cke/klucz/oznaczenie-kopii.md
+          pozycja: 4
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/naglowki-dokumentu.md
+          pozycja: 1
+        - plik: zadania/19/cke/przyklady.md
+          pozycja: 2
+        - plik: cke/klucz/numeracja.md
+          pozycja: 3
+      20:
+        status: nie_wystepuje
+        uwaga: Pusta strona PDF, poza numerowanym dokumentem.
+        fragmenty: []
+    kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+uklad_arkusza:
+- plik: cke/arkusz/instrukcja-arkusza.md
+  id: instrukcja-arkusza
+  przed_zadaniem: 1
+- plik: cke/arkusz/zaznaczanie-odpowiedzi.md
+  id: zaznaczanie-odpowiedzi
+  przed_zadaniem: 1
+- plik: cke/arkusz/zapowiedz-zadan.md
+  id: zapowiedz-zadan
+  przed_zadaniem: 1
+status: zweryfikowano
+wersja_schematu: 1
+przedmiot: matematyka
+id: matematyka/2023/czerwiec-dodatkowy
+renderowanie: modulowe
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+- '15'
+- '16'
+- '17'
+- '18'
+- '19'
+kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.

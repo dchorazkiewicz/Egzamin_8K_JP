@@ -1,0 +1,1 @@
+**Pan Kazimierz przejechał trasę o długości 90 km w czasie 1,5 godziny. W drodze powrotnej tę samą trasę pokonał w czasie o 15 minut krótszym. O ile kilometrów na godzinę była większa jego średnia prędkość jazdy w drodze powrotnej? Zapisz obliczenia.**

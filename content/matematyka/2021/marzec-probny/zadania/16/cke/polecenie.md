@@ -1,0 +1,1 @@
+**Pewną kwotę rozdzielono na trzy nagrody pieniężne. Marcin dostał 2 razy więcej pieniędzy niż Jędrek, a Kamil 2 razy mniej niż Jędrek. Uzasadnij, że Kamil otrzymał <span class="e8-tex">&#92;(&#92;displaystyle&#92;frac17&#92;)</span> tej kwoty.**

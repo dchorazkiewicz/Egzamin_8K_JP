@@ -1,0 +1,5 @@
+- Jeżeli uczeń przyjmuje, że czekolada składa się z określonej liczby kostek (kawałków), sprawdza dla tej liczby wszystkie warunki zadania, nie popełnia błędów rachunkowych i formułuje poprawny wniosek, to za takie rozwiązanie przyznaje się **2 punkty**.
+- Jeżeli uczeń przyjmuje, że czekolada składa się z określonej liczby kostek (kawałków), sprawdza dla tej liczby wszystkie warunki zadania, popełnia błędy rachunkowe i formułuje wniosek z konsekwencją popełnionych błędów, to za takie rozwiązanie przyznaje się **1 punkt**.
+- Jeżeli uczeń poprawnie zaokrągla wszystkie wielkości podane w zadaniu, oblicza sumę dla tych zaokrągleń, a następnie doprowadza rozwiązanie zadania do końca, to za takie rozwiązanie (niezależnie od poprawności rachunkowej) przyznaje się **1 punkt**.
+- Jeżeli uczeń przedstawia na rysunku części tabliczki czekolady zaplanowane dla dwojga rodzeństwa i błędnie ustala pozostałą część tabliczki czekolady, to za takie rozwiązanie przyznaje się **0 punktów**.
+- Jeżeli uczeń udziela poprawnej odpowiedzi bez uzasadnienia jej, czyli odniesienia się do poprawnej zależności między odpowiednimi ułamkami, to otrzymuje **0 punktów**.

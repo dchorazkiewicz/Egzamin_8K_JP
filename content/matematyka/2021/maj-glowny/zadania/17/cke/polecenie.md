@@ -1,0 +1,3 @@
+**Adam mieszka w miejscowości Bocianowo, a jego kolega Bartek – w miejscowości Żabno. Adam umówił się z Bartkiem w Żabnie na godzinę 18:00. Wyjechał z Bocianowa na skuterze o godzinie 17:20. Średnia prędkość jazdy Adama była równa <span class="e8-tex">&#92;(25&#92;,&#92;frac{&#92;mathrm{km}}{&#92;mathrm{h}}&#92;)</span>. Na kwadratowej siatce Adam przedstawił schemat trasy, którą jechał. O której godzinie Adam dotarł na spotkanie z Bartkiem? Zapisz obliczenia.**
+
+<figure><img src="assets/exam-images/mat-2021-maj-a-15-trasa.png" alt="Schemat trasy na kwadratowej siatce."><figcaption>Odcinek wzorcowy: 1 km na kratkę. Bocianowo → Stawisko: 3 kratki w prawo. Stawisko → Bajorko: 3 kratki w prawo i 4 w górę. Bajorko → Żabno: 7 kratek w górę.</figcaption></figure>

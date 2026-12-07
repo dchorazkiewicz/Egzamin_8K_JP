@@ -1,0 +1,51 @@
+numer: '16'
+punkty: 2
+typ: otwarte
+id: matematyka/2018/grudzien-probny/16
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 16
+  naglowek: Polecenie
+  status: zweryfikowano
+  plik: cke/01-polecenie.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+    tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 17
+  naglowek: Wymagania podstawy programowej
+  status: zweryfikowano
+  plik: cke/02-wymagania.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+    tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 17
+  - 18
+  naglowek: Przykładowe rozwiązania
+  status: zweryfikowano
+  plik: cke/03-przyklady.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+    tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 18
+  naglowek: Zasady oceniania
+  status: zweryfikowano
+  plik: cke/04-zasady-oceniania.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+    tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.
+- typ: uwagi
+  dokument: klucz
+  strony_pdf:
+  - 18
+  naglowek: Uwagi
+  status: zweryfikowano
+  plik: cke/05-uwagi.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+    tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.

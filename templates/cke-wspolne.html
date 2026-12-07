@@ -17,7 +17,7 @@
     {% for body in common.klucz %}<div class="e8-cke-tresc">{{ source_md(body) }}</div>{% endfor %}
   </details>
   {% endif %}
-  {% for name in ["arkusz", "transkrypcja"] if common.get(name) %}
+  {% for name in exam.dokumenty if name != "klucz" and common.get(name) %}
   <details class="e8-cke-official"><summary>{{ labels[name] }} · przepisane informacje wspólne</summary>
     {% for body in common[name] %}<div class="e8-cke-tresc">{{ source_md(body) }}</div>{% endfor %}
   </details>

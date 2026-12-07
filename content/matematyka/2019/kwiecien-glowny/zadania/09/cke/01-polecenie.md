@@ -1,0 +1,5 @@
+W układzie współrzędnych wyznaczono odcinek o końcach w punktach *K* i *L*. Punkty te mają współrzędne <span class="e8-tex">&#92;(K=(-17,6)&#92;)</span> oraz <span class="e8-tex">&#92;(L=(15,-4)&#92;)</span>.
+
+**Na którym rysunku zakropkowana część płaszczyzny zawiera środek odcinka *KL*? Wybierz właściwą odpowiedź spośród podanych.**
+
+<div class="e8-full-options"><div><b>A.</b><span><figure><img src="assets/exam-images/matematyka-2019-zad09-a.png" alt="Osie x i y, początek 0 i jednostki 1. Zakropkowana ćwiartka: prawa górna."></figure></span></div><div><b>B.</b><span><figure><img src="assets/exam-images/matematyka-2019-zad09-b.png" alt="Osie x i y, początek 0 i jednostki 1. Zakropkowana ćwiartka: lewa górna."></figure></span></div><div><b>C.</b><span><figure><img src="assets/exam-images/matematyka-2019-zad09-c.png" alt="Osie x i y, początek 0 i jednostki 1. Zakropkowana ćwiartka: lewa dolna."></figure></span></div><div><b>D.</b><span><figure><img src="assets/exam-images/matematyka-2019-zad09-d.png" alt="Osie x i y, początek 0 i jednostki 1. Zakropkowana ćwiartka: prawa dolna."></figure></span></div></div>

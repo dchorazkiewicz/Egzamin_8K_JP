@@ -10,6 +10,7 @@ wersje_arkusza:
 czas_minut: 125
 suma_punktow: 30
 strona: opracowania/matematyka-2026.md
+renderowanie: modulowe
 status: zweryfikowano
 zadania:
 - '01'
@@ -45,15 +46,17 @@ dokumenty:
         fragmenty:
         - plik: cke/arkusz/instrukcja.md
           pozycja: 1
+        - plik: cke/arkusz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
       2:
         status: zweryfikowano
         fragmenty:
-        - plik: cke/arkusz/instrukcja.md
+        - plik: cke/arkusz/instrukcja-karty.md
           pozycja: 1
       3:
         status: zweryfikowano
         fragmenty:
-        - plik: cke/arkusz/instrukcja.md
+        - plik: cke/arkusz/zapowiedz-zadan.md
           pozycja: 1
       4:
         status: zweryfikowano
@@ -80,6 +83,8 @@ dokumenty:
           pozycja: 61
         - plik: zadania/07/cke/polecenie.md
           pozycja: 71
+        - plik: cke/arkusz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
       7:
         status: zweryfikowano
         fragmenty:
@@ -115,6 +120,8 @@ dokumenty:
         fragmenty:
         - plik: cke/arkusz/brudnopis-11.md
           pozycja: 1
+        - plik: cke/arkusz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
       12:
         status: zweryfikowano
         fragmenty:
@@ -130,18 +137,8 @@ dokumenty:
       14:
         status: zweryfikowano
         fragmenty:
-        - plik: zadania/15/cke/polecenie.md
-          pozycja: 151
-        - plik: zadania/16/cke/polecenie.md
-          pozycja: 161
-        - plik: zadania/17/cke/polecenie.md
-          pozycja: 171
-        - plik: zadania/18/cke/polecenie.md
-          pozycja: 181
-        - plik: zadania/19/cke/polecenie.md
-          pozycja: 191
-        - plik: zadania/20/cke/polecenie.md
-          pozycja: 201
+        - plik: cke/arkusz/odeslania-do-karty.md
+          pozycja: 1
       15:
         status: zweryfikowano
         fragmenty:
@@ -152,11 +149,15 @@ dokumenty:
         fragmenty:
         - plik: cke/arkusz/oznaczenie-arkusza.md
           pozycja: 1
+        - plik: cke/arkusz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
       17:
         status: zweryfikowano
         fragmenty:
         - plik: cke/arkusz/karta-rozwiazan.md
           pozycja: 1
+        - plik: cke/arkusz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
       18:
         status: zweryfikowano
         fragmenty:
@@ -165,6 +166,8 @@ dokumenty:
       19:
         status: zweryfikowano
         fragmenty:
+        - plik: zadania/16/cke/identyfikacja-na-karcie.md
+          pozycja: 1
         - plik: zadania/16/cke/polecenie.md
           pozycja: 161
       20:
@@ -175,6 +178,8 @@ dokumenty:
       21:
         status: zweryfikowano
         fragmenty:
+        - plik: zadania/18/cke/identyfikacja-na-karcie.md
+          pozycja: 1
         - plik: zadania/18/cke/polecenie.md
           pozycja: 181
       22:
@@ -182,9 +187,13 @@ dokumenty:
         fragmenty:
         - plik: zadania/19/cke/polecenie.md
           pozycja: 191
+        - plik: cke/arkusz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
       23:
         status: zweryfikowano
         fragmenty:
+        - plik: zadania/20/cke/identyfikacja-na-karcie.md
+          pozycja: 1
         - plik: zadania/20/cke/polecenie.md
           pozycja: 201
       24:
@@ -204,6 +213,8 @@ dokumenty:
         fragmenty:
         - plik: cke/klucz/metryka.md
           pozycja: 1
+        - plik: cke/klucz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
       2:
         status: zweryfikowano
         fragmenty:
@@ -281,6 +292,8 @@ dokumenty:
           pozycja: 102
         - plik: zadania/10/cke/rozwiazania.md
           pozycja: 103
+        - plik: cke/klucz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
       7:
         status: zweryfikowano
         fragmenty:
@@ -332,6 +345,8 @@ dokumenty:
           pozycja: 154
         - plik: zadania/15/cke/przyklady.md
           pozycja: 155
+        - plik: cke/klucz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
       12:
         status: zweryfikowano
         fragmenty:
@@ -365,6 +380,8 @@ dokumenty:
         fragmenty:
         - plik: zadania/16/cke/przyklady.md
           pozycja: 165
+        - plik: cke/klucz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
       17:
         status: zweryfikowano
         fragmenty:
@@ -400,6 +417,8 @@ dokumenty:
         fragmenty:
         - plik: zadania/18/cke/przyklady.md
           pozycja: 185
+        - plik: cke/klucz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
       22:
         status: zweryfikowano
         fragmenty:
@@ -437,9 +456,17 @@ dokumenty:
         fragmenty:
         - plik: zadania/20/cke/przyklady.md
           pozycja: 205
+        - plik: cke/klucz/adnotacja-wydawcy-pdf.md
+          pozycja: 999
 uklad_arkusza:
 - plik: cke/arkusz/instrukcja.md
-  id: instrukcja
+  id: instrukcja-arkusza
+  przed_zadaniem: '1'
+- plik: cke/arkusz/instrukcja-karty.md
+  id: instrukcja-karty
+  przed_zadaniem: '1'
+- plik: cke/arkusz/zapowiedz-zadan.md
+  id: zapowiedz-zadan
   przed_zadaniem: '1'
 - plik: cke/arkusz/brudnopis-5.md
   id: brudnopis-5
@@ -456,9 +483,12 @@ uklad_arkusza:
 - plik: cke/arkusz/brudnopis-13.md
   id: brudnopis-13
   po_zadaniu: '14'
+- plik: cke/arkusz/odeslania-do-karty.md
+  id: odeslania-do-karty
+  po_zadaniu: '14'
 - plik: cke/arkusz/brudnopis-15.md
   id: brudnopis-15
-  po_zadaniu: '20'
+  po_zadaniu: '14'
 - plik: cke/arkusz/oznaczenie-arkusza.md
   id: oznaczenie-arkusza
   po_zadaniu: '14'

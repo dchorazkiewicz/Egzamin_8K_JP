@@ -1,0 +1,45 @@
+numer: '2'
+typ: zamkniete
+punkty: 1
+id: matematyka/2026/styczen-probny/02
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 4
+  naglowek: Polecenie
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron
+    PDF.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 2
+  naglowek: Wymagania podstawy programowej
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron
+    PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 2
+  naglowek: Zasady oceniania
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron
+    PDF.
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 2
+  naglowek: Rozwiązanie
+  plik: cke/rozwiazania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron
+    PDF.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf: []
+  status: nie_wystepuje

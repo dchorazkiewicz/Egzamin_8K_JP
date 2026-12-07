@@ -1,0 +1,4 @@
+<table>
+<thead><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymagania szczegółowe</th></tr></thead>
+<tbody><tr><td>IV. Rozumowanie i argumentacja.<br>3. Stosowanie strategii wynikającej z treści zadania, tworzenie strategii rozwiązania problemu, również w rozwiązaniach wieloetapowych oraz w takich, które wymagają umiejętności łączenia wiedzy z różnych działów matematyki.</td><td><strong>KLASY IV–VI</strong><br>I. Liczby naturalne w dziesiątkowym układzie pozycyjnym. Uczeń:<br>1) zapisuje […] liczby naturalne wielocyfrowe.<br><strong>KLASY VII i VIII</strong><br>XII. Wprowadzenie do kombinatoryki i rachunku prawdopodobieństwa. Uczeń:<br>1) wyznacza zbiory obiektów, analizuje i oblicza, ile jest obiektów mających daną własność, w przypadkach niewymagających stosowania reguł mnożenia i dodawania.</td></tr></tbody>
+</table>

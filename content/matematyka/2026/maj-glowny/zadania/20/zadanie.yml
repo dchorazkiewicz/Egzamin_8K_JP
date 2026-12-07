@@ -7,12 +7,18 @@ sekcje:
 - typ: polecenie
   dokument: arkusz
   naglowek: Polecenie
-  strony_pdf:
-  - 14
+  strony_pdf: &id001
   - 23
   status: zweryfikowano
+  plik: cke/identyfikacja-na-karcie.md
+  kontrola: Ręczne porównanie treści z obrazem wskazanych stron PDF.
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf: *id001
+  status: zweryfikowano
   plik: cke/polecenie.md
-  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+  kontrola: Ręczne porównanie treści z obrazem wskazanych stron PDF.
 - typ: rozwiazania
   dokument: klucz
   naglowek: Odpowiedź CKE
@@ -25,7 +31,7 @@ sekcje:
   - 24
   status: zweryfikowano
   plik: cke/zasady-oceniania.md
-  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+  kontrola: Ręczne porównanie treści z obrazem wskazanych stron PDF.
 - typ: wymagania
   dokument: klucz
   naglowek: Wymagania podstawy programowej
@@ -33,7 +39,7 @@ sekcje:
   - 24
   status: zweryfikowano
   plik: cke/wymagania.md
-  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+  kontrola: Ręczne porównanie treści z obrazem wskazanych stron PDF.
 - typ: przyklady
   dokument: klucz
   naglowek: Przykładowe rozwiązania
@@ -42,7 +48,7 @@ sekcje:
   - 26
   status: zweryfikowano
   plik: cke/przyklady.md
-  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+  kontrola: Ręczne porównanie treści z obrazem wskazanych stron PDF.
 - typ: uwagi
   dokument: klucz
   naglowek: Uwagi CKE
@@ -50,4 +56,4 @@ sekcje:
   strony_pdf:
   - 24
   status: zweryfikowano
-  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+  kontrola: Ręczne porównanie treści z obrazem wskazanych stron PDF.

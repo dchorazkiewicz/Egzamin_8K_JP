@@ -1,0 +1,4 @@
+<table>
+<thead><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymaganie szczegółowe</th></tr></thead>
+<tbody><tr><td>III. Wykorzystanie i interpretowanie reprezentacji.<br>1. Używanie prostych, dobrze znanych obiektów matematycznych, interpretowanie pojęć matematycznych i operowanie obiektami matematycznymi.</td><td><strong>KLASY IV–VI</strong><br>XII. Obliczenia praktyczne. Uczeń:<br>2) w przypadkach osadzonych w kontekście praktycznym oblicza procent danej wielkości w stopniu trudności typu 50%, 20%, 10%.<br>XI. Obliczenia w geometrii. Uczeń:<br>7) stosuje jednostki objętości i pojemności […] mililitr, litr.<br>XIV. Zadania tekstowe. Uczeń:<br>5) do rozwiązywania zadań osadzonych w kontekście praktycznym stosuje poznaną wiedzę z zakresu arytmetyki i geometrii oraz nabyte umiejętności rachunkowe, a także własne poprawne metody.</td></tr></tbody>
+</table>

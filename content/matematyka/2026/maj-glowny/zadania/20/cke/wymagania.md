@@ -1,3 +1,3 @@
-<table><thead><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymaganie szczegółowe</th></tr></thead><tbody>
+<table><thead><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymagania szczegółowe</th></tr></thead><tbody>
 <tr><td>II. Wykorzystanie i tworzenie informacji.<br>3. Używanie języka matematycznego do opisu rozumowania i uzyskanych wyników.</td><td><strong>KLASY IV–VI</strong><br>XI. Obliczenia w geometrii. Uczeń:<br>2) oblicza obwód wielokąta o danych długościach boków.<br><strong>KLASY VII i VIII</strong><br>II. Pierwiastki. Uczeń:<br>4) oblicza pierwiastek z iloczynu i ilorazu dwóch liczb, wyłącza liczbę przed znak pierwiastka […].<br>VIII. Własności figur geometrycznych na płaszczyźnie. Uczeń:<br>7) zna i stosuje w sytuacjach praktycznych twierdzenie Pitagorasa (bez twierdzenia odwrotnego).</td></tr>
 </tbody></table>

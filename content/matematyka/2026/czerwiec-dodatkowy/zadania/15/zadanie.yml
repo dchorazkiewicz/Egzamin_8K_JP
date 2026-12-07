@@ -1,0 +1,51 @@
+numer: '15'
+typ: otwarte
+punkty: 2
+tytul: Białe tulipany na klombie
+id: matematyka/2026/czerwiec-dodatkowy/15
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 18
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabele i punktację, zapis matematyczny i kadry z obrazami wszystkich 24 stron arkusza
+    i 25 stron zasad oceniania. Sprawdzono kontynuacje kryteriów i przykładów oraz odrębne zasady dla form OMAP-400-2606
+    i OMAP-C00-2606. Numery stron odnotowano w manifeście.
+- typ: wymagania
+  naglowek: Wymagania podstawy programowej
+  dokument: klucz
+  strony_pdf:
+  - 10
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabele i punktację, zapis matematyczny i kadry z obrazami wszystkich 24 stron arkusza
+    i 25 stron zasad oceniania. Sprawdzono kontynuacje kryteriów i przykładów oraz odrębne zasady dla form OMAP-400-2606
+    i OMAP-C00-2606. Numery stron odnotowano w manifeście.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 10
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabele i punktację, zapis matematyczny i kadry z obrazami wszystkich 24 stron arkusza
+    i 25 stron zasad oceniania. Sprawdzono kontynuacje kryteriów i przykładów oraz odrębne zasady dla form OMAP-400-2606
+    i OMAP-C00-2606. Numery stron odnotowano w manifeście.
+- typ: przyklady
+  naglowek: Przykładowe rozwiązania ocenione na 2 punkty
+  dokument: klucz
+  strony_pdf:
+  - 11
+  plik: cke/przyklady.md
+  status: zweryfikowano
+  kontrola: Porównano treść, tabele i punktację, zapis matematyczny i kadry z obrazami wszystkich 24 stron arkusza
+    i 25 stron zasad oceniania. Sprawdzono kontynuacje kryteriów i przykładów oraz odrębne zasady dla form OMAP-400-2606
+    i OMAP-C00-2606. Numery stron odnotowano w manifeście.
+- typ: rozwiazania
+  naglowek: Rozwiązanie
+  dokument: klucz
+  strony_pdf: []
+  status: nie_wystepuje

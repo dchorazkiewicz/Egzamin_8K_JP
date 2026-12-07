@@ -1,0 +1,44 @@
+numer: '18'
+typ: otwarte
+punkty: 2
+id: matematyka/2025/czerwiec-dodatkowy/18
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 19
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.
+- typ: rozwiazania
+  naglowek: Rozwiązanie
+  dokument: klucz
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 16
+  - 17
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.
+- typ: wymagania
+  naglowek: Wymagania podstawy programowej
+  dokument: klucz
+  strony_pdf:
+  - 16
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.
+- typ: przyklady
+  naglowek: Przykłady CKE
+  dokument: klucz
+  strony_pdf:
+  - 17
+  - 18
+  plik: cke/przyklady.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.

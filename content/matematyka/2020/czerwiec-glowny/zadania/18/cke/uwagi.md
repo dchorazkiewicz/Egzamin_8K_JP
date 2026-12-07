@@ -1,0 +1,2 @@
+- Jeżeli uczeń sprawdza wszystkie warunki zadania tylko dla liczby książek 16, to otrzymuje 1 punkt.
+- Jeżeli uczeń sprawdza wszystkie warunki zadania tylko dla liczby nagród 24 i podaje poprawną odpowiedź (16), to otrzymuje 1 punkt.

@@ -1,0 +1,1 @@
+**W wyborach na przewodniczącego klasy kandydowało troje uczniów: Jacek, Helena i Grzegorz. Każdy uczeń tej klasy oddał jeden ważny głos. Jacek otrzymał 9 głosów, co stanowiło 36% wszystkich głosów. Helena otrzymała o 6 głosów więcej niż Grzegorz. Oblicz, ile głosów otrzymała Helena, a ile – Grzegorz. Zapisz obliczenia.**

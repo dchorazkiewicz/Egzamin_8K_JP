@@ -1,0 +1,608 @@
+rok: 2020
+sesja: marzec-probny
+data: '2020-04-01'
+kod_cke: OMAP-100
+wersje_arkusza:
+- X
+czas_minut: 100
+suma_punktow: 30
+tytul: Próbny egzamin ósmoklasisty z matematyki – marzec – kwiecień 2020
+strona: opracowania/matematyka-2020-marzec.md
+dokumenty:
+  arkusz:
+    pdf: pdf/matematyka/2020/matematyka-2020-marzec-egzamin-osmoklasisty-probny.pdf
+    liczba_stron: 16
+    sha256: f4ed5f582d94d00894df47bf84e350357241c555bc2920920c9aa39d0b97fa61
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja-arkusza.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenie-kopii.md
+          pozycja: 2
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/zaznaczanie-odpowiedzi.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+        - plik: cke/arkusz/oznaczenie-kopii.md
+          pozycja: 3
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/zapowiedz-zadan.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+        - plik: cke/arkusz/oznaczenie-kopii.md
+          pozycja: 3
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/02/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/03/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przenies-rozwiazania.md
+          pozycja: 4
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 5
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/05/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/06/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przenies-rozwiazania.md
+          pozycja: 4
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 5
+        - plik: cke/arkusz/oznaczenie-kopii.md
+          pozycja: 6
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/08/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przenies-rozwiazania.md
+          pozycja: 4
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 5
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/11/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/12/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przenies-rozwiazania.md
+          pozycja: 4
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 5
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+        - plik: cke/arkusz/oznaczenie-kopii.md
+          pozycja: 3
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/polecenie.md
+          pozycja: 1
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 2
+        - plik: zadania/15/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/przenies-rozwiazania.md
+          pozycja: 4
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 5
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/odeslanie-16.md
+          pozycja: 2
+        - plik: zadania/17/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/odeslanie-17.md
+          pozycja: 4
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 5
+        - plik: cke/arkusz/odeslanie-18.md
+          pozycja: 6
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 7
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/arkusz/odeslanie-19.md
+          pozycja: 2
+        - plik: zadania/20/cke/polecenie.md
+          pozycja: 3
+        - plik: cke/arkusz/odeslanie-20.md
+          pozycja: 4
+        - plik: zadania/21/cke/polecenie.md
+          pozycja: 5
+        - plik: cke/arkusz/odeslanie-21.md
+          pozycja: 6
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 7
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+        - plik: cke/arkusz/oznaczenia-zeszytu.md
+          pozycja: 2
+        - plik: cke/arkusz/oznaczenie-kopii.md
+          pozycja: 3
+    kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron arkusza, klucza i obu kart.
+  klucz:
+    pdf: pdf/matematyka/2020/matematyka-2020-marzec-egzamin-osmoklasisty-probny-odpowiedzi.pdf
+    liczba_stron: 19
+    sha256: f887bda159b61315bcb442da9fa6095f3b2725e472b5eea67f9031c081f319a5
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/metryka.md
+          pozycja: 1
+        - plik: cke/klucz/oznaczenie-kopii.md
+          pozycja: 2
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/01/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/01/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: cke/klucz/przypisy.md
+          pozycja: 4
+        - plik: cke/klucz/numeracja.md
+          pozycja: 5
+        - plik: cke/klucz/oznaczenie-kopii.md
+          pozycja: 6
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/02/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/02/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/02/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/03/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/03/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/03/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: cke/klucz/numeracja.md
+          pozycja: 7
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/04/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/04/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/04/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/05/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/05/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/05/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: cke/klucz/numeracja.md
+          pozycja: 7
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/06/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/06/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/07/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/07/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/07/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: cke/klucz/numeracja.md
+          pozycja: 7
+        - plik: cke/klucz/oznaczenie-kopii.md
+          pozycja: 8
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/08/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/08/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/09/cke/wymagania.md
+          pozycja: 4
+        - plik: cke/klucz/numeracja.md
+          pozycja: 5
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/09/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/09/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/10/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/10/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/10/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: zadania/11/cke/wymagania.md
+          pozycja: 7
+        - plik: cke/klucz/numeracja.md
+          pozycja: 8
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/11/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/11/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/12/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/12/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/12/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: cke/klucz/numeracja.md
+          pozycja: 7
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/13/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/13/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 4
+        - plik: zadania/14/cke/rozwiazania.md
+          pozycja: 5
+        - plik: zadania/14/cke/zasady-oceniania.md
+          pozycja: 6
+        - plik: cke/klucz/numeracja.md
+          pozycja: 7
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/15/cke/rozwiazania.md
+          pozycja: 2
+        - plik: zadania/15/cke/zasady-oceniania.md
+          pozycja: 3
+        - plik: cke/klucz/numeracja.md
+          pozycja: 4
+        - plik: cke/klucz/oznaczenie-kopii.md
+          pozycja: 5
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/uwaga-ogolna.md
+          pozycja: 1
+        - plik: cke/klucz/numeracja.md
+          pozycja: 2
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/16/cke/przyklady.md
+          pozycja: 2
+        - plik: cke/klucz/numeracja.md
+          pozycja: 3
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/przyklady.md
+          pozycja: 1
+        - plik: zadania/16/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/16/cke/uwagi.md
+          pozycja: 3
+        - plik: zadania/17/cke/wymagania.md
+          pozycja: 4
+        - plik: cke/klucz/numeracja.md
+          pozycja: 5
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/przyklady.md
+          pozycja: 1
+        - plik: zadania/17/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: cke/klucz/numeracja.md
+          pozycja: 3
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/wymagania.md
+          pozycja: 1
+        - plik: zadania/18/cke/przyklady.md
+          pozycja: 2
+        - plik: cke/klucz/numeracja.md
+          pozycja: 3
+        - plik: cke/klucz/oznaczenie-kopii.md
+          pozycja: 4
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/przyklady.md
+          pozycja: 1
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/19/cke/wymagania.md
+          pozycja: 3
+        - plik: zadania/19/cke/przyklady.md
+          pozycja: 4
+        - plik: cke/klucz/numeracja.md
+          pozycja: 5
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/przyklady.md
+          pozycja: 1
+        - plik: zadania/19/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/19/cke/uwagi.md
+          pozycja: 3
+        - plik: zadania/20/cke/wymagania.md
+          pozycja: 4
+        - plik: cke/klucz/numeracja.md
+          pozycja: 5
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/przyklady.md
+          pozycja: 1
+        - plik: zadania/20/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/21/cke/wymagania.md
+          pozycja: 3
+        - plik: cke/klucz/numeracja.md
+          pozycja: 4
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/21/cke/przyklady.md
+          pozycja: 1
+        - plik: zadania/21/cke/zasady-oceniania.md
+          pozycja: 2
+        - plik: cke/klucz/numeracja.md
+          pozycja: 3
+    kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron arkusza, klucza i obu kart.
+  karta-rozwiazan:
+    pdf: pdf/matematyka/2020/matematyka-2020-marzec-egzamin-osmoklasisty-probny-karta-rozwiazan.pdf
+    zrodlo: https://www.oke.waw.pl/wp-content/uploads/OKE_WARSZAWA/E8/Materia%C5%82y_dodatkowe/Arkusze_pr%C3%B3bne_2020/Matematyka/KRZ_OMAP-100.pdf
+    liczba_stron: 8
+    sha256: b0a92fadca2e0670edb031bf776d0552d73adf41138368358712e02acc9a15e5
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/karta-rozwiazan/identyfikacja.md
+          pozycja: 1
+        - plik: zadania/16/cke/polecenie.md
+          pozycja: 2
+        - plik: cke/karta-rozwiazan/margines.md
+          pozycja: 3
+        - plik: cke/karta-rozwiazan/numeracja.md
+          pozycja: 4
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/karta-rozwiazan/margines.md
+          pozycja: 2
+        - plik: cke/karta-rozwiazan/numeracja.md
+          pozycja: 3
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/karta-rozwiazan/naklejka.md
+          pozycja: 1
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 2
+        - plik: cke/karta-rozwiazan/margines.md
+          pozycja: 3
+        - plik: cke/karta-rozwiazan/numeracja.md
+          pozycja: 4
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/karta-rozwiazan/margines.md
+          pozycja: 2
+        - plik: cke/karta-rozwiazan/numeracja.md
+          pozycja: 3
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/karta-rozwiazan/naklejka.md
+          pozycja: 1
+        - plik: zadania/20/cke/polecenie.md
+          pozycja: 2
+        - plik: cke/karta-rozwiazan/margines.md
+          pozycja: 3
+        - plik: cke/karta-rozwiazan/numeracja.md
+          pozycja: 4
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/21/cke/polecenie.md
+          pozycja: 1
+        - plik: cke/karta-rozwiazan/margines.md
+          pozycja: 2
+        - plik: cke/karta-rozwiazan/numeracja.md
+          pozycja: 3
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/karta-rozwiazan/naklejka.md
+          pozycja: 1
+        - plik: cke/karta-rozwiazan/brudnopis.md
+          pozycja: 2
+        - plik: cke/karta-rozwiazan/numeracja.md
+          pozycja: 3
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/karta-rozwiazan/brudnopis.md
+          pozycja: 1
+        - plik: cke/karta-rozwiazan/numeracja.md
+          pozycja: 2
+    kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron arkusza, klucza i obu kart.
+  karta-odpowiedzi:
+    pdf: pdf/matematyka/2020/matematyka-2020-marzec-egzamin-osmoklasisty-probny-karta-odpowiedzi.pdf
+    zrodlo: https://www.oke.waw.pl/wp-content/uploads/OKE_WARSZAWA/E8/Materia%C5%82y_dodatkowe/Arkusze_pr%C3%B3bne_2020/Matematyka/KO_OMAP-100.pdf
+    liczba_stron: 2
+    sha256: 2a9fbe90aff177a5353373194267147024ddbb41524295533ff95a2b89f05cce
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/karta-odpowiedzi/identyfikacja.md
+          pozycja: 1
+        - plik: cke/karta-odpowiedzi/odpowiedzi.md
+          pozycja: 2
+        - plik: cke/karta-odpowiedzi/tabela-egzaminatora.md
+          pozycja: 3
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/karta-odpowiedzi/podpis-egzaminatora.md
+          pozycja: 1
+    kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron arkusza, klucza i obu kart.
+uklad_arkusza:
+- plik: cke/arkusz/instrukcja-arkusza.md
+  id: instrukcja-arkusza
+  przed_zadaniem: 1
+- plik: cke/arkusz/zaznaczanie-odpowiedzi.md
+  id: zaznaczanie-odpowiedzi
+  przed_zadaniem: 1
+- plik: cke/arkusz/zapowiedz-zadan.md
+  id: zapowiedz-zadan
+  przed_zadaniem: 1
+- plik: cke/arkusz/odeslanie-16.md
+  id: odeslanie-16
+  po_zadaniu: 16
+- plik: cke/arkusz/odeslanie-17.md
+  id: odeslanie-17
+  po_zadaniu: 17
+- plik: cke/arkusz/odeslanie-18.md
+  id: odeslanie-18
+  po_zadaniu: 18
+- plik: cke/arkusz/odeslanie-19.md
+  id: odeslanie-19
+  po_zadaniu: 19
+- plik: cke/arkusz/odeslanie-20.md
+  id: odeslanie-20
+  po_zadaniu: 20
+- plik: cke/arkusz/odeslanie-21.md
+  id: odeslanie-21
+  po_zadaniu: 21
+status: zweryfikowano
+wersja_schematu: 1
+przedmiot: matematyka
+id: matematyka/2020/marzec-probny
+renderowanie: modulowe
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+- '15'
+- '16'
+- '17'
+- '18'
+- '19'
+- '20'
+- '21'
+kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron arkusza, klucza i obu kart.

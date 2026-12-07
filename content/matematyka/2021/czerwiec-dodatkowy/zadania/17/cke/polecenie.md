@@ -1,0 +1,1 @@
+**W zespole tańca nowoczesnego liczba dziewcząt jest dwa razy większa od liczby chłopców. Gdy na próbie nieobecnych było 2 chłopców i 1 dziewczyna, to liczba obecnych chłopców stanowiła <span class="e8-tex">&#92;(&#92;frac25&#92;)</span> liczby obecnych dziewcząt. Z ilu osób składa się zespół? Zapisz obliczenia.**

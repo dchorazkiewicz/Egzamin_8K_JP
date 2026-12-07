@@ -1,0 +1,1 @@
+<span id="matematyka-2020-czerwiec-przypis-1"><sup>1</sup></span> Rozporządzenie Ministra Edukacji Narodowej z dnia 27 sierpnia 2012 r. w sprawie podstawy programowej wychowania przedszkolnego oraz kształcenia ogólnego w poszczególnych typach szkół (Dz.U. z 2012 r. poz. 977, ze zm.); II etap edukacyjny: klasy IV–VI.

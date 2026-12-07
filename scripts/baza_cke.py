@@ -29,6 +29,7 @@ LABELS = {
     "czerwiec-dodatkowy": "Termin dodatkowy",
     "lipiec-dodatkowy": "Termin dodatkowy",
     "arkusz": "Arkusz CKE", "klucz": "Zasady oceniania CKE", "transkrypcja": "Transkrypcja nagrań CKE",
+    "karta-rozwiazan": "Karta rozwiązań CKE", "karta-odpowiedzi": "Karta odpowiedzi CKE",
 }
 
 templates = Environment(

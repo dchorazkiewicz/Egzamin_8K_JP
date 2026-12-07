@@ -1,0 +1,4 @@
+<table>
+<thead><tr><th scope="colgroup" colspan="2">Podstawa programowa 2012</th><th scope="colgroup" colspan="2">Podstawa programowa 2017</th></tr><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymaganie szczegółowe</th><th scope="col">Wymaganie ogólne</th><th scope="col">Wymaganie szczegółowe</th></tr></thead>
+<tbody><tr><td>II. Wykorzystanie i tworzenie informacji.</td><td>9. Wielokąty, koła, okręgi. Uczeń:<br>5) zna najważniejsze własności kwadratu, prostokąta, rombu, równoległoboku, trapezu.</td><td>III. Wykorzystanie i interpretowanie reprezentacji.<br>1. Używanie prostych, dobrze znanych obiektów matematycznych, interpretowanie pojęć matematycznych i operowanie obiektami matematycznymi.</td><td>IX. Wielokąty. Uczeń:<br>2) stosuje wzory na pole trójkąta, prostokąta, kwadratu, równoległoboku, rombu, trapezu […].</td></tr></tbody>
+</table>

@@ -1,0 +1,1 @@
+**W jednej szklance o pojemności 250 mililitrów mieści się maksymalnie 150 gramów mąki. Babcia Kasi przechowuje mąkę w dwulitrowym pojemniku. Czy w takim pojemniku zmieści się 1,5 kilograma mąki? Odpowiedź uzasadnij. Zapisz obliczenia.**

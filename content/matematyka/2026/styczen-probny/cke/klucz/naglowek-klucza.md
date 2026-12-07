@@ -1,0 +1,1 @@
+*Zasady oceniania rozwiązań zadań*

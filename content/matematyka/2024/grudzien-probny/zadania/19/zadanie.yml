@@ -1,0 +1,43 @@
+numer: '19'
+typ: otwarte
+punkty: 3
+id: matematyka/2024/grudzien-probny/19
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 22
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.
+- typ: rozwiazania
+  naglowek: Rozwiązanie
+  dokument: klucz
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 19
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.
+- typ: wymagania
+  naglowek: Wymagania podstawy programowej
+  dokument: klucz
+  strony_pdf:
+  - 19
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.
+- typ: przyklady
+  naglowek: Przykłady CKE
+  dokument: klucz
+  strony_pdf:
+  - 20
+  - 21
+  plik: cke/przyklady.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.

@@ -1,0 +1,3 @@
+**Która z poniższych nierówności jest prawdziwa? Wybierz właściwą odpowiedź spośród podanych.**
+
+<div class="e8-full-options"><div><b>A.</b><span><span class="e8-tex">&#92;(&#92;displaystyle&#92;frac{25}9<&#92;frac{23}9&#92;)</span></span></div><div><b>B.</b><span><span class="e8-tex">&#92;(&#92;displaystyle&#92;frac54+&#92;frac52>4&#92;)</span></span></div><div><b>C.</b><span><span class="e8-tex">&#92;(&#92;displaystyle&#92;frac{13}{17}&#92;cdot3>&#92;frac{39}{17}&#92;)</span></span></div><div><b>D.</b><span><span class="e8-tex">&#92;(&#92;displaystyle&#92;frac{11}{12}>&#92;frac{11}{13}&#92;)</span></span></div></div>

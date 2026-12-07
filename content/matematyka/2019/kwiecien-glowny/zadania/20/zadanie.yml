@@ -1,0 +1,51 @@
+numer: '20'
+punkty: 3
+typ: otwarte
+id: matematyka/2019/kwiecien-glowny/20
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 18
+  naglowek: Polecenie
+  status: zweryfikowano
+  plik: cke/01-polecenie.md
+  kontrola: 'Ręczne przepisanie i ponowne porównanie obrazów 22 stron arkusza oraz 21 stron klucza. Drugi odczyt
+    próbki: klucz zadania 5 i warianty rysunkowe w zadaniu 9.'
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 17
+  naglowek: Wymagania podstawy programowej
+  status: zweryfikowano
+  plik: cke/02-wymagania.md
+  kontrola: 'Ręczne przepisanie i ponowne porównanie obrazów 22 stron arkusza oraz 21 stron klucza. Drugi odczyt
+    próbki: klucz zadania 5 i warianty rysunkowe w zadaniu 9.'
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 17
+  - 18
+  naglowek: Przykładowe rozwiązania
+  status: zweryfikowano
+  plik: cke/03-przyklady.md
+  kontrola: 'Ręczne przepisanie i ponowne porównanie obrazów 22 stron arkusza oraz 21 stron klucza. Drugi odczyt
+    próbki: klucz zadania 5 i warianty rysunkowe w zadaniu 9.'
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 19
+  naglowek: Zasady oceniania
+  status: zweryfikowano
+  plik: cke/04-zasady-oceniania.md
+  kontrola: 'Ręczne przepisanie i ponowne porównanie obrazów 22 stron arkusza oraz 21 stron klucza. Drugi odczyt
+    próbki: klucz zadania 5 i warianty rysunkowe w zadaniu 9.'
+- typ: uwagi
+  dokument: klucz
+  strony_pdf:
+  - 19
+  naglowek: Uwagi
+  status: zweryfikowano
+  plik: cke/05-uwagi.md
+  kontrola: 'Ręczne przepisanie i ponowne porównanie obrazów 22 stron arkusza oraz 21 stron klucza. Drugi odczyt
+    próbki: klucz zadania 5 i warianty rysunkowe w zadaniu 9.'

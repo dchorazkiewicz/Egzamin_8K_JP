@@ -1,0 +1,41 @@
+numer: '15'
+punkty: 1
+typ: zamkniete
+id: matematyka/2018/grudzien-probny/15
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 14
+  naglowek: Polecenie
+  status: zweryfikowano
+  plik: cke/01-polecenie.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+    tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 16
+  naglowek: Wymagania podstawy programowej
+  status: zweryfikowano
+  plik: cke/02-wymagania.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+    tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 16
+  naglowek: Zasady oceniania
+  status: zweryfikowano
+  plik: cke/03-zasady-oceniania.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+    tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 16
+  naglowek: Rozwiązanie
+  status: zweryfikowano
+  plik: cke/04-rozwiazania.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+    tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.

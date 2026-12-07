@@ -1,0 +1,41 @@
+numer: '21'
+punkty: 3
+typ: otwarte
+id: matematyka/2017/grudzien-probny/21
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 20
+  naglowek: Polecenie
+  status: zweryfikowano
+  plik: cke/01-polecenie.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 22 stron arkusza oraz 18 stron klucza. Niezależne porównanie
+    poleceń, kryteriów, przykładów i tabeli w zadaniach 21–22.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 15
+  naglowek: Wymagania podstawy programowej
+  status: zweryfikowano
+  plik: cke/02-wymagania.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 22 stron arkusza oraz 18 stron klucza. Niezależne porównanie
+    poleceń, kryteriów, przykładów i tabeli w zadaniach 21–22.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 16
+  naglowek: Przykładowe rozwiązania
+  status: zweryfikowano
+  plik: cke/03-przyklady.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 22 stron arkusza oraz 18 stron klucza. Niezależne porównanie
+    poleceń, kryteriów, przykładów i tabeli w zadaniach 21–22.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 16
+  naglowek: Zasady oceniania
+  status: zweryfikowano
+  plik: cke/04-zasady-oceniania.md
+  kontrola: Wizualny odczyt i ponowne porównanie obrazów 22 stron arkusza oraz 18 stron klucza. Niezależne porównanie
+    poleceń, kryteriów, przykładów i tabeli w zadaniach 21–22.

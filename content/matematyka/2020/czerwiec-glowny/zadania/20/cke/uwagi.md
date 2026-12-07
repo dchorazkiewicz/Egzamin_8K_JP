@@ -1,0 +1,3 @@
+- Jeżeli uczeń podaje bez uzasadnienia poprawną liczbę opakowań nasion trawy (4) i oblicza koszt zakupu tych nasion, to otrzymuje 0 punktów.
+- Jeżeli uczeń poprawnie oblicza pole boiska, następnie podaje poprawną liczbę opakowań nasion trawy (4) i poprawnie oblicza koszt zakupu tych nasion, to za takie rozwiązanie otrzymuje 1 punkt.
+- Nie ocenia się stosowania jednostek miary.

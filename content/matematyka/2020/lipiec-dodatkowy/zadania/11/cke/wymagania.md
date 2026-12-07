@@ -1,0 +1,4 @@
+<table><thead>
+<tr><th scope="colgroup" colspan="2">Podstawa programowa 2012</th><th scope="colgroup" colspan="2">Podstawa programowa 2017</th></tr>
+<tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymagania szczegółowe</th><th scope="col">Wymaganie ogólne</th><th scope="col">Wymagania szczegółowe</th></tr>
+</thead><tbody><tr><td></td><td></td><td>III. Wykorzystanie i interpretowanie reprezentacji.<br>1. Używanie prostych, dobrze znanych obiektów matematycznych, interpretowanie pojęć matematycznych i operowanie obiektami matematycznymi.</td><td>Klasy IV–VI<br>X. Bryły. Uczeń:<br>3) rozpoznaje siatki graniastosłupów prostych […].<br>XIV. Zadania tekstowe. Uczeń:<br>5) do rozwiązywania zadań osadzonych w kontekście praktycznym stosuje poznaną wiedzę z zakresu […] geometrii […], a także własne poprawne metody.</td></tr></tbody></table>

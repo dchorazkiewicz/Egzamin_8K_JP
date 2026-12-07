@@ -1,0 +1,3 @@
+1. Jeżeli uczeń rozważa szczególny czworokąt, w którym przekątne przecinają się pod kątem prostym (tzn. długość przekątnej <span class="e8-tex">&#92;(BD&#92;)</span> jest równa sumie długości wysokości <span class="e8-tex">&#92;(h&#95;B&#92;)</span>, <span class="e8-tex">&#92;(h&#95;D&#92;)</span> poprowadzonych z wierzchołków <span class="e8-tex">&#92;(B&#92;)</span> i <span class="e8-tex">&#92;(D&#92;)</span> trójkątów <span class="e8-tex">&#92;(ABC&#92;)</span> oraz <span class="e8-tex">&#92;(ACD&#92;)</span>) i konsekwentnie do tego założenia doprowadza rozwiązanie do końca bez błędów rachunkowych, to otrzymuje <u>2 punkty</u>.
+2. Nie akceptuje się rozwiązań zadania opartych na pomiarze np. linijką.
+3. Nie ocenia się stosowania jednostki.

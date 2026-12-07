@@ -1,0 +1,2 @@
+- Jeżeli uczeń na podstawie dokonanych pomiarów (bez rachunków) odczytuje z rysunku prawidłową długość odcinka *DS*, to nie uznaje się sposobu wyznaczenia długości tego odcinka za poprawny.
+- Jeżeli uczeń stosuje jednostki, to ich poprawność ocenia się tylko w wyniku końcowym. Jeżeli uczeń zapisuje niewłaściwą jednostkę w wyniku końcowym, to traktuje się to jako błąd rachunkowy.

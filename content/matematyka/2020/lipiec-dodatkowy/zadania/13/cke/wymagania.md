@@ -1,0 +1,4 @@
+<table><thead>
+<tr><th scope="colgroup" colspan="2">Podstawa programowa 2012</th><th scope="colgroup" colspan="2">Podstawa programowa 2017</th></tr>
+<tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymagania szczegółowe</th><th scope="col">Wymaganie ogólne</th><th scope="col">Wymagania szczegółowe</th></tr>
+</thead><tbody><tr><td></td><td></td><td>III. Wykorzystanie i interpretowanie reprezentacji.<br>1. Używanie prostych, dobrze znanych obiektów matematycznych, interpretowanie pojęć matematycznych i operowanie obiektami matematycznymi.</td><td>KLASY IV–VI<br>IX. Wielokąty, koła i okręgi. Uczeń:<br>5) zna najważniejsze własności kwadratu, prostokąta, rombu, równoległoboku i trapezu. […]<br>8) w trójkącie równoramiennym wyznacza przy danym jednym kącie miary pozostałych kątów […]</td></tr></tbody></table>

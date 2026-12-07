@@ -1,3 +1,3 @@
-<table><caption>Wymagania określone w podstawie programowej<sup><a href="#matematyka-przypis-1">1</a></sup></caption><thead><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymaganie szczegółowe</th></tr></thead><tbody>
+<table><caption>Wymagania określone w podstawie programowej<sup><a href="#matematyka-przypis-1">1</a></sup></caption><thead><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymagania szczegółowe</th></tr></thead><tbody>
 <tr><td>II. Wykorzystanie i tworzenie informacji.<br>1. Odczytywanie i interpretowanie danych przedstawionych w różnej formie oraz ich przetwarzanie.</td><td><strong>KLASY VII i VIII</strong><br>V. Obliczenia procentowe. Uczeń:<br>5) stosuje obliczenia procentowe do rozwiązywania problemów w kontekście praktycznym […].<br>XIII. Odczytywanie danych i elementy statystyki opisowej. Uczeń:<br>1) interpretuje dane przedstawione za pomocą […] diagramów […] kołowych […].</td></tr>
 </tbody></table>

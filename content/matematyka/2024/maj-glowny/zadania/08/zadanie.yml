@@ -1,0 +1,45 @@
+numer: '8'
+typ: zamkniete
+punkty: 1
+id: matematyka/2024/maj-glowny/08
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Polecenie
+  strony_pdf:
+  - 8
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania egzaminacyjne 2024
+  strony_pdf: &id001
+  - 5
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf: *id001
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązania
+  strony_pdf: *id001
+  plik: cke/rozwiazania.md
+  status: zweryfikowano
+  kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykładowe rozwiązania
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi CKE
+  strony_pdf: []
+  status: nie_wystepuje

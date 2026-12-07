@@ -1,0 +1,1 @@
+**W kwiaciarni było trzy razy więcej czerwonych róż niż białych. Pan Nowak kupił 40 czerwonych róż i wtedy w kwiaciarni zostało dwa razy więcej białych róż niż czerwonych. Ile białych róż było w kwiaciarni? Zapisz obliczenia.**

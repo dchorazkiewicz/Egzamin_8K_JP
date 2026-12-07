@@ -1,6 +1,6 @@
 {% macro fragment(entry, heading=true) %}
   {% if heading %}
-  <h4>{{ entry.naglowek }}{% if entry.wersja_arkusza is defined and entry.wersja_arkusza not in entry.naglowek %} · arkusz {{ entry.wersja_arkusza }}{% endif %}</h4>
+  <h4>{% if entry.podkreslony_naglowek | default(false) %}<u>{{ entry.naglowek }}</u>{% else %}{{ entry.naglowek }}{% endif %}{% if entry.wersja_arkusza is defined and entry.wersja_arkusza not in entry.naglowek %} · arkusz {{ entry.wersja_arkusza }}{% endif %}</h4>
   {% endif %}
   <div class="e8-cke-tresc">{{ source_md(entry.tresc) }}</div>
   {% if inline_sources | default(true) %}

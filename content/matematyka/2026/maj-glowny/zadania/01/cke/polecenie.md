@@ -1,6 +1,6 @@
 Test z matematyki składa się z 40 zadań. Na diagramie przedstawiono procentowy podział liczby zadań w teście na zadania z pięciu działów: algebry, planimetrii, stereometrii, arytmetyki, statystyki.
 
-<img src="assets/exam-images/matematyka-2026-zadanie-01.png" alt="Diagram kołowy: statystyka 20%, algebra 25%, planimetria 15%, stereometria 5% i część oznaczona „arytmetyka” bez procentu.">
+<figure><img src="assets/exam-images/matematyka-2026-zadanie-01.png" alt="Diagram kołowy: statystyka 20%, algebra 25%, planimetria 15%, stereometria 5% i część oznaczona „arytmetyka” bez procentu."><figcaption>arytmetyka · statystyka 20% · algebra 25% · planimetria 15% · stereometria 5%</figcaption></figure>
 
 **Dokończ zdanie. Wybierz właściwą odpowiedź spośród podanych.**
 

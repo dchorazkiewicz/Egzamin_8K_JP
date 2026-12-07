@@ -1,0 +1,2 @@
+1. Nie ocenia się stosowania jednostki.
+2. Jeżeli uczeń ustala długość krawędzi podstawy (18 cm) i długość krawędzi bocznej (15 cm), np. zapisuje na rysunku bez przedstawienia sposobów ich obliczenia <strong><em style="color:#278332">oraz</em></strong> **przedstawia poprawny sposób** obliczenia sumy długości wszystkich krawędzi ostrosłupa <strong><em style="color:#278332">oraz</em></strong> doprowadza rozwiązanie zadania do końca bez błędów rachunkowych, to otrzymuje 2 punkty.

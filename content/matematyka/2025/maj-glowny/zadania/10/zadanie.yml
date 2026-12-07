@@ -1,0 +1,51 @@
+numer: '10'
+punkty: 1
+typ: zamkniete
+warianty_klucza:
+  X: D
+  Y: D
+id: matematyka/2025/maj-glowny/10
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 10
+  naglowek: Polecenie
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 6
+  naglowek: Podstawa programowa
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 6
+  naglowek: Zasady oceniania
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 6
+  naglowek: Odpowiedź CKE
+  plik: cke/rozwiazania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf: []
+  naglowek: Przykłady odpowiedzi CKE
+  status: nie_wystepuje
+- typ: uwagi
+  dokument: klucz
+  strony_pdf: []
+  naglowek: Uwagi
+  podkreslony_naglowek: true
+  status: nie_wystepuje

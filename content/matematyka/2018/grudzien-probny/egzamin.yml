@@ -1,0 +1,448 @@
+rok: 2018
+sesja: grudzien-probny
+data: '2018-12-19'
+kod_cke: OMAP-100-1812
+wersje_arkusza:
+- '100'
+czas_minut: 100
+strona: opracowania/matematyka-2018-grudzien.md
+dokumenty:
+  arkusz:
+    pdf: pdf/matematyka/2018/matematyka-2018-grudzien-egzamin-osmoklasisty-probny.pdf
+    liczba_stron: 24
+    sha256: 022221c7982eb525e9cd6f6f68eaf9abc47e90335696dff1302d7ea3230ba8f2
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja-arkusza.md
+          pozycja: 1
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/informacje-techniczne.md
+          pozycja: 1
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/informacje-techniczne.md
+          pozycja: 1
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/01-polecenie.md
+          pozycja: 1
+        - plik: zadania/02/cke/01-polecenie.md
+          pozycja: 2
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/01-polecenie.md
+          pozycja: 1
+        - plik: zadania/04/cke/01-polecenie.md
+          pozycja: 2
+        - plik: zadania/05/cke/01-polecenie.md
+          pozycja: 3
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/01-polecenie.md
+          pozycja: 1
+        - plik: zadania/07/cke/01-polecenie.md
+          pozycja: 2
+        - plik: zadania/08/cke/01-polecenie.md
+          pozycja: 3
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/01-polecenie.md
+          pozycja: 1
+        - plik: zadania/10/cke/01-polecenie.md
+          pozycja: 2
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/01-polecenie.md
+          pozycja: 1
+        - plik: zadania/12/cke/01-polecenie.md
+          pozycja: 2
+        - plik: zadania/13/cke/01-polecenie.md
+          pozycja: 3
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/01-polecenie.md
+          pozycja: 1
+        - plik: zadania/15/cke/01-polecenie.md
+          pozycja: 2
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/01-polecenie.md
+          pozycja: 1
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/01-polecenie.md
+          pozycja: 1
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/01-polecenie.md
+          pozycja: 1
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/01-polecenie.md
+          pozycja: 1
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/01-polecenie.md
+          pozycja: 1
+      21:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/21/cke/01-polecenie.md
+          pozycja: 1
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 1
+      23:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/karta-odpowiedzi.md
+          pozycja: 1
+      24:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/karta-odpowiedzi.md
+          pozycja: 1
+    kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+      tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.
+  klucz:
+    pdf: pdf/matematyka/2018/matematyka-2018-grudzien-egzamin-osmoklasisty-probny-odpowiedzi.pdf
+    liczba_stron: 32
+    sha256: 819f5b2d0c0cac51ad1f12cf7cca3b6fc16fd141757a0b2ecd61816a15414490
+    status: zweryfikowano
+    pokrycie:
+      1:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/metryka.md
+          pozycja: 1
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/01/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/01/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/01/cke/04-rozwiazania.md
+          pozycja: 3
+        - plik: cke/klucz/przypisy.md
+          pozycja: 4
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/02/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/02/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/02/cke/04-rozwiazania.md
+          pozycja: 3
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/03/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/03/cke/04-rozwiazania.md
+          pozycja: 3
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/04/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/04/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/04/cke/04-rozwiazania.md
+          pozycja: 3
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/05/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/05/cke/04-rozwiazania.md
+          pozycja: 3
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/06/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/06/cke/04-rozwiazania.md
+          pozycja: 3
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/07/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/07/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/07/cke/04-rozwiazania.md
+          pozycja: 3
+      9:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/08/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/08/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/08/cke/04-rozwiazania.md
+          pozycja: 3
+      10:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/09/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/09/cke/04-rozwiazania.md
+          pozycja: 3
+      11:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/10/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/10/cke/04-rozwiazania.md
+          pozycja: 3
+      12:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/11/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/11/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/11/cke/04-rozwiazania.md
+          pozycja: 3
+      13:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/12/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/12/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/12/cke/04-rozwiazania.md
+          pozycja: 3
+      14:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/13/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/13/cke/04-rozwiazania.md
+          pozycja: 3
+      15:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/14/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/14/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/14/cke/04-rozwiazania.md
+          pozycja: 3
+      16:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/15/cke/03-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/15/cke/04-rozwiazania.md
+          pozycja: 3
+      17:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/16/cke/03-przyklady.md
+          pozycja: 2
+      18:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/16/cke/03-przyklady.md
+          pozycja: 1
+        - plik: zadania/16/cke/04-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/16/cke/05-uwagi.md
+          pozycja: 3
+      19:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/17/cke/03-przyklady.md
+          pozycja: 2
+      20:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/17/cke/03-przyklady.md
+          pozycja: 1
+        - plik: zadania/17/cke/04-zasady-oceniania.md
+          pozycja: 2
+        - plik: zadania/17/cke/05-uwagi.md
+          pozycja: 3
+      21:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/18/cke/03-przyklady.md
+          pozycja: 2
+      22:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/04-zasady-oceniania.md
+          pozycja: 1
+      23:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/19/cke/03-przyklady.md
+          pozycja: 2
+      24:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/03-przyklady.md
+          pozycja: 1
+      25:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/04-zasady-oceniania.md
+          pozycja: 1
+      26:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/20/cke/03-przyklady.md
+          pozycja: 2
+      27:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/03-przyklady.md
+          pozycja: 1
+        - plik: zadania/20/cke/04-zasady-oceniania.md
+          pozycja: 2
+      28:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/20/cke/04-zasady-oceniania.md
+          pozycja: 1
+      29:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/21/cke/02-wymagania.md
+          pozycja: 1
+        - plik: zadania/21/cke/03-przyklady.md
+          pozycja: 2
+      30:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/21/cke/03-przyklady.md
+          pozycja: 1
+      31:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/21/cke/03-przyklady.md
+          pozycja: 1
+        - plik: zadania/21/cke/04-zasady-oceniania.md
+          pozycja: 2
+      32:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/21/cke/04-zasady-oceniania.md
+          pozycja: 1
+        - plik: zadania/21/cke/05-uwagi.md
+          pozycja: 2
+    kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+      tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.
+uklad_arkusza:
+- plik: cke/arkusz/instrukcja-arkusza.md
+  id: instrukcja-arkusza
+  przed_zadaniem: 1
+- plik: cke/arkusz/informacje-techniczne.md
+  id: informacje-techniczne
+  przed_zadaniem: 1
+status: zweryfikowano
+suma_punktow: 30
+wersja_schematu: 1
+przedmiot: matematyka
+id: matematyka/2018/grudzien-probny
+renderowanie: modulowe
+zadania:
+- '01'
+- '02'
+- '03'
+- '04'
+- '05'
+- '06'
+- '07'
+- 08
+- 09
+- '10'
+- '11'
+- '12'
+- '13'
+- '14'
+- '15'
+- '16'
+- '17'
+- '18'
+- '19'
+- '20'
+- '21'
+kontrola: Wizualny odczyt i ponowne porównanie obrazów 24 stron arkusza oraz 32 stron klucza. Niezależnie porównano
+  tabelę i rysunki w zadaniu 5 oraz oba arkuszowe i kluczowe fragmenty zadania 16.

@@ -1,0 +1,36 @@
+numer: '1'
+punkty: 1
+typ: zamkniete
+id: matematyka/2019/kwiecien-glowny/01
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 4
+  naglowek: Polecenie
+  status: zweryfikowano
+  plik: cke/01-polecenie.md
+  kontrola: 'Ręczne przepisanie i ponowne porównanie obrazów 22 stron arkusza oraz 21 stron klucza. Drugi odczyt
+    próbki: klucz zadania 5 i warianty rysunkowe w zadaniu 9.'
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 2
+  naglowek: Wymagania podstawy programowej
+  status: zweryfikowano
+  plik: cke/02-wymagania.md
+  kontrola: 'Ręczne przepisanie i ponowne porównanie obrazów 22 stron arkusza oraz 21 stron klucza. Drugi odczyt
+    próbki: klucz zadania 5 i warianty rysunkowe w zadaniu 9.'
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf:
+  - 2
+  naglowek: Rozwiązanie
+  status: zweryfikowano
+  plik: cke/03-rozwiazania.md
+  kontrola: 'Ręczne przepisanie i ponowne porównanie obrazów 22 stron arkusza oraz 21 stron klucza. Drugi odczyt
+    próbki: klucz zadania 5 i warianty rysunkowe w zadaniu 9.'
+- typ: zasady-oceniania
+  dokument: klucz
+  status: nie_wystepuje
+  strony_pdf: []

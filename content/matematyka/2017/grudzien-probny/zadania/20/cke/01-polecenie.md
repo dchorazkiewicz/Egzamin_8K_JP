@@ -1,0 +1,1 @@
+**Trener chce zamówić 25 nowych piłek do tenisa. Piłki wybranej firmy sprzedawane są w opakowaniach po 3 sztuki albo po 4 sztuki. Ile opakowań każdego rodzaju powinien zamówić trener, aby mieć dokładnie 25 nowych piłek? Podaj wszystkie możliwości. Zapisz rozwiązanie.**

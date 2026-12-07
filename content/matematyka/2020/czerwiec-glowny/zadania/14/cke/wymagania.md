@@ -1,0 +1,4 @@
+<table>
+<thead><tr><th scope="colgroup" colspan="2">Podstawa programowa 2012</th><th scope="colgroup" colspan="2">Podstawa programowa 2017</th></tr><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymaganie szczegółowe</th><th scope="col">Wymaganie ogólne</th><th scope="col">Wymaganie szczegółowe</th></tr></thead>
+<tbody><tr><td>II. Wykorzystanie i tworzenie informacji.</td><td>11. Obliczenia w geometrii. Uczeń:<br>1) oblicza obwód wielokąta o danych długościach boków.</td><td>III. Wykorzystanie i interpretowanie reprezentacji.<br>1. Używanie prostych, dobrze znanych obiektów matematycznych, interpretowanie pojęć matematycznych i operowanie obiektami matematycznymi.</td><td>VIII. Własności figur geometrycznych na płaszczyźnie. Uczeń:<br>8) zna i stosuje w sytuacjach praktycznych twierdzenie Pitagorasa (bez twierdzenia odwrotnego).</td></tr></tbody>
+</table>

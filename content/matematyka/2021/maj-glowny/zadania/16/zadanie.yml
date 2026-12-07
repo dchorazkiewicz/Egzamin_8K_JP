@@ -1,0 +1,51 @@
+numer: '16'
+punkty: 2
+typ: otwarte
+id: matematyka/2021/maj-glowny/16
+sekcje:
+- typ: polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 14
+  naglowek: Polecenie
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: wymagania
+  dokument: klucz
+  strony_pdf:
+  - 10
+  naglowek: Wymagania egzaminacyjne
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: zasady-oceniania
+  dokument: klucz
+  strony_pdf:
+  - 10
+  naglowek: Zasady oceniania
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: uwagi
+  dokument: klucz
+  strony_pdf:
+  - 11
+  naglowek: Uwagi
+  plik: cke/uwagi.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: przyklady
+  dokument: klucz
+  strony_pdf:
+  - 11
+  - 12
+  naglowek: Przykładowe rozwiązania ocenione na 2 punkty
+  plik: cke/przyklady.md
+  status: zweryfikowano
+  kontrola: Ręczna transkrypcja i porównanie z wyrenderowanymi obrazami stron obu dokumentów.
+- typ: rozwiazania
+  dokument: klucz
+  strony_pdf: []
+  naglowek: Odpowiedź CKE
+  status: nie_wystepuje

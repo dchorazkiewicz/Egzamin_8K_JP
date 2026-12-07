@@ -1,0 +1,3 @@
+- Jeżeli uczeń bez obliczeń ustala, że <span class="e8-tex">&#92;(H=12&#92;)</span> cm, to za wyznaczenie wysokości ostrosłupa otrzymuje 1 punkt.
+- Jeżeli uczeń stosuje błędny sposób wyznaczenia wysokości ostrosłupa i rozwiązuje zadanie do końca, stosując poprawne pozostałe sposoby, to otrzymuje 1 punkt – nie wymaga się poprawności rachunkowej.
+- Jeżeli uczeń stosuje jednostki, to ich poprawność ocenia się tylko w wyniku końcowym. Zastosowanie niewłaściwej jednostki traktuje się jako błąd rachunkowy.

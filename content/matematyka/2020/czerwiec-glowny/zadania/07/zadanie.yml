@@ -1,0 +1,51 @@
+numer: '7'
+typ: zamkniete
+punkty: 1
+tytul: Porównanie potęg
+id: matematyka/2020/czerwiec-glowny/07
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 8
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 19 obrazów stron arkusza, 8 obrazów stron karty rozwiązań zadań i 28 obrazów stron
+    klucza z transkrypcją, w tym dwie podstawy programowe, wersje X i Y, tabele, wzory, ryciny oraz kontynuacje
+    kryteriów i przykładów.
+- typ: wymagania
+  naglowek: Wymagania podstawy programowej
+  dokument: klucz
+  strony_pdf:
+  - 5
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 19 obrazów stron arkusza, 8 obrazów stron karty rozwiązań zadań i 28 obrazów stron
+    klucza z transkrypcją, w tym dwie podstawy programowe, wersje X i Y, tabele, wzory, ryciny oraz kontynuacje
+    kryteriów i przykładów.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 6
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 19 obrazów stron arkusza, 8 obrazów stron karty rozwiązań zadań i 28 obrazów stron
+    klucza z transkrypcją, w tym dwie podstawy programowe, wersje X i Y, tabele, wzory, ryciny oraz kontynuacje
+    kryteriów i przykładów.
+- typ: rozwiazania
+  naglowek: Rozwiązanie
+  dokument: klucz
+  strony_pdf:
+  - 6
+  plik: cke/rozwiazania.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 19 obrazów stron arkusza, 8 obrazów stron karty rozwiązań zadań i 28 obrazów stron
+    klucza z transkrypcją, w tym dwie podstawy programowe, wersje X i Y, tabele, wzory, ryciny oraz kontynuacje
+    kryteriów i przykładów.
+- typ: przyklady
+  naglowek: Przykłady CKE
+  dokument: klucz
+  strony_pdf: []
+  status: nie_wystepuje

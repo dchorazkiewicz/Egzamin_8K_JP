@@ -1,0 +1,59 @@
+numer: '19'
+typ: otwarte
+punkty: 3
+tytul: Objętość klocka
+id: matematyka/2023/maj-glowny/19
+sekcje:
+- typ: polecenie
+  naglowek: Polecenie
+  dokument: arkusz
+  strony_pdf:
+  - 19
+  plik: cke/polecenie.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 24 obrazy stron arkusza i 22 obrazy stron klucza z transkrypcją. Sprawdzono oznaczenia
+    wersji X i Y, tabele, wzory, kadry oraz ciągłość oceniania i przykładowych rozwiązań.
+- typ: wymagania
+  naglowek: Wymagania egzaminacyjne
+  dokument: klucz
+  strony_pdf:
+  - 18
+  plik: cke/wymagania.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 24 obrazy stron arkusza i 22 obrazy stron klucza z transkrypcją. Sprawdzono oznaczenia
+    wersji X i Y, tabele, wzory, kadry oraz ciągłość oceniania i przykładowych rozwiązań.
+- typ: zasady-oceniania
+  naglowek: Zasady oceniania
+  dokument: klucz
+  strony_pdf:
+  - 18
+  - 19
+  plik: cke/zasady-oceniania.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 24 obrazy stron arkusza i 22 obrazy stron klucza z transkrypcją. Sprawdzono oznaczenia
+    wersji X i Y, tabele, wzory, kadry oraz ciągłość oceniania i przykładowych rozwiązań.
+- typ: uwagi
+  naglowek: Uwagi
+  dokument: klucz
+  strony_pdf:
+  - 19
+  plik: cke/uwagi.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 24 obrazy stron arkusza i 22 obrazy stron klucza z transkrypcją. Sprawdzono oznaczenia
+    wersji X i Y, tabele, wzory, kadry oraz ciągłość oceniania i przykładowych rozwiązań.
+- typ: przyklady
+  naglowek: Przykładowe rozwiązania ocenione na 3 punkty
+  dokument: klucz
+  strony_pdf:
+  - 19
+  - 20
+  - 21
+  plik: cke/przyklady.md
+  status: zweryfikowano
+  kontrola: Porównano wszystkie 24 obrazy stron arkusza i 22 obrazy stron klucza z transkrypcją. Sprawdzono oznaczenia
+    wersji X i Y, tabele, wzory, kadry oraz ciągłość oceniania i przykładowych rozwiązań.
+- typ: rozwiazania
+  naglowek: Rozwiązanie
+  dokument: klucz
+  strony_pdf: []
+  status: nie_wystepuje

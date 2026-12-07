@@ -1,0 +1,4 @@
+<table>
+<thead><tr><th scope="colgroup" colspan="2">Podstawa programowa 2012<a href="#matematyka-2020-czerwiec-przypis-1"><sup>1</sup></a></th><th scope="colgroup" colspan="2">Podstawa programowa 2017<a href="#matematyka-2020-czerwiec-przypis-2"><sup>2</sup></a></th></tr><tr><th scope="col">Wymaganie ogólne</th><th scope="col">Wymagania szczegółowe</th><th scope="col">Wymaganie ogólne</th><th scope="col">Wymaganie szczegółowe</th></tr></thead>
+<tbody><tr><td>II. Wykorzystanie i tworzenie informacji.</td><td>12. Obliczenia praktyczne. Uczeń:<br>1) interpretuje 100% danej wielkości jako całość, 50% – jako połowę,<br>25% – jako jedną czwartą,<br>10% – jako jedną dziesiątą,<br>1% – jako setną części danej wielkości liczbowej.<br>4. Ułamki zwykłe i dziesiętne. Uczeń:<br>1) opisuje część danej całości za pomocą ułamka.</td><td></td><td></td></tr></tbody>
+</table>
