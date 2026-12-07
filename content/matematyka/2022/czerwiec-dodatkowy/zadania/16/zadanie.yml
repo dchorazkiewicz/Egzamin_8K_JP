@@ -35,7 +35,7 @@ sekcje:
   strony_pdf:
   - 11
   naglowek: Przykładowe rozwiązania ocenione na 2 punkty
-  plik: cke/przyklady.md
+  plik: cke/przyklad-01.md
   status: zweryfikowano
   kontrola: Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron
     PDF.
@@ -44,7 +44,7 @@ sekcje:
   strony_pdf:
   - 11
   naglowek: II sposób
-  plik: cke/przyklady.md
+  plik: cke/przyklad-02.md
   status: zweryfikowano
   kontrola: Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron
     PDF.
@@ -53,7 +53,7 @@ sekcje:
   strony_pdf:
   - 11
   naglowek: III sposób (metoda prób i błędów)
-  plik: cke/przyklady.md
+  plik: cke/przyklad-03.md
   status: zweryfikowano
   kontrola: Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron
     PDF.
@@ -62,7 +62,7 @@ sekcje:
   strony_pdf:
   - 11
   naglowek: IV sposób
-  plik: cke/przyklady.md
+  plik: cke/przyklad-04.md
   status: zweryfikowano
   kontrola: Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron
     PDF.

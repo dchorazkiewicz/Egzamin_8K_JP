@@ -167,48 +167,41 @@ dokumenty:
       17:
         status: zweryfikowano
         fragmenty:
-        - plik: cke/arkusz/brudnopis-17.md
-          pozycja: 1
-        - plik: cke/arkusz/stopki-zeszytu.md
-          pozycja: 2
-      18:
-        status: zweryfikowano
-        fragmenty:
         - plik: cke/arkusz/karta-rozwiazan.md
           pozycja: 1
         - plik: cke/arkusz/stopki-karty.md
           pozycja: 2
         - plik: cke/arkusz/adnotacja-wydawcy-pdf.md
           pozycja: 3
-      19:
+      18:
         status: zweryfikowano
         fragmenty:
         - plik: zadania/16/cke/polecenie.md
           pozycja: 1
         - plik: cke/arkusz/stopki-karty.md
           pozycja: 2
-      20:
+      19:
         status: zweryfikowano
         fragmenty:
         - plik: zadania/17/cke/polecenie.md
           pozycja: 1
         - plik: cke/arkusz/stopki-karty.md
           pozycja: 2
-      21:
+      20:
         status: zweryfikowano
         fragmenty:
         - plik: zadania/18/cke/polecenie.md
           pozycja: 1
         - plik: cke/arkusz/stopki-karty.md
           pozycja: 2
-      22:
+      21:
         status: zweryfikowano
         fragmenty:
         - plik: zadania/19/cke/polecenie.md
           pozycja: 1
         - plik: cke/arkusz/stopki-karty.md
           pozycja: 2
-      23:
+      22:
         status: zweryfikowano
         fragmenty:
         - plik: zadania/20/cke/polecenie.md
@@ -217,14 +210,14 @@ dokumenty:
           pozycja: 2
         - plik: cke/arkusz/adnotacja-wydawcy-pdf.md
           pozycja: 3
-      24:
+      23:
         status: zweryfikowano
         fragmenty:
         - plik: zadania/21/cke/polecenie.md
           pozycja: 1
         - plik: cke/arkusz/stopki-karty.md
           pozycja: 2
-      25:
+      24:
         status: zweryfikowano
         fragmenty:
         - plik: cke/arkusz/brudnopis-karty.md
@@ -233,6 +226,13 @@ dokumenty:
           pozycja: 2
         - plik: cke/arkusz/adnotacja-wydawcy-pdf.md
           pozycja: 3
+      25:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis-17.md
+          pozycja: 1
+        - plik: cke/arkusz/stopki-zeszytu.md
+          pozycja: 2
       26:
         status: zweryfikowano
         fragmenty:

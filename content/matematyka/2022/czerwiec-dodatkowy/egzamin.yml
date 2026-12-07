@@ -316,10 +316,16 @@ dokumenty:
         fragmenty:
         - plik: cke/klucz/naglowek-klucza.md
           pozycja: 1
-        - plik: zadania/16/cke/przyklady.md
+        - plik: zadania/16/cke/przyklad-01.md
           pozycja: 2
-        - plik: cke/klucz/adnotacja-wydawcy-pdf.md
+        - plik: zadania/16/cke/przyklad-02.md
           pozycja: 3
+        - plik: zadania/16/cke/przyklad-03.md
+          pozycja: 4
+        - plik: zadania/16/cke/przyklad-04.md
+          pozycja: 5
+        - plik: cke/klucz/adnotacja-wydawcy-pdf.md
+          pozycja: 6
       12:
         status: zweryfikowano
         fragmenty:

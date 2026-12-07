@@ -333,6 +333,8 @@ def read_node(owner, name, exam, ids, url, parent=None):
     ids.add(data["id"])
     sections = data["sekcje"]
     read_sections(sections, owner, exam)
+    sources = [(entry["dokument"], entry["plik"]) for entry in sections if "tresc" in entry]
+    require(len(sources) == len(set(sources)), owner, "ten sam plik przypisano do kilku sekcji dokumentu")
     questions = {entry["plik"] for entry in sections
                  if entry["typ"] == "polecenie" and entry["dokument"] == "arkusz" and "tresc" in entry}
     recordings = {entry["plik"] for entry in sections

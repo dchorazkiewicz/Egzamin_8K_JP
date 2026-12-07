@@ -2,6 +2,8 @@ Wśród pewnej grupy osób przeprowadzono ankietę. Jedno z pytań brzmiało: *J
 
 ![Diagram liczby osób według pory roku: jesień 4, zima 7, wiosna 5, lato 12.](assets/exam-images/matematyka-2022-czerwiec-zadanie-01.png)
 
+Skala osi „liczba osób”: 0, 2, 4, 6, 8, 10, 12, 14.
+
 | pora roku | jesień | zima | wiosna | lato |
 | --- | --- | --- | --- | --- |
 | liczba osób | 4 | 7 | 5 | 12 |

@@ -7,7 +7,7 @@ sekcje:
   naglowek: Polecenie
   dokument: arkusz
   strony_pdf:
-  - 20
+  - 19
   plik: cke/polecenie.md
   status: zweryfikowano
   kontrola: Ręczne porównanie transkrypcji z obrazami wszystkich stron PDF.

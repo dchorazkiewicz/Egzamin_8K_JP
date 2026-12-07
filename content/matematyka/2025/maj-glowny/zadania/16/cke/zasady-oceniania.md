@@ -1,6 +1,6 @@
 **2 punkty – pełne rozwiązanie**
 
-poprawny sposób uzasadnienia, że trzeci składnik sumy można przedstawić w postaci ułamka zwykłego o liczniku 1, prawidłowe obliczenia <strong><em style="color:#278332">oraz</em></strong> prawidłowy wynik liczbowy <span class="e8-tex e8-cke-m-highlight">&#92;(&#92;left(&#92;frac{1}{10}&#92;right)&#92;)</span>.
+poprawny sposób uzasadnienia, że trzeci składnik sumy można przedstawić w postaci ułamka zwykłego o liczniku 1, prawidłowe obliczenia <strong><em style="color:#278332">oraz</em></strong> prawidłowy wynik liczbowy <span class="e8-tex">&#92;(&#92;left(&#92;frac{1}{10}&#92;right)&#92;)</span>.
 
 **1 punkt**
 

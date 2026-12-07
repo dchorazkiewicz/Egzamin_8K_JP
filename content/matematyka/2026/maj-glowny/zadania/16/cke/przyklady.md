@@ -61,7 +61,7 @@ Obliczymy, ile kilometrów samochód przejechałby w ciągu 1 godziny (60 min), 
 <span class="e8-tex">&#92;(&#92;displaystyle x=&#92;frac{60&#92;,&#92;mathrm{min}&#92;cdot48&#92;,&#92;mathrm{km}}{40&#92;,&#92;mathrm{min}}&#92;)</span><br>
 <span class="e8-tex">&#92;(x=72&#92;,&#92;mathrm{km}&#92;)</span>
 
-Samochód przejechałby w ciągu 1 godziny 72 km, więc przejechanie drogi z Jodłowa do Dębiny (75 km) z tą samą prędkością, trwało dłużej niż 1 godzinę.
+Samochód przejechałby w ciągu 1 godziny 72 km, więc przejechanie drogi z Jodłowa do Dębiny (75 km), z tą samą prędkością, trwało dłużej niż 1 godzinę.
 
 <h5 class="e8-cke-m-highlight">V sposób</h5>
 
@@ -82,7 +82,7 @@ Przejazd samochodu z Jodłowa do Dębiny trwał 62,5 min, czyli dłużej niż 1 
 
 <h5 class="e8-cke-m-highlight">VI sposób</h5>
 
-Obliczymy czas potrzebny na przejazd samochodu (ze stałą prędkością) z Polanki do Dębiny:
+Obliczymy czas potrzebny na przejazd samochodu (ze stałą prędkością) z Polanki do Jodłowa:
 
 48 km w 40 min<br>
 123 km w <span class="e8-tex">&#92;(x&#92;)</span> min<br>

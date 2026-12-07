@@ -36,6 +36,7 @@ sekcje:
   strony_pdf:
   - 12
   naglowek: Uwaga
+  podkreslony_naglowek: true
   plik: cke/uwagi.md
   status: zweryfikowano
   kontrola: Ręczna transkrypcja i ponowne porównanie treści, tabel, wzorów i kadrów z obrazami wszystkich stron
