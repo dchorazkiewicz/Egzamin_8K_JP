@@ -21,6 +21,7 @@ LABELS = {
     "jezyk-polski": "Język polski", "matematyka": "Matematyka", "jezyk-angielski": "Język angielski",
     "styczen-probny": "Egzamin próbny",
     "marzec-probny": "Egzamin próbny",
+    "kwiecien-probny": "Egzamin próbny",
     "grudzien-probny": "Egzamin próbny",
     "maj-glowny": "Termin główny",
     "kwiecien-glowny": "Termin główny",
@@ -366,6 +367,8 @@ def on_files(files, *, config):
         session = PurePosixPath(exam["strona"]).with_suffix("").as_posix()
         exam.update(url=session + "/", archiwum=f"archiwum/{PurePosixPath(session).name}/",
                     tytul=f"{LABELS[exam['przedmiot']]} {exam['rok']} · {LABELS.get(exam['sesja'], exam['sesja'])}")
+        archive = files.get_file_from_path(f"archiwum/{PurePosixPath(exam['strona']).name}")
+        exam["ma_material_archiwalny"] = exam.get("renderowanie") == "modulowe" and archive is not None
         order = exam["zadania"]
         require(bool(order) and len(order) == len(set(order)), path, "brak zadań lub powtórzona numeracja")
         tasks = [read_node(inside(folder, f"zadania/{n}"), "zadanie.yml", exam, ids, f"{session}/zadania/{n}/") for n in order]
@@ -399,7 +402,8 @@ def on_files(files, *, config):
                         shared.setdefault(relative, fragment.read_text(encoding="utf-8"))
             common[name] = shared
         anchors = render_session(files, config, exam, tasks, common)
-        redirect(files, config, exam["archiwum"] + "index.html", exam["url"])
+        if not exam["ma_material_archiwalny"]:
+            redirect(files, config, exam["archiwum"] + "index.html", exam["url"])
         for task, anchor in zip(tasks, anchors):
             for node in walk(task):
                 redirect(files, config, node["url"] + "index.html", exam["url"] + "#" + anchor)

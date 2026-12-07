@@ -18,7 +18,7 @@ Przykładowo: wypowiedź ucznia, który odniósł się do 2 podpunktów i oba ro
 <ol>
 <li>W ocenie treści egzaminator kieruje się:
 <ol type="a">
-<li>nadrzędnymi zasadami dotyczącymi sposobu oceniania wypowiedzi podanymi w punktach 2–13 poniżej oraz ustaleniami przyjętymi w danej sesji egzaminacyjnej dla konkretnego zadania,</li>
+<li>nadrzędnymi zasadami dotyczącymi sposobu oceniania wypowiedzi podanymi w punktach 2–13 poniżej oraz ustaleniami przyjętymi w danej sesji egzaminacyjnej dla konkretnego zadania</li>
 <li>w razie wątpliwości – rozważeniem następujących kwestii:
 <ul>
 <li>w jakim stopniu jako odbiorca czuje się poinformowany w zakresie kluczowego elementu podpunktu polecenia?</li>

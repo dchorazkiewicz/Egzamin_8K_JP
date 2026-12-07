@@ -10,6 +10,7 @@ wersje_arkusza:
 czas_minut: 110
 suma_punktow: 55
 strona: opracowania/angielski-2026.md
+renderowanie: modulowe
 status: zweryfikowano
 zadania:
 - '01'
@@ -162,22 +163,22 @@ dokumenty:
       16:
         status: zweryfikowano
         fragmenty:
-        - plik: zadania/14/cke/polecenie.md
-          pozycja: 1
         - plik: zadania/13/cke/polecenie.md
-          pozycja: 2
+          pozycja: 1
         - plik: zadania/13/podpunkty/01/cke/polecenie.md
-          pozycja: 3
+          pozycja: 2
         - plik: zadania/13/podpunkty/02/cke/polecenie.md
-          pozycja: 4
+          pozycja: 3
         - plik: zadania/13/podpunkty/03/cke/polecenie.md
+          pozycja: 4
+        - plik: zadania/14/cke/polecenie.md
           pozycja: 5
       17:
         status: zweryfikowano
         fragmenty:
         - plik: zadania/14/cke/polecenie.md
           pozycja: 1
-        - plik: cke/arkusz/tabela-punktow.md
+        - plik: zadania/14/cke/tabela-punktow.md
           pozycja: 2
       18:
         status: zweryfikowano
@@ -482,9 +483,6 @@ uklad_arkusza:
 - plik: cke/arkusz/przeniesienie-15.md
   id: przeniesienie-15
   po_zadaniu: '12'
-- plik: cke/arkusz/tabela-punktow.md
-  id: tabela-punktow
-  po_zadaniu: '14'
 - plik: cke/arkusz/brudnopis.md
   id: brudnopis
   po_zadaniu: '14'

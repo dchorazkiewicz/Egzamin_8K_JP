@@ -31,9 +31,9 @@ extra_javascript:
 nav:
   - Start: index.md
   - Arkusze: pdfs.md
-  - Język polski: "https://dchorazkiewicz.github.io/Egzamin_8K_JP/pdfs/?subject=jezyk-polski"
-  - Matematyka: "https://dchorazkiewicz.github.io/Egzamin_8K_JP/pdfs/?subject=matematyka"
-  - Angielski: "https://dchorazkiewicz.github.io/Egzamin_8K_JP/pdfs/?subject=jezyk-angielski"
+  - Język polski: "pdfs/?subject=jezyk-polski"
+  - Matematyka: "pdfs/?subject=matematyka"
+  - Angielski: "pdfs/?subject=jezyk-angielski"
 
 theme:
   name: material

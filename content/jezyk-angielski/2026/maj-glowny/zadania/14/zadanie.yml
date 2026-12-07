@@ -13,6 +13,14 @@ sekcje:
   status: zweryfikowano
   plik: cke/polecenie.md
   kontrola: Porównano treść, kolejność i wyróżnienia z obrazami wskazanych stron PDF.
+- typ: polecenie
+  dokument: arkusz
+  naglowek: Tabela punktów
+  strony_pdf:
+  - 17
+  status: zweryfikowano
+  plik: cke/tabela-punktow.md
+  kontrola: Porównano nagłówki i wartości z obrazem strony 17.
 - typ: rozwiazania
   dokument: klucz
   naglowek: Odpowiedź CKE

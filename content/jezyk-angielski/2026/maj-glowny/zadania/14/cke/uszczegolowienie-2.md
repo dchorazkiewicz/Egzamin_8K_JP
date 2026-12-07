@@ -9,8 +9,8 @@
 <li>wskazał osobę, która pomogła przygotować prezent, ale nie wyjaśnił, w jaki sposób to zrobiła, np. <em lang="en">It was my granny’s idea. / My younger brother helped me.</em> (nawiązanie do pierwszego członu, drugi człon niezrealizowany) LUB</li>
 <li>wyjaśnił, w jaki sposób ktoś pomógł przygotować prezent, ale nie wskazał tej osoby, np. <em lang="en">They went to the shop with me to choose an album.</em> (nawiązanie do drugiego członu, pierwszy człon niezrealizowany),</li>
 </ol>
-wówczas uznaje się, że zdający <strong><u>odniósł się</u></strong> do tego podpunktu polecenia.</li>
-<li>Jeżeli uczeń <u>rozbudował swoją wypowiedź tylko w zakresie jednego członu</u>, a drugiego nie zrealizował, uznaje się, że <strong><u>odniósł się</u></strong> do tego podpunktu polecenia, np.
+wówczas uznaje się, że zdający <u>odniósł się</u> do tego podpunktu polecenia.</li>
+<li>Jeżeli uczeń <u>rozbudował swoją wypowiedź tylko w zakresie jednego członu</u>, a drugiego nie zrealizował, uznaje się, że <u>odniósł się</u> do tego podpunktu polecenia, np.
 <ol type="a">
 <li><em lang="en">My art teacher and my two classmates helped me a lot.</em> (rozbudowana informacja o osobach, które pomogły przygotować prezent, ale brak informacji, w jaki sposób to zrobiły) LUB</li>
 <li><em lang="en">Some photos were printed and added to the album.</em> (rozbudowana informacja o sposobie pomocy, ale brak doprecyzowania, kto pomógł przygotować ten prezent).</li>

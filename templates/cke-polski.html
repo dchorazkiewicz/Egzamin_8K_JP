@@ -3,7 +3,7 @@
   <section class="e8-longread-hero">
     <div class="e8-longread-top">
       <span class="e8-longread-pill">{{ exam.data }}</span>
-      <a href="../../pdfs/?subject=jezyk-polski">← Wróć do arkuszy</a>
+      <a href="../../pdfs/?subject={{ exam.przedmiot }}">← Wróć do arkuszy</a>
     </div>
     <div class="e8-longread-hero-grid">
       <div>
@@ -33,6 +33,9 @@
           </div>
         </nav>
         <a class="e8-rail-pdf" href="#dokumenty-cke">Dokumenty źródłowe</a>
+        {% if exam.ma_material_archiwalny %}
+        <a class="e8-rail-pdf" href="../../{{ exam.archiwum }}">Dotychczasowe opracowanie</a>
+        {% endif %}
       </div>
     </aside>
     <div class="e8-longread-main">

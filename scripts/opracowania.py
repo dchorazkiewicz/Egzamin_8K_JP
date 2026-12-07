@@ -109,22 +109,16 @@ def on_files(files, *, config):
         modular.add(path.parent)
         pdf = exam["dokumenty"]["arkusz"]["pdf"]
         exam_stem = PurePosixPath(pdf).stem
+        subject = exam["przedmiot"].replace("-", " ")
+        session = exam["sesja"].replace("-", " ")
         catalog[exam_stem] = {
             "url": "../" + PurePosixPath(exam["strona"]).with_suffix("").as_posix() + "/",
             "title": "Czytaj opracowanie →",
-            "aria": f"Opracowanie · język polski · {exam['sesja']} · {exam['rok']}",
+            "aria": f"Opracowanie · {subject} · {session} · {exam['rok']}",
         }
-        # The comparison view has its own legacy data and entry point.
-        answers_path = path.parent.with_suffix(".rozwiazania.yml")
-        if answers_path.is_file():
-            compared = [answer["widok_porownawczy"] for answer in read_yaml(answers_path)["zadania"].values()
-                        if "widok_porownawczy" in answer]
-            if compared:
-                comparisons[exam_stem] = compared
     for path in sorted(CONTENT.glob("*/*/*.arkusz.yml")):
         stem = path.name.removesuffix(".arkusz.yml")
-        if path.parent / stem in modular:
-            continue
+        has_modular_page = path.parent / stem in modular
         arkusz = read_yaml(path)
         if (arkusz["przedmiot"], str(arkusz["rok"]), arkusz["sesja"]) != (path.parent.parent.name, path.parent.name, stem):
             raise PluginError(f"{path}: przedmiot, rok i sesja muszą odpowiadać ścieżce pliku")
@@ -143,7 +137,7 @@ def on_files(files, *, config):
                 raise PluginError(f"{path}: brakuje PDF-u {pdf}")
         page = arkusz["strona"]
         exam_stem = PurePosixPath(arkusz["pdf_arkusza"]).stem
-        if files.get_file_from_path(page) is not None or exam_stem in catalog:
+        if files.get_file_from_path(page) is not None or (exam_stem in catalog and not has_modular_page):
             raise PluginError(f"{path}: powtórzona strona lub przypisanie arkusza")
         materials = read_materials(path.with_name(f"{stem}.materialy.md"), tasks)
         content = render_exam(arkusz, answers, materials, PurePosixPath(page).with_suffix("").as_posix())
@@ -151,7 +145,7 @@ def on_files(files, *, config):
         notice = (
             '<p class="e8-cke-notice"><strong>Archiwum opracowania.</strong> '
             'Treść redakcyjna wymaga kontroli według nowego standardu CKE. '
-            f'<a href="../../{PurePosixPath(page).with_suffix("").as_posix()}/">Przejdź do nowego spisu zadań</a>.</p>'
+            f'<a href="../../{PurePosixPath(page).with_suffix("").as_posix()}/">Przejdź do arkusza i klucza CKE</a>.</p>'
         )
         files.append(File.generated(
             config, archive, content="---\nsearch:\n  exclude: true\n---\n\n" + notice + "\n\n" + content,
@@ -162,6 +156,8 @@ def on_files(files, *, config):
         ]
         if compared_tasks:
             comparisons[exam_stem] = compared_tasks
+        if has_modular_page:
+            continue
         button = arkusz.get("przycisk", {})
         catalog[exam_stem] = {
             "url": "../" + PurePosixPath(page).with_suffix("").as_posix() + "/",

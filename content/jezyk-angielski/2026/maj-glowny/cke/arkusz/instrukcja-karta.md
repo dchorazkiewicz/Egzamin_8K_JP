@@ -19,8 +19,16 @@ Jeśli się pomylisz, zapisując odpowiedź w zadaniu otwartym, <u>pomyłkę prz
 
 <u>nad niepoprawnym fragmentem</u>
 
+<p lang="en">The <s>boy</s> goes to school by bus. <em>girl</em></p>
+
+<details><summary>Oryginalny przykład</summary>
 <figure class="e8-exam-figure" lang="en"><img src="assets/exam-images/angielski-2026-poprawka-nad.png" alt="The boy goes to school by bus („boy” crossed out and „girl” written above)."></figure>
+</details>
 
 <u>lub obok niego</u>
 
+<p lang="en">The boy goes to school by <s>bus</s>. <em>train</em></p>
+
+<details><summary>Oryginalny przykład</summary>
 <figure class="e8-exam-figure" lang="en"><img src="assets/exam-images/angielski-2026-poprawka-obok.png" alt="The boy goes to school by bus („bus” crossed out and „train” written next to it)."></figure>
+</details>
