@@ -1,0 +1,161 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "zakres": "Wszystkie siedem przykładów w trzech wybranych zadaniach 2026",
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2026/styczen-probny/07.2/przyklad-1",
+      "zadanie": "jezyk-polski/2026/styczen-probny/07.2",
+      "lektura": "Zemsta",
+      "bohater": "Rejent",
+      "rola": "przyklad_cke",
+      "punkty": 2,
+      "maks_punktow": 2,
+      "wynik": "pelny",
+      "opis_odpowiedzi": "Plan małżeństwa Wacława z Podstoliną, aby zrobić na złość Cześnikowi.",
+      "konkretnosc": "konkretna_sytuacja",
+      "scena_id_kandydat": "zemsta/rejent-plan-malzenstwa-waclawa-z-podstolina",
+      "etykiety_problemu": [
+        "przebieglosc"
+      ],
+      "uwaga_analityczna": "Przebiegłość w realizacji podstępu.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "4e0cf660e821f39bb01df001f26183327bada7e7",
+        "pozycja": 1
+      }
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/07.2/przyklad-2",
+      "zadanie": "jezyk-polski/2026/styczen-probny/07.2",
+      "lektura": "Pan Tadeusz",
+      "bohater": "Wojski",
+      "rola": "przyklad_cke",
+      "punkty": 1,
+      "maks_punktow": 2,
+      "wynik": "czesciowy",
+      "opis_odpowiedzi": "Pomysł zakończenia sporu Domejki i Dowejki; odpowiedź nie opisuje wykonania pomysłu.",
+      "konkretnosc": "ogolne_odwolanie",
+      "scena_id_kandydat": null,
+      "etykiety_problemu": [
+        "przebieglosc"
+      ],
+      "uwaga_analityczna": "Klucz przyznaje punkt częściowy; sam przykład nie wyjaśnia dokładnej przyczyny.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "4e0cf660e821f39bb01df001f26183327bada7e7",
+        "pozycja": 2
+      }
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/07.2/przyklad-3",
+      "zadanie": "jezyk-polski/2026/styczen-probny/07.2",
+      "lektura": "Mały Książę",
+      "bohater": "żmija",
+      "rola": "przyklad_cke",
+      "punkty": 0,
+      "maks_punktow": 2,
+      "wynik": "zero",
+      "opis_odpowiedzi": "Próba uzasadnienia przebiegłości przez przedstawienie ukąszenia Małego Księcia jako podstępnego.",
+      "konkretnosc": "nietrafne_lub_niepelne_odwolanie",
+      "scena_id_kandydat": null,
+      "etykiety_problemu": [
+        "przebieglosc"
+      ],
+      "uwaga_analityczna": "Nie traktować tego opisu jako zweryfikowanego faktu literackiego ani poprawnego zastosowania.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "4e0cf660e821f39bb01df001f26183327bada7e7",
+        "pozycja": 3
+      }
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/15/przyklad-1",
+      "zadanie": "jezyk-polski/2026/maj-glowny/15",
+      "lektura": "Pan Tadeusz",
+      "bohater": "Jacek Soplica",
+      "rola": "przyklad_cke",
+      "punkty": 2,
+      "maks_punktow": 2,
+      "wynik": "pelny",
+      "opis_odpowiedzi": "Po zbrodni wieloletnie odkupienie win: działalność emisariusza, zaangażowanie w wychowanie Zosi i Tadeusza, wyznanie win i rehabilitacja.",
+      "konkretnosc": "ciag_wydarzen",
+      "scena_id_kandydat": "pan-tadeusz/jacek-soplica-odkupienie-win",
+      "etykiety_problemu": [
+        "wytrwalosc-niepoddawanie-sie"
+      ],
+      "uwaga_analityczna": "Poprawny przykład wytrwałości po popełnieniu błędu; nie jest to jedna scena.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/przyklady.md",
+        "blob_sha": "4755b42f274a5e355f23f7909c52a287ac2af425",
+        "pozycja": 1
+      }
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/15/przyklad-2",
+      "zadanie": "jezyk-polski/2026/maj-glowny/15",
+      "lektura": "Kamienie na szaniec",
+      "bohater": "Zośka",
+      "rola": "przyklad_cke",
+      "punkty": 1,
+      "maks_punktow": 2,
+      "wynik": "czesciowy",
+      "opis_odpowiedzi": "Ogólna wzmianka o akcjach sabotażowych podczas wojny, bez wskazania konkretnej akcji.",
+      "konkretnosc": "ogolne_odwolanie",
+      "scena_id_kandydat": null,
+      "etykiety_problemu": [
+        "wytrwalosc-niepoddawanie-sie"
+      ],
+      "uwaga_analityczna": "Ocena częściowa nie dowodzi, że Zośka nie może być dobrym argumentem.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/przyklady.md",
+        "blob_sha": "4755b42f274a5e355f23f7909c52a287ac2af425",
+        "pozycja": 2
+      }
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/15/przyklad-3",
+      "zadanie": "jezyk-polski/2026/maj-glowny/15",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę",
+      "rola": "przyklad_cke",
+      "punkty": 0,
+      "maks_punktow": 2,
+      "wynik": "zero",
+      "opis_odpowiedzi": "Ogólna wzmianka o problemach z Różą i niepoddawaniu się.",
+      "konkretnosc": "nietrafne_lub_niepelne_odwolanie",
+      "scena_id_kandydat": null,
+      "etykiety_problemu": [
+        "wytrwalosc-niepoddawanie-sie"
+      ],
+      "uwaga_analityczna": "Nie ma w kluczu odrębnego uzasadnienia oceny tego konkretnego przykładu; brak konkretu to obserwacja, a nie pełna diagnoza.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/przyklady.md",
+        "blob_sha": "4755b42f274a5e355f23f7909c52a287ac2af425",
+        "pozycja": 3
+      }
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/15/przyklad-1",
+      "zadanie": "jezyk-polski/2026/czerwiec-dodatkowy/15",
+      "lektura": "Kamienie na szaniec",
+      "bohater": "Rudy",
+      "rola": "przyklad_cke",
+      "punkty": 2,
+      "maks_punktow": 2,
+      "wynik": "pelny",
+      "opis_odpowiedzi": "Wierność przyjaciołom podczas tortur: odmowa ich wydania mimo ryzyka śmierci.",
+      "konkretnosc": "konkretna_sytuacja",
+      "scena_id_kandydat": "kamienie-na-szaniec/rudy-niewydanie-przyjaciol",
+      "etykiety_problemu": [
+        "ocena-postawy-zyciowej"
+      ],
+      "uwaga_analityczna": "Poprawny przykład pięknej postawy życiowej; wierność przekonaniom i przyjaciołom wynika z odpowiedzi.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/przyklady.md",
+        "blob_sha": "3403a52786a1750d97777d61eb9a927068172bef",
+        "pozycja": 1
+      }
+    }
+  ]
+}
