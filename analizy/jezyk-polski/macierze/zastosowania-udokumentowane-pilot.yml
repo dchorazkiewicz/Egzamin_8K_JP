@@ -1,0 +1,422 @@
+{
+  "wersja": "0.1",
+  "status": "pilot",
+  "zakres": "Siedem celowo wybranych zadań i podpunktów z lat 2024–2026; wszystkie przykłady w ich modułach przyklady.md. Nie próbka reprezentatywna.",
+  "liczby": {
+    "jednostki": 7,
+    "rekordy": 21,
+    "wyniki": {
+      "pelny": 8,
+      "czesciowy": 2,
+      "zero": 5,
+      "akceptowalny_element": 6
+    }
+  },
+  "uwagi": [
+    "Krawędź potwierdza tylko relację z konkretnym zadaniem. Punkty dotyczą odpowiedzi, nie bohatera ani utworu.",
+    "Akceptowalny element oznacza poprawne wyjaśnienie pojedynczego zdjęcia, nie odrębną odpowiedź ocenioną na maksimum.",
+    "Scena i wątek są kandydatami na identyfikatory kart literackich. Nie potwierdzono ich niezależnie z pełną lekturą.",
+    "W relacji do utworu wskazanego nie wnioskujemy, że autor odpowiedzi sam wybrał daną lekturę.",
+    "Puste pole sceny zachowuje brak konkretnego zdarzenia albo interpretację tekstu niefabularnego. Nie uzupełniamy go z pamięci."
+  ],
+  "potwierdzone": [
+    {
+      "id": "jezyk-polski/2026/styczen-probny/07.2/przyklad-1",
+      "zadanie": "jezyk-polski/2026/styczen-probny/07.2",
+      "lektura": "Zemsta",
+      "bohater": "Rejent",
+      "problem": [
+        "przebieglosc"
+      ],
+      "scena": "zemsta/rejent-plan-malzenstwa-waclawa-z-podstolina",
+      "watek": null,
+      "punkty": 2,
+      "maks_punktow": 2,
+      "wynik": "pelny",
+      "rola_lektury": "dobrowolnie_wybrana",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2026-pilot.yml",
+      "zrodlo": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/przyklady.md",
+      "pozycja": 1
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/15/przyklad-1",
+      "zadanie": "jezyk-polski/2026/maj-glowny/15",
+      "lektura": "Pan Tadeusz",
+      "bohater": "Jacek Soplica",
+      "problem": [
+        "wytrwalosc-niepoddawanie-sie"
+      ],
+      "scena": "pan-tadeusz/jacek-soplica-odkupienie-win",
+      "watek": null,
+      "punkty": 2,
+      "maks_punktow": 2,
+      "wynik": "pelny",
+      "rola_lektury": "dobrowolnie_wybrana",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2026-pilot.yml",
+      "zrodlo": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/przyklady.md",
+      "pozycja": 1
+    },
+    {
+      "id": "jezyk-polski/2026/czerwiec-dodatkowy/15/przyklad-1",
+      "zadanie": "jezyk-polski/2026/czerwiec-dodatkowy/15",
+      "lektura": "Kamienie na szaniec",
+      "bohater": "Rudy",
+      "problem": [
+        "ocena-postawy-zyciowej"
+      ],
+      "scena": "kamienie-na-szaniec/rudy-niewydanie-przyjaciol",
+      "watek": null,
+      "punkty": 2,
+      "maks_punktow": 2,
+      "wynik": "pelny",
+      "rola_lektury": "dobrowolnie_wybrana",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2026-pilot.yml",
+      "zrodlo": "content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/przyklady.md",
+      "pozycja": 1
+    },
+    {
+      "id": "jezyk-polski/2024/maj-glowny/15.2/przyklad-1",
+      "zadanie": "jezyk-polski/2024/maj-glowny/15.2",
+      "lektura": "Dar",
+      "bohater": "podmiot liryczny",
+      "problem": [
+        "szczescie-i-sprawczosc",
+        "interpretacja-tekstu"
+      ],
+      "scena": null,
+      "watek": null,
+      "punkty": 1,
+      "maks_punktow": 1,
+      "wynik": "pelny",
+      "rola_lektury": "wskazany_utwor",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2024/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+      "pozycja": 1
+    },
+    {
+      "id": "jezyk-polski/2024/maj-glowny/15.2/przyklad-2",
+      "zadanie": "jezyk-polski/2024/maj-glowny/15.2",
+      "lektura": "Dar",
+      "bohater": "podmiot liryczny",
+      "problem": [
+        "szczescie-i-sprawczosc",
+        "interpretacja-tekstu"
+      ],
+      "scena": null,
+      "watek": null,
+      "punkty": 1,
+      "maks_punktow": 1,
+      "wynik": "pelny",
+      "rola_lektury": "wskazany_utwor",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2024/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+      "pozycja": 2
+    },
+    {
+      "id": "jezyk-polski/2025/maj-glowny/15.2/przyklad-1",
+      "zadanie": "jezyk-polski/2025/maj-glowny/15.2",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, lis",
+      "problem": [
+        "warunki-budowania-przyjazni"
+      ],
+      "scena": "maly-ksiaze/proces-oswajania-lisa",
+      "watek": "maly-ksiaze/spotkanie-z-lisem",
+      "punkty": 1,
+      "maks_punktow": 1,
+      "wynik": "pelny",
+      "rola_lektury": "wskazany_utwor",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2025/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+      "pozycja": 1
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/16/przyklad-1",
+      "zadanie": "jezyk-polski/2026/styczen-probny/16",
+      "lektura": "Zemsta",
+      "bohater": "Cześnik, Dyndalski",
+      "problem": [
+        "komizm"
+      ],
+      "scena": "zemsta/dyktowanie-listu-dyndalskiemu",
+      "watek": null,
+      "punkty": 1,
+      "maks_punktow": 1,
+      "wynik": "pelny",
+      "rola_lektury": "wybor_z_dwoch_wskazanych",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/przyklady.md",
+      "pozycja": 1
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/16/przyklad-2",
+      "zadanie": "jezyk-polski/2026/styczen-probny/16",
+      "lektura": "Artysta",
+      "bohater": "kogut",
+      "problem": [
+        "komizm"
+      ],
+      "scena": "artysta/kogut-udaje-lwa",
+      "watek": null,
+      "punkty": 1,
+      "maks_punktow": 1,
+      "wynik": "pelny",
+      "rola_lektury": "wybor_z_dwoch_wskazanych",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/przyklady.md",
+      "pozycja": 2
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-1",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "lis, Mały Książę",
+      "problem": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "scena": "maly-ksiaze/zboze-przypomina-przyjaciela",
+      "watek": "maly-ksiaze/spotkanie-z-lisem",
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "rola_lektury": "wskazany_utwor",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+      "pozycja": 1
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-2",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, Pilot",
+      "problem": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "scena": "maly-ksiaze/spotkanie-z-pilotem-na-pustyni",
+      "watek": null,
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "rola_lektury": "wskazany_utwor",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+      "pozycja": 2
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-3",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę",
+      "problem": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "scena": "maly-ksiaze/odlot-z-planety",
+      "watek": null,
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "rola_lektury": "wskazany_utwor",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+      "pozycja": 3
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-4",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, żmija, Róża",
+      "problem": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "scena": "maly-ksiaze/ukaszenie-i-powrot-do-rozy",
+      "watek": null,
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "rola_lektury": "wskazany_utwor",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+      "pozycja": 4
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-5",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, Róża",
+      "problem": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "scena": "maly-ksiaze/opuszczenie-rozy-i-podroz",
+      "watek": null,
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "rola_lektury": "wskazany_utwor",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+      "pozycja": 5
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-6",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "lis, Mały Książę",
+      "problem": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "scena": null,
+      "watek": "maly-ksiaze/spotkanie-z-lisem",
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "rola_lektury": "wskazany_utwor",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+      "pozycja": 6
+    }
+  ],
+  "czesciowe_i_nietrafne": [
+    {
+      "id": "jezyk-polski/2026/styczen-probny/07.2/przyklad-2",
+      "zadanie": "jezyk-polski/2026/styczen-probny/07.2",
+      "lektura": "Pan Tadeusz",
+      "bohater": "Wojski",
+      "problem": [
+        "przebieglosc"
+      ],
+      "scena": null,
+      "watek": null,
+      "punkty": 1,
+      "maks_punktow": 2,
+      "wynik": "czesciowy",
+      "rola_lektury": "dobrowolnie_wybrana",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2026-pilot.yml",
+      "zrodlo": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/przyklady.md",
+      "pozycja": 2
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/07.2/przyklad-3",
+      "zadanie": "jezyk-polski/2026/styczen-probny/07.2",
+      "lektura": "Mały Książę",
+      "bohater": "żmija",
+      "problem": [
+        "przebieglosc"
+      ],
+      "scena": null,
+      "watek": null,
+      "punkty": 0,
+      "maks_punktow": 2,
+      "wynik": "zero",
+      "rola_lektury": "dobrowolnie_wybrana",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2026-pilot.yml",
+      "zrodlo": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/przyklady.md",
+      "pozycja": 3
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/15/przyklad-2",
+      "zadanie": "jezyk-polski/2026/maj-glowny/15",
+      "lektura": "Kamienie na szaniec",
+      "bohater": "Zośka",
+      "problem": [
+        "wytrwalosc-niepoddawanie-sie"
+      ],
+      "scena": null,
+      "watek": null,
+      "punkty": 1,
+      "maks_punktow": 2,
+      "wynik": "czesciowy",
+      "rola_lektury": "dobrowolnie_wybrana",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2026-pilot.yml",
+      "zrodlo": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/przyklady.md",
+      "pozycja": 2
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/15/przyklad-3",
+      "zadanie": "jezyk-polski/2026/maj-glowny/15",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę",
+      "problem": [
+        "wytrwalosc-niepoddawanie-sie"
+      ],
+      "scena": null,
+      "watek": null,
+      "punkty": 0,
+      "maks_punktow": 2,
+      "wynik": "zero",
+      "rola_lektury": "dobrowolnie_wybrana",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2026-pilot.yml",
+      "zrodlo": "content/jezyk-polski/2026/maj-glowny/zadania/15/cke/przyklady.md",
+      "pozycja": 3
+    },
+    {
+      "id": "jezyk-polski/2024/maj-glowny/15.2/przyklad-3",
+      "zadanie": "jezyk-polski/2024/maj-glowny/15.2",
+      "lektura": "Dar",
+      "bohater": "podmiot liryczny",
+      "problem": [
+        "szczescie-i-sprawczosc",
+        "interpretacja-tekstu"
+      ],
+      "scena": null,
+      "watek": null,
+      "punkty": 0,
+      "maks_punktow": 1,
+      "wynik": "zero",
+      "rola_lektury": "wskazany_utwor",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2024/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+      "pozycja": 3
+    },
+    {
+      "id": "jezyk-polski/2025/maj-glowny/15.2/przyklad-2",
+      "zadanie": "jezyk-polski/2025/maj-glowny/15.2",
+      "lektura": "Mały Książę",
+      "bohater": null,
+      "problem": [
+        "warunki-budowania-przyjazni"
+      ],
+      "scena": null,
+      "watek": null,
+      "punkty": 0,
+      "maks_punktow": 1,
+      "wynik": "zero",
+      "rola_lektury": "wskazany_utwor",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2025/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+      "pozycja": 2
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/16/przyklad-3",
+      "zadanie": "jezyk-polski/2026/styczen-probny/16",
+      "lektura": "Zemsta",
+      "bohater": "bohaterowie",
+      "problem": [
+        "komizm"
+      ],
+      "scena": null,
+      "watek": null,
+      "punkty": 0,
+      "maks_punktow": 1,
+      "wynik": "zero",
+      "rola_lektury": "wybor_z_dwoch_wskazanych",
+      "obserwacja": "analizy/jezyk-polski/obserwacje/przyklady-cke/2024-2026-kontrast.yml",
+      "zrodlo": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/przyklady.md",
+      "pozycja": 3
+    }
+  ],
+  "hipotezy_do_sprawdzenia": [
+    {
+      "id": "soplica-naprawa-bledow",
+      "watek": "pan-tadeusz/jacek-soplica-odkupienie-win",
+      "temat": "jezyk-polski/2020/lipiec-dodatkowy/22/temat-1",
+      "status": "proponowane_niezweryfikowane",
+      "uwaga": "Czy materiał zaakceptowany przy pytaniu o wytrwałość nadaje się także do argumentacji o naprawianiu błędów? Wymaga sprawdzenia konkretnego zastosowania i treści lektury."
+    }
+  ]
+}
