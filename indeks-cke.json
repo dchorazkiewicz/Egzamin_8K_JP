@@ -3833,7 +3833,7 @@
       "id": "jezyk-polski/2026/maj-glowny",
       "url": "opracowania/polski-2026/",
       "plik": "content/jezyk-polski/2026/maj-glowny/egzamin.yml",
-      "status": "oczekuje",
+      "status": "zweryfikowano",
       "zadania": [
         {
           "id": "jezyk-polski/2026/maj-glowny/01",
@@ -3850,8 +3850,9 @@
               "strony_pdf": [
                 6
               ],
-              "status": "przepisano",
-              "plik": "cke/polecenie.md"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
@@ -3860,8 +3861,9 @@
               "strony_pdf": [
                 2
               ],
-              "status": "przepisano",
-              "plik": "cke/rozwiazania.md"
+              "status": "zweryfikowano",
+              "plik": "cke/rozwiazania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "zasady-oceniania",
@@ -3870,8 +3872,9 @@
               "strony_pdf": [
                 2
               ],
-              "status": "przepisano",
-              "plik": "cke/zasady-oceniania.md"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
@@ -3880,17 +3883,16 @@
               "strony_pdf": [
                 2
               ],
-              "status": "przepisano",
-              "plik": "cke/wymagania.md"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                2
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [],
@@ -3925,8 +3927,9 @@
               "strony_pdf": [
                 6
               ],
-              "status": "przepisano",
-              "plik": "cke/polecenie.md"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
@@ -3935,8 +3938,9 @@
               "strony_pdf": [
                 2
               ],
-              "status": "przepisano",
-              "plik": "cke/rozwiazania.md"
+              "status": "zweryfikowano",
+              "plik": "cke/rozwiazania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "zasady-oceniania",
@@ -3945,8 +3949,9 @@
               "strony_pdf": [
                 2
               ],
-              "status": "przepisano",
-              "plik": "cke/zasady-oceniania.md"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
@@ -3955,17 +3960,16 @@
               "strony_pdf": [
                 2
               ],
-              "status": "przepisano",
-              "plik": "cke/wymagania.md"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                2
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [],
@@ -4000,25 +4004,31 @@
               "strony_pdf": [
                 7
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
-              "naglowek": "Odpowiedź CKE",
+              "naglowek": "Rozwiązanie",
               "strony_pdf": [
                 3
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/rozwiazania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 3
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
@@ -4027,16 +4037,16 @@
               "strony_pdf": [
                 3
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                3
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [],
@@ -4065,25 +4075,27 @@
               "strony_pdf": [
                 7
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
               "naglowek": "Odpowiedź CKE",
-              "strony_pdf": [
-                3
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 3
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
@@ -4092,16 +4104,20 @@
               "strony_pdf": [
                 3
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
-              "naglowek": "Przykłady CKE",
+              "naglowek": "Przykłady odpowiedzi CKE",
               "strony_pdf": [
                 3
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/przyklady.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             }
           ],
           "dzieci": [],
@@ -4130,25 +4146,31 @@
               "strony_pdf": [
                 7
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
-              "naglowek": "Odpowiedź CKE",
+              "naglowek": "Rozwiązanie",
               "strony_pdf": [
                 4
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/rozwiazania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 4
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
@@ -4157,16 +4179,16 @@
               "strony_pdf": [
                 4
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                4
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [],
@@ -4195,25 +4217,31 @@
               "strony_pdf": [
                 8
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
-              "naglowek": "Odpowiedź CKE",
+              "naglowek": "Rozwiązanie",
               "strony_pdf": [
                 4
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/rozwiazania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 4
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
@@ -4222,16 +4250,16 @@
               "strony_pdf": [
                 4
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                4
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [],
@@ -4260,43 +4288,49 @@
               "strony_pdf": [
                 8
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
-              "naglowek": "Odpowiedź CKE",
+              "naglowek": "Rozwiązanie",
               "strony_pdf": [
                 5
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/rozwiazania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
-                5
+                4
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
               "dokument": "klucz",
               "naglowek": "Wymagania podstawy programowej",
               "strony_pdf": [
-                5
+                4
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                5
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [],
@@ -4322,28 +4356,22 @@
               "typ": "polecenie",
               "dokument": "arkusz",
               "naglowek": "Polecenie",
-              "strony_pdf": [
-                9
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
               "naglowek": "Odpowiedź CKE",
-              "strony_pdf": [
-                5
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
               "naglowek": "Zasady oceniania i uwagi",
-              "strony_pdf": [
-                5
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "wymagania",
@@ -4352,16 +4380,16 @@
               "strony_pdf": [
                 5
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                5
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [
@@ -4380,16 +4408,31 @@
                   "strony_pdf": [
                     9
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/polecenie.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 },
                 {
                   "typ": "zasady-oceniania",
                   "dokument": "klucz",
-                  "naglowek": "Zasady oceniania i uwagi",
+                  "naglowek": "Zasady oceniania",
                   "strony_pdf": [
                     5
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/zasady-oceniania.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+                },
+                {
+                  "typ": "rozwiazania",
+                  "dokument": "klucz",
+                  "naglowek": "Rozwiązanie",
+                  "strony_pdf": [
+                    5
+                  ],
+                  "status": "zweryfikowano",
+                  "plik": "cke/rozwiazania.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 }
               ],
               "dzieci": [],
@@ -4411,16 +4454,42 @@
                   "strony_pdf": [
                     9
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/polecenie.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 },
                 {
                   "typ": "zasady-oceniania",
                   "dokument": "klucz",
-                  "naglowek": "Zasady oceniania i uwagi",
+                  "naglowek": "Zasady oceniania",
                   "strony_pdf": [
                     5
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/zasady-oceniania.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+                },
+                {
+                  "typ": "uwagi",
+                  "dokument": "klucz",
+                  "naglowek": "Uwagi CKE",
+                  "strony_pdf": [
+                    5
+                  ],
+                  "status": "zweryfikowano",
+                  "plik": "cke/uwagi.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+                },
+                {
+                  "typ": "przyklady",
+                  "dokument": "klucz",
+                  "naglowek": "Przykłady odpowiedzi CKE",
+                  "strony_pdf": [
+                    6
+                  ],
+                  "status": "zweryfikowano",
+                  "plik": "cke/przyklady.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 }
               ],
               "dzieci": [],
@@ -4453,25 +4522,27 @@
               "strony_pdf": [
                 10
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
               "naglowek": "Odpowiedź CKE",
-              "strony_pdf": [
-                6
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 6
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
@@ -4480,16 +4551,21 @@
               "strony_pdf": [
                 6
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
-              "naglowek": "Przykłady CKE",
+              "naglowek": "Przykłady odpowiedzi CKE",
               "strony_pdf": [
-                6
+                6,
+                7
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/przyklady.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             }
           ],
           "dzieci": [],
@@ -4518,25 +4594,23 @@
               "strony_pdf": [
                 11
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
               "naglowek": "Odpowiedź CKE",
-              "strony_pdf": [
-                7
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
               "naglowek": "Zasady oceniania i uwagi",
-              "strony_pdf": [
-                7
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "wymagania",
@@ -4545,16 +4619,16 @@
               "strony_pdf": [
                 7
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                7
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [
@@ -4573,16 +4647,31 @@
                   "strony_pdf": [
                     11
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/polecenie.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 },
                 {
                   "typ": "zasady-oceniania",
                   "dokument": "klucz",
-                  "naglowek": "Zasady oceniania i uwagi",
+                  "naglowek": "Zasady oceniania",
                   "strony_pdf": [
                     7
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/zasady-oceniania.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+                },
+                {
+                  "typ": "rozwiazania",
+                  "dokument": "klucz",
+                  "naglowek": "Rozwiązanie",
+                  "strony_pdf": [
+                    7
+                  ],
+                  "status": "zweryfikowano",
+                  "plik": "cke/rozwiazania.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 }
               ],
               "dzieci": [],
@@ -4604,16 +4693,32 @@
                   "strony_pdf": [
                     11
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/polecenie.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 },
                 {
                   "typ": "zasady-oceniania",
                   "dokument": "klucz",
-                  "naglowek": "Zasady oceniania i uwagi",
+                  "naglowek": "Zasady oceniania",
                   "strony_pdf": [
                     7
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/zasady-oceniania.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+                },
+                {
+                  "typ": "przyklady",
+                  "dokument": "klucz",
+                  "naglowek": "Przykłady odpowiedzi CKE",
+                  "strony_pdf": [
+                    7,
+                    8
+                  ],
+                  "status": "zweryfikowano",
+                  "plik": "cke/przyklady.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 }
               ],
               "dzieci": [],
@@ -4646,25 +4751,31 @@
               "strony_pdf": [
                 13
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
-              "naglowek": "Odpowiedź CKE",
+              "naglowek": "Rozwiązanie",
               "strony_pdf": [
                 8
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/rozwiazania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 8
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
@@ -4673,16 +4784,16 @@
               "strony_pdf": [
                 8
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                8
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [],
@@ -4711,25 +4822,31 @@
               "strony_pdf": [
                 13
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
-              "naglowek": "Odpowiedź CKE",
+              "naglowek": "Rozwiązanie",
               "strony_pdf": [
                 8
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/rozwiazania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 8
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
@@ -4738,16 +4855,16 @@
               "strony_pdf": [
                 8
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                8
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [],
@@ -4776,43 +4893,49 @@
               "strony_pdf": [
                 13
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
-              "naglowek": "Odpowiedź CKE",
+              "naglowek": "Rozwiązanie",
               "strony_pdf": [
                 9
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/rozwiazania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 9
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
               "dokument": "klucz",
               "naglowek": "Wymagania podstawy programowej",
               "strony_pdf": [
-                9
+                8
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                9
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [],
@@ -4841,25 +4964,27 @@
               "strony_pdf": [
                 14
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
               "naglowek": "Odpowiedź CKE",
-              "strony_pdf": [
-                9
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 9
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
@@ -4868,16 +4993,20 @@
               "strony_pdf": [
                 9
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
-              "naglowek": "Przykłady CKE",
+              "naglowek": "Przykłady odpowiedzi CKE",
               "strony_pdf": [
                 9
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/przyklady.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             }
           ],
           "dzieci": [],
@@ -4906,43 +5035,60 @@
               "strony_pdf": [
                 14
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
               "naglowek": "Odpowiedź CKE",
-              "strony_pdf": [
-                10
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 10
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
               "dokument": "klucz",
               "naglowek": "Wymagania podstawy programowej",
               "strony_pdf": [
-                10
+                9
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
-              "naglowek": "Przykłady CKE",
+              "naglowek": "Przykłady odpowiedzi CKE",
               "strony_pdf": [
                 10
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/przyklady.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+            },
+            {
+              "typ": "uwagi",
+              "dokument": "klucz",
+              "naglowek": "Uwagi CKE",
+              "strony_pdf": [
+                10
+              ],
+              "status": "zweryfikowano",
+              "plik": "cke/uwagi.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             }
           ],
           "dzieci": [],
@@ -4971,43 +5117,49 @@
               "strony_pdf": [
                 14
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
-              "naglowek": "Odpowiedź CKE",
+              "naglowek": "Rozwiązanie",
               "strony_pdf": [
                 11
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/rozwiazania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 11
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
               "dokument": "klucz",
               "naglowek": "Wymagania podstawy programowej",
               "strony_pdf": [
-                11
+                10
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
-              "strony_pdf": [
-                11
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             }
           ],
           "dzieci": [],
@@ -5036,25 +5188,27 @@
               "strony_pdf": [
                 15
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
               "naglowek": "Odpowiedź CKE",
-              "strony_pdf": [
-                11
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
                 11
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
@@ -5063,16 +5217,31 @@
               "strony_pdf": [
                 11
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/wymagania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
-              "naglowek": "Przykłady CKE",
+              "naglowek": "Przykłady odpowiedzi CKE",
               "strony_pdf": [
-                11
+                12
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/przyklady.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+            },
+            {
+              "typ": "uwagi",
+              "dokument": "klucz",
+              "naglowek": "Uwagi CKE",
+              "strony_pdf": [
+                12
+              ],
+              "status": "zweryfikowano",
+              "plik": "cke/uwagi.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             }
           ],
           "dzieci": [],
@@ -5101,43 +5270,119 @@
               "strony_pdf": [
                 16
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/polecenie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "rozwiazania",
               "dokument": "klucz",
               "naglowek": "Odpowiedź CKE",
-              "strony_pdf": [
-                13
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "zasady-oceniania",
               "dokument": "klucz",
-              "naglowek": "Zasady oceniania i uwagi",
+              "naglowek": "Zasady oceniania",
               "strony_pdf": [
+                12,
                 13
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/zasady-oceniania.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             },
             {
               "typ": "wymagania",
               "dokument": "klucz",
               "naglowek": "Wymagania podstawy programowej",
-              "strony_pdf": [
-                13
-              ],
-              "status": "oczekuje"
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
             },
             {
               "typ": "przyklady",
               "dokument": "klucz",
               "naglowek": "Przykłady CKE",
+              "strony_pdf": [],
+              "status": "nie_wystepuje"
+            },
+            {
+              "typ": "kompetencje-literackie",
+              "dokument": "klucz",
+              "naglowek": "3. Kompetencje literackie i kulturowe",
               "strony_pdf": [
-                13
+                16,
+                17,
+                22
               ],
-              "status": "oczekuje"
+              "status": "zweryfikowano",
+              "plik": "cke/kompetencje-literackie.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+            },
+            {
+              "typ": "kompozycja",
+              "dokument": "klucz",
+              "naglowek": "4. Kompozycja tekstu",
+              "strony_pdf": [
+                17,
+                22,
+                23
+              ],
+              "status": "zweryfikowano",
+              "plik": "cke/kompozycja.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+            },
+            {
+              "typ": "styl",
+              "dokument": "klucz",
+              "naglowek": "5. Styl",
+              "strony_pdf": [
+                17,
+                18,
+                23
+              ],
+              "status": "zweryfikowano",
+              "plik": "cke/styl.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+            },
+            {
+              "typ": "jezyk",
+              "dokument": "klucz",
+              "naglowek": "6. Język",
+              "strony_pdf": [
+                18,
+                19,
+                23,
+                24
+              ],
+              "status": "zweryfikowano",
+              "plik": "cke/jezyk.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+            },
+            {
+              "typ": "ortografia",
+              "dokument": "klucz",
+              "naglowek": "7. Ortografia",
+              "strony_pdf": [
+                19,
+                24
+              ],
+              "status": "zweryfikowano",
+              "plik": "cke/ortografia.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+            },
+            {
+              "typ": "interpunkcja",
+              "dokument": "klucz",
+              "naglowek": "8. Interpunkcja",
+              "strony_pdf": [
+                19,
+                25
+              ],
+              "status": "zweryfikowano",
+              "plik": "cke/interpunkcja.md",
+              "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
             }
           ],
           "dzieci": [
@@ -5156,16 +5401,62 @@
                   "strony_pdf": [
                     16
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/polecenie.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 },
                 {
                   "typ": "kryteria",
                   "dokument": "klucz",
                   "naglowek": "Kryteria oceniania",
+                  "strony_pdf": [],
+                  "status": "nie_wystepuje"
+                },
+                {
+                  "typ": "uwagi",
+                  "dokument": "klucz",
+                  "naglowek": "Uwagi CKE",
                   "strony_pdf": [
                     13
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/uwagi.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+                },
+                {
+                  "typ": "wymagania",
+                  "dokument": "klucz",
+                  "naglowek": "Wymagania podstawy programowej",
+                  "strony_pdf": [
+                    13,
+                    14
+                  ],
+                  "status": "zweryfikowano",
+                  "plik": "cke/wymagania.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+                },
+                {
+                  "typ": "realizacja-tematu",
+                  "dokument": "klucz",
+                  "naglowek": "1. Realizacja tematu wypowiedzi",
+                  "strony_pdf": [
+                    15,
+                    16
+                  ],
+                  "status": "zweryfikowano",
+                  "plik": "cke/realizacja-tematu.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+                },
+                {
+                  "typ": "elementy-retoryczne",
+                  "dokument": "klucz",
+                  "naglowek": "2. Elementy retoryczne",
+                  "strony_pdf": [
+                    16
+                  ],
+                  "status": "zweryfikowano",
+                  "plik": "cke/elementy-retoryczne.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 }
               ],
               "dzieci": [],
@@ -5194,16 +5485,61 @@
                   "strony_pdf": [
                     16
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/polecenie.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 },
                 {
                   "typ": "kryteria",
                   "dokument": "klucz",
                   "naglowek": "Kryteria oceniania",
+                  "strony_pdf": [],
+                  "status": "nie_wystepuje"
+                },
+                {
+                  "typ": "uwagi",
+                  "dokument": "klucz",
+                  "naglowek": "Uwagi CKE",
                   "strony_pdf": [
-                    13
+                    19
                   ],
-                  "status": "oczekuje"
+                  "status": "zweryfikowano",
+                  "plik": "cke/uwagi.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+                },
+                {
+                  "typ": "wymagania",
+                  "dokument": "klucz",
+                  "naglowek": "Wymagania podstawy programowej",
+                  "strony_pdf": [
+                    20
+                  ],
+                  "status": "zweryfikowano",
+                  "plik": "cke/wymagania.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+                },
+                {
+                  "typ": "realizacja-tematu",
+                  "dokument": "klucz",
+                  "naglowek": "1. Realizacja tematu wypowiedzi",
+                  "strony_pdf": [
+                    21
+                  ],
+                  "status": "zweryfikowano",
+                  "plik": "cke/realizacja-tematu.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
+                },
+                {
+                  "typ": "elementy-tworcze",
+                  "dokument": "klucz",
+                  "naglowek": "2. Elementy twórcze",
+                  "strony_pdf": [
+                    21,
+                    22
+                  ],
+                  "status": "zweryfikowano",
+                  "plik": "cke/elementy-tworcze.md",
+                  "kontrola": "Porównanie z wyrenderowanym obrazem stron źródłowych."
                 }
               ],
               "dzieci": [],

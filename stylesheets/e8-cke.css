@@ -47,3 +47,16 @@
 .e8-cke-tresc table { border-collapse: collapse; }
 .e8-cke-tresc :is(th, td) { border: 1px solid var(--md-default-fg-color--lightest); padding: .35rem .5rem; }
 .e8-cke-ref { font-size: .85em; }
+.e8-cke-signature { text-align: end; }
+.e8-cke-poprawka {
+  color: inherit;
+  background: var(--lr-soft);
+  font-weight: 850;
+  text-decoration: underline;
+}
+.e8-cke-wyroznienie {
+  background: var(--lr-soft);
+  border-inline-start: .2rem solid var(--lr-accent);
+  padding: .2rem .7rem;
+}
+.e8-source-text .e8-cke-tresc img { vertical-align: middle; }
