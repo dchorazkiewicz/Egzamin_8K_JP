@@ -1,0 +1,124 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "zakres": "Wszystkie tematy sesji 2024 z inwentarza",
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2024/czerwiec-dodatkowy/20/temat-1",
+      "sesja": "2024/czerwiec-dodatkowy",
+      "zadanie": 20,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Wartość dążenia do porozumienia między ludźmi.",
+      "etykiety_otwarte": [
+        "dazenie-do-porozumienia"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2024/czerwiec-dodatkowy/zadania/20/tematy/01/cke/polecenie.md",
+      "blob_sha": "e3b3498d687a3081c532a9af548582a126e11ed7"
+    },
+    {
+      "id": "jezyk-polski/2024/czerwiec-dodatkowy/20/temat-2",
+      "sesja": "2024/czerwiec-dodatkowy",
+      "zadanie": 20,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Bohater lektury przenosi się do świata narratora i pomaga mu rozwiązać problem.",
+      "etykiety_otwarte": [
+        "przeniesienie-bohatera-do-naszego-swiata",
+        "spotkanie-bohaterow",
+        "pomoc-w-rozwiazaniu-problemu"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2024/czerwiec-dodatkowy/zadania/20/tematy/02/cke/polecenie.md",
+      "blob_sha": "6fad9f5a4588fb0dcaf60e7e7a28aac914e702a0"
+    },
+    {
+      "id": "jezyk-polski/2024/grudzien-probny/18/temat-1",
+      "sesja": "2024/grudzien-probny",
+      "zadanie": 18,
+      "temat": 1,
+      "forma": "przemówienie",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Wartość postępowania zgodnie z wartościami zawartymi w książkach.",
+      "etykiety_otwarte": [
+        "wartosci-w-literaturze",
+        "postepowanie-zgodne-z-wartosciami"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2024/grudzien-probny/zadania/18/tematy/01/cke/polecenie.md",
+      "blob_sha": "61e8692b9202e338e5302df6cc345736612d5395"
+    },
+    {
+      "id": "jezyk-polski/2024/grudzien-probny/18/temat-2",
+      "sesja": "2024/grudzien-probny",
+      "zadanie": 18,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Spotkanie i przygoda z bohaterem zachęcają narratora do dalszego odkrywania nowości.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "odkrywanie-czegos-nowego"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2024/grudzien-probny/zadania/18/tematy/02/cke/polecenie.md",
+      "blob_sha": "ebc521a83ef02a398f52991f933b297a86bc23a2"
+    },
+    {
+      "id": "jezyk-polski/2024/maj-glowny/18/temat-1",
+      "sesja": "2024/maj-glowny",
+      "zadanie": 18,
+      "temat": 1,
+      "forma": "rozprawka",
+      "rodzaj": "problem_argumentacyjny",
+      "opis": "Czy warto pomagać innym?",
+      "etykiety_otwarte": [
+        "pomaganie-innym"
+      ],
+      "wymogi_lekturowe": [
+        "dowolna lektura obowiązkowa",
+        "inny utwór literacki"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2024/maj-glowny/zadania/18/tematy/01/cke/polecenie.md",
+      "blob_sha": "c39457a5c6e28e56e0bbdeb5c128cac215bf5b28"
+    },
+    {
+      "id": "jezyk-polski/2024/maj-glowny/18/temat-2",
+      "sesja": "2024/maj-glowny",
+      "zadanie": 18,
+      "temat": 2,
+      "forma": "opowiadanie",
+      "rodzaj": "warunek_fabularny",
+      "opis": "Pomoc bohatera sprawia, że wspólna przygoda kończy się szczęśliwie.",
+      "etykiety_otwarte": [
+        "spotkanie-bohaterow",
+        "pomoc-w-rozwiazaniu-problemu",
+        "szczesliwe-zakonczenie-dzieki-pomocy"
+      ],
+      "wymogi_lekturowe": [
+        "bohater dowolnej lektury obowiązkowej"
+      ],
+      "utwory_wskazane": [],
+      "zrodlo": "content/jezyk-polski/2024/maj-glowny/zadania/18/tematy/02/cke/polecenie.md",
+      "blob_sha": "e3f815e47dbdb74289c00f5247e10dbf5776c61d"
+    }
+  ]
+}
