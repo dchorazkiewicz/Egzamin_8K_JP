@@ -2,9 +2,11 @@
 <article class="e8-en-lesson" id="zadanie-{{ numer }}" data-status="{{ zadanie.status | default(arkusz.status) }}">
   <header class="e8-en-lesson-header"><div class="e8-en-lesson-heading"><span class="e8-en-lesson-number">{{ "%02d" | format(numer) }}</span><div><h3>{{ zadanie.tytul }}</h3><p class="e8-en-lesson-subtitle">{{ zadanie.podtytul }}</p></div></div><span class="e8-en-lesson-points">0–{{ zadanie.punkty }} pkt</span></header>
   <div class="e8-en-lesson-body">
-    {{ zadanie.polecenie_html | safe }}
-    {% for material in przyklady if material.typ == "odsluch" %}{{ material.tresc | markdown }}{% endfor %}
-    {{ zadanie.warianty_html | default("") | safe }}
+    <div class="e8-en-question">
+      {{ zadanie.polecenie_html | safe }}
+      {% for material in przyklady if material.typ == "odsluch" %}{{ material.tresc | markdown }}{% endfor %}
+      {{ zadanie.warianty_html | default("") | safe }}
+    </div>
     <div class="e8-en-lesson-section-title">Odpowiedzi zgodne z kluczem CKE · wersja {{ arkusz.wersja }}</div>
     <table class="e8-en-gridanswers">
       <thead><tr><th>Podpunkt</th><th>Odpowiedź</th><th>Dlaczego?</th></tr></thead>

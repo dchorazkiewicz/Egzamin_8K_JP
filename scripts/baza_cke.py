@@ -124,10 +124,11 @@ def render_session(files, config, exam, tasks, common):
     expected = [f"zadanie-{task['numer']}" for task in tasks]
     require([card.get("id") for card in cards] == expected, page, "inna numeracja lub kolejność zadań")
     for task, card in zip(tasks, cards):
-        question = card.select_one(".e8-article-question, .e8-m-question, .e8-en-lesson-body > p")
+        question = card.select_one(".e8-article-question, .e8-m-question, .e8-en-question")
         require(question is not None, page, f"brak treści zadania {task['numer']}")
         fold_previous_explanation(soup, question, card)
-        replace = full_question(task) and question.name != "p"
+        # English questions include the existing listening controls.
+        replace = full_question(task) and "e8-en-question" not in question["class"]
         rendered = templates.get_template("cke-uzupelnienie.html").render(
             task=task, nodes=list(walk(task)), replace=replace, source_md=render_source,
             source_link=lambda section: source_link(exam, section), labels=LABELS,

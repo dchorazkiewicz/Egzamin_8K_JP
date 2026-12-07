@@ -12,19 +12,22 @@
 {% endfor %}
 </div>
 {% endif %}
-{% if original %}
-<div class="e8-cke-uzupelnienia">
-  {% set key_types = original | map(attribute="typ") | reject("in", ["polecenie", "rozwiazania", "przyklady"]) | list %}
+{% set key = original | selectattr("dokument", "equalto", "klucz") | list %}
+{% if key %}
+<div class="e8-cke-uzupelnienia" role="group" aria-label="Klucz CKE">
+  {% set writing = task.typ == "wypracowanie" %}
+  {% set key_types = key | map(attribute="typ") | reject("in", ["rozwiazania", "przyklady", "uwagi", "wymagania"]) | list %}
   {% set groups = [
-    ("Odpowiedź / rozwiązanie CKE", ["rozwiazania"]),
-    ("Zasady oceniania i wymagania", key_types),
-    ("Przykłady odpowiedzi CKE", ["przyklady"])
+    ("Odpowiedź CKE", ["rozwiazania"]),
+    ("Kryteria oceniania wypracowania" if writing else "Zasady oceniania", key_types),
+    ("Wymagania podstawy programowej", ["wymagania"]),
+    ("Przykładowe realizacje i uwagi CKE" if writing else "Przykłady odpowiedzi i uwagi CKE", ["przyklady", "uwagi"])
   ] %}
   {% for name, kinds in groups %}
-    {% if original | selectattr("typ", "in", kinds) | list %}
+    {% if key | selectattr("typ", "in", kinds) | list %}
     <details class="e8-cke-official"><summary>{{ name }}</summary>
       {% for node in nodes %}
-        {% for entry in node.sekcje if entry.typ in kinds and entry.tresc is defined %}
+        {% for entry in node.sekcje if entry.dokument == "klucz" and entry.typ in kinds and entry.tresc is defined %}
           {% if node != task %}<p><strong>{{ "Temat" if node.typ == "temat" else "Podpunkt" }} {{ node.numer }}</strong></p>{% endif %}
           {{ fragment(entry) }}
         {% endfor %}
@@ -32,12 +35,12 @@
     </details>
     {% endif %}
   {% endfor %}
-  {% if not replace and original | selectattr("typ", "equalto", "polecenie") | list %}
+</div>
+{% endif %}
+{% if not replace and original | selectattr("typ", "equalto", "polecenie") | list %}
   <details class="e8-cke-official"><summary>Przepisane fragmenty polecenia CKE</summary>
     {% for entry in original if entry.typ == "polecenie" %}{{ fragment(entry) }}{% endfor %}
   </details>
-  {% endif %}
-</div>
 {% endif %}
 {% for node in nodes %}
   {% for entry in node.sekcje if entry.status == "ograniczenie_prawne" %}

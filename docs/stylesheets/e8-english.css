@@ -19,7 +19,7 @@
 .e8-en-lesson-subtitle { margin:0; font-size:var(--e8-font-caption,13px); color:var(--en-muted); }
 .e8-en-lesson-points { border:1px solid var(--en-border); border-radius:7px; padding:4px 8px; white-space:nowrap; color:var(--en-muted); font-size:var(--e8-font-small,14px); }
 .e8-en-lesson-body { padding:22px 25px 22px; }
-.e8-en-lesson-body > p { font-size:var(--e8-font-body,16px)!important; line-height:1.68!important; }
+.e8-en-question > p { font-size:var(--e8-font-body,16px)!important; line-height:1.68!important; }
 .e8-en-lesson-section-title { font-size:var(--e8-font-small,14px); text-transform:uppercase; letter-spacing:.045em; color:var(--en-primary); font-weight:800; margin:10px 0 8px; }
 .e8-en-study .e8-speakable { font-size:var(--e8-font-body,16px)!important; line-height:1.82!important; color:var(--en-ink); background:#f8fafc; border:1px solid var(--en-border); border-radius:11px; padding:18px 20px; margin:0 0 12px; }
 [data-md-color-scheme="slate"] .e8-en-study .e8-speakable { background:#1d2a40; }
