@@ -1,0 +1,111 @@
+{
+  "wersja": "0.1",
+  "status": "roboczy",
+  "mianownik": {
+    "tematy": 44,
+    "argumentacyjne": 22,
+    "fabularne": 22
+  },
+  "slownik": "analizy/jezyk-polski/klasyfikacja/tematy-v0.1.yml",
+  "obserwacje": [
+    "analizy/jezyk-polski/obserwacje/tematy/2017-2019.yml",
+    "analizy/jezyk-polski/obserwacje/tematy/2020-2021.yml",
+    "analizy/jezyk-polski/obserwacje/tematy/2022-2023.yml",
+    "analizy/jezyk-polski/obserwacje/tematy/2024.yml",
+    "analizy/jezyk-polski/obserwacje/tematy/2025-2026.yml"
+  ],
+  "procedura": "Dla każdej grupy w słowniku zlicz unikalne rekordy, których etykiety_otwarte mają niepuste przecięcie z etykietami grupy, osobno według rodzaju tematu. Identyfikatory tematów można odtworzyć z tych plików. Grupy mogą się nakładać i różnią się szerokością, nie jest to ranking ich ważności.",
+  "grupy": [
+    {
+      "id": "relacje-i-wspoldzialanie",
+      "argumentacyjne": 7,
+      "fabularne": 3,
+      "razem": 10
+    },
+    {
+      "id": "ocena-i-normy-postepowania",
+      "argumentacyjne": 4,
+      "fabularne": 5,
+      "razem": 9
+    },
+    {
+      "id": "zmiana-i-sprawczosc",
+      "argumentacyjne": 3,
+      "fabularne": 1,
+      "razem": 4
+    },
+    {
+      "id": "cel-i-przeszkody",
+      "argumentacyjne": 5,
+      "fabularne": 4,
+      "razem": 9
+    },
+    {
+      "id": "poznanie-i-doswiadczenie",
+      "argumentacyjne": 4,
+      "fabularne": 8,
+      "razem": 12
+    },
+    {
+      "id": "literatura-jako-inspiracja",
+      "argumentacyjne": 3,
+      "fabularne": 2,
+      "razem": 5
+    },
+    {
+      "id": "miejsce-i-przynaleznosc",
+      "argumentacyjne": 1,
+      "fabularne": 1,
+      "razem": 2
+    },
+    {
+      "id": "mlodosc-i-marzenia",
+      "argumentacyjne": 1,
+      "fabularne": 0,
+      "razem": 1
+    },
+    {
+      "id": "humor",
+      "argumentacyjne": 0,
+      "fabularne": 1,
+      "razem": 1
+    },
+    {
+      "id": "spotkanie",
+      "argumentacyjne": 0,
+      "fabularne": 19,
+      "razem": 19
+    },
+    {
+      "id": "przekroczenie-swiatow",
+      "argumentacyjne": 0,
+      "fabularne": 4,
+      "razem": 4
+    },
+    {
+      "id": "zmiana-fabuly",
+      "argumentacyjne": 0,
+      "fabularne": 2,
+      "razem": 2
+    },
+    {
+      "id": "element-fabuly",
+      "argumentacyjne": 0,
+      "fabularne": 2,
+      "razem": 2
+    },
+    {
+      "id": "mechanizm-zakonczenia",
+      "argumentacyjne": 0,
+      "fabularne": 3,
+      "razem": 3
+    }
+  ],
+  "etykiety_bez_grupy": [],
+  "tematy_bez_grupy_tematycznej": [
+    "jezyk-polski/2017/grudzien-probny/21/temat-2",
+    "jezyk-polski/2018/grudzien-probny/20/temat-1",
+    "jezyk-polski/2020/marzec-probny/22/temat-2",
+    "jezyk-polski/2026/maj-glowny/18/temat-2"
+  ]
+}
