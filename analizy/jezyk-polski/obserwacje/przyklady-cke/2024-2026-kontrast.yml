@@ -1,0 +1,344 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "zakres": "Osiem ocenionych przykładów odpowiedzi i sześć poprawnych wyjaśnień jednostkowych z czterech wybranych zadań",
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2024/maj-glowny/15.2/przyklad-1",
+      "zadanie": "jezyk-polski/2024/maj-glowny/15.2",
+      "lektura": "Dar",
+      "bohater": "podmiot liryczny",
+      "rola": "przyklad_cke",
+      "punkty": 1,
+      "maks_punktow": 1,
+      "wynik": "pelny",
+      "opis_odpowiedzi": "Stanowisko twierdzące: akceptacja siebie, radość z życia i prostych rzeczy.",
+      "konkretnosc": "interpretacja_tekstu",
+      "scena_id_kandydat": null,
+      "watek_id_kandydat": null,
+      "etykiety_problemu": [
+        "szczescie-i-sprawczosc",
+        "interpretacja-tekstu"
+      ],
+      "uwaga_analityczna": "Poprawne stanowisko tak, uzasadnione treścią wiersza.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2024/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "5848c7229ea4bc7abe9d6a9f4eb45d780b9b913c",
+        "pozycja": 1
+      }
+    },
+    {
+      "id": "jezyk-polski/2024/maj-glowny/15.2/przyklad-2",
+      "zadanie": "jezyk-polski/2024/maj-glowny/15.2",
+      "lektura": "Dar",
+      "bohater": "podmiot liryczny",
+      "rola": "przyklad_cke",
+      "punkty": 1,
+      "maks_punktow": 1,
+      "wynik": "pelny",
+      "opis_odpowiedzi": "Stanowisko przeczące: szczęście płynie z otaczającej natury i nie trzeba go samemu tworzyć; odniesienie do tytułu.",
+      "konkretnosc": "interpretacja_tekstu",
+      "scena_id_kandydat": null,
+      "watek_id_kandydat": null,
+      "etykiety_problemu": [
+        "szczescie-i-sprawczosc",
+        "interpretacja-tekstu"
+      ],
+      "uwaga_analityczna": "Poprawne stanowisko nie, także uzasadnione treścią wiersza.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2024/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "5848c7229ea4bc7abe9d6a9f4eb45d780b9b913c",
+        "pozycja": 2
+      }
+    },
+    {
+      "id": "jezyk-polski/2024/maj-glowny/15.2/przyklad-3",
+      "zadanie": "jezyk-polski/2024/maj-glowny/15.2",
+      "lektura": "Dar",
+      "bohater": "podmiot liryczny",
+      "rola": "przyklad_cke",
+      "punkty": 0,
+      "maks_punktow": 1,
+      "wynik": "zero",
+      "opis_odpowiedzi": "Stanowisko przeczące oparte na twierdzeniu, że wiersz nie mówi o szczęściu.",
+      "konkretnosc": "interpretacja_nietrafna",
+      "scena_id_kandydat": null,
+      "watek_id_kandydat": null,
+      "etykiety_problemu": [
+        "szczescie-i-sprawczosc",
+        "interpretacja-tekstu"
+      ],
+      "uwaga_analityczna": "Samo stanowisko nie jest powodem odrzucenia; poprzedni przykład także jest przeczący, lecz poprawny.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2024/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "5848c7229ea4bc7abe9d6a9f4eb45d780b9b913c",
+        "pozycja": 3
+      }
+    },
+    {
+      "id": "jezyk-polski/2025/maj-glowny/15.2/przyklad-1",
+      "zadanie": "jezyk-polski/2025/maj-glowny/15.2",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, lis",
+      "rola": "przyklad_cke",
+      "punkty": 1,
+      "maks_punktow": 1,
+      "wynik": "pelny",
+      "opis_odpowiedzi": "Proces oswajania: regularne odwiedziny lisa, spędzanie z nim czasu i stopniowe zbliżanie się.",
+      "konkretnosc": "konkretna_sytuacja",
+      "scena_id_kandydat": "maly-ksiaze/proces-oswajania-lisa",
+      "watek_id_kandydat": "maly-ksiaze/spotkanie-z-lisem",
+      "etykiety_problemu": [
+        "warunki-budowania-przyjazni"
+      ],
+      "uwaga_analityczna": "Wyjaśnia znaczenie czasu w budowaniu przyjaźni.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2025/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "f3c45bbb49a96adc3acb80141b0243a80c2f66a2",
+        "pozycja": 1
+      }
+    },
+    {
+      "id": "jezyk-polski/2025/maj-glowny/15.2/przyklad-2",
+      "zadanie": "jezyk-polski/2025/maj-glowny/15.2",
+      "lektura": "Mały Książę",
+      "bohater": null,
+      "rola": "przyklad_cke",
+      "punkty": 0,
+      "maks_punktow": 1,
+      "wynik": "zero",
+      "opis_odpowiedzi": "Ogólne wskazanie czasu, wyrozumiałości i rozmowy, bez odniesienia do zdarzenia w utworze.",
+      "konkretnosc": "ogolne_odwolanie",
+      "scena_id_kandydat": null,
+      "watek_id_kandydat": null,
+      "etykiety_problemu": [
+        "warunki-budowania-przyjazni"
+      ],
+      "uwaga_analityczna": "Kryterium wprost wymaga przykładu z utworu.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2025/maj-glowny/zadania/15/podpunkty/02/cke/przyklady.md",
+        "blob_sha": "f3c45bbb49a96adc3acb80141b0243a80c2f66a2",
+        "pozycja": 2
+      }
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/16/przyklad-1",
+      "zadanie": "jezyk-polski/2026/styczen-probny/16",
+      "lektura": "Zemsta",
+      "bohater": "Cześnik, Dyndalski",
+      "rola": "przyklad_cke",
+      "punkty": 1,
+      "maks_punktow": 1,
+      "wynik": "pelny",
+      "opis_odpowiedzi": "Dyktowanie listu rzekomo od Klary do Wacława; Dyndalski zapisuje powtarzane przez Cześnika powiedzenie.",
+      "konkretnosc": "konkretna_sytuacja",
+      "scena_id_kandydat": "zemsta/dyktowanie-listu-dyndalskiemu",
+      "watek_id_kandydat": null,
+      "etykiety_problemu": [
+        "komizm"
+      ],
+      "uwaga_analityczna": "Komizm wynika z mechanicznego wpisania powiedzenia i zachowania obu postaci.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/przyklady.md",
+        "blob_sha": "31f6dd5dc7f3390f45cd7e527feeb3a14bc85b1e",
+        "pozycja": 1
+      }
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/16/przyklad-2",
+      "zadanie": "jezyk-polski/2026/styczen-probny/16",
+      "lektura": "Artysta",
+      "bohater": "kogut",
+      "rola": "przyklad_cke",
+      "punkty": 1,
+      "maks_punktow": 1,
+      "wynik": "pelny",
+      "opis_odpowiedzi": "Kogut chce występować w cyrku jako lew, choć jego pianie nie przypomina ryku.",
+      "konkretnosc": "konkretna_sytuacja",
+      "scena_id_kandydat": "artysta/kogut-udaje-lwa",
+      "watek_id_kandydat": null,
+      "etykiety_problemu": [
+        "komizm"
+      ],
+      "uwaga_analityczna": "Komizm rozbieżności między deklaracją i rzeczywistymi możliwościami.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/przyklady.md",
+        "blob_sha": "31f6dd5dc7f3390f45cd7e527feeb3a14bc85b1e",
+        "pozycja": 2
+      }
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/16/przyklad-3",
+      "zadanie": "jezyk-polski/2026/styczen-probny/16",
+      "lektura": "Zemsta",
+      "bohater": "bohaterowie",
+      "rola": "przyklad_cke",
+      "punkty": 0,
+      "maks_punktow": 1,
+      "wynik": "zero",
+      "opis_odpowiedzi": "Ogólna wzmianka o wzajemnym robieniu sobie na złość przez sąsiadów.",
+      "konkretnosc": "ogolne_odwolanie",
+      "scena_id_kandydat": null,
+      "watek_id_kandydat": null,
+      "etykiety_problemu": [
+        "komizm"
+      ],
+      "uwaga_analityczna": "Brak sceny i konkretnego mechanizmu komizmu; to obserwacja na podstawie kryterium.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/przyklady.md",
+        "blob_sha": "31f6dd5dc7f3390f45cd7e527feeb3a14bc85b1e",
+        "pozycja": 3
+      }
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-1",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "lis, Mały Książę",
+      "rola": "przyklad_cke",
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "opis_odpowiedzi": "Zboże przypomina lisowi kolor włosów przyjaciela.",
+      "konkretnosc": "powiazanie_ilustracji",
+      "scena_id_kandydat": "maly-ksiaze/zboze-przypomina-przyjaciela",
+      "watek_id_kandydat": "maly-ksiaze/spotkanie-z-lisem",
+      "etykiety_problemu": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "uwaga_analityczna": "Zdjęcie 1; symbol pamięci o przyjacielu.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 1
+      },
+      "punktacja_wg_rubryki": "Jedno prawidłowe wyjaśnienie = 1 pkt; dwa = 2 pkt. Klucz nie podaje indywidualnej oceny przy każdym przykładzie."
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-2",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, Pilot",
+      "rola": "przyklad_cke",
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "opis_odpowiedzi": "Spotkanie na pustyni, rozmowy i wspólne przeżycia budują przyjaźń.",
+      "konkretnosc": "powiazanie_ilustracji",
+      "scena_id_kandydat": "maly-ksiaze/spotkanie-z-pilotem-na-pustyni",
+      "watek_id_kandydat": null,
+      "etykiety_problemu": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "uwaga_analityczna": "Zdjęcie 2; związek miejsca z przyjaźnią.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 2
+      },
+      "punktacja_wg_rubryki": "Jedno prawidłowe wyjaśnienie = 1 pkt; dwa = 2 pkt. Klucz nie podaje indywidualnej oceny przy każdym przykładzie."
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-3",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę",
+      "rola": "przyklad_cke",
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "opis_odpowiedzi": "Ptaki umożliwiają podróż w poszukiwaniu przyjaciela.",
+      "konkretnosc": "powiazanie_ilustracji",
+      "scena_id_kandydat": "maly-ksiaze/odlot-z-planety",
+      "watek_id_kandydat": null,
+      "etykiety_problemu": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "uwaga_analityczna": "Zdjęcie 3; związek podróży z poszukiwaniem przyjaciela.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 3
+      },
+      "punktacja_wg_rubryki": "Jedno prawidłowe wyjaśnienie = 1 pkt; dwa = 2 pkt. Klucz nie podaje indywidualnej oceny przy każdym przykładzie."
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-4",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, żmija, Róża",
+      "rola": "przyklad_cke",
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "opis_odpowiedzi": "Bohater wiąże ukąszenie żmii z nadzieją powrotu do Róży.",
+      "konkretnosc": "powiazanie_ilustracji",
+      "scena_id_kandydat": "maly-ksiaze/ukaszenie-i-powrot-do-rozy",
+      "watek_id_kandydat": null,
+      "etykiety_problemu": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "uwaga_analityczna": "Zdjęcie 4; ważny kontrast z nietrafnym przykładem żmii jako podstępnej postaci w styczniu 2026. Nie utożsamiać tych dwóch uzasadnień.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 4
+      },
+      "punktacja_wg_rubryki": "Jedno prawidłowe wyjaśnienie = 1 pkt; dwa = 2 pkt. Klucz nie podaje indywidualnej oceny przy każdym przykładzie."
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-5",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, Róża",
+      "rola": "przyklad_cke",
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "opis_odpowiedzi": "Opuszczenie Róży i podróż po planetach w poszukiwaniu przyjaciela.",
+      "konkretnosc": "powiazanie_ilustracji",
+      "scena_id_kandydat": "maly-ksiaze/opuszczenie-rozy-i-podroz",
+      "watek_id_kandydat": null,
+      "etykiety_problemu": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "uwaga_analityczna": "Zdjęcie 5; związek Róży i podróży z przyjaźnią.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 5
+      },
+      "punktacja_wg_rubryki": "Jedno prawidłowe wyjaśnienie = 1 pkt; dwa = 2 pkt. Klucz nie podaje indywidualnej oceny przy każdym przykładzie."
+    },
+    {
+      "id": "jezyk-polski/2026/maj-glowny/09/przyklad-6",
+      "zadanie": "jezyk-polski/2026/maj-glowny/09",
+      "lektura": "Mały Książę",
+      "bohater": "lis, Mały Książę",
+      "rola": "przyklad_cke",
+      "punkty": null,
+      "maks_punktow": 2,
+      "wynik": "akceptowalny_element",
+      "opis_odpowiedzi": "Lis wyjaśnia chłopcu znaczenie przyjaźni.",
+      "konkretnosc": "powiazanie_ilustracji",
+      "scena_id_kandydat": null,
+      "watek_id_kandydat": "maly-ksiaze/spotkanie-z-lisem",
+      "etykiety_problemu": [
+        "przyjazn",
+        "interpretacja-symbolu-lub-obrazu"
+      ],
+      "uwaga_analityczna": "Zdjęcie 6; ogólne odwołanie do rozmowy, poprawne dla tego polecenia. Nie przypisujemy go jednej konkretnej scenie.",
+      "zrodlo": {
+        "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+        "blob_sha": "3f59ba73b468cd7cb77622ae4b253df8730e1974",
+        "pozycja": 6
+      },
+      "punktacja_wg_rubryki": "Jedno prawidłowe wyjaśnienie = 1 pkt; dwa = 2 pkt. Klucz nie podaje indywidualnej oceny przy każdym przykładzie."
+    }
+  ]
+}
