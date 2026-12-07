@@ -1,0 +1,1 @@
+**Brudnopis (nie podlega ocenie)**

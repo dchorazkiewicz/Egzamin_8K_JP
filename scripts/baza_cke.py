@@ -122,20 +122,45 @@ def place_exam_fragments(soup, root, layout, common, render_source):
             target = root.find(id=target_id)
             require(target is not None, path, f"brak miejsca w arkuszu: {target_id}")
         else:
-            number = item["po_zadaniu"]
-            previous = last_after.get(number)
-            if previous is None:
-                previous = root.find(id=f"zadanie-{number}")
-            require(previous is not None, path, f"brak zadania {number}")
+            before = "przed_zadaniem" in item
+            number = item["przed_zadaniem" if before else "po_zadaniu"]
+            anchor = root.find(id=f"zadanie-{number}")
+            require(anchor is not None, path, f"brak zadania {number}")
             target = soup.new_tag("section", id=item["id"])
             target["class"] = ["e8-source-text"]
-            previous.insert_after(target)
-            last_after[number] = target
+            if before:
+                anchor.insert_before(target)
+            else:
+                last_after.get(number, anchor).insert_after(target)
+                last_after[number] = target
         target.clear()
         fragment = soup.new_tag("div")
         fragment["class"] = ["e8-cke-tresc"]
         fragment.append(BeautifulSoup(body, "html.parser"))
         target.append(fragment)
+
+
+def describe_transcript(soup, root, exam):
+    hero = root.select_one(".e8-longread-hero")
+    hero.h1.string = f"{LABELS[exam['przedmiot']]} – {LABELS[exam['sesja']].lower()} {exam['rok']}"
+    lead = hero.select_one(".e8-longread-lead")
+    lead.string = "Arkusz egzaminacyjny i zasady oceniania CKE"
+    if overline := hero.select_one(".e8-longread-overline"):
+        overline.string = exam["kod_cke"]
+    intro = root.select_one(".e8-article-intro p")
+    if intro:
+        intro.string = "Pod każdym poleceniem rozwiń odpowiedź lub przykłady, zasady oceniania i wymagania CKE."
+    for link in root.select(".e8-rail-pdf"):
+        link.decompose()
+    sidebar = root.select_one(".e8-longread-rail-inner")
+    if sidebar:
+        link = soup.new_tag("a", href="#dokumenty-cke")
+        link["class"] = ["e8-rail-pdf"]
+        link.string = "Dokumenty źródłowe"
+        sidebar.append(link)
+    if footer := root.select_one(".e8-longread-footer"):
+        footer.strong.string = "Koniec arkusza"
+        footer.p.string = "Spis zadań pozwala wrócić do wybranego polecenia lub klucza CKE."
 
 
 def render_session(files, config, exam, tasks, common):
@@ -183,17 +208,7 @@ def render_session(files, config, exam, tasks, common):
                 link.decompose()
     if layout:
         place_exam_fragments(soup, root, layout, common["arkusz"], render_source)
-        hero_title = root.select_one(".e8-longread-hero h1")
-        hero_title.string = "Język polski – egzamin ósmoklasisty"
-        lead = root.select_one(".e8-longread-lead")
-        lead.string = "11 maja 2026 r. · Arkusz egzaminacyjny i zasady oceniania CKE"
-        intro = root.select_one(".e8-article-intro p")
-        intro.string = "Pod każdym poleceniem rozwiń odpowiedź lub przykłady, zasady oceniania i wymagania CKE."
-        rail_source = root.select_one(".e8-rail-pdf")
-        rail_source["href"] = "#dokumenty-cke"
-        rail_source.string = "Dokumenty źródłowe"
-        footer = root.select_one(".e8-longread-footer p")
-        footer.string = "Spis zadań pozwala wrócić do wybranego polecenia lub klucza CKE."
+        describe_transcript(soup, root, exam)
     notice = templates.get_template("cke-wspolne.html").render(
         exam=exam, common={name: fragments.values() for name, fragments in common.items()},
         source_md=render_source, labels=LABELS,

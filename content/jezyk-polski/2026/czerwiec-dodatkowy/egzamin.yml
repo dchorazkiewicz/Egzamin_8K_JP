@@ -9,7 +9,7 @@ wersje_arkusza: []
 czas_minut: 150
 suma_punktow: 45
 strona: opracowania/polski-2026-czerwiec.md
-status: oczekuje
+status: zweryfikowano
 zadania:
 - '01'
 - '02'
@@ -36,173 +36,529 @@ dokumenty:
     sha256: 7682b92c973d32ffc3b9aca3b499756ea6fdb1416f3b1f9a4c597df7e2919aba
     liczba_stron: 24
     data_publikacji: null
-    status: oczekuje
+    status: zweryfikowano
     pokrycie:
       1:
-        status: oczekuje
-        fragmenty: []
-      2:
-        status: oczekuje
-        fragmenty: []
-      3:
-        status: oczekuje
-        fragmenty: []
-      4:
-        status: oczekuje
-        fragmenty: []
-      5:
-        status: oczekuje
-        fragmenty: []
-      6:
-        status: oczekuje
-        fragmenty: []
-      7:
-        status: oczekuje
-        fragmenty: []
-      8:
-        status: oczekuje
+        status: zweryfikowano
         fragmenty:
-        - plik: zadania/07/cke/polecenie.md
+        - plik: cke/arkusz/instrukcja.md
           pozycja: 1
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+      2:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/instrukcja.md
+          pozycja: 1
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+      3:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/lista-lektur.md
+          pozycja: 1
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+      4:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/lista-lektur.md
+          pozycja: 1
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+      5:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/w-pustyni-i-w-puszczy.md
+          pozycja: 1
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+      6:
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/w-pustyni-i-w-puszczy.md
+          pozycja: 1
+        - plik: zadania/01/cke/polecenie.md
+          pozycja: 100
+        - plik: zadania/02/cke/polecenie.md
+          pozycja: 200
+        - plik: zadania/03/cke/polecenie.md
+          pozycja: 300
+        - plik: zadania/04/cke/polecenie.md
+          pozycja: 400
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+      7:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/cke/polecenie.md
+          pozycja: 500
+        - plik: zadania/06/cke/polecenie.md
+          pozycja: 600
+        - plik: zadania/06/podpunkty/01/cke/polecenie.md
+          pozycja: 620
+        - plik: zadania/06/podpunkty/02/cke/polecenie.md
+          pozycja: 630
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+      8:
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/06/podpunkty/03/cke/polecenie.md
+          pozycja: 640
+        - plik: zadania/07/cke/polecenie.md
+          pozycja: 700
+        - plik: zadania/08/cke/polecenie.md
+          pozycja: 800
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       9:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/polecenie.md
+          pozycja: 900
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       10:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/do-czego-w-rozwoju-czlowieka-potrzebne-jest-piekno.md
+          pozycja: 1
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       11:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/polecenie.md
+          pozycja: 1000
+        - plik: zadania/11/cke/polecenie.md
+          pozycja: 1100
+        - plik: zadania/12/cke/polecenie.md
+          pozycja: 1200
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       12:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/polecenie.md
+          pozycja: 1300
+        - plik: zadania/14/cke/polecenie.md
+          pozycja: 1400
+        - plik: zadania/15/cke/polecenie.md
+          pozycja: 1500
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       13:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/polecenie.md
+          pozycja: 1500
+        - plik: zadania/16/cke/polecenie.md
+          pozycja: 1600
+        - plik: zadania/17/cke/polecenie.md
+          pozycja: 1700
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       14:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/polecenie.md
+          pozycja: 1800
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       15:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 1900
+        - plik: zadania/19/tematy/01/cke/polecenie.md
+          pozycja: 1901
+        - plik: zadania/19/tematy/02/cke/polecenie.md
+          pozycja: 1902
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 2000
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       16:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 2000
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       17:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 2000
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       18:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 2000
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       19:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/miejsce-na-wypracowanie.md
+          pozycja: 2000
+        - plik: cke/arkusz/tabela-dla-egzaminatora.md
+          pozycja: 2010
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       20:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 2020
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       21:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/brudnopis.md
+          pozycja: 2020
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       22:
-        status: oczekuje
+        status: nie_wystepuje
         fragmenty: []
+        uwaga: Pusta strona.
       23:
-        status: oczekuje
+        status: nie_wystepuje
         fragmenty: []
+        uwaga: Pusta strona.
       24:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/arkusz/oznaczenie-arkusza.md
+          pozycja: 2030
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
   klucz:
     pdf: pdf/jezyk-polski/2026/jezyk-polski-2026-czerwiec-egzamin-osmoklasisty-dodatkowy-odpowiedzi.pdf
     sha256: 25c3ef16deab209e3ea48ff9c5b5eeec14f1810b89ce33b3e6bd4691d54dbb4d
     liczba_stron: 27
-    data_publikacji: null
-    status: oczekuje
+    data_publikacji: '2026-06-19'
+    status: zweryfikowano
     pokrycie:
       1:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/metryka.md
+          pozycja: 1
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       2:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/uwagi-ogolne.md
+          pozycja: 1
+        - plik: zadania/01/cke/wymagania.md
+          pozycja: 101
+        - plik: zadania/01/cke/zasady-oceniania.md
+          pozycja: 102
+        - plik: zadania/01/cke/rozwiazania.md
+          pozycja: 104
+        - plik: zadania/02/cke/wymagania.md
+          pozycja: 201
+        - plik: zadania/02/cke/zasady-oceniania.md
+          pozycja: 202
+        - plik: zadania/02/cke/rozwiazania.md
+          pozycja: 204
+        - plik: cke/klucz/przypis-01.md
+          pozycja: 299
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       3:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/03/cke/wymagania.md
+          pozycja: 301
+        - plik: zadania/03/cke/zasady-oceniania.md
+          pozycja: 302
+        - plik: zadania/03/cke/rozwiazania.md
+          pozycja: 304
+        - plik: zadania/04/cke/wymagania.md
+          pozycja: 401
+        - plik: zadania/04/cke/zasady-oceniania.md
+          pozycja: 402
+        - plik: zadania/04/cke/przyklady.md
+          pozycja: 404
+        - plik: zadania/05/cke/wymagania.md
+          pozycja: 501
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       4:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/05/cke/zasady-oceniania.md
+          pozycja: 502
+        - plik: zadania/05/cke/rozwiazania.md
+          pozycja: 504
+        - plik: zadania/06/cke/wymagania.md
+          pozycja: 601
+        - plik: zadania/06/podpunkty/01/cke/zasady-oceniania.md
+          pozycja: 621
+        - plik: zadania/06/podpunkty/01/cke/rozwiazania.md
+          pozycja: 622
+        - plik: zadania/06/podpunkty/02/cke/zasady-oceniania.md
+          pozycja: 631
+        - plik: zadania/06/podpunkty/02/cke/rozwiazania.md
+          pozycja: 632
+        - plik: zadania/06/podpunkty/03/cke/zasady-oceniania.md
+          pozycja: 641
+        - plik: zadania/06/podpunkty/03/cke/przyklady.md
+          pozycja: 642
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       5:
-        status: oczekuje
+        status: zweryfikowano
         fragmenty:
         - plik: zadania/07/cke/wymagania.md
-          pozycja: 2
+          pozycja: 701
         - plik: zadania/07/cke/zasady-oceniania.md
-          pozycja: 3
+          pozycja: 702
         - plik: zadania/07/cke/rozwiazania.md
-          pozycja: 4
+          pozycja: 704
+        - plik: zadania/08/cke/wymagania.md
+          pozycja: 801
+        - plik: zadania/08/cke/zasady-oceniania.md
+          pozycja: 802
+        - plik: zadania/08/cke/rozwiazania.md
+          pozycja: 804
+        - plik: zadania/09/cke/wymagania.md
+          pozycja: 901
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       6:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/09/cke/zasady-oceniania.md
+          pozycja: 902
+        - plik: zadania/09/cke/przyklady.md
+          pozycja: 904
+        - plik: zadania/10/cke/wymagania.md
+          pozycja: 1001
+        - plik: zadania/10/cke/zasady-oceniania.md
+          pozycja: 1002
+        - plik: zadania/10/cke/uwagi.md
+          pozycja: 1003
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       7:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/10/cke/przyklady.md
+          pozycja: 1004
+        - plik: zadania/11/cke/wymagania.md
+          pozycja: 1101
+        - plik: zadania/11/cke/zasady-oceniania.md
+          pozycja: 1102
+        - plik: zadania/11/cke/rozwiazania.md
+          pozycja: 1104
+        - plik: zadania/12/cke/wymagania.md
+          pozycja: 1201
+        - plik: zadania/12/cke/zasady-oceniania.md
+          pozycja: 1202
+        - plik: zadania/12/cke/rozwiazania.md
+          pozycja: 1204
+        - plik: zadania/13/cke/wymagania.md
+          pozycja: 1301
+        - plik: zadania/13/cke/zasady-oceniania.md
+          pozycja: 1302
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       8:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/13/cke/rozwiazania.md
+          pozycja: 1304
+        - plik: zadania/14/cke/wymagania.md
+          pozycja: 1401
+        - plik: zadania/14/cke/zasady-oceniania.md
+          pozycja: 1402
+        - plik: zadania/14/cke/rozwiazania.md
+          pozycja: 1404
+        - plik: zadania/15/cke/wymagania.md
+          pozycja: 1501
+        - plik: zadania/15/cke/zasady-oceniania.md
+          pozycja: 1502
+        - plik: zadania/15/cke/uwagi.md
+          pozycja: 1503
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       9:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/15/cke/przyklady.md
+          pozycja: 1504
+        - plik: zadania/16/cke/wymagania.md
+          pozycja: 1601
+        - plik: zadania/16/cke/zasady-oceniania.md
+          pozycja: 1602
+        - plik: zadania/16/cke/rozwiazania.md
+          pozycja: 1604
+        - plik: zadania/17/cke/wymagania.md
+          pozycja: 1701
+        - plik: zadania/17/cke/zasady-oceniania.md
+          pozycja: 1702
+        - plik: zadania/17/cke/rozwiazania.md
+          pozycja: 1704
+        - plik: zadania/18/cke/wymagania.md
+          pozycja: 1801
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       10:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/18/cke/wymagania.md
+          pozycja: 1801
+        - plik: zadania/18/cke/zasady-oceniania.md
+          pozycja: 1802
+        - plik: zadania/18/cke/uwagi.md
+          pozycja: 1803
+        - plik: zadania/18/cke/przyklady.md
+          pozycja: 1804
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       11:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/zasady-oceniania.md
+          pozycja: 1900
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 1901
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       12:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/polecenie.md
+          pozycja: 1901
+        - plik: zadania/19/tematy/01/cke/polecenie.md
+          pozycja: 1910
+        - plik: zadania/19/tematy/01/cke/uwagi.md
+          pozycja: 1911
+        - plik: zadania/19/tematy/01/cke/wymagania.md
+          pozycja: 1912
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       13:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/tematy/01/cke/wymagania.md
+          pozycja: 1912
+        - plik: zadania/19/cke/realizacja-tematu.md
+          pozycja: 1930
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       14:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/tematy/01/cke/uwaga-realizacja.md
+          pozycja: 1931
+        - plik: zadania/19/tematy/01/cke/elementy-retoryczne.md
+          pozycja: 1940
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       15:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/tematy/01/cke/elementy-retoryczne.md
+          pozycja: 1940
+        - plik: zadania/19/cke/kompetencje-literackie.md
+          pozycja: 1950
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       16:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/kompozycja.md
+          pozycja: 1960
+        - plik: zadania/19/cke/styl.md
+          pozycja: 1970
+        - plik: zadania/19/cke/jezyk.md
+          pozycja: 1980
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       17:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/jezyk.md
+          pozycja: 1980
+        - plik: zadania/19/cke/ortografia.md
+          pozycja: 1990
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       18:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/interpunkcja.md
+          pozycja: 10
+        - plik: zadania/19/tematy/02/cke/polecenie.md
+          pozycja: 20
+        - plik: zadania/19/tematy/02/cke/uwagi.md
+          pozycja: 30
+        - plik: zadania/19/tematy/02/cke/wymagania.md
+          pozycja: 40
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       19:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/tematy/02/cke/wymagania.md
+          pozycja: 10
+        - plik: zadania/19/cke/realizacja-tematu.md
+          pozycja: 20
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       20:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/tematy/02/cke/uwaga-realizacja.md
+          pozycja: 10
+        - plik: zadania/19/tematy/02/cke/elementy-tworcze.md
+          pozycja: 20
+        - plik: zadania/19/cke/kompetencje-literackie.md
+          pozycja: 30
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       21:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/kompetencje-literackie.md
+          pozycja: 10
+        - plik: zadania/19/cke/kompozycja.md
+          pozycja: 20
+        - plik: zadania/19/cke/styl.md
+          pozycja: 30
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       22:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/styl.md
+          pozycja: 10
+        - plik: zadania/19/cke/jezyk.md
+          pozycja: 20
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       23:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: zadania/19/cke/ortografia.md
+          pozycja: 10
+        - plik: zadania/19/cke/interpunkcja.md
+          pozycja: 20
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       24:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/specyficzne-trudnosci.md
+          pozycja: 1
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       25:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/ortografia-2026.md
+          pozycja: 1
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       26:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/ortografia-2026.md
+          pozycja: 1
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
       27:
-        status: oczekuje
-        fragmenty: []
+        status: zweryfikowano
+        fragmenty:
+        - plik: cke/klucz/ortografia-2026.md
+          pozycja: 1
+        kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+    formy_arkusza:
+    - OPOP-100-2606
+    - OPOP-400-2606
+    - OPOP-500-2606
+    - OPOP-600-2606
+uklad_arkusza:
+- plik: cke/arkusz/instrukcja.md
+  zastepuje: instrukcja-arkusza
+- plik: cke/arkusz/lista-lektur.md
+  zastepuje: lista-lektur
+- plik: cke/arkusz/w-pustyni-i-w-puszczy.md
+  zastepuje: w-pustyni-i-w-puszczy
+- plik: cke/arkusz/do-czego-w-rozwoju-czlowieka-potrzebne-jest-piekno.md
+  zastepuje: do-czego-w-rozwoju-czlowieka-potrzebne-jest-piekno
+- plik: cke/arkusz/miejsce-na-wypracowanie.md
+  po_zadaniu: '19'
+  id: miejsce-na-wypracowanie
+- plik: cke/arkusz/tabela-dla-egzaminatora.md
+  po_zadaniu: '19'
+  id: tabela-dla-egzaminatora
+- plik: cke/arkusz/brudnopis.md
+  po_zadaniu: '19'
+  id: brudnopis
+- plik: cke/arkusz/oznaczenie-arkusza.md
+  po_zadaniu: '19'
+  id: oznaczenie-arkusza
+kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.

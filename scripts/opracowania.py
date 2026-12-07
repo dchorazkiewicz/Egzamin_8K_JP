@@ -66,8 +66,12 @@ def render_exam(arkusz, answers, materials, site_path):
     blocks = {
         "instrukcja-arkusza": arkusz.get("instrukcja", ""),
         "lista-lektur": arkusz.get("lista_lektur", ""),
-        **{key: source["html"] for key, source in arkusz["teksty"].items()},
     }
+    for key, source in arkusz["teksty"].items():
+        html = source["html"]
+        html = re.sub(r"<section\b(?![^>]*\bid=)([^>]*)>",
+                      lambda m: f'<section id="{key}"{m[1]}>', html, count=1)
+        blocks[key] = html
 
     def layout_block(match):
         name, start, end = match.groups()

@@ -1,0 +1,3 @@
+<p><strong>Uzupełnij poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.</strong></p>
+<p>Czasownik <em>Sprawdźcie!</em> w zakończeniu 4. akapitu został użyty w trybie <span class="e8-exam-options"><span>A</span><span>B</span></span>.<br/>W ten sposób autorka <span class="e8-exam-options"><span>C</span><span>D</span></span> zaleceń dotyczących śmiechu.</p>
+<div class="e8-full-options"><div><b>A.</b><span>rozkazującym</span></div><div><b>B.</b><span>oznajmującym</span></div><div><b>C.</b><span>zachęca czytelników do skorzystania z</span></div><div><b>D.</b><span>przestrzega czytelników przed skutkami przyjęcia</span></div></div>

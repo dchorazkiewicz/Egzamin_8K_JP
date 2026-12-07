@@ -1,0 +1,1 @@
+<p><strong><em>Pomogłeś mi odkryć, jakie to ważne.</em> Napisz <u>opowiadanie</u> o przeżytej z bohaterem wybranej lektury obowiązkowej przygodzie, dzięki której zrozumiałeś, co naprawdę cenisz. Wypracowanie powinno dowodzić, że dobrze znasz wybraną lekturę obowiązkową.</strong></p>

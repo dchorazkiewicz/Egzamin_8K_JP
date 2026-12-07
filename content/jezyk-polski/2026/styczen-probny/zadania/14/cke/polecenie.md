@@ -1,0 +1,2 @@
+<p><strong>Na które z pytań znajdziesz odpowiedź w 2. akapicie tekstu Jolanty Marii Berent? Wybierz właściwą odpowiedź spośród podanych.</strong></p>
+<div class="e8-full-options"><div><b>A.</b><span>W czym pomaga klaunoterapia?</span></div><div><b>B.</b><span>Jakie zalety mają zajęcia z jogi śmiechu?</span></div><div><b>C.</b><span>Dla kogo terapia śmiechem okazała się skuteczna?</span></div><div><b>D.</b><span>Jakie korzyści przynosi śmiech w relacjach międzyludzkich?</span></div></div>

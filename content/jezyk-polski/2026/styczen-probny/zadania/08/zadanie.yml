@@ -9,27 +9,37 @@ sekcje:
   naglowek: Polecenie
   strony_pdf:
   - 10
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
 - typ: rozwiazania
   dokument: klucz
-  naglowek: Odpowiedź CKE
-  strony_pdf: &id001
+  naglowek: Rozwiązanie
+  strony_pdf:
   - 6
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/rozwiazania.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
 - typ: zasady-oceniania
   dokument: klucz
-  naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
 - typ: wymagania
   dokument: klucz
-  naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Wymagania określone w podstawie programowej
+  strony_pdf:
+  - 5
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
 - typ: przyklady
   dokument: klucz
   naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 teksty_z_dotychczasowego_opracowania:
 - szatan-z-siodmej-klasy

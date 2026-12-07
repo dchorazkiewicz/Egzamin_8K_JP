@@ -72,6 +72,8 @@ Później każde nasze wypracowanie, objaśnienie lub alternatywne rozwiązanie 
 
 ## 5. Wykonanie i kontrola
 
+Przy przekazywaniu całej sesji kolejnemu agentowi stosuj [procedurę jednego egzaminu](Instrukcje.md).
+
 Zachowaj dotychczasowy wygląd strony, katalog egzaminów i działającą publikację. Wykorzystaj istniejący generator i szablony, upraszczając je zgodnie z powyższymi zasadami. Nie zmieniaj technologii ani nie dodawaj funkcji niezwiązanych z transkrypcją. Pracuj bezpośrednio na main.
 
 Sprawdź istniejące opracowania z oryginalnymi obrazami PDF-ów i uzupełnij wszystkie pominięcia. Stare streszczenia nie są transkrypcją. Najpierw doprowadź arkusze i klucze z polskiego 2026 do zgodności 1:1. Porównaj wizualnie wszystkie strony, w tym pełne tabele i przykłady klucza. Zachowaj oryginalne PDF-y. Nie usuwaj istniejących treści źródłowych ani materiałów autorskich w trakcie porządkowania.

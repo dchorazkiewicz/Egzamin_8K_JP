@@ -9,10 +9,45 @@ sekcje:
   naglowek: Polecenie
   strony_pdf:
   - 15
-  status: oczekuje
-- typ: kryteria
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: uwagi
   dokument: klucz
-  naglowek: Kryteria oceniania
+  naglowek: WYPRACOWANIE O CHARAKTERZE ARGUMENTACYJNYM
   strony_pdf:
-  - 11
-  status: oczekuje
+  - 12
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: wymagania
+  dokument: klucz
+  naglowek: Wymagania podstawy programowej
+  strony_pdf:
+  - 12
+  - 13
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: uwaga-realizacja
+  dokument: klucz
+  naglowek: 1. Realizacja tematu wypowiedzi — uwaga
+  strony_pdf:
+  - 14
+  status: zweryfikowano
+  plik: cke/uwaga-realizacja.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: elementy-retoryczne
+  dokument: klucz
+  naglowek: 2. Elementy retoryczne
+  strony_pdf:
+  - 14
+  - 15
+  status: zweryfikowano
+  plik: cke/elementy-retoryczne.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje

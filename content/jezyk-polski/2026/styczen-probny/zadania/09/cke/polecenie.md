@@ -1,0 +1,3 @@
+<p>Przeczytaj poniższy fragment tekstu.</p>
+<blockquote class="e8-source-quote"><em>Twierdzicie uparcie, że to mądra głowa. Przyjmijmy to jako pewnik.<br/><u>Przeto</u> mądra głowa, pisząc zamiast Bejgoła – Ejgoła, pragnie, aby na to zwrócono uwagę.</em></blockquote><p><strong>Który wyraz użyty zamiast wyrazu „przeto” <u>zmieni</u> sens przytoczonego wypowiedzenia? Wybierz właściwą odpowiedź spośród podanych.</strong></p>
+<div class="e8-full-options"><div><b>A.</b><span><em>więc</em></span></div><div><b>B.</b><span><em>toteż</em></span></div><div><b>C.</b><span><em>zatem</em></span></div><div><b>D.</b><span><em>chociaż</em></span></div></div>

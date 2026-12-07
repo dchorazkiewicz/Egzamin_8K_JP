@@ -9,28 +9,93 @@ sekcje:
   naglowek: Polecenie
   strony_pdf:
   - 15
-  status: oczekuje
-- typ: rozwiazania
-  dokument: klucz
-  naglowek: Odpowiedź CKE
-  strony_pdf: &id001
-  - 11
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
 - typ: zasady-oceniania
   dokument: klucz
-  naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
-- typ: wymagania
+  naglowek: Zasady oceniania wypracowań
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: realizacja-tematu
   dokument: klucz
-  naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: 1. Realizacja tematu wypowiedzi
+  strony_pdf:
+  - 13
+  - 19
+  status: zweryfikowano
+  plik: cke/realizacja-tematu.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: kompetencje-literackie
+  dokument: klucz
+  naglowek: 3. Kompetencje literackie i kulturowe
+  strony_pdf:
+  - 15
+  - 20
+  - 21
+  status: zweryfikowano
+  plik: cke/kompetencje-literackie.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: kompozycja
+  dokument: klucz
+  naglowek: 4. Kompozycja tekstu
+  strony_pdf:
+  - 16
+  - 21
+  status: zweryfikowano
+  plik: cke/kompozycja.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: styl
+  dokument: klucz
+  naglowek: 5. Styl
+  strony_pdf:
+  - 16
+  - 21
+  - 22
+  status: zweryfikowano
+  plik: cke/styl.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: jezyk
+  dokument: klucz
+  naglowek: 6. Język
+  strony_pdf:
+  - 16
+  - 17
+  - 22
+  status: zweryfikowano
+  plik: cke/jezyk.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: ortografia
+  dokument: klucz
+  naglowek: 7. Ortografia
+  strony_pdf:
+  - 17
+  - 23
+  status: zweryfikowano
+  plik: cke/ortografia.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: interpunkcja
+  dokument: klucz
+  naglowek: 8. Interpunkcja
+  strony_pdf:
+  - 18
+  - 23
+  status: zweryfikowano
+  plik: cke/interpunkcja.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
 - typ: przyklady
   dokument: klucz
-  naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf: []
+  status: nie_wystepuje
 lektury_z_dotychczasowego_opracowania:
 - tytul: lektura obowiązkowa
   rola: dowolny wybór

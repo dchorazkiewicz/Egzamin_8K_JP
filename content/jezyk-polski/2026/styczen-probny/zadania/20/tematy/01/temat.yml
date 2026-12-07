@@ -6,84 +6,42 @@ tytul: Rozprawka
 sekcje:
 - typ: polecenie
   dokument: arkusz
-  naglowek: Temat 1.
+  naglowek: Polecenie
   strony_pdf:
   - 17
-  status: przepisano
+  status: zweryfikowano
   plik: cke/polecenie.md
-- typ: kryteria
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+- typ: uwagi
   dokument: klucz
-  naglowek: Kryteria oceniania
+  naglowek: Uwagi
   strony_pdf:
-  - 13
-  status: oczekuje
-- typ: realizacja-tematu
+  - 14
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+- typ: wymagania
   dokument: klucz
-  naglowek: 1. Realizacja tematu wypowiedzi
+  naglowek: Wymagania określone w podstawie programowej
   strony_pdf:
-  - 16
-  status: przepisano
-  plik: cke/kryteria/01-realizacja-tematu.md
-- typ: elementy-retoryczne
+  - 14
+  - 15
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
   dokument: klucz
   naglowek: 2. Elementy retoryczne
   strony_pdf:
   - 16
-  status: przepisano
-  plik: cke/kryteria/02-elementy-retoryczne.md
-- typ: 03-kompetencje-literackie
-  dokument: klucz
-  naglowek: 3. Kompetencje literackie i kulturowe
-  strony_pdf:
-  - 17
-  status: przepisano
-  plik: cke/kryteria/03-kompetencje-literackie.md
-- typ: 04-kompozycja
-  dokument: klucz
-  naglowek: 4. Kompozycja tekstu · s. 17
-  strony_pdf:
-  - 17
-  status: przepisano
-  plik: cke/kryteria/04-kompozycja-s17.md
-- typ: 04-kompozycja
-  dokument: klucz
-  naglowek: 4. Kompozycja tekstu · s. 18
-  strony_pdf:
-  - 18
-  status: przepisano
-  plik: cke/kryteria/04-kompozycja-s18.md
-- typ: 05-styl
-  dokument: klucz
-  naglowek: 5. Styl
-  strony_pdf:
-  - 18
-  status: przepisano
-  plik: cke/kryteria/05-styl.md
-- typ: 06-jezyk
-  dokument: klucz
-  naglowek: 6. Język · s. 18
-  strony_pdf:
-  - 18
-  status: przepisano
-  plik: cke/kryteria/06-jezyk-s18.md
-- typ: 06-jezyk
-  dokument: klucz
-  naglowek: 6. Język · s. 19
-  strony_pdf:
-  - 19
-  status: przepisano
-  plik: cke/kryteria/06-jezyk-s19.md
-- typ: 07-ortografia
-  dokument: klucz
-  naglowek: 7. Ortografia
-  strony_pdf:
-  - 19
-  status: przepisano
-  plik: cke/kryteria/07-ortografia.md
-- typ: 08-interpunkcja
-  dokument: klucz
-  naglowek: 8. Interpunkcja
-  strony_pdf:
-  - 20
-  status: przepisano
-  plik: cke/kryteria/08-interpunkcja.md
+  status: zweryfikowano
+  plik: cke/elementy-retoryczne.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+wspolne_kryteria:
+- zadania/20/cke/realizacja-tematu.md
+- zadania/20/cke/kompetencje-literackie.md
+- zadania/20/cke/kompozycja.md
+- zadania/20/cke/styl.md
+- zadania/20/cke/jezyk.md
+- zadania/20/cke/ortografia.md
+- zadania/20/cke/interpunkcja.md

@@ -1,0 +1,2 @@
+<p><strong>Które stwierdzenie dotyczące zalet śmiechu jest zgodne z akapitem 4. tekstu Jolanty Marii Berent? Wybierz właściwą odpowiedź spośród podanych.</strong></p>
+<div class="e8-full-options"><div><b>A.</b><span>Śmiech pozwala lepiej dotlenić organizm.</span></div><div><b>B.</b><span>Śmiech może pomóc złagodzić skutki choroby.</span></div><div><b>C.</b><span>Śmiech pomaga w budowaniu relacji z innymi ludźmi.</span></div><div><b>D.</b><span>Śmiech przyczynia się do zwiększenia odporności organizmu.</span></div></div>

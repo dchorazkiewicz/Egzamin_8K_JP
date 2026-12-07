@@ -1,0 +1,2 @@
+<p><strong>Na podstawie tekstu Jolanty Marii Berent oceń prawdziwość podanych stwierdzeń. Wybierz P, jeśli stwierdzenie jest prawdziwe, albo F – jeśli jest fałszywe.</strong></p>
+<table aria-label="Stwierdzenia z odpowiedziami P i F" class="e8-exam-table e8-exam-table--pf"><tbody><tr><td>Autorka stwierdza, że ludzie często nie dostrzegają wartości śmiechu.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr><tr><td>Z tekstu wynika, że warto wiedzieć, co może nas rozśmieszyć.</td><td><strong>P</strong></td><td><strong>F</strong></td></tr></tbody></table>

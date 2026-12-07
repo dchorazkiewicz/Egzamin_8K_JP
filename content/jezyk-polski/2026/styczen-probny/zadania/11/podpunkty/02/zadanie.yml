@@ -9,10 +9,22 @@ sekcje:
   naglowek: Polecenie
   strony_pdf:
   - 11
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
 - typ: zasady-oceniania
   dokument: klucz
-  naglowek: Zasady oceniania i uwagi
+  naglowek: Zasady oceniania
   strony_pdf:
   - 7
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+- typ: przyklady
+  dokument: klucz
+  naglowek: Przykładowe odpowiedzi
+  strony_pdf:
+  - 7
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.

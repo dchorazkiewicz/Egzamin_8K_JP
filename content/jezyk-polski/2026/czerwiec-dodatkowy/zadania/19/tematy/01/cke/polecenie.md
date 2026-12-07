@@ -1,0 +1,1 @@
+<p><strong>Napisz <u>przemówienie</u>, w którym przekonasz rówieśników, że warto dążyć do poznawania czegoś nowego. W argumentacji odwołaj się do wybranej lektury obowiązkowej oraz do innego utworu literackiego.</strong></p>

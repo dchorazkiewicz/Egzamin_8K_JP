@@ -1,0 +1,7 @@
+<p>Przeczytaj wybrane definicje wyrazu <em>wartość</em>.</p>
+<blockquote class="e8-source-quote"><ol><li>«to, ile coś jest warte pod względem materialnym; cecha jakiejś rzeczy dająca się wyrazić równoważnikiem pieniężnym lub innym środkiem płatniczym; cena»</li><li>«cecha lub zespół cech właściwych danej osobie lub rzeczy, stanowiących o jej walorach (np. moralnych, artystycznych) cennych dla ludzi, mogących zaspokoić jakieś ich potrzeby; ważność, znaczenie kogoś, czegoś»</li></ol><small>Na podstawie: <em>Słownik języka polskiego</em>, pod red. Mieczysława Szymczaka, Warszawa 1999.</small></blockquote>
+<p><strong>Dokończ poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.</strong></p>
+<p>W wypowiedzeniu <em>Piękno, obok prawdy i dobra, jest wartością wyższą, jedną z trzech wielkich wartości</em> wyraz <em>wartość</em> został użyty w znaczeniu <span class="e8-exam-options"><span>A</span><span>B</span></span>. W takim samym znaczeniu użyto tego wyrazu w wypowiedzeniu <span class="e8-exam-options"><span>C</span><span>D</span></span>.</p>
+<table><tbody><tr><td><strong>A.</strong> pierwszym</td><td><strong>C.</strong> <em>Wartość domu znacznie wzrosła w ciągu ostatnich lat</em></td></tr><tr><td><strong>B.</strong> drugim</td><td><strong>D.</strong> <em>Ten pisarz stworzył dzieło o nieprzemijającej wartości</em></td></tr></tbody></table>
+
+<p><strong><em>Przenieś rozwiązania zadań 16. i 17. na kartę odpowiedzi!</em></strong></p>

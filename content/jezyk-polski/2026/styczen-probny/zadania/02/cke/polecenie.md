@@ -1,0 +1,2 @@
+<p><strong>Która z poniższych informacji <u>jest zgodna</u> z treścią fragmentu utworu Kornela Makuszyńskiego? Wybierz właściwą odpowiedź spośród podanych.</strong></p>
+<div class="e8-full-options"><div><b>A.</b><span>List znalazła przed domem panna Wanda.</span></div><div><b>B.</b><span>Znajomy panny Wandy dostarczył list od Adasia.</span></div><div><b>C.</b><span>Bohaterowie rozmawiają o liście w domu historyka.</span></div><div><b>D.</b><span>List napisany przez Adasia został odczytany kilkakrotnie.</span></div></div>

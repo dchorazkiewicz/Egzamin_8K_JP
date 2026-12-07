@@ -1,0 +1,2 @@
+<p><strong>Zredaguj zaproszenie na wykład pod hasłem <em>Śmiech to zdrowie!</em>. Zachęć do uczestnictwa w tym wykładzie, używając dwóch argumentów, z których co najmniej jeden będzie dotyczył tematyki wykładu.<br/>Uwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.</strong></p>
+<figure class="e8-exam-figure"><img alt="Oryginalny nagłówek pola Zaproszenie z ilustracją klauna trzymającego balony." src="assets/exam-images/polski-2026-styczen-zadanie-19.png"/></figure>

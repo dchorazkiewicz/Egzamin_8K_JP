@@ -9,28 +9,47 @@ sekcje:
   naglowek: Polecenie
   strony_pdf:
   - 12
-  status: oczekuje
-- typ: rozwiazania
-  dokument: klucz
-  naglowek: Odpowiedź CKE
-  strony_pdf: &id001
-  - 8
-  status: oczekuje
-- typ: zasady-oceniania
-  dokument: klucz
-  naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
+  - 13
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
 - typ: wymagania
   dokument: klucz
   naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf:
+  - 8
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 8
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi CKE
+  strony_pdf:
+  - 8
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
 - typ: przyklady
   dokument: klucz
-  naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Przykłady odpowiedzi CKE
+  strony_pdf:
+  - 9
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Porównanie z wyrenderowanym obrazem stron źródłowych.
+- typ: rozwiazania
+  dokument: klucz
+  naglowek: Rozwiązanie
+  strony_pdf: []
+  status: nie_wystepuje
 lektury_z_dotychczasowego_opracowania:
 - tytul: W pustyni i w puszczy
   rola: wykluczona
@@ -38,3 +57,8 @@ lektury_z_dotychczasowego_opracowania:
   rola: dowolny wybór
 teksty_z_dotychczasowego_opracowania:
 - do-czego-w-rozwoju-czlowieka-potrzebne-jest-piekno
+powiazania:
+- dokument: arkusz
+  strona: 10
+  plik: cke/arkusz/do-czego-w-rozwoju-czlowieka-potrzebne-jest-piekno.md
+  tytul: Do czego w rozwoju człowieka potrzebne jest piękno?

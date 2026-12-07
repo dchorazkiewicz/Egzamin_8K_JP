@@ -1,0 +1,4 @@
+<p><strong>Uczniowie w ramach projektu przygotowali krótkie notatki dotyczące utworu <em>W pustyni i w puszczy</em>. W jednej z notatek zabrakło <u>trzech przecinków</u>. Uzupełnij poniższy zapis tak, aby był zgodny z zasadami interpunkcji.</strong></p>
+<blockquote class="e8-source-quote">Powieść „W pustyni i w puszczy” powstała w 1911 roku a inspiracją do jej napisania była podróż do Afryki, którą odbył Henryk Sienkiewicz dwadzieścia lat wcześniej i opisał w „Listach z Afryki”. Jest to historia o losach czternastoletniego Stasia Tarkowskiego i ośmioletniej Nel Rawlison, porwanych w Egipcie przez powstańców Mahdiego. Dzieci odbywają niebezpieczną wędrówkę przez Afrykę wykazując się przy tym ogromną odwagą. Dzięki sprytowi Stasia oraz pomocy Kalego i Mei odzyskują wolność by po licznych przygodach wrócić do swoich ojców.</blockquote>
+
+<p><strong><em>Przenieś rozwiązanie zadania 7. na kartę odpowiedzi!</em></strong></p>

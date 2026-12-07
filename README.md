@@ -8,7 +8,7 @@ Repozytorium zawiera zestawy PDF egzaminu ósmoklasisty (język polski, matematy
 
 PDF-y są dokumentami źródłowymi, a **strona HTML jest właściwym środowiskiem do nauki**: teksty i polecenia tam, gdzie można je zamieścić, warianty odpowiedzi, poprawne rozwiązania z klucza CKE, wyjaśnienia krok po kroku oraz pułapki. Nie chodzi o automatyczny eksport PDF → Markdown.
 
-- **Polski 2026:** [opracowanie do przewijania](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/).
+- **Polski 2026** · [próbny](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026-styczen/), [główny](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/), [dodatkowy](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026-czerwiec/).
 - **Angielski 2026:** [pilotażowe opracowanie 14 zadań](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/angielski-2026/) — odpowiedzi wersji X, komentarze oraz autorskie teksty ćwiczeniowe z przyciskami odsłuchu w przeglądarce.
 - **Matematyka 2026:** [pełne rozwiązania HTML](https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/matematyka-2026/) — 20 zadań, 74 etapy rachunków, kolorowe bloki, schematy oraz wskazówki punktowe dla zadań otwartych (wersja X).
 
@@ -22,7 +22,7 @@ PDF-y są dokumentami źródłowymi, a **strona HTML jest właściwym środowisk
 6. Dla angielskiego dodajemy odsłuch przez **SpeechSynthesis**, używając głosu angielskiego z urządzenia ucznia. Dodano **wybór głosu i próbkę przed odsłuchem**, bo domyślne głosy mogą być robotyczne. Jakość głosu zależy od przeglądarki/systemu; sam Web Speech API nie gwarantuje głosu neuralnego. To **nie jest oryginalna ścieżka audio CKE**.
 7. Weryfikujemy układ i linki na urządzeniach mobilnych i desktopie, aktualizujemy `main` oraz publikowaną gałąź `gh-pages`.
 
-Szczegółowa procedura i reguły dla kolejnych agentów znajdują się w **[AGENTS.md](AGENTS.md)**. Ten dokument jest źródłem zasad redakcyjnych i kontroli jakości.
+Zasady redakcyjne określa [AGENTS.md](AGENTS.md). [Procedura dla agentów](Instrukcje.md) opisuje pracę nad jednym kompletem, strukturę zapisu i kontrolę gotowej strony.
 
 ## Architektura
 

@@ -1,0 +1,4 @@
+<p>Przeczytaj poniższą wypowiedź profesora Gąsowskiego.</p>
+<blockquote class="e8-source-quote"><em>To serdeczne chłopczysko, <u>a</u> list jest niemalże oschły.</em></blockquote><p><strong>Dokończ poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.</strong></p>
+<p>Podkreślony w zdaniu wyraz jest <span class="e8-exam-options"><span>A</span><span>B</span></span>. Aby zachować sens wypowiedzi profesora, podkreślony wyraz można zastąpić słowem <span class="e8-exam-options"><span>C</span><span>D</span></span>.</p>
+<div class="e8-full-options"><div><b>A.</b><span>zaimkiem</span></div><div><b>B.</b><span>spójnikiem</span></div><div><b>C.</b><span><em>dlatego</em></span></div><div><b>D.</b><span><em>natomiast</em></span></div></div>

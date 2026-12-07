@@ -1,0 +1,4 @@
+<p>Przeczytaj poniższy fragment wypowiedzi matematyka.</p>
+<blockquote class="e8-source-quote"><em>– Nie to mnie dziwi, że pomieszał imiona… Mógł naprawdę zapomnieć. Wiatr hula po młodej głowie…</em></blockquote><p><strong>Na podstawie przytoczonego fragmentu utworu Kornela Makuszyńskiego dokończ poniższe zdania. Wybierz odpowiedź spośród oznaczonych literami A i B oraz odpowiedź spośród oznaczonych literami C i D.</strong></p>
+<p>Użyte przez matematyka sformułowanie <em>Wiatr hula po młodej głowie</em> ma znaczenie <span class="e8-exam-options"><span>A</span><span>B</span></span>. Brat profesora Gąsowskiego użył go, aby zwrócić uwagę na <span class="e8-exam-options"><span>C</span><span>D</span></span> młodych ludzi.</p>
+<div class="e8-full-options"><div><b>A.</b><span>dosłowne</span></div><div><b>B.</b><span>przenośne</span></div><div><b>C.</b><span>roztargnienie</span></div><div><b>D.</b><span>pomysłowość</span></div></div>

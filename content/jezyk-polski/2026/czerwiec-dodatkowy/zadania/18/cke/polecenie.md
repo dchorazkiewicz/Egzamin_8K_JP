@@ -1,0 +1,2 @@
+<p><strong>Napisz ogłoszenie o spotkaniu z autorem książki pt. <em>Piękno jest w nas</em>. Zachęć do uczestnictwa w tym wydarzeniu, używając dwóch argumentów, z których co najmniej jeden będzie nawiązywał do tematyki spotkania.<br/>Uwaga: w ocenie wypowiedzi będzie brana pod uwagę poprawność językowa, ortograficzna i interpunkcyjna.</strong></p>
+<figure class="e8-exam-figure"><img alt="Oryginalny nagłówek pola OGŁOSZENIE w kształcie zwoju." src="assets/exam-images/polski-2026-czerwiec-ogloszenie-naglowek.png"/></figure>

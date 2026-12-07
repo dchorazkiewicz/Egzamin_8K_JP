@@ -9,25 +9,43 @@ sekcje:
   naglowek: Polecenie
   strony_pdf:
   - 16
-  status: oczekuje
+  status: zweryfikowano
+  plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
 - typ: rozwiazania
   dokument: klucz
   naglowek: Odpowiedź CKE
-  strony_pdf: &id001
-  - 11
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 - typ: zasady-oceniania
   dokument: klucz
-  naglowek: Zasady oceniania i uwagi
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Zasady oceniania
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/zasady-oceniania.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
 - typ: wymagania
   dokument: klucz
-  naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Wymagania określone w podstawie programowej
+  strony_pdf:
+  - 11
+  status: zweryfikowano
+  plik: cke/wymagania.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
 - typ: przyklady
   dokument: klucz
-  naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  naglowek: Przykładowe odpowiedzi
+  strony_pdf:
+  - 12
+  status: zweryfikowano
+  plik: cke/przyklady.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+- typ: uwagi
+  dokument: klucz
+  naglowek: Uwagi
+  strony_pdf:
+  - 12
+  status: zweryfikowano
+  plik: cke/uwagi.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.

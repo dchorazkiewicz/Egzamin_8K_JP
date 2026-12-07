@@ -1,0 +1,1 @@
+<p><strong>6.3. Na podstawie znajomości całego utworu, z którego pochodzi powyższy fragment, napisz, czy osobę, do której Klara kieruje swoje słowa, można nazwać rycerzem w takim znaczeniu, o jakim wspomina Staś w swojej rozmowie z Nel. Uzasadnij swoją odpowiedź.</strong></p>

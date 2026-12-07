@@ -6,34 +6,101 @@ tytul: Zadanie 20
 sekcje:
 - typ: polecenie
   dokument: arkusz
-  naglowek: Instrukcje wspólne
+  naglowek: Polecenie
   strony_pdf:
   - 17
-  status: przepisano
+  status: zweryfikowano
   plik: cke/polecenie.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
 - typ: rozwiazania
   dokument: klucz
   naglowek: Odpowiedź CKE
-  strony_pdf: &id001
-  - 13
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 - typ: zasady-oceniania
   dokument: klucz
   naglowek: ZASADY OCENIANIA WYPRACOWAŃ
   strony_pdf:
   - 13
-  status: przepisano
+  status: zweryfikowano
   plik: cke/zasady-oceniania.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
 - typ: wymagania
   dokument: klucz
   naglowek: Wymagania podstawy programowej
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
 - typ: przyklady
   dokument: klucz
   naglowek: Przykłady CKE
-  strony_pdf: *id001
-  status: oczekuje
+  strony_pdf: []
+  status: nie_wystepuje
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: 1. Realizacja tematu wypowiedzi
+  strony_pdf:
+  - 16
+  - 21
+  status: zweryfikowano
+  plik: cke/realizacja-tematu.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: 3. Kompetencje literackie i kulturowe
+  strony_pdf:
+  - 17
+  - 22
+  - 23
+  status: zweryfikowano
+  plik: cke/kompetencje-literackie.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: 4. Kompozycja tekstu
+  strony_pdf:
+  - 17
+  - 18
+  - 23
+  status: zweryfikowano
+  plik: cke/kompozycja.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: 5. Styl
+  strony_pdf:
+  - 18
+  - 23
+  status: zweryfikowano
+  plik: cke/styl.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: 6. Język
+  strony_pdf:
+  - 18
+  - 19
+  - 24
+  status: zweryfikowano
+  plik: cke/jezyk.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: 7. Ortografia
+  strony_pdf:
+  - 19
+  - 25
+  status: zweryfikowano
+  plik: cke/ortografia.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
+- typ: zasady-oceniania
+  dokument: klucz
+  naglowek: 8. Interpunkcja
+  strony_pdf:
+  - 20
+  - 25
+  status: zweryfikowano
+  plik: cke/interpunkcja.md
+  kontrola: Dwukrotne porównanie treści i wyróżnień z obrazem wskazanych stron PDF.
 lektury_z_dotychczasowego_opracowania:
 - tytul: lektura obowiązkowa
   rola: dowolny wybór
