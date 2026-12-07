@@ -10,6 +10,7 @@
     status.className = "e8-mathjax-status";
     status.textContent = "Przygotowywanie czytelnego zapisu wzorów…";
     root.querySelector(".e8-m-intro")?.append(status);
+    const officialFormulas = [...root.querySelectorAll(".e8-tex")];
 
     window.MathJax = {
       tex: {
@@ -44,8 +45,9 @@
           }
         }).then(() => {
           const rendered = root.querySelectorAll(".e8-m-eq mjx-container").length;
-          if (rendered < 74) {
-            status.textContent = "Uwaga: wyrenderowano " + rendered + " z 74 wzorów. Spróbuj ponownie odświeżyć stronę.";
+          const missingOfficial = officialFormulas.some((formula) => !formula.querySelector("mjx-container") || formula.querySelector("mjx-merror"));
+          if (rendered < 74 || missingOfficial) {
+            status.textContent = "Niektóre wzory LaTeX nie zostały wyrenderowane. Odśwież stronę.";
             status.classList.add("is-error");
           } else {
             status.remove();
