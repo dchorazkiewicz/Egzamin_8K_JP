@@ -1,0 +1,975 @@
+{
+  "wersja_kodowania": "0.1",
+  "status": "pilot",
+  "sesja": "2026/styczen-probny",
+  "zrodlo_drzewo": "0436a57bed479db8e1848ae8db04f6c1a1e25041",
+  "odczyt": "Polecenia i panele CKE w wygenerowanym HTML; ścieżki do modułów CKE z main. Punktacja podpunktów według odrębnych zasad CKE.",
+  "html_blob": "27b4040c29dd9e547f92267de1ee52f9ef10e394",
+  "liczba_zadan": 20,
+  "liczba_jednostek": 22,
+  "suma_pkt": 45,
+  "rekordy": [
+    {
+      "id": "jezyk-polski/2026/styczen-probny/01",
+      "numer": "1",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Ocena zgodności twierdzeń o reakcji uczestników rozmowy i odczytaniu szyfru w liście.",
+      "operacje": [
+        "ocena-zgodnosci-z-tekstem"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Szatan z siódmej klasy",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/01/cke/polecenie.md",
+          "blob_sha": "2855283b924b46fee617ca2b41cd669e7d115f0b"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/01/cke/rozwiazania.md",
+          "blob_sha": "ea621ffd19410d3e0d742556dace02433d344f2c"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/01/cke/wymagania.md",
+          "blob_sha": "3dcd14916f8ef72d129421f340d53439ec3d0ee1"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/01/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/01/zadanie.yml",
+          "blob_sha": "805dc5829bf3bf144a7d9cc7cbd60889d4734354"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/02",
+      "numer": "2",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Wybór poprawnej informacji o dostarczeniu, miejscu i odczytywaniu listu.",
+      "operacje": [
+        "lokalizacja-informacji",
+        "ocena-zgodnosci-z-tekstem"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Szatan z siódmej klasy",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/02/cke/polecenie.md",
+          "blob_sha": "0cfedc1bc71aa9378733808e105e984bb1ddd5e5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/02/cke/rozwiazania.md",
+          "blob_sha": "178481050188cf00d7d9cd5a11e43ab8fab9294f"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/02/cke/wymagania.md",
+          "blob_sha": "d29f7bb79ff6442754b1f27427c83f547ac1825e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/02/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/02/zadanie.yml",
+          "blob_sha": "dd6dd8006a2323ff3e2777c4dba80ae7d5cd1f85"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/03",
+      "numer": "3",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Wyjaśnienie przyczyny zdumienia profesora po przeczytaniu listu.",
+      "operacje": [
+        "wnioskowanie-z-tekstu",
+        "wyjasnienie-przyczyny"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Szatan z siódmej klasy",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/03/cke/polecenie.md",
+          "blob_sha": "9838591837433217ee2bd0b4c086b1b7d089eb4b"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/03/cke/przyklady.md",
+          "blob_sha": "5be29e5a69ad9ee07622c969a9a924523dfc61ed"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/03/cke/wymagania.md",
+          "blob_sha": "940a4630df1ee47c818f36cee68877085b5274a7"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/03/cke/zasady-oceniania.md",
+          "blob_sha": "1562c9d383c818c826dae6b1c088b3a37d87cf93"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/03/zadanie.yml",
+          "blob_sha": "da045056692d2013128dd619a0ea07cb729873e1"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/04",
+      "numer": "4",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Ocena twierdzeń dotyczących reakcji matematyka oraz tego, kto zauważył błąd w nazwie miejscowości.",
+      "operacje": [
+        "ocena-zgodnosci-z-tekstem"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Szatan z siódmej klasy",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/04/cke/polecenie.md",
+          "blob_sha": "fc91de25d6374afb08e1b70793ce39647a5f504e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/04/cke/rozwiazania.md",
+          "blob_sha": "446992fe9fe5912f006fe029c3861b3dbd236489"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/04/cke/wymagania.md",
+          "blob_sha": "d29f7bb79ff6442754b1f27427c83f547ac1825e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/04/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/04/zadanie.yml",
+          "blob_sha": "4feb8d550fac01e83c3e8cad477f0d83c1f916ba"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/05",
+      "numer": "5",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "opis": "Rozpoznanie przenośnego znaczenia sformułowania o młodej głowie oraz jego sensu w kontekście.",
+      "operacje": [
+        "znaczenie-przenosne",
+        "interpretacja-frazeologizmu"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Szatan z siódmej klasy",
+          "rola": "kontekst-jezykowy"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/05/cke/polecenie.md",
+          "blob_sha": "84649bba68e9ced6ce04748c3d1811cca5afbf81"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/05/cke/rozwiazania.md",
+          "blob_sha": "85a467b0090564e252b2736d9759feab7529eb41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/05/cke/wymagania.md",
+          "blob_sha": "eda3119ea6d47525d4fc8d9cbc21f38cb7e882ed"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/05/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/05/zadanie.yml",
+          "blob_sha": "845f3b9396eea133996015c42114cf81d803b4b7"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/06",
+      "numer": "6",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "opis": "Dobór frazeologizmu odpowiadającego pomysłowości Adasia.",
+      "operacje": [
+        "dobor-frazeologizmu"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Szatan z siódmej klasy",
+          "rola": "kontekst-jezykowy"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/06/cke/polecenie.md",
+          "blob_sha": "b13188d10dd83b9c8ea7b007a64e697adc08f055"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/06/cke/rozwiazania.md",
+          "blob_sha": "223b7836fb19fdf64ba2d3cd6173c6a283141f78"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/06/cke/wymagania.md",
+          "blob_sha": "b7f65bbc6fbe187b73719a2576e1c9c1f309b25c"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/06/cke/zasady-oceniania.md",
+          "blob_sha": "b942384995634f565f26b544cb18ebf704ddaeee"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/06/zadanie.yml",
+          "blob_sha": "8167133110b75a38a4b53e03a2c7b42cabf21fae"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/07.1",
+      "numer": "7.1",
+      "maks_pkt": 1,
+      "obszar": "argumentowanie",
+      "tryb_wiedzy_literackiej": "tekst-podany",
+      "opis": "Uzasadnienie, że określenie Adasia jako lisa trafnie opisuje go na podstawie fragmentu.",
+      "operacje": [
+        "charakterystyka-bohatera",
+        "argument-z-fragmentu"
+      ],
+      "problemy_otwarte": [
+        "spryt-i-pomyslowosc"
+      ],
+      "utwory": [
+        {
+          "tytul": "Szatan z siódmej klasy",
+          "rola": "tekst-glowny"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/cke/wymagania.md",
+          "blob_sha": "37c8666e766dfe3a4f88ff75b3d785e9514b4c14"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/01/cke/polecenie.md",
+          "blob_sha": "f1353442ed78d618af5592455c8f0bc08ec7aac3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/01/cke/przyklad-02.md",
+          "blob_sha": "e406f54a7988efc872c6c4fb1c4d8fbb55d06c81"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/01/cke/przyklady.md",
+          "blob_sha": "f4cd0479a40adc1398f98970561cd388c2eaf265"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/01/cke/zasady-oceniania.md",
+          "blob_sha": "62fb8ac4e3c972e94ca5e2b91df034b9bf92cfe3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/01/zadanie.yml",
+          "blob_sha": "43de22ad78bc896e13573af2de1f3448d5fed9fe"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/07.2",
+      "numer": "7.2",
+      "maks_pkt": 2,
+      "obszar": "argumentowanie",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Wybór bohatera innej lub tej samej dopuszczonej lektury pasującego do określenia lis; uzasadnienie sytuacją.",
+      "operacje": [
+        "dobor-lektury-i-bohatera",
+        "uzasadnienie-literackie",
+        "argument-ze-sceny"
+      ],
+      "problemy_otwarte": [
+        "spryt-i-przebieglosc"
+      ],
+      "utwory": [],
+      "wybor_dowolnej_lektury": true,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/cke/wymagania.md",
+          "blob_sha": "37c8666e766dfe3a4f88ff75b3d785e9514b4c14"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/polecenie.md",
+          "blob_sha": "46a0903db0f624bc34aad9105ad2b68705315794"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/przyklady.md",
+          "blob_sha": "4e0cf660e821f39bb01df001f26183327bada7e7"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/uwagi.md",
+          "blob_sha": "84409ab916b8c62bdc7a23f2ebc9a27df9d2876e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/cke/zasady-oceniania.md",
+          "blob_sha": "d21771f567088cca15ac4b9c4cd85e2a15c8d3f4"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/07/podpunkty/02/zadanie.yml",
+          "blob_sha": "b456324ec4ce10b4cf585d2f4801cabdfca3ff06"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/08",
+      "numer": "8",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "opis": "Rozpoznanie spójnika i dobranie zamiennika zachowującego sens wypowiedzenia.",
+      "operacje": [
+        "czesci-mowy",
+        "spojniki",
+        "zachowanie-sensu"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Szatan z siódmej klasy",
+          "rola": "kontekst-jezykowy"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/08/cke/polecenie.md",
+          "blob_sha": "78ea2d999dd17929f3fe6a265ca1e3fb869e9aaf"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/08/cke/rozwiazania.md",
+          "blob_sha": "f6cbec865e38fd5186a31dc54616acb7f959300d"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/08/cke/wymagania.md",
+          "blob_sha": "5a989db76f67fd2108e42687f3618ecdfdbfedfa"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/08/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/08/zadanie.yml",
+          "blob_sha": "2473794514d315ed15a212ecd4f7b67fdd28b1de"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/09",
+      "numer": "9",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "opis": "Wskazanie zamiennika słowa przeto, który zmienia sens wypowiedzenia.",
+      "operacje": [
+        "spojniki",
+        "znaczenie-w-kontekscie"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Szatan z siódmej klasy",
+          "rola": "kontekst-jezykowy"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/09/cke/polecenie.md",
+          "blob_sha": "15af948b46c6c0591515fe5dc35151756ed4131e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/09/cke/rozwiazania.md",
+          "blob_sha": "178481050188cf00d7d9cd5a11e43ab8fab9294f"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/09/cke/wymagania.md",
+          "blob_sha": "b7d8674f3796c82cc054b6e56df86705063e9db6"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/09/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/09/zadanie.yml",
+          "blob_sha": "d24f23b04e88dc6e162e2fcbac4506c968657b22"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/10",
+      "numer": "10",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "kontekst-jezykowy",
+      "opis": "Wstawienie trzech brakujących znaków interpunkcyjnych do uczniowskiej wersji listu.",
+      "operacje": [
+        "interpunkcja"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Szatan z siódmej klasy",
+          "rola": "kontekst-jezykowy"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/10/cke/polecenie.md",
+          "blob_sha": "7efeb0620caf0b01c43e264b324053d1f246f1ab"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/10/cke/rozwiazania.md",
+          "blob_sha": "7b7b25003ab0c7b470fa2bff726513ea8c99eede"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/10/cke/wymagania.md",
+          "blob_sha": "af1ea7cabd6bc63bdaaa102436694c1ae6e016cf"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/10/cke/zasady-oceniania.md",
+          "blob_sha": "12e01e065c3ebf913fd63bbabac9a785d5e8bd93"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/10/zadanie.yml",
+          "blob_sha": "2c919cf93cad8bbb1192805ea6b864757d8bebda"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/11.1",
+      "numer": "11.1",
+      "maks_pkt": 1,
+      "obszar": "analiza-literacka",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Rozpoznanie tytułu utworu z fragmentu o Marleyu.",
+      "operacje": [
+        "rozpoznanie-utworu"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [
+        {
+          "tytul": "Opowieść wigilijna",
+          "rola": "rozpoznawana"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/11/cke/wymagania.md",
+          "blob_sha": "496a2b7dd21cb90263745cbc9ac43d9eb1fc84d7"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/11/podpunkty/01/cke/polecenie.md",
+          "blob_sha": "68c635024d5b9228cc2185a0553000d234bf2989"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/11/podpunkty/01/cke/rozwiazania.md",
+          "blob_sha": "d1341c6eb6e1c45cc1673aef6f8de83f69eeab8d"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/11/podpunkty/01/cke/zasady-oceniania.md",
+          "blob_sha": "50be86ca92dea3c13ff7a6c568a0f350ecbf1c82"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/11/podpunkty/01/zadanie.yml",
+          "blob_sha": "3905b2555c320f120010213ec74ba6e0690edc95"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/11.2",
+      "numer": "11.2",
+      "maks_pkt": 1,
+      "obszar": "analiza-literacka",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Wyjaśnienie na podstawie całej lektury, przed czym Marley ostrzega głównego bohatera.",
+      "operacje": [
+        "odtworzenie-kontekstu-fabuly",
+        "wyjasnienie-motywacji"
+      ],
+      "problemy_otwarte": [
+        "przestroga-przed-skutkami-bledow"
+      ],
+      "utwory": [
+        {
+          "tytul": "Opowieść wigilijna",
+          "rola": "wskazana-przez-fragment"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/11/cke/wymagania.md",
+          "blob_sha": "496a2b7dd21cb90263745cbc9ac43d9eb1fc84d7"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/11/podpunkty/02/cke/polecenie.md",
+          "blob_sha": "65ab1efadf6ec9bc0a2cd0720c920a6b4ec50e61"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/11/podpunkty/02/cke/przyklady.md",
+          "blob_sha": "4f4a671ebccd5f9c102f699814d5e96f681c90a7"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/11/podpunkty/02/cke/zasady-oceniania.md",
+          "blob_sha": "6e14b1e61d5dfc5d81c781547f9f60d9d68e6a7a"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/11/podpunkty/02/zadanie.yml",
+          "blob_sha": "bde02e5c09f3d51ab1f73dc0ec9712911484adea"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/12",
+      "numer": "12",
+      "maks_pkt": 2,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Streszczenie tekstu o śmiechu: temat, główne treści i odpowiedni poziom ogólności.",
+      "operacje": [
+        "streszczanie",
+        "hierarchizacja-informacji"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/12/cke/polecenie.md",
+          "blob_sha": "6232d2f80db9251584fc904d5244df196b565f15"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/12/cke/przyklady.md",
+          "blob_sha": "e08609c25620025d6f33097f44abd317c78c0295"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/12/cke/uwagi.md",
+          "blob_sha": "bf3ee7ac363ad65d2b800985eb312df76378675e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/12/cke/wymagania.md",
+          "blob_sha": "00c3bb1f89652d9e49b68047425f69bf76804911"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/12/cke/zasady-oceniania.md",
+          "blob_sha": "d8f3de72bf847ef7f0fb0be505cfbc3db1cfa1a7"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/12/zadanie.yml",
+          "blob_sha": "6a69bb62bc0a9cc57996ce1be1e914cb9da95743"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/13",
+      "numer": "13",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Ocena prawdziwości dwóch twierdzeń o wartości śmiechu.",
+      "operacje": [
+        "ocena-zgodnosci-z-tekstem"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/13/cke/polecenie.md",
+          "blob_sha": "e3be79a1ee2c03e34822173700087530505b6710"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/13/cke/rozwiazania.md",
+          "blob_sha": "17cf231f4317da5e38f407cd650197f186746bbc"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/13/cke/wymagania.md",
+          "blob_sha": "649eb66a67492fb876561ce9b6911605cd4a3651"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/13/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/13/zadanie.yml",
+          "blob_sha": "032e878ef389b3bef436573ceddd16828d1649ca"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/14",
+      "numer": "14",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Wybór pytania, na które odpowiada drugi akapit tekstu o śmiechu.",
+      "operacje": [
+        "dopasowanie-pytania-do-akapitu"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/14/cke/polecenie.md",
+          "blob_sha": "ba5f0af02cc3a29da158544f67774a7faf1a60f8"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/14/cke/rozwiazania.md",
+          "blob_sha": "3cc58df83752123644fef39faab2393af643b1d2"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/14/cke/wymagania.md",
+          "blob_sha": "649eb66a67492fb876561ce9b6911605cd4a3651"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/14/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/14/zadanie.yml",
+          "blob_sha": "11c98d67d7eab1dc465b62712391680086a37f75"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/15",
+      "numer": "15",
+      "maks_pkt": 1,
+      "obszar": "czytanie",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Wybór informacji zgodnej z czwartym akapitem tekstu o śmiechu.",
+      "operacje": [
+        "lokalizacja-informacji",
+        "ocena-zgodnosci-z-tekstem"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/15/cke/polecenie.md",
+          "blob_sha": "e8b73575192591df32fee73259398b0c80d40f42"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/15/cke/rozwiazania.md",
+          "blob_sha": "3cc58df83752123644fef39faab2393af643b1d2"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/15/cke/wymagania.md",
+          "blob_sha": "649eb66a67492fb876561ce9b6911605cd4a3651"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/15/cke/zasady-oceniania.md",
+          "blob_sha": "cd15554b716a880428994fd6548e62705217f353"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/15/zadanie.yml",
+          "blob_sha": "98806637305c0773f3d146765df4f6478d942a2c"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/16",
+      "numer": "16",
+      "maks_pkt": 1,
+      "obszar": "analiza-literacka",
+      "tryb_wiedzy_literackiej": "znajomosc-poza-fragmentem",
+      "opis": "Wybór jednej z dwóch wskazanych lektur; przywołanie komicznej sytuacji i wyjaśnienie komizmu.",
+      "operacje": [
+        "dobor-sceny",
+        "interpretacja-komizmu",
+        "uzasadnienie-literackie"
+      ],
+      "problemy_otwarte": [
+        "komizm-sytuacji"
+      ],
+      "utwory": [
+        {
+          "tytul": "Zemsta",
+          "rola": "wskazana-alternatywa"
+        },
+        {
+          "tytul": "Artysta",
+          "rola": "wskazana-alternatywa"
+        }
+      ],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/polecenie.md",
+          "blob_sha": "ebd4a25d4e7f7ba0e2afbd45c2e178a0d54546e5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/przyklady.md",
+          "blob_sha": "31f6dd5dc7f3390f45cd7e527feeb3a14bc85b1e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/wymagania.md",
+          "blob_sha": "bb32d7b50f9f1ba9bd1eff4fabb7225cb5f62783"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/16/cke/zasady-oceniania.md",
+          "blob_sha": "a94d4facd89ece57a099d5f841b852d3409c77a5"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/16/zadanie.yml",
+          "blob_sha": "94e55d73b558dc4a6fa31ac4f599eea0a69669cd"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/17",
+      "numer": "17",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Rozpoznanie trybu rozkazującego oraz jego funkcji w wypowiedzi autorki.",
+      "operacje": [
+        "tryby-czasownika",
+        "funkcja-wypowiedzi"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/17/cke/polecenie.md",
+          "blob_sha": "b31735ccd774c496ef7bf99b644c349039c86127"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/17/cke/rozwiazania.md",
+          "blob_sha": "fdd343bb8efd735e092defa5f1c0dd3d16e8ca0a"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/17/cke/wymagania.md",
+          "blob_sha": "6ab2a27bfe8c12ceae87057c742b90bd8ea6cd66"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/17/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/17/zadanie.yml",
+          "blob_sha": "e5da29895234a1ce294701a4802d9a9e5436693e"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/18",
+      "numer": "18",
+      "maks_pkt": 1,
+      "obszar": "jezyk",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Ułożenie dwóch zdań ilustrujących homonimię słowa staw.",
+      "operacje": [
+        "homonimia",
+        "tworzenie-zdan"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/18/cke/polecenie.md",
+          "blob_sha": "d57eee0b8f376950c805ef0ecac1c0a6ed142872"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/18/cke/przyklady.md",
+          "blob_sha": "79ece5e6875cbe2100e5eb6eb88ed1620e5b631c"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/18/cke/wymagania.md",
+          "blob_sha": "5de2b858784256661d76b94d3857d3964756e626"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/18/cke/zasady-oceniania.md",
+          "blob_sha": "8cf2505d5738c3a2b9e1a61380742fa275acaf41"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/18/zadanie.yml",
+          "blob_sha": "4777a0acea9c63b13a11295cc8fb23ad49bbf69f"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/19",
+      "numer": "19",
+      "maks_pkt": 3,
+      "obszar": "wypowiedz-uzytkowa",
+      "tryb_wiedzy_literackiej": "nie-dotyczy",
+      "opis": "Zaproszenie na wykład o śmiechu z dwoma argumentami zachęcającymi, w tym jednym tematycznym.",
+      "operacje": [
+        "zaproszenie",
+        "perswazja",
+        "poprawnosc-jezykowa"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": false,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/19/cke/polecenie.md",
+          "blob_sha": "51aa779650b246deac3d6c8fa139fa3b371d4246"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/19/cke/przyklady.md",
+          "blob_sha": "55ed0531ad4f95cf3a87bb5ae49222703da03f54"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/19/cke/uwagi.md",
+          "blob_sha": "ccd10af73eccdc07186e4b6ede6604c6176781ef"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/19/cke/wymagania.md",
+          "blob_sha": "17c83696389b7041ef1a6fcb7ecd7950e13ae3a1"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/19/cke/zasady-oceniania.md",
+          "blob_sha": "27b63ab8d782e5416e9848594471c4366dd18245"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/19/zadanie.yml",
+          "blob_sha": "3cd8c48a8b80984cfafe065766626c515f81b653"
+        }
+      ]
+    },
+    {
+      "id": "jezyk-polski/2026/styczen-probny/20",
+      "numer": "20",
+      "maks_pkt": 20,
+      "obszar": "wypracowanie",
+      "tryb_wiedzy_literackiej": "odwolanie-w-wypracowaniu",
+      "opis": "Rozprawka o optymizmie albo opowiadanie z wymaganym pomyślnym skutkiem humoru narratora.",
+      "operacje": [
+        "argumentowanie-lub-tworzenie-fabuly",
+        "funkcjonalne-wykorzystanie-lektury",
+        "kompozycja",
+        "poprawnosc-jezykowa"
+      ],
+      "problemy_otwarte": [],
+      "utwory": [],
+      "wybor_dowolnej_lektury": true,
+      "zrodla": [
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/cke/interpunkcja.md",
+          "blob_sha": "52ae65d7944fd9ad7ab947a2020905f162bed517"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/cke/jezyk.md",
+          "blob_sha": "4bb1911e845f76ec306e44ce00c4d6ebf651713c"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/cke/kompetencje-literackie.md",
+          "blob_sha": "8f1cddc1f5c63ed9eacc4cd45e5cba746a4fc5ea"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/cke/kompozycja.md",
+          "blob_sha": "c868eda3a8a2f298d056a2d894673d4c044244a3"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/cke/ortografia.md",
+          "blob_sha": "77d1f75dda873f65d67e67e1ef8c1d5afae1b864"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/cke/polecenie.md",
+          "blob_sha": "4e3e492cbed941d57ccb3af85373ed31af9c5371"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/cke/realizacja-tematu.md",
+          "blob_sha": "176a65b66a7a32eff04c303e2f4cfa7db61ab008"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/cke/styl.md",
+          "blob_sha": "826be71c4aa55b5c3307d8f6ff0c6ecb252f63e2"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/cke/zasady-oceniania.md",
+          "blob_sha": "cee1fee527dcf91e00007902fff67f34b5acb692"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/01/cke/elementy-retoryczne.md",
+          "blob_sha": "cdb5366489a3a48872e617844451f6f33107675b"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/01/cke/polecenie.md",
+          "blob_sha": "66d25f5fa47505015d743259de1d4939aa55ff0d"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/01/cke/uwagi.md",
+          "blob_sha": "be9c9bed800eaef0d6bf5644ddf57df24b5750fd"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/01/cke/wymagania.md",
+          "blob_sha": "2f74d311bf737235f6cc4e7f7da0c3618c9714f8"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/02/cke/elementy-tworcze.md",
+          "blob_sha": "c3b45e4423e07f1dab16e448cabcd1d4c48c2fae"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/02/cke/polecenie.md",
+          "blob_sha": "afdf764df6293b910a7e870ce54a0a6c07101eae"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/02/cke/realizacja-tematu-uwaga.md",
+          "blob_sha": "005151c43d848b99bc4b06ed05b3553307653e2e"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/02/cke/uwagi.md",
+          "blob_sha": "d68d9a687b8bf3e42344214fdc745ee6c5cd00c8"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/tematy/02/cke/wymagania.md",
+          "blob_sha": "882932bc0d21cdce5013fa51445cdd2973db84d4"
+        },
+        {
+          "plik": "content/jezyk-polski/2026/styczen-probny/zadania/20/zadanie.yml",
+          "blob_sha": "b89b0ea8494ad7762c8bf5d4413efbb783ef7a19"
+        }
+      ]
+    }
+  ]
+}
