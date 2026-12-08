@@ -20,6 +20,14 @@
     if (b && buttons.has(b.dataset.laAction)) buttons.get(b.dataset.laAction)();
   });
   const titleOf = id => workMap.get(id)?.title ?? id;
+  const sourceNames = {polecenie:"polecenie", wymagania:"wymagania CKE", rozwiazanie:"rozwiązanie CKE",
+    przyklad_pelny:"przykład pełnopunktowy", przyklad_czesciowy:"przykład częściowy",
+    przyklad_zero:"przykład za 0 pkt", przyklad_skladnik:"składnik przykładowej odpowiedzi",
+    przyklad_bez_oceny:"przykład bez jednoznacznej punktacji",
+    kryteria:"zasady oceniania lub uwagi", klucz:"wzmianka w odpowiedzi lub przykładzie"};
+  const answerRoles = ["rozwiazanie", "przyklad_pelny", "przyklad_czesciowy", "przyklad_zero", "przyklad_skladnik", "przyklad_bez_oceny"];
+  const selectedRoles = role => role==="both"?["polecenie", "wymagania", "rozwiazanie", "przyklad_pelny"]:
+    role==="klucz"?answerRoles:[role];
   const examLabel = id => {const e=examMap.get(id);return e ? e.year+" • "+e.label : String(id);};
   const link = (url, label) => '<a href="'+esc(url)+'">'+esc(label)+'</a>';
   const yearOf = item => examMap.get(item.exam)?.year;
@@ -62,7 +70,11 @@
   function taskDetail(id,r,c,items,mode) {
     const sorted=uniq(items,x=>x.exam+":"+x.id).sort((a,b)=>a.exam.localeCompare(b.exam)||Number(a.n??0)-Number(b.n??0));
     detail(id,r.label+" • "+c.label+" ("+sorted.length+(mode==="main"?" arkuszy)":" zadań)"),sorted,x=>{
-      const roles=x.roles?.length?" — "+esc(x.roles.join(" / ")):"";
+      const evidence=x.matchingEvidence?.map(e=>{
+        const label=sourceNames[e.role] + (e.points===null?"":" · "+e.points+"/"+e.maximum+" pkt");
+        return e.url?link(e.url,label):esc(label);
+      });
+      const roles=evidence?.length?" — "+[...new Set(evidence)].join(" / "):x.roles?.length?" — "+esc(x.roles.map(k=>sourceNames[k]).join(" / ")):"";
       return link(x.url,examLabel(x.exam)+(x.n?" · zad. "+x.n:" · tekst główny"))+roles;
     });
   }
@@ -83,9 +95,10 @@
       const items=s.exams.flatMap(e=>e.main.map(m=>({id:e.id+":"+m.work,exam:e.id,work:m.work,url:m.url})));
       rows=yearRows(items,wr,s,(r,x)=>x.filter(i=>i.work===r.id),x=>x.exam);
     }else{
+      const roles=selectedRoles(role);
       rows=yearRows(s.tasks,wr,s,(r,x)=>x.flatMap(t=>{
-        const roles=["polecenie","klucz"].filter(k=>(role==="both"||role===k)&&t.titles[k].includes(r.id));
-        return roles.length?[{...t,roles}]:[];
+        const matchingEvidence=t.evidence.filter(e=>roles.includes(e.role)&&(e.works.includes(r.id)||e.contextual_works.includes(r.id)));
+        return matchingEvidence.length?[{...t,matchingEvidence}]:[];
       }),x=>metric==="exams"?x.exam:x.id);
     }
     table("works-heat",years(s),rows,(r,c,items)=>taskDetail("works-detail",r,c,items,role),{rowLabel:"Utwór"});
@@ -93,10 +106,11 @@
   }
   function renderPeople(s) {
     const role=$("person-role").value,wid=$("person-work").value;
+    const roles=selectedRoles(role);
     const pRows=data.works.filter(w=>wid==="all"||w.id===wid).flatMap(w=>w.people.filter(p=>matches(s.q,p.name,w.title)).map(p=>({id:p.id,label:p.name,sub:w.title})));
     const rows=yearRows(s.tasks,pRows,s,(r,x)=>x.flatMap(t=>{
-      const roles=["polecenie","klucz"].filter(k=>(role==="both"||role===k)&&t.people[k].includes(r.id));
-      return roles.length?[{...t,roles}]:[];
+      const matchingEvidence=t.evidence.filter(e=>roles.includes(e.role)&&e.people.includes(r.id));
+      return matchingEvidence.length?[{...t,matchingEvidence}]:[];
     }),x=>x.id);
     const visible=showAllPeople?rows:rows.slice(0,25);
     table("people-heat",years(s),visible,(r,c,items)=>taskDetail("people-detail",r,c,items,"people"),{rowLabel:"Bohater"});
