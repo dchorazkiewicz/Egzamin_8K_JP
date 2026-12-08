@@ -44,24 +44,14 @@ Cytaty i szczegóły wydarzeń sprawdzaj w tekście lektury. Jeśli korzystasz z
 
 W źródłach zapisuj podpis autora lub redakcji, jeśli artykuł go podaje. Sprawdzaj, do kogo odnosi się podpis „Autor”, ponieważ na Poezja.org może on wskazywać autora lektury. [Przykład z podpisem autora opracowania](https://poezja.org/wz/interpretacja/6699/Czego_nauczyl_cie_Maly_Ksiaze_Rozprawka_na_podstawie_Malego_Ksiecia) · [Przykład z podpisem redakcji KLP.pl](https://klp.pl/maly-ksiaze/a-10999.html)
 
-## Dziesięć lektur do powtórki motywów
+## Dostępność wybranych lektur do powtórki
 
-Zestawienie z 7 grudnia 2026 r. Liczba oznacza różne zastosowania przypisane scenom danej lektury w roboczej macierzy, opartej na przeglądzie 22 arkuszy z lat 2017–2026. Przy dziewięciu zastosowaniach *Balladyna* jest wyżej dzięki większej liczbie powiązań z zadaniami CKE. Remis na miejscach 9–10 pozostaje. [Macierz scen](../analizy/jezyk-polski/macierze/sceny-literackie.yml)
+Poniższe tytuły przydają się przy ćwiczeniu argumentacji na przykładach z banku scen. Przy doborze lektur do zakupu sprawdź wykaz dla roku egzaminu oraz rolę utworu w konkretnym zadaniu. Strona analiz pozwala sprawdzić, czy tytuł wystąpił w poleceniu, wymaganiach albo w przykładzie ocenionym przez CKE. [Analizy wystąpień i scen](https://dchorazkiewicz.github.io/Egzamin_8K_JP/analizy-jezyk-polski/)
 
-| Lektura | Zastosowania w macierzy | Pełny PDF i EPUB w katalogu |
-| --- | ---: | --- |
-| Kamienie na szaniec | 18 | Brak |
-| Mały Książę | 16 | Tak |
-| Pan Tadeusz | 15 | Tak |
-| Zemsta Aleksandra Fredry | 12 | Tak |
-| Quo vadis | 10 | Tak |
-| Balladyna | 9 | Tak |
-| Opowieść wigilijna | 9 | Tak |
-| Hobbit, czyli tam i z powrotem | 6 | Brak |
-| Latarnik | 5 | Tak |
-| Artysta | 5 | Brak |
-
-Do powtórki korzystaj z siedmiu pełnych tekstów w katalogu. *Kamienie na szaniec*, *Hobbita* i zbiór opowiadań Mrożka z *Artystą* można szukać w bibliotece szkolnej lub publicznej. [Lista braków i odsyłacze do arkuszy](#brak-plików-dla-niżej-wymienionych-utworów)
+| Lektury | Pełny PDF i EPUB w katalogu |
+| --- | --- |
+| *Balladyna*, *Latarnik*, *Mały Książę*, *Opowieść wigilijna*, *Pan Tadeusz*, *Quo vadis*, *Zemsta* Aleksandra Fredry | Tak |
+| *Artysta*, *Hobbit, czyli tam i z powrotem*, *Kamienie na szaniec* | Brak. Pełne teksty można szukać w bibliotece szkolnej lub publicznej. |
 
 ## Utwory w arkuszach (15)
 

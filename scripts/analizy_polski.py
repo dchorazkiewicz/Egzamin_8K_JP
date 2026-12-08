@@ -2,8 +2,8 @@
 from pathlib import Path, PurePosixPath
 import json
 import re
-from collections import defaultdict
-from html import unescape
+from collections import Counter, defaultdict
+from urllib.parse import quote
 
 import yaml
 from bs4 import BeautifulSoup
@@ -20,6 +20,18 @@ AMBIGUOUS = {"zemsta", "artysta", "balladyna", "latarnik", "switezianka", "hobbi
              "dziady", "potop", "krzyzacy", "dar", "rota", "katarynka", "maly-ksiaze",
              "kopciuszek", "mikolajek"}
 SLUGS = { "kajko-i-kokosz-szkola-latania": "kajko-i-kokosz" }
+SOURCE_URL = "https://github.com/dchorazkiewicz/Egzamin_8K_JP/blob/main/"
+ANSWER_KINDS = {"przyklady", "przyklad", "rozwiazania", "rozwiazanie", "odpowiedz"}
+EXAMPLE_KINDS = {"przyklady", "przyklad"}
+EXAMPLE_HEADING = re.compile(
+    r"^(?:\d+(?:\.\d+)*\.\s+)?przykładow\w*\s+(?:ocenion\w*\s+)?"
+    r"(?:odpowied\w*|rozwiązani\w*|wypracowani\w*)\b", re.I
+)
+SCORE = re.compile(r"\bocenion\w*\s+na\s+(\d+)\s+(?:pkt\b|punkt\w*)", re.I)
+LIST_ITEM = re.compile(r"^ {0,3}[-+*•]\s+")
+COMPONENT = re.compile(r"^(?:Zdjęcie numer|Element graficzny)\s*:", re.I)
+ANSWER_TITLE = re.compile(r"^Tytuł (?:lektury(?: obowiązkowej)?|utworu)\s*:", re.I)
+ESSAY_CRITERION = re.compile(r"^\s*\*\*([1-8])\. [^\n]+?:\*\*\s*(\d+)\s+pkt\b", re.M)
 
 
 def load(path):
@@ -30,14 +42,17 @@ def boundary(pattern):
     return r"(?<!\w)(?:" + pattern + r")(?!\w)"
 
 
-def scan_text(path):
-    raw = path.read_text(encoding="utf-8")
+def scan_text(raw):
     soup = BeautifulSoup(markdown(raw, extensions=["tables", "md_in_html"]), "html.parser")
     for tag in soup(["script", "style"]):
         tag.decompose()
     marked = [x.get_text(" ", strip=True) for x in soup.select("em,i,cite")]
     for image in soup.find_all("img"):
-        image.replace_with(" " + image.get("alt", "") + " ")
+        alt = image.get("alt", "")
+        if re.match(r"^Okładk\w*\s*:", alt, re.I):
+            # Cover captions separate author and title with commas.
+            marked.extend(re.split(r",|\boraz\b|[()]", alt.split(":", 1)[1]))
+        image.replace_with(" " + alt + " ")
     plain = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
     marked += re.findall(r'„([^”]{1,140})”|«([^»]{1,140})»|"([^"]{1,140})"', plain)
     marked = [("".join(x) if isinstance(x, tuple) else x).strip(" .,:;„”«»\"") for x in marked]
@@ -91,33 +106,112 @@ def find_characters(parts, works, context):
     return found
 
 
-def node_sections(owner):
-    """Include child questions, but count their parent task only once."""
-    for meta in sorted([owner / "zadanie.yml", *owner.glob("**/zadanie.yml"),
-                        *owner.glob("**/temat.yml")]):
-        if not meta.is_file():
-            continue
-        data = load(meta)
+def node_sections(owner, task):
+    """Yield source sections with their original task, subquestion or topic."""
+    manifests = sorted(set(owner.rglob("zadanie.yml")) | set(owner.rglob("temat.yml")))
+    for meta in manifests:
+        data = task if meta == owner / "zadanie.yml" else load(meta)
         for entry in data.get("sekcje", []):
-            path = entry.get("plik")
-            kind = entry.get("typ")
-            document = entry.get("dokument")
-            if not path or entry.get("status") not in {"zweryfikowano", "przepisano"}:
+            if entry.get("status") == "nie_wystepuje":
                 continue
-            if (document == "arkusz" and kind == "polecenie"):
-                role = "polecenie"
-            elif document == "klucz" and kind in {"rozwiazania", "przyklady", "rozwiazanie", "odpowiedz", "przyklad"}:
-                role = "klucz"
-            else:
-                continue
-            yield role, meta.parent / path
+            yield data["id"], data.get("punkty") or task["punkty"], meta.parent, entry
+
+
+def example_blocks(raw):
+    """Keep the heading and line of each scored group or recognizable variant."""
+    lines = raw.splitlines()
+    start = 0
+    score = None
+    heading = None
+    body = []
+    variant_kind = None
+    for index, line in enumerate(lines):
+        prefix = BeautifulSoup(line.split("<br", 1)[0], "html.parser").get_text(" ") if "<" in line else line
+        prefix = prefix.strip(" *#_\t")
+        is_heading = bool(EXAMPLE_HEADING.match(prefix)) and len(prefix) < 150
+        list_item = bool(LIST_ITEM.match(line))
+        initial = LIST_ITEM.sub("", line).strip(" _*")
+        kind = None
+        if COMPONENT.match(initial):
+            kind = "component"
+        elif ANSWER_TITLE.match(initial):
+            kind = "title"
+        elif list_item:
+            kind = "list"
+        new_variant = kind and (kind == variant_kind or (heading and not any(s.strip() for s in body)))
+        if is_heading or new_variant:
+            if any(s.strip() for s in body):
+                yield start + 1, index, heading, score, "\n".join(body)
+            start = index
+            body = []
+            variant_kind = None
+        if is_heading:
+            heading = prefix
+            match = SCORE.search(prefix)
+            score = int(match.group(1)) if match else None
+        else:
+            if kind and not any(s.strip() for s in body):
+                variant_kind = kind
+            body.append(line)
+    if any(s.strip() for s in body):
+        yield start + 1, len(lines), heading, score, "\n".join(body)
+
+
+def collect_sections(owner, task, works):
+    sources = []
+    for unit, maximum, directory, entry in node_sections(owner, task):
+        kind, document = entry["typ"], entry["dokument"]
+        if document not in {"arkusz", "klucz"}:
+            continue
+        path = (directory / entry["plik"]) if entry.get("plik") else None
+        raw = path.read_text(encoding="utf-8") if path and path.is_file() else ""
+        blocks = list(example_blocks(raw)) if kind in EXAMPLE_KINDS else []
+        if not blocks:
+            blocks = [(1, len(raw.splitlines()), None, None, raw)]
+        relative = path.relative_to(ROOT).as_posix() if path else None
+        for line, end, heading, score, excerpt in blocks:
+            plain, marked = scan_text(excerpt)
+            heading = heading or entry.get("naglowek")
+            criteria = []
+            if score is None and kind in EXAMPLE_KINDS and heading:
+                match = SCORE.search(heading)
+                score = int(match.group(1)) if match else None
+            if score is None and kind in EXAMPLE_KINDS and "/temat-" in unit:
+                marks = ESSAY_CRITERION.findall(excerpt)
+                if [int(number) for number, _ in marks] == list(range(1, 9)):
+                    criteria = [int(points) for _, points in marks]
+                    score = sum(criteria)
+            role = "polecenie" if document == "arkusz" else "kryteria"
+            if document == "klucz":
+                if kind in EXAMPLE_KINDS:
+                    role = "przyklad_bez_oceny"
+                    if score == 0:
+                        role = "przyklad_zero"
+                    elif score == maximum:
+                        role = "przyklad_pelny"
+                    elif score is not None and score < maximum:
+                        role = "przyklad_czesciowy"
+                    elif score is None and COMPONENT.match(plain):
+                        role = "przyklad_skladnik"
+                elif kind in ANSWER_KINDS:
+                    role = "rozwiazanie"
+                elif kind == "wymagania":
+                    role = "wymagania"
+            sources.append({"unit": unit, "type": kind, "document": document, "role": role,
+                            "heading": heading, "status": entry.get("status"),
+                            "path": relative, "line": line, "end_line": end, "pages": entry.get("strony_pdf", []),
+                            "variant": entry.get("wersja") or entry.get("wariant"),
+                            "points": score, "maximum": maximum, "criterion_points": criteria, "text": plain,
+                            "url": SOURCE_URL + quote(relative) + f"#L{line}" if relative else None,
+                            "works": sorted(find_titles(plain, marked, works)), "marked": marked})
+    return sources
 
 
 def build_data():
     works = compile_dictionary()
     work_ids = {w["id"] for w in works}
-    exams, tasks = [], []
-    section_count = 0
+    exams, tasks, source_tasks = [], [], []
+    section_counts = Counter()
     for manifest in sorted(CONTENT.glob("*/*/egzamin.yml")):
         d = load(manifest)
         folder = manifest.parent
@@ -140,7 +234,9 @@ def build_data():
         exams.append({"id": exam_id, "year": year, "session": session,
                       "kind": session.rsplit("-", 1)[-1],
                       "label": session.replace("-", " "), "url": base_url,
-                      "main": main, "tasks": len(d["zadania"])})
+                      "main": main, "tasks": len(d["zadania"]),
+                      "documents": {kind: {"url": "../" + doc["pdf"], "sha256": doc.get("sha256")}
+                                    for kind, doc in d["dokumenty"].items() if doc.get("pdf")}})
         ctx = None
         for n in d["zadania"]:
             num = int(n)
@@ -149,30 +245,36 @@ def build_data():
             owner = folder / "zadania" / str(n).zfill(2)
             # Metadata number is the actual anchor (no padded 01).
             meta = load(owner / "zadanie.yml")
-            title_hits = {"polecenie": set(), "klucz": set()}
-            parts = {"polecenie": [], "klucz": []}
-            seen = set()
-            for role, path in node_sections(owner):
-                if (role, path) in seen:
-                    continue
-                seen.add((role, path))
-                section_count += 1
-                plain, marked = scan_text(path)
-                parts[role].append((plain, marked))
-                title_hits[role].update(find_titles(plain, marked, works))
-            # Use explicit names from both roles, and the preceding main text,
-            # only as context for ambiguous character names. Title counts remain explicit.
-            context = title_hits["polecenie"] | title_hits["klucz"] | ({ctx} if ctx else set())
-            # Unique character names can establish the work context (e.g. Cześnik).
-            all_parts = parts["polecenie"] + parts["klucz"]
-            unique = find_characters(all_parts, works, context)
-            context |= {x.split("::", 1)[0] for x in unique}
-            people = {role: sorted(find_characters(parts[role], works, context))
-                      for role in parts}
-            tasks.append({"id": meta["id"], "exam": exam_id, "n": num,
-                          "url": base_url + "#zadanie-" + str(meta["numer"]),
-                          "titles": {role: sorted(v) for role, v in title_hits.items()},
-                          "people": people})
+            sources = collect_sections(owner, meta, works)
+            title_hits = defaultdict(set, polecenie=set(), klucz=set())
+            for source in sources:
+                title_hits[source["role"]].update(source["works"])
+                if source["document"] == "klucz" and source["type"] in ANSWER_KINDS:
+                    title_hits["klucz"].update(source["works"])
+            required = title_hits.get("wymagania", set())
+            context = required if len(required) == 1 else {ctx} if ctx else set()
+            people = defaultdict(set, polecenie=set(), klucz=set())
+            evidence = []
+            for source in sources:
+                # Context is separate from the titles explicitly named in each example.
+                work_context = set(source["works"]) or context
+                source["work_context"] = sorted(work_context)
+                source["people"] = sorted(find_characters([(source["text"], source.pop("marked"))], works, work_context))
+                people[source["role"]].update(source["people"])
+                if source["document"] == "klucz" and source["type"] in ANSWER_KINDS:
+                    people["klucz"].update(source["people"])
+                contextual_works = sorted(required) if source["role"] == "przyklad_skladnik" and len(required) == 1 and not source["works"] else []
+                if source["works"] or source["people"] or contextual_works:
+                    fields = ("unit", "role", "type", "works", "people", "points", "maximum", "url")
+                    evidence.append({**{key: source[key] for key in fields}, "contextual_works": contextual_works})
+            section_counts.update(document for document, _, _, _ in {
+                (s["document"], s["unit"], s["type"], s["path"]) for s in sources
+            })
+            identity = {"id": meta["id"], "exam": exam_id, "n": num,
+                        "url": base_url + "#zadanie-" + str(meta["numer"])}
+            tasks.append({**identity, "titles": {role: sorted(v) for role, v in title_hits.items()},
+                          "people": {role: sorted(v) for role, v in people.items()}, "evidence": evidence})
+            source_tasks.append({**identity, "main_work": ctx, "sections": sources})
     exam_by_id = {e["id"]: e for e in exams}
     groups = load(ANALYSIS / "klasyfikacja/tematy-v0.1.yml")["grupy"]
     topics = []
@@ -193,8 +295,16 @@ def build_data():
             slug = "polski-" + proof["sesja"]
             proof["exam"] = url_map.get(slug)
             proof["url"] = "../opracowania/" + slug + "/#zadanie-" + proof["zadanie"].split(".")[0]
-    return {"years": sorted({e["year"] for e in exams}), "exams": exams,
-            "tasks": tasks, "sections": section_count,
+    coded_examples = {}
+    for path in sorted((ANALYSIS / "obserwacje/przyklady-cke").rglob("*.yml")):
+        for record in load(path)["rekordy"]:
+            source = record.get("zrodlo", {})
+            key = (source.get("plik"), source.get("pozycja"))
+            if all(key):
+                coded_examples[key] = record
+    return {"schema_version": 2, "years": sorted({e["year"] for e in exams}), "exams": exams,
+            "tasks": tasks, "sections": sum(section_counts.values()), "section_counts": dict(section_counts),
+            "source_tasks": source_tasks, "coded_examples": list(coded_examples.values()),
             "works": [{"id": w["id"], "title": w["tytul"],
                        "people": [{"id": w["id"] + "::" + p["name"], "name": p["name"]}
                                   for p in w["postacie"]]} for w in works],
@@ -204,6 +314,10 @@ def build_data():
 
 def on_files(files, *, config):
     data = build_data()
+    sources = {"schema_version": data["schema_version"], "exams": data["exams"], "tasks": data.pop("source_tasks"),
+               "coded_examples": data.pop("coded_examples"), "topics": data["topics"], "scenes": data["scenes"]}
+    files.append(File.generated(config, PAGE + "zrodla.json",
+                                content=json.dumps(sources, ensure_ascii=False, separators=(",", ":"))))
     files.append(File.generated(config, PAGE + "dane.json",
                                 content=json.dumps(data, ensure_ascii=False, separators=(",", ":"))))
     return files

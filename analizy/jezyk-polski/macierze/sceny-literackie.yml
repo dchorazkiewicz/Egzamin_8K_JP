@@ -283,7 +283,14 @@
           "zadanie": "9",
           "problem": "wyjaśnienie przyjaźni przez Lisa",
           "ocena": "składnik",
-          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9"
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9",
+          "zrodlo": {
+            "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+            "pozycja": 6,
+            "strony_pdf": [
+              7
+            ]
+          }
         }
       ],
       "zastosowania_do_sprawdzenia": [
@@ -348,7 +355,14 @@
           "zadanie": "9",
           "problem": "poszukiwanie przyjaciela",
           "ocena": "składnik",
-          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9"
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9",
+          "zrodlo": {
+            "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+            "pozycja": 5,
+            "strony_pdf": [
+              7
+            ]
+          }
         }
       ],
       "zastosowania_do_sprawdzenia": [
@@ -398,7 +412,14 @@
           "zadanie": "9",
           "problem": "przyjaźń z Pilotem",
           "ocena": "składnik",
-          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9"
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9",
+          "zrodlo": {
+            "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+            "pozycja": 2,
+            "strony_pdf": [
+              6
+            ]
+          }
         }
       ],
       "zastosowania_do_sprawdzenia": [
@@ -407,6 +428,87 @@
         "pomoc",
         "relacje",
         "cel-i-trudnosci"
+      ]
+    },
+    {
+      "id": "maly-ksiaze/zboze-przypomina-przyjaciela",
+      "lektura": "Mały Książę",
+      "bohater": "Lis, Mały Książę",
+      "sytuacja": "Kolor zboża przypomina Lisowi włosy Małego Księcia. Po rozstaniu widok zboża przywołuje wspomnienie przyjaciela.",
+      "dowody_cke": [
+        {
+          "sesja": "2026",
+          "zadanie": "9",
+          "problem": "więź i pamięć o przyjacielu",
+          "ocena": "składnik",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9",
+          "zrodlo": {
+            "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+            "pozycja": 1,
+            "strony_pdf": [
+              6
+            ]
+          }
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "przyjazn",
+        "pamiec-o-przyjacielu",
+        "budowanie-wiezi"
+      ]
+    },
+    {
+      "id": "maly-ksiaze/odlot-z-planety",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę",
+      "sytuacja": "Dzięki ptakom Mały Książę opuszcza swoją planetę i wyrusza szukać przyjaciela.",
+      "dowody_cke": [
+        {
+          "sesja": "2026",
+          "zadanie": "9",
+          "problem": "wyruszenie w poszukiwaniu przyjaźni",
+          "ocena": "składnik",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9",
+          "zrodlo": {
+            "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+            "pozycja": 3,
+            "strony_pdf": [
+              6
+            ]
+          }
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "przyjazn",
+        "podroz",
+        "cel-i-trudnosci"
+      ]
+    },
+    {
+      "id": "maly-ksiaze/ukaszenie-przez-zmije",
+      "lektura": "Mały Książę",
+      "bohater": "Mały Książę, Róża, Żmija",
+      "sytuacja": "Mały Książę ma nadzieję, że po ukąszeniu przez żmiję wróci do Róży.",
+      "dowody_cke": [
+        {
+          "sesja": "2026",
+          "zadanie": "9",
+          "problem": "nadzieja na powrót do przyjaciółki",
+          "ocena": "składnik",
+          "url": "https://dchorazkiewicz.github.io/Egzamin_8K_JP/opracowania/polski-2026/#zadanie-9",
+          "zrodlo": {
+            "plik": "content/jezyk-polski/2026/maj-glowny/zadania/09/cke/przyklady.md",
+            "pozycja": 4,
+            "strony_pdf": [
+              6
+            ]
+          }
+        }
+      ],
+      "zastosowania_do_sprawdzenia": [
+        "przyjazn",
+        "nadzieja",
+        "powrot-do-bliskich-miejsc"
       ]
     },
     {

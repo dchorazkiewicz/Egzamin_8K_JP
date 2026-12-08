@@ -6,8 +6,11 @@ Celem jest przygotowanie do argumentowania i pisania wypracowań, a nie klasyfik
 
 ## Dane
 
-- [Macierz scen i wątków](macierze/sceny-literackie.yml) — 29 historii, 13 utworów, 66 powiązań z zadaniami CKE. Pierwsza selekcja po przeglądzie 22 arkuszy z lat 2017–2026.
+- [Macierz scen i wątków](macierze/sceny-literackie.yml) — 32 historie, 13 utworów, 69 powiązań z zadaniami CKE. Selekcja po przeglądzie 22 arkuszy z lat 2017–2026, uzupełniona o wszystkie sześć przykładów do zadania 9 z maja 2026 r.
 - [Tematy wypracowań](obserwacje/tematy/) — wszystkie 44 polecenia z tych arkuszy, uporządkowane w pięciu plikach.
+- [Dane strony i indeks źródłowy](../../docs/analizy-jezyk-polski/index.md) — generator indeksuje sekcje przypisane do zadań, podpunktów i tematów, wraz z odsyłaczami do transkrypcji i stronami PDF. Przykład pełnopunktowy, częściowy, zerowy i bez podanej oceny mają osobne oznaczenia. Rozpoznane tytuły z polecenia, wymagań, rozwiązania i pozostałych sekcji klucza zachowują informację o pochodzeniu.
+
+Macierze scen opierają się na ręcznie sprawdzonych powiązaniach. Indeks rozpoznaje tytuły i postacie ze słownika i zachowuje treść sekcji do dalszej analizy. Przykłady bez jednoznacznej etykiety punktowej oraz tytuły spoza słownika wymagają sprawdzenia w odpowiednim fragmencie klucza przed zaliczeniem do konkretnego motywu lub sceny.
 
 ## Jak kontynuować
 
