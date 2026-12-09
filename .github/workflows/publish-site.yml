@@ -12,6 +12,8 @@ on:
       - "scripts/opracowania.py"
       - "scripts/baza_cke.py"
       - "scripts/analizy_polski.py"
+      - "scripts/felietony.py"
+      - "felietony/**"
       - "analizy/jezyk-polski/**"
       - "docs/analizy-jezyk-polski/**"
       - "docs/index.md"

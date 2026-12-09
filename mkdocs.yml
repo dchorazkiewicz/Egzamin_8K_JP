@@ -5,6 +5,7 @@ hooks:
   - scripts/opracowania.py
   - scripts/baza_cke.py
   - scripts/analizy_polski.py
+  - scripts/felietony.py
 
 watch:
   - content
@@ -13,6 +14,8 @@ watch:
   - scripts/baza_cke.py
   - scripts/analizy_polski.py
   - analizy/jezyk-polski
+  - felietony
+  - scripts/felietony.py
 
 extra_css:
   - stylesheets/e8-modern.css
@@ -23,6 +26,7 @@ extra_css:
   - stylesheets/e8-english.css
   - stylesheets/e8-math.css
   - stylesheets/e8-cke.css
+  - stylesheets/e8-felietony.css
 
 extra_javascript:
   - javascripts/e8-opracowania.js
@@ -38,6 +42,8 @@ nav:
   - Matematyka: "pdfs/?subject=matematyka"
   - Angielski: "pdfs/?subject=jezyk-angielski"
   - Analizy – język polski: analizy-jezyk-polski/index.md
+  - Felietony:
+      - Wszystkie felietony: felietony/index.md
 
 theme:
   name: material
