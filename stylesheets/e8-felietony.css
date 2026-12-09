@@ -1,0 +1,37 @@
+.md-typeset ul.e8-felietony-list {
+  display: grid;
+  gap: .55rem;
+  max-width: 40rem;
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .e8-felietony-list li {
+  margin: 0;
+}
+
+.md-typeset .e8-felietony-list a {
+  display: block;
+  padding: .85rem 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-left: .2rem solid var(--md-accent-fg-color);
+  border-radius: .35rem;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.md-typeset .e8-felietony-list a:hover,
+.md-typeset .e8-felietony-list a:focus-visible {
+  background: var(--md-accent-fg-color--transparent);
+  text-decoration: underline;
+}
+
+.md-typeset .e8-felieton {
+  max-width: 70ch;
+  line-height: 1.75;
+}
+
+.md-typeset .e8-felieton h1 {
+  line-height: 1.18;
+}
