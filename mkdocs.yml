@@ -34,6 +34,7 @@ extra_javascript:
   - javascripts/e8-study.js
   - javascripts/e8-tts.js
   - javascripts/e8-mathjax.js
+  - javascripts/e8-felietony.js
 
 nav:
   - Start: index.md
@@ -42,8 +43,7 @@ nav:
   - Matematyka: "pdfs/?subject=matematyka"
   - Angielski: "pdfs/?subject=jezyk-angielski"
   - Analizy – język polski: analizy-jezyk-polski/index.md
-  - Felietony:
-      - Wszystkie felietony: felietony/index.md
+  - Felietony: felietony/index.md
 
 theme:
   name: material
