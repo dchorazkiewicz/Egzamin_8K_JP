@@ -1,229 +1,219 @@
-# Spór o człowieka. Od Antygony do naszych czasów
+# Spór o człowieka. Od Homera do naszych czasów
 
-W pewnym sensie między Antygoną Sofoklesa a panem Tomaszem z *Katarynki* Bolesława Prusa nie ma aż tak wielkiej odległości, jak mogłoby się wydawać. Oboje muszą uznać, że istnieje coś ważniejszego niż porządek, który został ustanowiony przez ludzi. Antygona sprzeciwia się rozkazowi władcy, aby pochować brata. Pan Tomasz odwołuje zarządzenie, które sam wydał, aby na podwórzu jego kamienicy nie grały katarynki.
+W jednej z ostatnich ksiąg *Iliady* stary król Priam przychodzi do Achillesa. Pragnie odzyskać ciało syna, Hektora, którego Achilles zabił. Obaj należą do walczących ze sobą społeczności. Wszystko, co wydarzyło się wcześniej, powinno uczynić ich spotkanie niemożliwym.
 
-Oczywiście nie należy porównywać ceny, którą płacą za swoje decyzje. Antygona ryzykuje życie; mecenas rezygnuje z części własnego komfortu. Ale przez to właśnie zestawienie tych postaci wydaje mi się ciekawe. Co musiało się wydarzyć w europejskiej kulturze, żeby gest odstąpienia od własnej wygody mógł stać się tematem poważnego utworu literackiego? Dlaczego jedne epoki potrzebowały bohaterów zdolnych umrzeć za prawdę, inne zaś zaczęły uważniej przyglądać się ludziom zdolnym zmienić sposób, w jaki żyją?
+Tymczasem Priam przypomina Achillesowi jego własnego ojca. Przez chwilę zwycięzca i pokonany płaczą razem, każdy nad swoim nieszczęściem.
 
-Kiedy przyglądam się historii literatury, coraz mniej przypomina mi ona galerię kolejnych stylów, a coraz bardziej wielowiekową rozmowę, podczas której ludzkość próbuje zrozumieć samą siebie. Zmieniają się rozmówcy, język i okoliczności. Niektóre odpowiedzi okazują się niewystarczające, inne powracają po kilku stuleciach, często pod zupełnie nowymi nazwami.
+Od powstania tego poematu dzieli nas blisko trzy tysiące lat. Zmieniło się niemal wszystko: sposób sprawowania władzy, wiedza o przyrodzie, religie, technologia, stosunki społeczne. A jednak rozumiemy, co wydarzyło się między tymi dwoma mężczyznami.
 
-Chciałbym przejść przez tę rozmowę od starożytności po współczesność. Nie po to, żeby stworzyć kolejny podręcznik epok, lecz żeby pokazać, jakie doświadczenia człowieka doprowadzały do przemian literatury. Będzie to autorska próba odczytania europejskiej tradycji z polskiej perspektywy. Nie wszystkie głosy znajdą w niej miejsce, ale może uda się usłyszeć, o co właściwie toczył się spór.
+Na tym polega osobliwość historii literatury. Jest ona zarazem historią zmiany i historią zdumiewającej trwałości. Niektóre ludzkie doświadczenia okazują się starsze niż języki, w których nauczyliśmy się je nazywać. Zarazem każde pokolenie inaczej porządkuje te doświadczenia: inaczej rozumie godność, inaczej wyobraża sobie szczęście, gdzie indziej upatruje przyczyn nieszczęścia i komu innemu przyznaje prawo do opowiedzenia o świecie.
 
-## Antyk — człowiek, który nie jest panem własnego losu
+Spróbujmy prześledzić te przemiany. Nie będzie to katalog wszystkiego, co napisano, ani próba zamknięcia poszczególnych stuleci w jednej definicji. Proponuję pewien sposób czytania europejskiej historii literackiej, ze szczególnym uwzględnieniem jej polskiego przebiegu: poprzez zmiany zachodzące w ludzkim wyobrażeniu o świecie i o sobie samym.
 
-Król Edyp jest człowiekiem inteligentnym. Zawdzięcza swojej inteligencji władzę nad Tebami. Gdy miasto nawiedza nieszczęście, próbuje za pomocą rozumowania odkryć jego przyczynę. Zadaje pytania, przesłuchuje świadków, porównuje sprzeczne informacje. W istocie zachowuje się tak, jak chciałoby się, żeby zachowywał się odpowiedzialny władca.
+## Kiedy świat był większy od człowieka
 
-I właśnie dochodzenie do prawdy prowadzi go do katastrofy. Odkrywa bowiem, że człowiek, którego szuka, jest nim samym.
+Bohaterowie Homera żyją w rzeczywistości, w której działanie człowieka jest częścią porządku przekraczającego jego wolę. Bogowie uczestniczą w ludzkich konfliktach, los wyznacza granice nawet największym bohaterom, a sława może okazać się trwalsza od życia.
 
-W tym paradoksie *Króla Edypa* mieści się coś niezwykle ważnego dla rozumienia antycznej tragedii. Rozum jest jednym z największych osiągnięć człowieka, ale nie czyni go wszechwiedzącym. Możemy trafnie rozpoznawać fragmenty rzeczywistości, nie mając świadomości własnego miejsca w całości. Możemy działać w dobrej wierze, pozostając uwikłani w okoliczności, których nie wybraliśmy.
+W *Iliadzie* Achilles staje wobec wyboru między długim życiem bez wielkiej sławy a krótkim życiem, po którym pozostanie nieprzemijająca pamięć. Dla człowieka współczesnego, wychowanego w przekonaniu o wartości indywidualnego życia, wybór ten może być trudny do zrozumienia. W kulturze heroicznej pamięć wspólnoty jest jednak jednym ze sposobów przekroczenia śmierci. To, kim jestem, nie wyczerpuje się w moim własnym samopoczuciu. Zależy również od tego, co o moim postępowaniu będą pamiętali inni.
 
-Grecy nie stworzyli jednej filozofii życia. Obok tragików mamy epikurejczyków, którzy poszukiwali spokoju i uwolnienia od niepotrzebnych lęków; stoików, którzy zastanawiali się, jak zachować wewnętrzną wolność wobec wydarzeń niezależnych od naszej woli; mamy Sokratesa, dla którego świadomość własnej niewiedzy stanowiła początek filozofowania. Wspólny wydaje się jednak pewien wysiłek zmierzający do określenia ludzkiej miary.
+Literatura grecka nie pozostaje jednak na etapie podziwu dla wojownika. W tragediach Sofoklesa coraz wyraźniej dochodzi do głosu pytanie o konflikt między słusznymi powinnościami. W filozofii Platona rozmowa o sprawiedliwości staje się dociekaniem, jak w ogóle powinno wyglądać dobre życie i dobre państwo. Arystoteles zastanawia się nad ludzkim szczęściem, którego nie można utożsamić ani z przyjemnością, ani z posiadaniem bogactwa.
 
-Antyczny ideał umiaru nie polega na tym, żeby człowiek był przeciętny. Polega na rozpoznaniu granicy między tym, do czego jest zdolny, a tym, do czego rości sobie prawo. Greckie pojęcie *hybris* opisuje między innymi taką pychę, która każe przekraczać właściwą człowiekowi miarę.
+Pomiędzy Homerem a filozofami zmienia się sposób zdobywania pewności. Opowieść o bogach i przodkach nie znika, ale obok niej pojawia się potrzeba uzasadnienia sądu. Człowiek zaczyna pytać nie tylko o to, czego wymagają od niego bogowie i tradycja, lecz także o to, dlaczego dane postępowanie należałoby uważać za dobre.
 
-Czyż nie jest to problem zadziwiająco współczesny? Żyjemy w świecie, który przyzwyczaił nas do przekonania, że każdy kolejny problem można rozwiązać dzięki lepszej technologii i większej ilości informacji. Sofokles przypomniałby nam zapewne, że wiedza może stać się źródłem nieszczęścia, jeżeli nie towarzyszy jej świadomość własnych ograniczeń.
+Drugie wielkie źródło europejskiej literatury, Biblia, wnosi odmienne rozumienie człowieka, czasu i odpowiedzialności. Historia wyjścia Izraelitów z Egiptu nadaje wolności wymiar wspólnotowy i religijny. W księgach prorockich sprawiedliwość staje się kryterium oceny władzy. W Księdze Koheleta człowiek doświadcza przemijania i ograniczoności własnych osiągnięć.
 
-Do europejskiej kultury wpływa jednak także inny wielki nurt starożytności: tradycja biblijna. Nie daje się ona sprowadzić do greckiego obrazu kosmosu ani ludzkiego losu. Historia Hioba pozwala postawić pytanie o cierpienie, które nie jest karą za popełnione zło. Ewangeliczna przypowieść o Samarytaninie każe natomiast dostrzec bliźniego w człowieku przekraczającym granice naszej wspólnoty.
+W tych dwóch tradycjach nie należy na siłę poszukiwać jednej odpowiedzi. Europejska kultura odziedziczyła zarówno grecką sztukę stawiania pytań, jak i biblijną pamięć o tym, że życie ludzkie nie sprowadza się do sukcesu doczesnego. Późniejsze stulecia będą próbowały godzić te dziedzictwa, rozdzielać je albo budować swój własny obraz świata z wybranych ich fragmentów.
 
-Grecki tragik i autor przypowieści nie opowiadają o człowieku w ten sam sposób. Europejska literatura będzie jednak przez następne stulecia korzystać z obu tych źródeł. Będzie zadawać pytania o sprawiedliwość losu i o odpowiedzialność za drugiego człowieka, o granice wiedzy i o możliwość zaufania temu, czego nie umiemy wyjaśnić.
+## Czas, który miał swój cel
 
-## Średniowiecze — życie, które nie kończy się na własnej biografii
+W średniowieczu chrześcijańskiej Europy ludzkie życie zostaje wpisane w historię zbawienia. Świat posiada początek i zmierza ku spełnieniu; jednostka, choćby niepozorna społecznie, uczestniczy w dramacie o znaczeniu wiecznym.
 
-Dla człowieka średniowiecznej kultury chrześcijańskiej sens życia nie wyczerpuje się w tym, co wydarza się między narodzinami a śmiercią. Człowiek należy do porządku, który go poprzedza i który będzie istniał po nim. To z odniesienia do wieczności czerpie wagę jego doczesna egzystencja.
+Spróbujmy dostrzec intelektualną konsekwencję tego przekonania. Jeżeli najwyższe dobro znajduje się poza doczesnością, to sukces nie może być ostatecznym kryterium oceny człowieka. Można stracić majątek i osiągnąć coś ważniejszego. Można przegrać w oczach własnego otoczenia, a jednak ocalić życie w tym sensie, który średniowieczny chrześcijanin uważa za najistotniejszy.
 
-Współczesnemu czytelnikowi trudno zrozumieć niektóre średniowieczne wybory. Dlaczego święty Aleksy opuszcza rodzinny dom, wyrzeka się dostatku i podejmuje życie w ubóstwie? Dzisiaj moglibyśmy zapytać o odpowiedzialność wobec opuszczonych bliskich. Średniowieczny autor legendy widział przede wszystkim radykalizm wyrzeczenia, dowód, że człowiek może podporządkować wszystkie ziemskie dobra celowi duchowemu.
+Stąd szczególna pozycja świętych, ascetów i męczenników, ale także rycerzy, którzy mają służyć wartościom przekraczającym prywatny interes.
 
-Nie musimy przyjmować tego sposobu życia za własny, żeby zrozumieć jego intelektualną siłę. Czy istnieją wartości, których człowiek nie może sprzedać za wygodę, bezpieczeństwo ani uznanie innych ludzi? Czy życie ukierunkowane wyłącznie na pomnażanie własnych korzyści nie okazuje się w końcu rodzajem niewoli?
+Nie wyobrażajmy sobie jednak średniowiecza wyłącznie jako szeregu ludzi zapatrzonych w niebo. Dante w *Boskiej komedii* przemierza zaświaty, spotykając ludzi uwikłanych w bardzo ziemskie konflikty: politykę, miłość, zdradę, pragnienie wiedzy. W piekle umieszcza także postacie budzące współczucie. Niektóre z nich pozostają fascynujące nawet wtedy, kiedy zajmują w jego moralnym kosmosie miejsce potępionych.
 
-Średniowiecze potrafi stawiać takie pytania z bezkompromisowością, której późniejsze epoki nie zawsze będą umiały dorównać.
+W tej epoce rozstrzygnięcie ostatecznego sensu świata nie usuwa zatem z literatury indywidualnego dramatu. Przeciwnie: nadaje mu niezwykłą intensywność, ponieważ decyzje podejmowane w krótkim ludzkim życiu uzyskują perspektywę wieczności.
 
-Nie był to jednak świat jednej odpowiedzi. W *Lamencie świętokrzyskim* Matka Boska przemawia jako cierpiąca matka. Wielki dramat zbawienia zostaje pokazany poprzez doświadczenie kobiety, która pragnie ulżyć własnemu dziecku i nie może tego uczynić. Oto pośród kultury zorientowanej ku wieczności odsłania się przejmująca prawda o doczesnym cierpieniu konkretnej osoby.
+Późniejszy człowiek europejski będzie coraz mniej zgodny co do istnienia takiego wspólnego porządku. Zyska dzięki temu znaczną swobodę intelektualną. Straci jednak pewien rodzaj pewności. Odziedziczy pytanie, co czyni życie ważnym, gdy jego sensu nie da się już bezspornie wyprowadzić z celu całego stworzenia.
 
-Warto o tym pamiętać, kiedy w następnym rozdziale podręcznika przeczytamy, że renesans odkrył człowieka. Człowiek był w średniowieczu obecny. Zmienia się przede wszystkim sposób, w jaki kultura umieszcza go w świecie, hierarchia jego powinności i zakres zaufania do ziemskiego życia.
+## Odkrycie własnego głosu
 
-## Renesans — pochwała życia i jej wielki egzamin
+Renesans nie zaczyna się od nagłego porzucenia Boga. Zaczyna się między innymi od nowego zainteresowania tym, co człowiek może uczynić ze swoimi zdolnościami, wiedzą i doświadczeniem ziemskiego życia.
 
-Renesans zwraca się ku antykowi nie dlatego, że człowiek XV czy XVI wieku chciał po prostu naśladować starożytnych. Odkrywa w nich język potrzebny do opisania własnych ambicji: kształcenia umysłu, poznawania natury, rozwijania talentów, uczestnictwa w życiu publicznym i korzystania z ziemskiego piękna.
+Odzyskiwane teksty starożytne, rozwój druku, przemiany miast i oświaty poszerzają krąg ludzi uczestniczących w życiu intelektualnym. Coraz ważniejsze staje się pisanie w językach narodowych. Literatura może opowiadać o świecie, w którym autor sam żyje, a nie tylko odtwarzać formy odziedziczone po uczonych poprzednikach.
 
-Humanizm nie oznacza tutaj koniecznie odrzucenia Boga. U Kochanowskiego wdzięczność za piękno stworzenia współistnieje z przekonaniem o wartości ludzkiego rozumu, przyjaźni, pracy i odpoczynku. Czarnolas jest czymś więcej niż miejscem zamieszkania poety. Jest pewnym projektem dobrego życia.
+Przemiana ta ma w Polsce fascynujący wymiar. Mikołaj Rej wybiera polszczyznę jako język twórczości, a w *Żywocie człowieka poczciwego* przedstawia pewien ideał gospodarowania własnym życiem. Człowiek powinien korzystać z porządku natury, dbać o dom, wywiązywać się z powinności i odnajdywać przyjemność w tym, co stosowne dla jego wieku i położenia. Doczesność nabiera własnej godności.
 
-W *Pieśniach* odnajdujemy człowieka, który chce wypracować sobie wewnętrzną równowagę, zachowując świadomość zmienności losu. W *Odprawie posłów greckich* poeta korzysta natomiast z historii antycznej, aby zastanowić się nad odpowiedzialnością ludzi sprawujących władzę. Prywatne namiętności i interesy mogą sprowadzić katastrofę na całą wspólnotę. To myślenie obywatelskie, któremu renesans nadaje wyjątkową rangę.
+Jednocześnie warto zapytać, czyj właściwie jest ten piękny świat. Ideał Reja jest w znacznej mierze ideałem ziemiańskim. Ktoś musi pracować na utrzymanie gospodarstwa, którego właściciel może kontemplować harmonię kolejnych pór roku. Renesans poszerza wyobrażenie o ludzkich możliwościach, ale nie rozdziela tych możliwości równomiernie.
 
-A potem Kochanowski pisze *Treny*.
+Na tym polega jeden z problemów, które będą powracały przez całą nowoczesność: jak uczynić rzeczywistym dla większej liczby ludzi to, co kultura uznała już za godne człowieka?
 
-Właśnie dlatego nie chciałbym, żeby w szkole uczyło się renesansu wyłącznie jako epoki harmonii. Wielkość Kochanowskiego polega także na tym, że nie ucieka przed doświadczeniem, które tę harmonię rozbija. Uznaje powagę własnego zwątpienia. Pytanie o to, gdzie znajduje się zmarła Urszulka, nie ma już w jego poezji łatwej, podręcznikowej odpowiedzi.
+U schyłku renesansu Montaigne podejmuje jeszcze inne wyzwanie. Pisze *Próby*, czyniąc przedmiotem namysłu siebie samego, własne przyzwyczajenia, sądy i zmienność. Nie interesuje go wyłącznie skonstruowanie wzorca człowieka. Interesuje go rzeczywisty człowiek, który nie zawsze pasuje do własnych przekonań.
 
-Być może zatem renesansowe przekonanie o godności człowieka osiąga szczególną głębię właśnie wtedy, gdy poeta pozwala sobie na słabość. Człowiek jest wart zainteresowania także wtedy, kiedy nie przypomina ideału człowieka.
+Od tej chwili można coraz śmielej uczynić z własnej niepewności materiał literacki. Nie trzeba być świętym ani królem, żeby własne doświadczenie zasługiwało na zapisanie.
 
-Niedługo później barok uczyni z podobnego niepokoju jeden ze swoich podstawowych języków. Nie będzie to zjawisko wynikające wyłącznie z przemian w literaturze. Europa przeżywa konflikty religijne, wojny i gwałtowne przemiany intelektualne. Dawne wyobrażenie o stabilnym miejscu człowieka w kosmosie staje się coraz trudniejsze do utrzymania.
+## Człowiek w ruchomym świecie
 
-## Barok — niepokój pod powierzchnią piękna
+Cervantes umieszcza Don Kichota w świecie, który przestał odpowiadać książkom o rycerstwie. Bohater wierzy w ich porządek tak głęboko, że rzeczywistość musi za każdym razem podporządkować jego wyobrażeniom.
 
-W baroku człowiek odkrywa, że może zachwycać się światem i jednocześnie nie ufać jego trwałości. Miłość, uroda, bogactwo, władza — wszystko, co przyciąga uwagę, podlega przemijaniu. Z fascynacji pięknem rodzi się lęk przed jego utratą.
+Łatwo byłoby śmiać się z jego szaleństwa. Trudniej odpowiedzieć na pytanie, czy świat ludzi rozsądnych jest od niego bezwzględnie lepszy. Don Kichot się myli, ale jego gotowość do wystąpienia w obronie słabszych niekoniecznie jest czymś, z czego należałoby zrezygnować. Książka pozwala jednocześnie dostrzec piękno ideału i niebezpieczeństwo podporządkowania mu wszystkich faktów.
 
-Mikołaj Sęp Szarzyński, sytuowany na pograniczu renesansu i baroku, pokazuje w sonetach człowieka pozostającego w stanie duchowej walki. O ile renesansowy ideał pozwalał marzyć o harmonijnym połączeniu różnych części życia, o tyle tutaj człowiek sam dla siebie staje się polem konfliktu.
+Na przełomie XVI i XVII wieku Europa znajduje się w okresie głębokich napięć. Reformacja i kontrreformacja zmieniają religijny krajobraz kontynentu. Konflikty wyznaniowe przynoszą doświadczenie przemocy. Nowe odkrycia astronomiczne podważają dawny obraz kosmosu. Człowiek musi pogodzić się z tym, że rzeczywistość niekoniecznie odpowiada temu, co dotąd uważał za oczywiste.
 
-Z kolei Daniel Naborowski w *Krótkości żywota* potrafi skondensować doświadczenie przemijania do niemal fizycznego poczucia, że teraźniejszość znika szybciej, niż jesteśmy w stanie ją uchwycić.
+Barokowy koncept, gra przeciwieństw i niezwykła metaforyka mogą być czytane jako artystyczne odpowiedzi na ten ruchomy świat. W wierszu *Do trupa* Jan Andrzej Morsztyn zestawia zmarłego z człowiekiem zakochanym. Pozornie odległe stany okazują się do siebie podobne, aż w końcu miłość jawi się jako doświadczenie trudniejsze do zniesienia niż śmierć.
 
-Słynny barokowy przepych nie jest więc po prostu zamiłowaniem do nadmiaru. Można w nim dostrzec próbę odpowiedzi na niestałość świata. Im bardziej rzeczywistość wymyka się człowiekowi, tym bardziej niezwykłych form potrzebuje sztuka, żeby wyrazić jej sprzeczności. Powstają utwory pełne paradoksów, kontrastów i zaskakujących skojarzeń.
+W baroku język potrafi wytworzyć intelektualną pułapkę. Czytelnik podąża za logiką porównania, choć jej rezultat przeczy potocznemu doświadczeniu. Nie jest to wyłącznie zabawa poety. Pokazuje, jak niestabilna okazuje się granica między życiem a śmiercią, pragnieniem a cierpieniem, pięknem a rozkładem.
 
-Barok zostawia nam pytanie, które powróci w wielu późniejszych epokach: czy sztuka ma przede wszystkim porządkować rzeczywistość, czy raczej odsłaniać pęknięcia, których nasz codzienny sposób myślenia nie pozwala zobaczyć?
+Pascal, piszący w XVII wieku, przygląda się tej samej niepewności z perspektywy filozoficznej i religijnej. Człowiek jest zarazem istotą kruchą i zdolną do myślenia; może zdać sobie sprawę z ogromu wszechświata oraz z własnej znikomości. Właśnie ta zdolność wyróżnia go w świecie, którego fizycznie nie jest w stanie zdominować.
 
-## Oświecenie — można naprawić świat
+Nowoczesna nauka i poczucie metafizycznego niepokoju nie muszą więc należeć do przeciwnych obozów. Rozszerzenie wiedzy może jednocześnie rozszerzać obszar ludzkiego zdumienia.
 
-Po doświadczeniach religijnych sporów i dziedziczonych hierarchii europejska kultura zaczyna z coraz większą śmiałością pytać o to, co można uzasadnić za pomocą rozumu. Dlaczego mamy wierzyć w coś tylko dlatego, że wierzyli w to nasi przodkowie? Dlaczego istniejące instytucje miałyby być dobre z samego powodu, że istnieją?
+## Wielki projekt naprawy świata
 
-Jest w oświeceniu ogromna odwaga intelektualna. Człowiek może badać przyrodę, krytykować przesądy, zmieniać prawa, projektować edukację. Nie musi zadowalać się światem, który otrzymał.
+Oświecenie jest jedną z najbardziej ambitnych prób wyprowadzenia człowieka z intelektualnej zależności. Nie wystarczy już powiedzieć, że jakaś instytucja, obyczaj czy hierarchia istnieje od dawna. Trzeba uzasadnić, dlaczego powinna istnieć nadal.
 
-W Polsce te nadzieje nabierają dramatycznego charakteru. Rzeczpospolita wymaga reform, a kolejne rozbiory pokazują cenę politycznej bezradności. Literatura ma pomóc społeczeństwu rozpoznać własne wady. Śmiech Krasickiego nie jest w tym kontekście wyłącznie zabawą.
+Rozum nabiera tutaj również znaczenia politycznego. Dzięki krytyce można podważać przywileje, projektować reformy, upowszechniać edukację. Nie oznacza to, że oświeceniowi myśliciele byli zgodni w kwestii natury człowieka czy organizacji państwa. Łączy ich raczej przekonanie o wartości publicznej dyskusji i możliwości poddania odziedziczonych przekonań sprawdzianowi.
 
-Spójrzmy na jego bajki. Bohater, który uważa się za mądrego, często okazuje się naiwny. Ten, kto pochlebia, niekoniecznie podziwia. Za deklarowaną szlachetnością można odkryć interes. Krótkie formy literackie uczą rozpoznawania mechanizmów, dzięki którym ludzie oszukują innych, a czasem także samych siebie.
+Literatura uczestniczy w tym przedsięwzięciu za pomocą satyry, powiastki filozoficznej i powieści. Wolter w *Kandydzie* prowadzi swojego bohatera przez świat, który brutalnie kompromituje jego naiwną wiarę w doskonały porządek rzeczy. Po trzęsieniu ziemi w Lizbonie i innych katastrofach coraz trudniej utrzymywać, że wszystko dzieje się dla najlepszego celu. Zamiast nieustannie usprawiedliwiać świat, można spróbować poprawić ten jego fragment, na który ma się wpływ.
 
-Oświecenie jest często przedstawiane jako epoka ufności w rozum. Należy jednak odróżnić tę ufność od przekonania, że ludzie zachowują się racjonalnie. Krasicki widział doskonale, że się tak nie zachowują. W przeciwnym razie nie miałby o czym pisać.
+Ignacy Krasicki w *Mikołaja Doświadczyńskiego przypadkach* wykorzystuje podróż bohatera, aby skonfrontować obyczaje polskiej szlachty z odmiennym modelem organizacji społeczeństwa. Wyobrażona wyspa Nipu jest eksperymentem: pozwala zobaczyć, że to, co uchodzi u nas za naturalny porządek, można urządzić inaczej.
 
-Pozostaje jednak trudne pytanie: czy samo rozpoznanie błędu wystarczy, żeby człowiek przestał go popełniać? Czy można w pełni wyjaśnić ludzką miłość, wierność, cierpienie i poczucie przynależności, traktując je jak problemy do rozwiązania za pomocą poprawnego rozumowania?
+Ale oświecenie nie pozostawia po sobie jedynie satysfakcji z odkrycia rozumu. Rewolucja francuska pokazuje, jak wielka nadzieja na przebudowę stosunków społecznych może współistnieć z przemocą polityczną. Europejski uniwersalizm nie znosi od razu niewolnictwa, nierówności płci i kolonialnej dominacji.
 
-Nie wszystkie doświadczenia mieszczą się w takiej obietnicy. Romantyzm uczyni z tego własne wyzwanie.
+Co więcej, już w samym XVIII wieku Rousseau podważa proste utożsamienie postępu cywilizacyjnego z poprawą ludzkiego charakteru. Człowiek może otaczać się coraz doskonalszymi wytworami, tracąc jednocześnie niezależność wobec opinii innych ludzi.
 
-## Romantyzm — człowiek, który nie godzi się na świat
+Romantyzm nie pojawi się więc jako protest całkowicie obcy oświeceniu. Część jego pytań dojrzewała wewnątrz epoki, przeciwko której później wystąpi.
 
-W *Romantyczności* Mickiewicza młoda kobieta przeżywa obecność zmarłego ukochanego, choć człowiek ufający wyłącznie zmysłowemu poznaniu nie może jej potwierdzić. Spór między starcem a narratorem ballady dotyczy czegoś głębszego niż wiary w duchy.
+## Narodziny człowieka wewnętrznego
 
-Czy rzeczywistość człowieka można wyczerpać w tym, co daje się zmierzyć? Czy ktoś, kto nie potrafi uzasadnić swojego doświadczenia zgodnie z oczekiwaniami obserwatora, traci prawo do tego, żeby potraktowano je poważnie?
+W *Cierpieniach młodego Wertera* Goethego dramat jednostki zyskuje rangę wielkiego wydarzenia literackiego. Nie dlatego, że bohater dokonuje niezwykłych czynów. Przeciwnie: jego najważniejsza historia rozgrywa się w świecie przeżyć, oczekiwań i wyobrażeń, których zewnętrzni obserwatorzy nie muszą nawet rozumieć.
 
-Romantyzm zwraca się ku temu, co wymyka się uporządkowanemu obrazowi świata: wyobraźni, indywidualnemu doświadczeniu, tajemnicy, ludowym wierzeniom, potędze uczuć. W polskich warunkach staje się także literaturą narodu pozbawionego państwa.
+Pod koniec XVIII wieku takie przesunięcie zainteresowania ma wielkie znaczenie. Nie wszystko, co istotne w człowieku, można zobaczyć w jego społecznym postępowaniu. Można spełniać obowiązki i żyć w poczuciu wewnętrznego wyobcowania. Można doświadczać cierpienia, którego otoczenie nie uważa za wystarczająco uzasadnione.
 
-Trudno przecenić znaczenie tej okoliczności. Kiedy naród nie może w pełni istnieć poprzez własne instytucje polityczne, literatura przejmuje część odpowiedzialności za jego pamięć, język i wyobrażenie przyszłości. Poeta staje się kimś więcej niż twórcą pięknych utworów.
+Romantyzm uczyni z indywidualności wartość, której nie można całkowicie podporządkować wspólnej normie. Będzie poszukiwał prawdy w wyobraźni, sztuce, historii, ludowych przekazach i doświadczeniu duchowym. Zakwestionuje nie tylko pewne metody poznania świata, lecz także przekonanie, że świat jest wyłącznie tym, co te metody pozwalają poznać.
 
-W trzeciej części *Dziadów* Konrad chce przemawiać w imieniu cierpiącej wspólnoty. Jego bunt rodzi się z niezgody na krzywdę. Zarazem pragnienie władzy nad ludzkimi duszami ujawnia niebezpieczną stronę tego pragnienia. Czy człowiek, który kocha miliony, zyskuje dzięki temu prawo do rozporządzania ich losem?
+W polskim romantyzmie indywidualna wolność spotyka się z problemem wolności narodu. Po rozbiorach Polska nie posiada własnej państwowości. Literatura staje się miejscem przechowywania pamięci historycznej, projektowania przyszłości i wyrażania sprzeciwu wobec narzuconej władzy.
 
-Najgłębsze dzieła romantyczne nie są prostymi pochwałami własnej epoki. Mickiewicz ukazuje wielkość buntu, ale także jego pychę. Słowacki w *Kordianie* pozwala zobaczyć przepaść między patosem wielkiego postanowienia a możliwością jego wykonania. Bohaterowi nie wystarcza sam ogrom pragnienia.
+Juliusz Słowacki w *Grobie Agamemnona* nie poprzestaje jednak na podniosłej opowieści o narodzie. Konfrontuje polską przeszłość z tradycją antyczną, dokonując bolesnego rachunku zbiorowych słabości. Patriotyzm nie musi tu polegać na utwierdzaniu wspólnoty w jej szlachetnym wyobrażeniu o sobie. Może wymagać zakwestionowania właśnie tego wyobrażenia.
 
-A przecież ten sam Mickiewicz w *Panu Tadeuszu* opowie historię Jacka Soplicy, którego dojrzałość wyraża się nie tylko w gwałtownym czynie, ale również w latach służby i próbach odkupienia win.
+To niezwykle ważne: romantyczna literatura potrafi być bardziej wymagająca wobec ojczyzny niż prosta literatura pochwalna. Miłość do wspólnoty nie zwalnia z oceny jej błędów.
 
-Już wewnątrz romantyzmu można więc odnaleźć pytania, które zwykle przypisujemy jego następcom.
+Ale romantyczna wyobraźnia ma też własne niebezpieczeństwa. Co dzieje się, gdy człowiek uznaje intensywność swojego przeżycia za dowód jego prawdziwości? Gdy cudze życie staje się jedynie tłem jego wielkich pragnień? Gdy potrafi wyobrazić sobie wspaniałą przyszłość, nie potrafiąc wskazać sposobu jej osiągnięcia?
 
-## Pozytywizm — co zrobić z wielkim uczuciem?
+Na te pytania XIX wiek będzie poszukiwał odpowiedzi w rzeczywistości społecznej.
 
-Po klęsce powstania styczniowego pojawia się szczególnie dotkliwy problem. Można być gotowym poświęcić życie dla ojczyzny, a mimo to nie doprowadzić do jej odzyskania. Co zrobić z patriotyzmem, kiedy kolejne zbrojne wystąpienie nie daje realnej nadziei na powodzenie?
+## Od wielkiej historii do alfabetu
 
-Jedna z odpowiedzi polskiego pozytywizmu polegała na zmianie skali działania. Oświata, gospodarka, nauka, modernizacja, dostrzeganie wykluczonych grup społecznych — w tych działaniach można było szukać sposobów wzmacniania społeczeństwa. Patriotyzm nie musiał oznaczać wyłącznie gotowości do śmierci. Mógł oznaczać zdolność do wieloletniej, niewidowiskowej pracy.
+Polski pozytywizm wyrasta z doświadczenia klęski powstania styczniowego. Nie znika pragnienie wolności, zmieniają się jednak sposoby, za pomocą których próbuje się zachować i rozwijać wspólnotę. Uwaga kieruje się ku edukacji, gospodarce, nauce, pracy organicznej oraz warunkom życia ludzi, którzy przez długi czas zajmowali margines zbiorowej wyobraźni.
 
-Nie jest to konkurs między epokami. Prusowi nie trzeba odbierać romantycznej wrażliwości, aby dostrzec jego pozytywistyczną przenikliwość. On sam uczestniczył przecież w powstaniu styczniowym. Istotna różnica tkwi w pytaniu, co powinno nastąpić po wzruszeniu i pragnieniu zmiany świata.
+Eliza Orzeszkowa w noweli *A... B... C...* przedstawia Joannę Lipską, która podejmuje się nauczania dzieci. Trafia za to przed sąd. Dla imperium niebezpiecznym działaniem okazuje się przekazywanie elementarnej wiedzy w języku polskim.
 
-Literatura zaczyna uważniej przyglądać się zwyczajnym ludziom, ekonomicznym warunkom ich życia, edukacji, pracy i społecznym mechanizmom nierówności. Wielka powieść realistyczna pozwala zobaczyć, że człowiek nie istnieje w oderwaniu od instytucji, majątku, klasy społecznej i możliwości rozwoju.
+W historii Joanny znakomicie widać, dlaczego nazbyt łatwe przeciwstawienie romantycznego bohaterstwa pozytywistycznej pracy jest mylące. Jej działalność nie przypomina zbrojnego wystąpienia, ale w warunkach niewoli również nabiera politycznego znaczenia i wymaga odwagi. Nauczenie dziecka alfabetu nie jest mniej patriotyczne dlatego, że odbywa się w pokoju zamiast na polu bitwy.
 
-Najlepszym świadectwem ciągłości romantyzmu i pozytywizmu wydaje mi się Stanisław Wokulski. W *Lalce* spotykają się człowiek pamiętający doświadczenie powstania, przedsiębiorca zdolny osiągnąć sukces gospodarczy i zakochany idealista, którego wyobrażenie o miłości rozmija się z rzeczywistością. Nie da się go uczciwie opisać, wybierając jedną z tych tożsamości.
+Różnica polega między innymi na sposobie wyobrażenia przyszłości. W powstańczym zrywie próbuje się radykalnie zmienić warunki życia narodu. W pracy oświatowej buduje się zdolności ludzi, którzy będą ten naród tworzyli. Pierwsze działanie wymaga momentu historycznej mobilizacji, drugie — lat powtarzalnego wysiłku. Żadne nie daje gwarancji powodzenia.
 
-Gdyby rozum i uczucie były naprawdę dwiema następującymi po sobie epokami, Wokulski powinien przestać być romantykiem w chwili, gdy nauczył się prowadzić interesy. Prus pokazuje, że nic podobnego się nie dzieje. Dawne pragnienia żyją w człowieku nawet wówczas, gdy nauczył się korzystać z nowoczesnych narzędzi.
+W samej twórczości Orzeszkowej pamięć o powstaniu i przywiązanie do pracy nie wykluczają się. W *Nad Niemnem* mogiła powstańców oraz legenda Jana i Cecylii, założycieli wspólnoty budowanej pracą, należą do tej samej przestrzeni pamięci. Przeszłość jest ważna, ale nie wystarczy w niej zamieszkać. Trzeba mieć jeszcze własny sposób uczestnictwa w przyszłości.
 
-W *Katarynce* dylemat ten przybiera znacznie skromniejszą postać. Wzruszenie pana Tomasza nie jest jeszcze pomocą; dopiero działanie daje dziewczynce szansę na zmianę warunków życia.
+Zmienia się również literacki sposób poznawania człowieka. Realizm pozwala śledzić związki pomiędzy charakterem jednostki a ekonomią, obyczajami, wykształceniem i pochodzeniem społecznym. W powieściach Balzaka, Dickensa czy Flauberta pieniądze, małżeństwo, praca i pozycja społeczna nie są już dekoracją indywidualnego dramatu. Współtworzą go.
 
-Sądzę, że najciekawszy spór między romantyzmem a pozytywizmem nie dotyczy tego, czy należy czuć, czy myśleć. Dotyczy tego, czy potrafimy przekładać nasze najpiękniejsze przekonania na sposób urządzenia wspólnego świata.
+W konsekwencji literatura może postawić pytanie, którego odpowiedzi nie znajdziemy w samej charakterystyce bohatera: czy naprawdę zrozumieliśmy człowieka, jeśli niczego nie wiemy o świecie, w którym przyszło mu podejmować decyzje?
 
-## Młoda Polska — dlaczego wiedza nie uczyniła nas szczęśliwymi?
+## Cena nowoczesności
 
-Gdyby XIX wiek przyniósł wyłącznie potwierdzenie obietnic postępu, literatura mogłaby w spokoju zajmować się dalszym udoskonalaniem społeczeństwa. Tymczasem rozwój miast, przemysłu i nauki nie usunął samotności, poczucia bezsensu ani społecznych sprzeczności.
+W końcu XIX wieku nauka i przemysł rzeczywiście przekształcają ludzką egzystencję. Nie ma powodu, by lekceważyć osiągnięcia medycyny, transportu czy techniki. Ale tempo rozwoju rodzi nowe formy zależności, nowe nierówności i nowe doświadczenia zagubienia.
 
-Pod koniec stulecia coraz silniej dochodzi do głosu pytanie, którego nie można rozwiązać za pomocą samego gospodarczego rachunku: po co właściwie żyjemy?
+W *Ziemi obiecanej* Reymonta Łódź jest przestrzenią olbrzymich możliwości i bezwzględnej rywalizacji. Człowiek, który chce wykorzystać możliwości nowego świata, może zostać zmuszony do uczestnictwa w praktykach przeczących jego dawnym przekonaniom. Rozwój gospodarczy nie posiada własnego sumienia.
 
-W europejskim modernizmie pojawiają się nastroje dekadenckie, fascynacja nieświadomymi motywacjami człowieka, przekonanie o wyjątkowym znaczeniu sztuki. Zmienia się nie tylko przedmiot zainteresowania literatury, lecz także jej sposób mówienia. Symbol, nastrój i niedopowiedzenie pozwalają wyrażać doświadczenie, którego nie da się przedstawić jak dokładnego sprawozdania.
+Ta obserwacja nie prowadzi automatycznie do odrzucenia postępu. Prowadzi jednak do pytania o kryteria jego oceny. Czy społeczeństwo staje się lepsze dlatego, że produkuje więcej? Czy sukces przedsiębiorstwa można uznać za wystarczającą miarę dobrostanu ludzi, których praca ten sukces umożliwia?
 
-W polskiej literaturze najlepiej widać tę przemianę w *Weselu* Wyspiańskiego. Inteligencja i chłopi spotykają się na rzeczywistym weselu, ale spotkanie grup społecznych nie oznacza jeszcze powstania wspólnoty. Pod powierzchnią rozmów istnieją dawne urazy, stereotypy, niespełnione ambicje. W pewnej chwili do głosu dochodzą zjawy, a realne wydarzenie staje się dramatem zbiorowej wyobraźni.
+Podobnie nie wystarcza już tradycyjny język opisu człowieka. Nietzsche kwestionuje odziedziczone systemy wartości. Schopenhauer wcześniej pokazywał świat pragnień, których spełnianie nie prowadzi do trwałego zaspokojenia. Na przełomie stuleci Freud rozwija teorię nieświadomości, podważając przekonanie o pełnej przejrzystości człowieka dla samego siebie.
 
-Naród od dawna marzy o wielkim czynie. Wyspiański pyta, dlaczego wciąż nie jest zdolny go dokonać.
+Modernizm i polska Młoda Polska wyrastają z rozmaitych napięć tego rodzaju. Artysta szuka nowego języka dla doświadczeń, które nie mieszczą się w zwykłym opisie. Symbol pozwala znaczyć więcej, niż mówi wprost. Nastrój staje się sposobem poznania, a nie jedynie ozdobą utworu.
 
-Nie mniej ciekawy jest Stefan Żeromski. W *Ludziach bezdomnych* Tomasz Judym pragnie służyć potrzebującym, ale uważa, że realizacja tego obowiązku wymaga wyrzeczenia się osobistego szczęścia. Pozytywistyczne pragnienie poprawy warunków życia spotyka się z romantycznym absolutyzmem moralnym.
+W *Chłopach* Reymonta naturalny rytm pór roku organizuje świat, w którym jednostka podlega zbiorowemu obyczajowi. Los Jagny odsłania, jak silna może być wspólnota i jak okrutna potrafi się okazać wobec człowieka uznanego za zagrożenie dla jej norm.
 
-Czy naprawdę trzeba wybierać między miłością do konkretnego człowieka a odpowiedzialnością wobec społeczeństwa? Czy dobro wspólne wymaga takiej ceny? A może Judym nie potrafi wyobrazić sobie odpowiedzialności inaczej niż w formie ofiary?
+Oto problem zgoła odmienny od romantycznego marzenia o zjednoczeniu narodu. Wspólnota, której romantyk potrzebował, żeby przeciwstawić się politycznej dominacji, wcale nie musi być przestrzenią wolności dla każdej jednostki. Możemy potrzebować innych ludzi i zarazem doświadczać przemocy z ich strony.
 
-Epoki nie znikają. Przenoszą swoje nierozwiązane problemy do następnej książki.
+Literatura nie daje nam luksusu wyboru tylko jednej z tych prawd.
 
-## Dwudziestolecie — odzyskana wolność i problem, co z nią zrobić
+## Człowiek wobec maszyny i formy
 
-W 1918 roku odradza się państwo polskie. Pytanie, które przez pokolenia organizowało znaczną część naszej literatury, zmienia postać. Nie wystarczy już zastanawiać się, jak odzyskać ojczyznę. Trzeba odpowiedzieć, jak ją urządzić.
+Pierwsza wojna światowa przynosi potężny wstrząs europejskiej wierze w cywilizację. Zaraz po niej rozwija się jednak kultura niezwykłej energii. W międzywojennych miastach przyspiesza obieg informacji, zmieniają się obyczaje, upowszechniają nowe środki komunikacji. Awangarda fascynuje się rytmem nowoczesności, a sztuka próbuje znaleźć formy odpowiadające przemianom życia.
 
-W *Przedwiośniu* Żeromski konfrontuje wyobrażenie o szklanych domach z rzeczywistością społecznych nierówności. Cezary Baryka otrzymuje różne projekty przyszłości, ale żadnego nie może przyjąć bez zastrzeżeń. Niepodległość okazuje się początkiem nowego sporu, a nie rozwiązaniem wszystkich poprzednich.
+W polskiej poezji Skamandra znaczenia nabiera zwykła codzienność. Można wreszcie pisać o ulicy, cielesności i radości życia, nie czyniąc z każdego wiersza wypowiedzi o losach narodu. Odzyskanie niepodległości nie usuwa problemów społecznych, ale daje literaturze możliwość rozluźnienia pewnych zobowiązań, które przez poprzednie stulecie miały wyjątkową siłę.
 
-Jednocześnie dwudziestolecie przynosi fascynację miastem, techniką, codziennością i eksperymentami artystycznymi. Poeci mogą odzyskać dla literatury zwykły dzień, przestać widzieć w każdym własnym zdaniu narodowe zobowiązanie. Awangarda poszukuje języka na miarę gwałtownie zmieniającego się życia.
+Jednocześnie Franz Kafka przedstawia człowieka zamkniętego w świecie instytucji, których reguł nie potrafi przeniknąć. W *Procesie* Józef K. zostaje uwikłany w postępowanie, nie uzyskując jasnej wiedzy o istocie oskarżenia. Nowoczesny człowiek dysponuje rozumem, lecz rzeczywistość społeczna, którą sam gatunek ludzki stworzył, okazuje się dla niego nieprzenikniona.
 
-A potem Gombrowicz każe nam zwątpić nawet w to, czy człowiek może po prostu być sobą. W *Ferdydurke* inni ludzie narzucają nam formy zachowania, role i sposoby istnienia. Próbując przed nimi uciec, często wpadamy w następne.
+Zestawienie Kafki ze starożytną tragedią odsłania przemianę o ogromnym znaczeniu. Dawny bohater zmagał się z porządkiem losu i bogów. Józef K. zmaga się z porządkiem procedur. Dawny mit nadawał ludzkiej tragedii miejsce w kosmosie; nowoczesna instytucja może odebrać cierpieniu nawet tę możliwość wyjaśnienia.
 
-To jeden z najciekawszych kontrapunktów wobec renesansowej i oświeceniowej wiary w samodzielny podmiot. Kim jestem, jeśli moje wyobrażenie o sobie powstaje również w oczach innych? Czy mogę naprawdę mówić własnym głosem, skoro od dzieciństwa uczono mnie, jak powinienem brzmieć?
+Bruno Schulz w *Sklepach cynamonowych* idzie w innym kierunku. W świecie pozornie prowincjonalnym, w przedmiotach, wspomnieniach dzieciństwa i figurze ojca odnajduje przestrzeń tworzenia prywatnej mitologii. Nowoczesna literatura może więc zarówno opowiedzieć o świecie, który utracił dawny sens, jak i pokazać człowieka samodzielnie wytwarzającego nowe znaczenia.
 
-Wolność polityczna nie usuwa pytania o wolność wewnętrzną.
+Zaczyna interesować nas nie tylko treść opowieści, lecz także sposób, w jaki człowiek konstruuje swoją rzeczywistość. Forma artystyczna staje się częścią problemu filozoficznego.
 
-## Wojna — kiedy wielkie słowa stają się podejrzane
+## Po katastrofie
 
-Druga wojna światowa przynosi europejskiej kulturze doświadczenie, wobec którego wiele dotychczasowych przekonań okazuje się niewystarczających. Zagłada, okupacja, masowa przemoc i systematyczne uprzedmiotowienie ludzi nie dają się pogodzić z prostą wiarą, że wykształcenie, rozwój techniczny i wysoki poziom kultury muszą prowadzić do moralnego postępu.
+Istnieje zasadnicza różnica między zwątpieniem w dobrodziejstwa postępu a doświadczeniem sytuacji, w której osiągnięcia nowoczesności posłużyły do systematycznego niszczenia ludzi. Druga wojna światowa, okupacja i Zagłada stawiają kulturę wobec tego drugiego doświadczenia.
 
-Nowoczesność, której ufano, dostarczyła również narzędzi zorganizowanego barbarzyństwa.
+Literatura musi zmierzyć się nie tylko z cierpieniem, ale również z pytaniem, jak o nim mówić. Czy piękny język nie stanie się sposobem estetyzowania czegoś, czego nie wolno wygładzać? Czy tradycyjne opowieści o bohaterstwie pozostawiają dość miejsca dla ludzi, którym odebrano niemal wszystkie możliwości działania?
 
-Literatura polska zachowuje świadectwa bardzo różnych odpowiedzi na to doświadczenie. W *Kamieniach na szaniec* Kamiński pokazuje młodych ludzi, którzy chcą pozostać wierni przyjaźni i wspólnocie w warunkach okupacji. W ich postępowaniu ożywa coś z romantycznego etosu służby, ale również praktyka harcerskiej pracy nad charakterem i odpowiedzialności za innych.
+Tadeusz Borowski pozwala czytelnikowi doświadczyć moralnego zamętu świata obozowego. Nie oferuje komfortowej perspektywy obserwatora, który łatwo oddziela siebie od opisywanych postaci. Zofia Nałkowska w *Medalionach* wybiera oszczędność wypowiedzi, pozostawiając ogromną wagę świadectwu.
 
-Nie jest to jednak jedyny możliwy język opisu wojny. *Medaliony* Nałkowskiej i obozowe opowiadania Borowskiego stawiają nas wobec rzeczywistości, która podważa łatwe podziały na heroizm, słabość i winę. Człowiek może znaleźć się w sytuacji, w której podstawowym zadaniem staje się przeżycie, a zakres jego wyboru został niemal całkowicie zniszczony.
+W tym miejscu rodzi się szczególna odpowiedzialność literatury za cudzą historię. Pisarz nie zawsze ma prawo przekształcić ją we wzniosłą opowieść o zwycięstwie ducha. Czasami musi uznać, że nie istnieje zakończenie, które przywróciłoby sens wszystkim wydarzeniom.
 
-W powojennym *Ocalonym* Różewicza problem przybiera postać kryzysu samego języka moralnego. Co znaczą słowa określające dobro, zło, cnotę i występek, jeśli doświadczenie wojny podważyło ich dotychczasową oczywistość?
+Nie jest to równoznaczne z porzuceniem wszelkich wartości. Po wojnie Albert Camus w *Dżumie* przedstawia ludzi, którzy podejmują działanie pomimo braku pewności, że ich wysiłek zostanie ostatecznie nagrodzony. Dobro przestaje wymagać gwarancji metafizycznego zwycięstwa. Można działać przeciwko cierpieniu dlatego, że jest cierpieniem, a nie dlatego, że obiecano nam szczęśliwy finał historii.
 
-Tutaj historia literatury zatacza szczególne koło. Człowiek dysponujący osiągnięciami nowoczesnej cywilizacji powraca do pytań, które przed wiekami stawiali tragicy greccy: gdzie przebiega granica odpowiedzialności, co można ocalić w sytuacji niezależnej od naszej woli, jak żyć po katastrofie?
+Także tutaj powraca odległe pytanie starożytności: co człowiek może uczynić w świecie, którego nie kontroluje? Odpowiedź nie brzmi już koniecznie: osiągnąć wielkość i nieśmiertelną sławę. Może brzmieć: nie pozostawić innych ludzi samych.
 
-Różnica polega na tym, że w XX wieku wiele katastrof okazuje się nie dziełem niepojętego losu, lecz dziełem ludzkich instytucji, ideologii i decyzji. Odpowiedzialność za świat staje się przez to jeszcze bardziej konkretna.
+## Kto ma prawo opowiedzieć świat?
 
-## Współczesność — nie ma już jednej odpowiedzi
+Literatura drugiej połowy XX wieku i początku XXI stulecia nie poddaje się już łatwo jednemu wspólnemu określeniu. Nie oznacza to, że przestała zajmować się dawnymi problemami. Zmieniły się raczej warunki, w których te problemy można stawiać, oraz zakres głosów uczestniczących w rozmowie.
 
-Po wojnie literatura rozwija się w wielu kierunkach naraz. W Polsce doświadczenie komunizmu, cenzury, emigracji i późniejszego odzyskania swobody wypowiedzi wpływa na sposób opowiadania o jednostce i wspólnocie. Trudno sprowadzić ten okres do jednego programu, podobnego do szkolnego obrazu oświecenia czy pozytywizmu.
+W powojennej Polsce ważnym doświadczeniem jest podporządkowywanie języka władzy politycznej. Cenzura i oficjalna propaganda mogą decydować nie tylko o tym, co wolno powiedzieć, lecz także o tym, jakimi słowami wolno opisywać rzeczywistość. Literatura rozwija rozmaite strategie pośredniej wypowiedzi, ironii, alegorii i groteski. Poza krajem istnieje twórczość emigracyjna, a w kraju powstaje również niezależny obieg wydawniczy.
 
-Miłosz w *Zniewolonym umyśle* próbuje zrozumieć, w jaki sposób inteligentni ludzie podporządkowują własne myślenie ideologii. Herbert wraca do antycznych wyobrażeń cnoty i godności, sprawdzając je wobec doświadczeń współczesnego świata. Mrożek odkrywa, że groteska pozwala wydobyć mechanizmy przemocy i podporządkowania z pozornie absurdalnych sytuacji.
+Sławomir Mrożek w *Tangu* przedstawia świat, w którym sprzeciw wobec wszelkich norm nie przynosi upragnionej wolności. W finale o wyniku konfliktu nie rozstrzyga subtelność idei, lecz siła Edka. Utwór pozwala zapytać, czy całkowita likwidacja reguł nie pozostawia człowieka bezbronnym wobec tych, którzy chcą narzucić własne.
 
-Nie znika także pytanie o zwyczajną przyzwoitość. Różewicz w *Liście do ludożerców* nie musi odwoływać się do wielkich czynów, aby pokazać problem egoizmu. Wystarczy, że ludzie zaczynają traktować wspólną przestrzeń tak, jakby należała wyłącznie do nich.
+Wisława Szymborska w poezji nieufnie przygląda się wielkim uogólnieniom. Potrafi zmienić perspektywę tak, że człowiek i jego historyczne przedsięwzięcia przestają wydawać się jedynym możliwym centrum świata. Jej ironia wyrasta często z rozpoznania, jak niewiele wiemy, chociaż tak wiele jesteśmy gotowi twierdzić.
 
-Pamiętamy pana Tomasza i jego ciche podwórze?
+W literaturze po 1989 roku pojawia się wiele sposobów opowiadania doświadczeń dotąd spychanych na margines zbiorowej pamięci. Współistnieją ze sobą pamięci rodzinne, regionalne i narodowe, historie migracji i życia na pograniczach. Szczególnej wagi nabierają pytania o to, czyje doświadczenie uznano kiedyś za reprezentatywne, a czyje pozostawiono bez języka.
 
-W literaturze po 1989 roku wyraźniej dochodzą do głosu rozmaite pamięci lokalne i rodzinne, doświadczenia wcześniej marginalizowane, pytania o tożsamość, cielesność, emigrację oraz relacje z przyrodą. Olga Tokarczuk potrafi opowiadać o świecie, w którym centrum nie musi już stanowić wyłącznie człowiek i jego interes. W *Prowadź swój pług przez kości umarłych* pyta między innymi o moralne granice naszego stosunku do zwierząt, pozostawiając czytelnikowi również niełatwy problem oceny samej narratorki.
+Olga Tokarczuk w *Biegunach* wykorzystuje fragmentaryczną konstrukcję utworu, aby opowiedzieć o ruchu, podróży, cielesności i zmiennych sposobach istnienia w świecie. Taka forma nie obiecuje czytelnikowi jednolitego obrazu rzeczywistości; wymaga od niego dostrzegania powiązań pomiędzy rozmaitymi historiami.
 
-To nowe rozszerzenie starego pytania: kto ma prawo zostać uwzględniony w naszej opowieści o świecie?
+W tym sensie współczesna literatura dochodzi do pytania, którego człowiek antyczny nie mógł postawić w identyczny sposób. Nie tylko: jakie miejsce zajmuję w świecie? Również: kto zdecydował, że właśnie ten obraz świata zostanie uznany za wspólny?
 
-Dzisiaj, kiedy coraz większa część naszego doświadczenia powstaje za pośrednictwem ekranów, algorytmów i technologii, wraca jeszcze jedno zagadnienie. Dysponujemy narzędziami, które pozwalają szybko wytwarzać słowa, obrazy i przekonujące opowieści. Nie zwalnia nas to jednak z konieczności rozstrzygania, które z tych opowieści są prawdziwe, uczciwe albo warte naszego zaufania.
+## Nie jest to opowieść o zwycięstwie ostatniej epoki
 
-Sokrates prawdopodobnie nie potrzebowałby wiele czasu, żeby znaleźć pytanie, które chciałby nam w tej sprawie zadać.
+Podczas nauki historii łatwo przyjąć punkt widzenia człowieka, który stoi na szczycie osiągnięć poprzedników. Wiemy więcej o przyrodzie niż Homer, mamy większe możliwości komunikacji niż Montaigne i dysponujemy instytucjami, o których reformatorzy XVIII wieku mogli jedynie marzyć.
 
-## Wahadło, które nie wraca w to samo miejsce
+Nie wynika z tego, że w każdym istotnym sensie jesteśmy od nich mądrzejsi.
 
-Istnieje znana propozycja uporządkowania historii literatury za pomocą sinusoidy Juliana Krzyżanowskiego. Epoki o silniejszym zaufaniu do rozumu i klasycznej harmonii miałyby przeplatać się z epokami niepokoju, duchowości i wyobraźni. Pomysł ten pomaga zauważyć pewne rytmy przemian. Nie chciałbym jednak, żeby stał się ostatnim słowem w naszej rozmowie o historii kultury.
+Warto zauważyć, że kolejne epoki rozszerzały pewne obszary ludzkiego doświadczenia, a jednocześnie narażały inne na pominięcie. Średniowieczna perspektywa wieczności mogła pomniejszać wagę doczesnych pragnień, ale chroniła przed uznaniem materialnego powodzenia za jedyną miarę życia. Oświeceniowy uniwersalizm pomagał kwestionować odziedziczone przywileje, lecz jego abstrakcyjny człowiek nie zawsze przypominał ludzi, którzy rzeczywiście żyli w nierównych warunkach. Romantyzm upominał się o niepowtarzalność jednostki, ale potrafił wynosić jej pragnienia ponad potrzeby innych. Pozytywizm rozumiał konieczność zmiany warunków społecznych, lecz musiał mierzyć się z ograniczeniami wiary w postęp.
 
-Przecież w samym antyku obok harmonii i rozumu istnieje tragedia. W renesansie obok wiary w ludzkie możliwości powstają *Treny*. Romantyk potrafi dostrzec pychę romantycznego buntownika, pozytywista opisuje potęgę nieszczęśliwej miłości, a poeta po doświadczeniu wojny sięga do starożytnej tradycji, żeby odzyskać język moralny.
+Nie ma więc potrzeby, żeby naukę epok zamieniać w turniej, w którym rozum pokonuje uczucia, następnie przegrywa z wyobraźnią, żeby po kilkudziesięciu latach ponownie odzyskać przewagę. Taki model może być przydatny jako pierwszy szkic, ale niewiele mówi o samych dziełach. W rzeczywistości podobne pytania powracają, a odpowiedzi na nie współistnieją nawet w obrębie jednego pokolenia.
 
-Historia literatury nie polega na tym, że jedno pokolenie wreszcie poznaje prawdę, w której poprzednie zupełnie się myliło. Polega między innymi na odkrywaniu tych części ludzkiego doświadczenia, których wcześniejsze odpowiedzi nie potrafiły pomieścić.
+Zamiast zapamiętywać jedynie, co dana epoka głosiła, warto pytać, wobec jakiego doświadczenia jej przekonania nabrały znaczenia. Dlaczego wówczas były potrzebne? Jakie możliwości otwierały? I przed jakimi problemami okazywały się bezradne?
 
-Zaufanie do rozumu pozwala nam wyjść z niewoli przesądów. Ale trzeba również rozpoznać doświadczenia, których nie umiemy sprowadzić do rozumowego rachunku. Wiara w siłę własnego działania pozwala przeciwstawiać się krzywdzie. Ale trzeba też pamiętać, że nie wszystko zależy od naszej woli. Gotowość do poświęcenia dla wspólnoty bywa szlachetna. Ale wspólnota może również zażądać od człowieka czegoś, czego nie ma prawa żądać.
+To są pytania, z którymi można rozpocząć lekturę niemal każdej książki.
 
-Każde z tych odkryć pozostaje wartościowe. Nie ma jednak takiego, które mogłoby samodzielnie zastąpić wszystkie pozostałe.
+## Na początku następnej rozmowy
 
-## Po co dziecku historia literatury?
+Z tego przekroju wyrasta wiele osobnych tematów, które zasługują na własne eseje. Jak zmieniało się pojęcie ojczyzny, zanim pojawiło się nowoczesne rozumienie narodu? Dlaczego miłość w jednych dziełach jawi się jako podporządkowanie uniwersalnemu porządkowi, a w innych jako bunt przeciwko niemu? Kiedy człowiek zaczął postrzegać przyrodę jako zasób, kiedy jako źródło duchowego doświadczenia, a kiedy jako rzeczywistość wymagającą ochrony przed nim samym? Co działo się z literaturą wówczas, gdy religia, nauka lub państwo rościły sobie prawo do rozstrzygania o granicach dopuszczalnej prawdy?
 
-Chciałbym, żebyśmy, ucząc dzieci epok, przestali traktować je jak osobne szuflady. Umieściliśmy już Kochanowskiego w renesansie, Mickiewicza w romantyzmie, Prusa w pozytywizmie. Z punktu widzenia porządku podręcznika wszystko się zgadza. Ale dopiero teraz można zacząć czytać.
+Każde z tych zagadnień pozwala na przechodzenie pomiędzy epokami bez sprowadzania literatury do kroniki kolejnych stylów. Chodzi o zrozumienie, w jaki sposób historia zmienia sens słów, których używamy do opisu własnego życia.
 
-Wyobraźmy sobie rozmowę o tym, co właściwie oznacza odwaga. Antygona sprzeciwia się rozkazowi władcy. Konrad występuje przeciwko porządkowi świata w imię cierpiącego narodu. Judym podejmuje decyzję o służbie społecznej. Pan Tomasz uznaje, że własne przyzwyczajenia nie mają bezwzględnego pierwszeństwa. Bohaterowie Kamińskiego próbują zachować wierność przyjaciołom podczas okupacji.
+Wracam w myślach do Priama i Achillesa. Nie znam świata, w którym żyli. Nie wyznaję ich religii ani nie podzielam w całości ich wyobrażenia o honorze. Nie chciałbym też, żebyśmy po trzech tysiącach lat powrócili do wszystkich wartości kultury opisanej przez Homera.
 
-Nie są to odmiany jednego podręcznikowego przykładu. Każda z tych historii pozwala zapytać o inny rodzaj powinności, o granice poświęcenia i o to, czy zawsze najtrudniej jest przeciwstawić się innym ludziom. Czasem większej odwagi wymaga zakwestionowanie obrazu, który przez lata mieliśmy o samych sobie.
+A jednak ten poeta pozwolił mi przez chwilę zobaczyć zwycięzcę oczami człowieka, który stracił syna, i zwycięstwo oczami człowieka, który sam jest śmiertelny. Trudno mi wskazać powód, dla którego miałoby to być mniej ważne dzisiaj niż wówczas.
 
-Można także zestawić Kochanowskiego z Różewiczem i zapytać, co dzieje się z naszym językiem, kiedy spotyka nas doświadczenie rozbijające dotychczasowy obraz świata. Można przeczytać Krasickiego obok Mrożka i zastanowić się, czy śmiech pozwala nam uwolnić się od mechanizmów społecznych, czy tylko na chwilę zyskujemy poczucie, że jesteśmy od nich mądrzejsi. Można powrócić do biblijnego Samarytanina, aby zrozumieć, że odkrycie pana Tomasza nie było wcale nowym odkryciem kultury.
-
-W kolejnych esejach chciałbym właśnie w ten sposób zestawiać epoki. Przyglądać się ich sporom o poznanie, miłość, ojczyznę, dobro, wolność, cierpienie i sens działania. Nie po to, aby rozstrzygać, która z nich miała rację, ale aby zobaczyć, co każda pozwala nam dostrzec i czego nie dostrzega, kiedy przemawia sama.
-
-Epoka, w której żyjemy, również posiada swoje oczywistości. Wiele z nich wydaje nam się naturalnych, choć z perspektywy następnych pokoleń zapewne okażą się równie osobliwe, jak niektóre wybory średniowiecznych świętych wydają się nam dzisiaj.
-
-Być może czytanie dawnych książek jest jednym ze sposobów, aby choć na chwilę wyjść poza te oczywistości. Usłyszeć ludzi, którzy inaczej rozumieli świat, i dzięki temu dostrzec, że nasz własny sposób myślenia także ma swoją historię, swoje granice i swoje przemilczenia.
-
-To byłby piękny rezultat szkolnej edukacji. Nie wychować człowieka, który umie bezbłędnie wymienić wszystkie epoki, lecz człowieka, który rozumie, że sam żyje w jednej z nich — i że nie musi bez reszty podzielać jej złudzeń.
+Tak rozumiem pożytek z czytania literatury. Nie muszę zamieszkać w świecie dawnych ludzi, żeby mogli powiedzieć mi coś, czego mój własny świat jeszcze mnie nie nauczył.
 
 ---
 
 ## Nota źródłowa
 
-Esej otwiera cykl porównań historycznoliterackich. Przyjmuje umowny polski podział epok, z uwzględnieniem europejskich kontekstów i odrębności tradycji biblijnej. Granice epok nie są ścisłe, a ich programy współistnieją ze sobą. Interpretacje oraz proponowane zestawienia są autorskie; nie stanowią rekonstrukcji intencji wszystkich twórców danej epoki ani stanowiska CKE.
+Esej stanowi autorską, selektywną interpretację przemian literatury europejskiej z polską osią historycznoliteracką. Przywołane stanowiska nie są jednolitymi poglądami wszystkich przedstawicieli poszczególnych epok. Granice chronologiczne mają charakter umowny, a tradycje europejskie nie rozwijały się w identycznym tempie.
 
-Kontekst historycznoliteracki i model sinusoidy: [Zintegrowana Platforma Edukacyjna — epoki literackie i periodyzacja](https://zpe.gov.pl/watek/LPBSZRD26F/0/a/dowiedz-sie/DGO6G9PMT). Utwory przywołane w eseju wymieniono przy omawianych autorach. Teksty wybranych lektur szkolnych można znaleźć w [katalogu lektur repozytorium](../lektury/README.md).
+Kontekst periodyzacji: [Zintegrowana Platforma Edukacyjna — epoki literackie](https://zpe.gov.pl/watek/LPBSZRD26F/0/a/dowiedz-sie/DGO6G9PMT). Szczególnie istotny dla zestawienia romantyzmu z pozytywizmem tekst źródłowy: [Eliza Orzeszkowa, A... B... C... — Wolne Lektury](https://eink.wolnelektury.pl/katalog/lektura/orzeszkowa-abc/). Pozostałe dzieła i konteksty filozoficzne wskazano w tekście przy nazwiskach ich twórców.
 
-Punkty styczne z problematyką egzaminacyjną: [serce i rozum](../content/jezyk-polski/2019/kwiecien-glowny/zadania/22/tematy/01/cke/polecenie.md), [samopoznanie w trudnej sytuacji](../content/jezyk-polski/2021/maj-glowny/zadania/19/tematy/01/cke/polecenie.md), [ocena postawy życiowej](../content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/polecenie.md) i [przykład odpowiedzi CKE](../content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/przyklady.md). Wskazania te służą wyłącznie powiązaniu eseju z celami edukacyjnymi projektu, nie wyznaczają zakresu lektur obowiązkowych.
-
-Bezpośredni kontekst cyklu: [Cena ciszy. O „Katarynce” Bolesława Prusa](03-cena-ciszy.md).
+Materiały projektu: [katalog lektur](../lektury/README.md), [pytanie o serce i rozum — 2019](../content/jezyk-polski/2019/kwiecien-glowny/zadania/22/tematy/01/cke/polecenie.md), [pytanie o odpowiedzialność za własną postawę — 2023](../content/jezyk-polski/2023/maj-glowny/zadania/19/tematy/01/cke/polecenie.md), [pytanie o piękno postawy życiowej — 2026](../content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/polecenie.md) i [odpowiednie przykłady CKE](../content/jezyk-polski/2026/czerwiec-dodatkowy/zadania/15/cke/przyklady.md). Wskazania egzaminacyjne są kontekstem edukacyjnym, nie podstawą periodyzacji ani źródłem interpretacji dzieł.
