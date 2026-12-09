@@ -65,9 +65,14 @@ body:has(.e8-felietony, .e8-felieton) .md-content__inner::before {
 }
 
 .e8-felietony-filters :is(input, select) {
+  box-sizing: border-box;
   width: 100%;
   min-width: 0;
   max-width: 100%;
+  height: auto;
+  min-height: 2.4rem;
+  padding-block: .45em;
+  line-height: 1.45;
 }
 
 .e8-felietony-filters select {
@@ -198,7 +203,7 @@ body:has(.e8-felietony, .e8-felieton) .md-content__inner::before {
 
 @media (max-width: 34em) {
   .e8-felietony-filters label {
-    flex-basis: 7rem;
+    flex-basis: 10rem;
   }
 
   .e8-felietony-filters label:first-child {
